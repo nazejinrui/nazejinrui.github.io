@@ -1,45 +1,134 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="缶詰と缶切り、どっちが先？ なぜ人類の発明クイズ。3問、約1分、登録不要。">
-<title>発明の順番クイズ｜なぜ人類</title>
-<link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="style.css">
-<script defer src="quiz.js"></script>
+<title>人類の関連図 | なぜ人類</title>
+<style>
+  :root{
+    --bg:#0a121d; --panel:#101c2c; --line:#22374f; --text:#e8eef5; --muted:#93a7bb;
+    --math:#4fd8e8; --alcohol:#f2a65e; --naze:#b48ce8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}
+  header{padding:14px 18px 10px;border-bottom:1px solid var(--line)}
+  header h1{font-size:20px;margin:0 0 4px}
+  header p{margin:0;color:var(--muted);font-size:13px}
+  .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line)}
+  .bar button{background:var(--panel);color:var(--text);border:1px solid var(--line);
+    border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+  .bar button.on{border-color:var(--text);font-weight:700}
+  .bar .sp{flex:1}
+  #wrap{position:relative;height:calc(100% - 132px);overflow:hidden;touch-action:none;cursor:grab}
+  #wrap:active{cursor:grabbing}
+  svg{display:block}
+  .era-band{fill:rgba(255,255,255,.025)}
+  .era-line{stroke:var(--line);stroke-width:1}
+  .era-name{fill:var(--muted);font-size:15px;font-weight:700}
+  .edge{stroke:#3d5a78;stroke-width:1.6;opacity:.75}
+  .edge.hl{stroke:#ffd97a;stroke-width:2.6;opacity:1}
+  .node{cursor:pointer}
+  .node circle{stroke-width:2.4}
+  .node text{fill:var(--text);font-size:14px;font-weight:700;paint-order:stroke;stroke:#0a121d;stroke-width:4}
+  .node.dim,.edge.dim{opacity:.12}
+  #panel{position:absolute;top:0;right:0;width:min(360px,88vw);height:100%;background:var(--panel);
+    border-left:1px solid var(--line);padding:18px;overflow:auto;transform:translateX(105%);transition:transform .25s}
+  #panel.open{transform:none}
+  #panel h2{font-size:18px;margin:2px 0 4px}
+  #panel .era{color:var(--muted);font-size:13px;margin-bottom:10px}
+  #panel .sum{font-size:14px;line-height:1.8;white-space:pre-wrap}
+  #panel h3{font-size:14px;margin:18px 0 8px;color:var(--muted)}
+  .conn{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+  .conn b{font-size:14px}
+  .conn p{margin:4px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+  #close{float:right;background:none;border:1px solid var(--line);color:var(--text);
+    border-radius:8px;padding:4px 10px;cursor:pointer}
+  .chip{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+</style>
 </head>
 <body>
-<div class="shell">
-<header><a class="brand" href="./index.html" aria-label="なぜ人類 クイズの最初に戻る"><img src="mark.svg" alt="" width="42" height="42"><span>なぜ人類</span></a><span class="edition">発明クイズ｜第1回</span></header>
-<main id="main">
-<section class="cover" id="cover">
-<div class="cover-copy"><p class="eyebrow">特許資料でたどる、3つの発明史</p>
-<h1>どっちが、<br><em>先に生まれた？</em></h1>
-<p class="intro">缶詰と缶切り。電話と蓄音機。<br>身近な発明の順番を、3問で予想しよう。</p>
-<button class="primary" type="button" id="start">クイズを始める</button>
-<p class="small">約1分 · 登録不要</p>
+<header>
+  <h1>人類の関連図</h1>
+  <p>話と話のつながりを読む地図。左が昔、右が今。話をタップすると、つながりと理由が読めます。</p>
+</header>
+<div class="bar">
+  <button data-f="all" class="on">全部</button>
+  <button data-f="math"><span class="chip" style="background:var(--math)"></span>数学の歴史</button>
+  <button data-f="alcohol"><span class="chip" style="background:var(--alcohol)"></span>お酒の歴史</button>
+  <button data-f="nazejinrui"><span class="chip" style="background:var(--naze)"></span>なぜ人類の投稿</button>
+  <span class="sp"></span>
+  <button id="zin">＋</button><button id="zout">－</button><button id="zreset">全体表示</button>
 </div>
-<svg class="poster" viewBox="0 0 360 370" aria-hidden="true"><defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="#74715f" stroke-opacity=".28" fill="none"/></pattern></defs><rect x="13" y="13" width="334" height="344" rx="24" fill="#eddfb1"/><rect x="13" y="13" width="334" height="344" rx="24" fill="url(#grid)" stroke="#24221b" stroke-width="2"/><circle cx="180" cy="184" r="113" fill="none" stroke="#282322" stroke-dasharray="3 7"/><path d="M38 268h283M178 42v285" stroke="#897953" stroke-dasharray="5 7"/><g transform="rotate(-10 128 169)" stroke="#282322" stroke-width="3" fill="#faf1cf"><path d="M78 132v106c0 18 104 18 104 0V132z"/><ellipse cx="130" cy="132" rx="52" ry="16"/><ellipse cx="130" cy="132" rx="41" ry="10"/><path d="M78 155c0 17 104 17 104 0v49c0 17-104 17-104 0z" fill="#c15c3d"/><path d="M92 181c12 6 26 8 38 8m-39 38c28 9 50 9 79 0" fill="none" stroke-linecap="round"/></g><g stroke="#282322" stroke-width="3" transform="rotate(24 245 180)" fill="#a5a88b"><path d="M237 156h15l5 78c1 20-25 20-24 0z"/><path d="M244 157c-24 3-31-13-25-33l7-13 4 26 18 1 8-37 10 5-1 38z"/><circle cx="245" cy="233" r="4" fill="#eddfb1"/></g><g stroke="#a1442b" stroke-width="3" stroke-linecap="round"><path d="m201 72 3 19m-12-7 20-5M62 91l5 16m-11-5 16-5m226 122 3 15m-9-7 15-2"/></g><rect x="77" y="279" width="206" height="39" rx="7" fill="#282322"/><text x="180" y="305" fill="#f8e9bd" text-anchor="middle" font-family="monospace" letter-spacing="4" font-size="16">WHICH FIRST?</text></svg>
-</section>
-<section class="game" id="game" hidden aria-labelledby="question">
-<div class="game-top"><span id="counter" class="eyebrow"></span><progress id="progress" max="3" value="1" aria-label="クイズの進み具合"></progress></div>
-<h2 id="question" tabindex="-1"></h2><p id="prompt" class="context"></p>
-<div class="choices" id="choices"></div>
-<section id="feedback" class="feedback" hidden aria-labelledby="verdict">
-<h3 id="verdict" tabindex="-1"></h3><p id="timeline" class="timeline"></p><p id="reason"></p><div class="sources" id="sources"></div>
-</section>
-<button type="button" class="primary next" id="next" hidden></button>
-</section>
-<section class="result" id="result" hidden aria-labelledby="result-title">
-<p class="eyebrow">発明クイズ｜第1回の結果</p><h2 id="result-title" tabindex="-1">何問わかった？</h2>
-<p class="score"><span id="score"></span><span> / 3 問正解</span></p>
-<p id="recap"></p>
-<div class="actions"><button class="primary" id="share" type="button">友だちに出題する</button><button class="secondary" id="restart" type="button">もう一度遊ぶ</button></div>
-<p id="share-status" class="small" role="status"></p><div id="fallback" hidden><label for="share-url">共有用リンク</label><input id="share-url" readonly></div>
-<a class="instagram" href="https://www.instagram.com/nazejinrui/" rel="noopener noreferrer">なぜ人類の動画をInstagramで見る</a>
-</section>
-<noscript><p>クイズを始めるには、ブラウザのJavaScriptを有効にしてください。</p></noscript>
-</main>
-<footer><span>なぜ人類｜身近なモノの、知らなかった始まり。</span><details><summary>このクイズの基準</summary><p>設問で指定した、残っている資料の日付を比較します。最初の着想や製品発売の年を断定するクイズではありません。各問の資料は解説から確認できます。</p></details></footer>
-</div></body></html>
+<div id="wrap">
+  <svg id="map" xmlns="http://www.w3.org/2000/svg"></svg>
+  <aside id="panel"><button id="close">閉じる</button><div id="pbody"></div></aside>
+</div>
+<script>
+const THREAD = { math:{name:"数学の歴史",color:"#4fd8e8"}, alcohol:{name:"お酒の歴史",color:"#f2a65e"}, nazejinrui:{name:"なぜ人類の投稿",color:"#b48ce8"} };
+// 時代の帯: [名前, 開始年, 終了年, 帯の幅]
+const ERAS = [ ["紀元前",-10000,0,520], ["古代",0,600,340], ["中世",600,1500,470], ["近世",1500,1800,420], ["近代",1800,1945,470], ["現代",1945,2030,330] ];
+const H = 980;
+let X0=[], acc=60; ERAS.forEach(e=>{ X0.push(acc); acc+=e[3]; });
+const W = acc+60;
+function yearX(y){
+  for(let i=0;i<ERAS.length;i++){ const [n,a,b]=ERAS[i];
+    if(y>=a && y<b || (i===ERAS.length-1 && y<=b)) return X0[i] + (y-a)/(b-a)*ERAS[i][3]; }
+  return X0[0];
+}
+let nodes=[], edges=[], byId={}, scale=1, tx=0, ty=0, filter="all", selected=null;
+const svg=document.getElementById('map'), wrap=document.getElementById('wrap');
+svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('width',W); svg.setAttribute('height',H);
+function el(tag,attrs){ const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const k in attrs) e.setAttribute(k,attrs[k]); return e; }
+function render(){
+  svg.innerHTML='';
+  const g=el('g',{transform:`translate(${tx},${ty}) scale(${scale})`}); svg.appendChild(g);
+  ERAS.forEach((e,i)=>{ g.appendChild(el('rect',{x:X0[i],y:0,width:e[3],height:H,class:'era-band'}));
+    if(i>0) g.appendChild(el('line',{x1:X0[i],y1:0,x2:X0[i],y2:H,class:'era-line'}));
+    const t=el('text',{x:X0[i]+14,y:34,class:'era-name'}); t.textContent=e[0]; g.appendChild(t); });
+  edges.forEach(ed=>{ const a=byId[ed.sourceId], b=byId[ed.targetId]; if(!a||!b) return;
+    const l=el('line',{x1:a.px,y1:a.y,x2:b.px,y2:b.y,class:'edge','data-id':ed.id}); g.appendChild(l); });
+  nodes.forEach(n=>{ const grp=el('g',{class:'node','data-id':n.id});
+    grp.appendChild(el('circle',{cx:n.px,cy:n.y,r:11,fill:'#0a121d',stroke:THREAD[n.thread].color}));
+    grp.appendChild(el('circle',{cx:n.px,cy:n.y,r:4.5,fill:THREAD[n.thread].color,stroke:'none'}));
+    const t=el('text',{x:n.px+17,y:n.y+5}); t.textContent=n.title; grp.appendChild(t);
+    grp.addEventListener('click',ev=>{ ev.stopPropagation(); select(n.id); });
+    g.appendChild(grp); });
+  applyDim();
+}
+function applyDim(){
+  svg.querySelectorAll('.node').forEach(g=>{ const n=byId[g.dataset.id];
+    g.classList.toggle('dim', (filter!=="all"&&n.thread!==filter) || (selected&&n.id!==selected&&!linked(selected).has(n.id))); });
+  svg.querySelectorAll('.edge').forEach(l=>{ const ed=edges.find(e=>e.id==l.dataset.id);
+    const a=byId[ed.sourceId];
+    l.classList.toggle('dim', (filter!=="all"&&a.thread!==filter&&byId[ed.targetId].thread!==filter));
+    l.classList.toggle('hl', !!selected && (ed.sourceId===selected||ed.targetId===selected)); });
+}
+function linked(id){ const s=new Set([id]);
+  edges.forEach(e=>{ if(e.sourceId===id)s.add(e.targetId); if(e.targetId===id)s.add(e.sourceId); }); return s; }
+function select(id){ selected=id; const n=byId[id]; const pb=document.getElementById('pbody');
+  const conns=edges.filter(e=>e.sourceId===id||e.targetId===id).map(e=>{
+    const other=byId[e.sourceId===id?e.targetId:e.sourceId];
+    return `<div class="conn" onclick="select(${other.id})"><b><span class="chip" style="background:${THREAD[other.thread].color}"></span>${other.title}</b><p>${e.label}</p></div>`; }).join('');
+  pb.innerHTML=`<h2>${n.title}</h2><div class="era">${THREAD[n.thread].name} ・ ${n.era}</div><div class="sum">${n.summary}</div><h3>つながり ${edges.filter(e=>e.sourceId===id||e.targetId===id).length}件</h3>${conns}`;
+  document.getElementById('panel').classList.add('open'); applyDim(); }
+document.getElementById('close').onclick=()=>{ selected=null; document.getElementById('panel').classList.remove('open'); applyDim(); };
+svg.addEventListener('click',()=>{ selected=null; document.getElementById('panel').classList.remove('open'); applyDim(); });
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{ filter=b.dataset.f;
+  document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b)); applyDim(); });
+function fit(){ const r=wrap.getBoundingClientRect(); scale=Math.min(r.width/W, r.height/H)*1.0;
+  tx=(r.width-W*scale)/2; ty=(r.height-H*scale)/2; render(); }
+document.getElementById('zin').onclick=()=>{ scale*=1.2; render(); };
+document.getElementById('zout').onclick=()=>{ scale/=1.2; render(); };
+document.getElementById('zreset').onclick=fit;
+let drag=null;
+wrap.addEventListener('pointerdown',e=>{ if(e.target.closest('#panel'))return; drag={x:e.clientX,y:e.clientY,tx,ty}; });
+wrap.addEventListener('pointermove',e=>{ if(!drag)return; tx=drag.tx+(e.clientX-drag.x); ty=drag.ty+(e.clientY-drag.y); render(); });
+addEventListener('pointerup',()=>drag=null);
+wrap.addEventListener('wheel',e=>{ e.preventDefault(); scale*= e.deltaY<0?1.1:0.9; render(); },{passive:false});
+fetch('data.json').then(r=>r.json()).then(d=>{ nodes=d.nodes; edges=d.edges;
+  nodes.forEach(n=>{ n.px=yearX(n.sortYear); byId[n.id]=n; }); fit(); });
+</script>
+</body>
+</html>
