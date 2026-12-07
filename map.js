@@ -314,7 +314,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data.json");if(!res.ok)throw new Error("data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data.json?v=4.1",{cache:"no-cache"});if(!res.ok)throw new Error("data.json "+res.status);model=await res.json()}
     byId=new Map(model.nodes.map(n=>[n.id,n]));
     byCat=new Map(model.categories.map(c=>[c.id,c]));
     edgesById=new Map;
