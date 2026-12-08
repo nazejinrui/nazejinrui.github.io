@@ -6,6 +6,20 @@ const svg=(tag,attrs={})=>{const x=document.createElementNS("http://www.w3.org/2
 const sort=(a,b)=>a.sortYear-b.sortYear||a.id-b.id;
 const PERIODS=[["人類のはじまり","人類史",-15000],["先史","先史",-3200],["古代","古代",600],["中世","中世",1500],["近世","近世",1800],["近代","近代",1945],["現代","現代",Infinity]];
 // The history bands are approximate guideposts, not a universal periodization.
+const PERIOD_IDS=["origins","prehistory","ancient","medieval","early-modern","modern","contemporary"];
+const STONE_PERIODS=new Set(["paleolithic","transition","neolithic","jomon"]);
+const ERA_OPTIONS=new Set(["all","stone-age","paleolithic","transition","neolithic",...PERIOD_IDS]);
+const periodIndex=n=>PERIODS.findIndex(p=>n.sortYear<p[2]);
+function inEra(n,era=state.era){
+  if(era==="all")return true;
+  if(era==="stone-age")return STONE_PERIODS.has(n.stonePeriod);
+  if(STONE_PERIODS.has(era))return n.stonePeriod===era;
+  return PERIOD_IDS[periodIndex(n)]===era;
+}
+const categoryMatches=n=>state.category==="all"||n.categories.includes(state.category);
+const matches=n=>inEra(n)&&categoryMatches(n);
+const strictMatch=n=>state.era==="all"||matches(n);
+const eraStories=()=>model.nodes.filter(matches).sort(sort);
 function guideYear(y){
   if(y>=0)return y+"年";
   const n=-y;
@@ -20,7 +34,7 @@ const periodRange=(start,end)=>{
 };
 const d=$("viewport"), g=$("graph");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
-const state={id:null,category:"all",trail:[]};
+const state={id:null,category:"all",era:"all",trail:[]};
 const view={x:.5,y:.5,k:1,ky:1};
 let activeBand=null;
 const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760"};
@@ -29,12 +43,17 @@ const linkKind=e=>e.kind==="influence"?"影響・伝播":"共通点";
 const neighbor=(e,id)=>e.sourceId===id?e.targetId:e.sourceId;
 const links=id=>edgesById.get(id)||[];
 const current=()=>byId.get(state.id);
-const matches=n=>state.category==="all"||n.categories.includes(state.category);
 const color=n=>paintColors[n.categories[0]]??getCat(n.categories[0]).color;
 const hash=id=>"#story-"+id;
 let model, byId, byCat, edgesById, bands=[], points=[], art=[], relationships=[], w=1, h=1, frame=0, drag=null, suppressClick=false;
 function url(push=true){
-  const next=state.id?hash(state.id):(state.category==="all"?"": "#category-"+encodeURIComponent(state.category));
+  const filter=new URLSearchParams;
+  if(state.era!=="all"){
+    filter.set("era",state.era);
+    if(state.category!=="all")filter.set("category",state.category);
+    if(state.id)filter.set("story",state.id);
+  }
+  const next=filter.size?"#"+filter:(state.id?hash(state.id):(state.category==="all"?"": "#category-"+encodeURIComponent(state.category)));
   if(location.hash===next)return;
   history[push?"pushState":"replaceState"](null,"",location.pathname+location.search+next);
 }
@@ -43,6 +62,14 @@ function readURL(){
   state.id=s&&byId.has(Number(s[1]))?Number(s[1]):null;
   const c=model.categories.find(c=>"#category-"+encodeURIComponent(c.id)===location.hash);
   state.category=c?.id??"all";
+  state.era="all";
+  if(location.hash.startsWith("#era=")){
+    const p=new URLSearchParams(location.hash.slice(1));
+    const era=p.get("era"), category=p.get("category"), id=Number(p.get("story"));
+    if(ERA_OPTIONS.has(era))state.era=era;
+    if(model.categories.some(c=>c.id===category))state.category=category;
+    if(byId.has(id)&&matches(byId.get(id)))state.id=id;
+  }
 }
 function makeLayout(){
   const grouped=PERIODS.map(()=>[]);
@@ -60,7 +87,7 @@ function makeLayout(){
       const variants=[0,-.050,.055,-.09,.090];
       n.x=x;n.y=Math.max(.17,Math.min(.905,(lane.get(row)??.50)+variants[index%variants.length]));
     }
-    return {start,width,label:p[0],short:p[1],count:ns.length,range:periodRange(PERIODS[i-1]?.[2]??-Infinity,p[2])};
+    return {start,width,index:i,label:p[0],short:p[1],count:ns.length,range:periodRange(PERIODS[i-1]?.[2]??-Infinity,p[2])};
   });
 }
 function buildGraph(){
@@ -118,12 +145,15 @@ function fitHeading(node,label,x,width,base){
 function draw(){
   const active=state.id, nearby=new Set(active?links(active).map(e=>neighbor(e,active)):[]);
   const mobile=w<660;
+  const periodHasMatches=state.era==="all"?null:new Set(eraStories().map(periodIndex));
   for(const b of bands){
     const x=sx(b.start),z=sx(b.start+b.width),left=Math.max(x,2),right=Math.min(z,w-2),available=right-left-4,mid=(left+right)*.5;
     b.background.setAttribute("x",x);b.background.setAttribute("width",Math.max(0,z-x));b.background.setAttribute("height",h);
     b.sep.setAttribute("x1",x);b.sep.setAttribute("x2",x);b.sep.setAttribute("y2",h);
     b.button.setAttribute("visibility",available>=23?"visible":"hidden");
-    b.button.setAttribute("tabindex",available>=23?"0":"-1");
+    const navigable=state.era==="all"||periodHasMatches.has(b.index);
+    b.button.setAttribute("aria-disabled",String(!navigable));
+    b.button.setAttribute("tabindex",available>=23&&navigable?"0":"-1");
     b.button.setAttribute("aria-pressed",String(b===activeBand));
     b.hit.setAttribute("x",left);b.hit.setAttribute("width",Math.max(0,right-left));
     fitHeading(b.text,available<100?b.short:b.label,mid,available,mobile?10:12);
@@ -135,25 +165,28 @@ function draw(){
     const x=sx(from.x),y=sy(from.y),z=sx(to.x),v=sy(to.y),middle=(x+z)/2;
     const direct=e.sourceId===active||e.targetId===active;
     const classes=[direct?"active":active?"dim":"",!direct&&!matches(from)&&!matches(to)?"filtered":""].join(" ");
-    line.setAttribute("class","edge "+e.kind+" "+classes);
+    const hidden=!strictMatch(from)||!strictMatch(to);
+    line.classList.toggle("era-excluded",hidden);
+    line.setAttribute("class","edge "+e.kind+" "+classes+(hidden?" era-excluded":""));
     line.setAttribute("d","M"+x+" "+y+" C"+middle+" "+y+","+middle+" "+v+","+z+" "+v);
     if(a){
       const dx=z-x,dy=v-y,L=Math.hypot(dx,dy)||1,ax=dx/L,ay=dy/L;
       const tx=z-11*ax,ty=v-11*ay, bx=tx-7*ax,by=ty-7*ay;
-      a.setAttribute("class","arrow "+classes);a.setAttribute("d","M"+tx+" "+ty+" L"+(bx-3*ay)+" "+(by+3*ax)+" L"+(bx+3*ay)+" "+(by-3*ax)+" Z");
+      a.setAttribute("class","arrow "+classes+(hidden?" era-excluded":""));a.setAttribute("d","M"+tx+" "+ty+" L"+(bx-3*ay)+" "+(by+3*ax)+" L"+(bx+3*ay)+" "+(by-3*ax)+" Z");
     }
   }
   const placements=[];
   for(const p of art){
     const {n,node,dot,hit,t}=p, selected=n.id===active, direct=nearby.has(n.id);
     const x=sx(n.x),y=sy(n.y),visible=x>6&&x<w-6&&y>54&&y<h-7;
+    const excluded=!strictMatch(n);
     node.setAttribute("transform","translate("+x+" "+y+")");
-    node.setAttribute("class",["node",selected?"selected":active&&!direct?"dim":"",!selected&&!direct&&!matches(n)?"filtered":"",visible?"":"offscreen"].join(" "));
-    node.setAttribute("aria-pressed",String(selected));node.setAttribute("tabindex",visible?"0":"-1");
+    node.setAttribute("class",["node",selected?"selected":active&&!direct?"dim":"",!selected&&!direct&&!matches(n)?"filtered":"",visible?"":"offscreen",excluded?"era-excluded":""].join(" "));
+    node.setAttribute("aria-pressed",String(selected));node.setAttribute("tabindex",visible&&!excluded?"0":"-1");
     dot.setAttribute("r",selected?"7.5":mobile?"4.4":"5.7");hit.setAttribute("r",mobile?"12":"15");
     t.classList.add("omit");
     // Selected and connected labels win, but every node dot is still drawn.
-    if(visible&&(selected||matches(n)||direct)){
+    if(visible&&!excluded&&(selected||matches(n)||direct)){
       const width=Math.min(mobile?139:210,n.title.length*(selected?(mobile?12:13):(mobile?9.5:11.4))+8),left=x+13+width>w-4;
       const rect={l:left?x-12-width:x+12,r:left?x-12:x+12+width,u:y-10,b:y+10};
       placements.push({p,x,y,width,left,rect,rank:selected?100:direct?80:model.featured.some(f=>f.id===n.id)?30:10});
@@ -179,11 +212,12 @@ function animate(x,y,k,motion=true,ky=k){
   frame=requestAnimationFrame(step);
 }
 function focusBand(b){
+  if(state.era!=="all"&&!eraStories().some(n=>periodIndex(n)===b.index))return;
   const isActive=activeBand===b;
   activeBand=isActive?null:b;
   if(state.id){state.id=null;state.trail=[];url();drawIntro()}
-  $("selection-status").textContent=isActive?"全期間を表示しました。":b.label+"に拡大しました。";
-  if(isActive)animate(.5,.5,1);
+  $("selection-status").textContent=isActive?"ズームを戻しました。":b.label+"に拡大しました。";
+  if(isActive)go();
   else animate(b.start+b.width/2,.5,clamp(.94/b.width,1,4.5),true,1);
 }
 function go(motion=true,zoom=true){
@@ -193,16 +227,26 @@ function go(motion=true,zoom=true){
     const min=w<660?1.7:1.32;
     animate(n.x,n.y,zoom?Math.max(view.k,min):view.k,motion,zoom?Math.max(view.ky,min):view.ky);
   }
+  else if(state.era!=="all"){
+    const selected=eraStories();
+    if(!selected.length){animate(.5,.5,1,motion);return;}
+    const lo=Math.min(...selected.map(n=>n.x)), hi=Math.max(...selected.map(n=>n.x));
+    animate((lo+hi)/2,.5,clamp(.75/Math.max(.16,hi-lo),1,4.5),motion,1);
+  }
   else animate(.5,.5,1,motion);
 }
 function reset(){
-  state.id=null;state.category="all";state.trail=[];url();drawControls();drawIntro();go();
+  state.id=null;state.category="all";state.era="all";state.trail=[];url();drawControls();drawIntro();go();
   $("selection-status").textContent="全期間の関連図を表示しました。";
 }
 function openStory(id,fromDetails=false){
   if(!byId.has(id))return;
-  if(state.id!==id)state.trail.push({id:state.id,category:state.category});
-  state.id=id;url();drawDetails(current());go();
+  if(state.id!==id)state.trail.push({id:state.id,category:state.category,era:state.era});
+  if(state.era!=="all"&&!matches(byId.get(id))){
+    state.era="all";
+    if(!categoryMatches(byId.get(id)))state.category="all";
+  }
+  state.id=id;url();drawControls();drawDetails(current());go();
   $("selection-status").textContent=current().title+"を選択しました。";
   if(fromDetails&&d.getBoundingClientRect().bottom<80)d.scrollIntoView({block:"center",behavior:reduced.matches?"instant":"smooth"});
 }
@@ -213,11 +257,15 @@ function back(){
   go();
 }
 function drawControls(){
+  const era=$("era-filter");
+  era.value=state.era;
+  $("era-count").textContent=state.era==="all"?"":eraStories().length+"話";
   const cs=$("categories");cs.replaceChildren();
   for(const c of [{id:"all",label:"すべて"},...model.categories]){
     const b=bt(c.label,()=>{
       state.category=c.id;
       if(state.id&&!matches(current())){state.id=null;state.trail=[];drawIntro();go()}
+      else if(!state.id&&state.era!=="all"){drawIntro();go()}
       else draw();
       url();drawControls();
       [...cs.children].find(node=>node.dataset.category===c.id)?.focus({preventScroll:true});
@@ -229,7 +277,11 @@ function drawControls(){
 function drawIntro(){
   const p=el("div",undefined,"intro");p.append(el("h2","どの話から見てみる？"),el("p","地図の点を押すと、その話が地図の中央に移動します。"));
   const f=el("div",undefined,"featured");
-  for(const item of model.featured)f.append(bt(item.label,()=>openStory(item.id,true),"pill"));
+  if(state.era!=="all"){
+    const stories=eraStories(), label=$("era-filter").selectedOptions[0]?.textContent??"この時代";
+    p.replaceChildren(el("h2",label+"の話"),el("p",stories.length?"地図の点か、下の話を選べます。":"この時代とカテゴリに合う話はまだありません。時代かカテゴリを切り替えてみてね。"));
+    for(const item of stories)f.append(bt(item.title,()=>openStory(item.id,true),"pill"));
+  }else for(const item of model.featured)f.append(bt(item.label,()=>openStory(item.id,true),"pill"));
   $("details").replaceChildren(p,f);
 }
 const artFor={gum:"art-gum.svg",bread:"art-bread.svg",jar:"art-jar.svg",stone:"art-stone.svg",home:"art-home.svg"};
@@ -526,6 +578,13 @@ function setInput(){
     if(drag&&d.hasPointerCapture(drag.id))d.releasePointerCapture(drag.id);
     if(drag){drag=null;suppressClick=true;d.classList.remove("dragging")}
   });
+  $("era-filter").disabled=false;
+  $("era-filter").addEventListener("change",e=>{
+    if(!ERA_OPTIONS.has(e.target.value))return;
+    state.era=e.target.value;state.id=null;state.trail=[];
+    url();drawControls();drawIntro();go();
+    $("selection-status").textContent=e.target.selectedOptions[0].textContent+"。"+eraStories().length+"話。";
+  });
   $("reset").onclick=reset;$("zoom-in").onclick=()=>setZoom(1.34);$("zoom-out").onclick=()=>setZoom(1/1.34);
   d.addEventListener("pointerdown",e=>{
     if(e.button!==0||!e.isPrimary)return;
@@ -551,7 +610,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data.json?v=4.8",{cache:"no-cache"});if(!res.ok)throw new Error("data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data.json?v=4.9",{cache:"no-cache"});if(!res.ok)throw new Error("data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
@@ -570,7 +629,8 @@ async function init(){
     readURL();makeLayout();buildGraph();setInput();drawControls();
     $("load-status").hidden=true;d.hidden=false;
     measure();new ResizeObserver(measure).observe(d);
-    if(current()){drawDetails(current());go(false)}else drawIntro();
+    if(current())drawDetails(current());else drawIntro();
+    go(false);
   }catch(err){console.error(err);$("load-status").textContent="話を読み込めませんでした。ページを再読み込みしてください。"}
 }
 init();

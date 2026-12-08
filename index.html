@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#fbf5e9">
 <title>人類の歴史マップ | なぜ人類</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="map.css?v=4.9">
-<script src="map.js?v=4.14" defer></script>
+<link rel="stylesheet" href="map.css?v=4.10">
+<script src="map.js?v=4.15" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
@@ -34,13 +34,30 @@
 </svg>
 </header>
 <main id="main" class="shell">
-  <section class="map-frame" aria-label="全期間の関連図">
-    <div class="map-caption"><span class="map-leaf" aria-hidden="true">✦</span><div><h2>時代をたどる</h2><p>年代を押すと、その時代にズーム。</p></div></div>
+  <section class="map-frame" aria-label="時代と話のつながり">
+    <div class="map-caption"><span class="map-leaf" aria-hidden="true">✦</span><div><h2>時代をたどる</h2><p>時代でしぼる。地図の年代名を押して拡大することもできます。</p></div></div>
     <div class="toolbar">
       <div id="categories" aria-label="カテゴリ"></div>
       <div class="zoom-controls" aria-label="地図の操作">
         <button type="button" id="zoom-out" aria-label="縮小">−</button><button type="button" id="zoom-in" aria-label="拡大">＋</button><button type="button" id="reset">全体表示</button>
       </div>
+    </div>
+    <div class="era-toolbar">
+      <label class="era-picker" for="era-filter">時代<select id="era-filter" aria-describedby="era-note" disabled>
+        <option value="all">全期間</option>
+        <optgroup label="石器時代">
+          <option value="stone-age">石器時代（まとめて）</option>
+          <option value="paleolithic">旧石器時代</option>
+          <option value="transition">農耕が広がる前の移り変わり</option>
+          <option value="neolithic">新石器時代</option>
+        </optgroup>
+        <optgroup label="マップの年代区分">
+          <option value="origins">人類のはじまり</option><option value="prehistory">先史</option><option value="ancient">古代</option>
+          <option value="medieval">中世</option><option value="early-modern">近世</option><option value="modern">近代</option><option value="contemporary">現代</option>
+        </optgroup>
+      </select></label>
+      <span id="era-count" class="era-count"></span>
+      <p id="era-note" class="era-note">石器時代の区切りは地域によって異なります。</p>
     </div>
     <p id="load-status" role="status">話を読み込んでいます…</p>
     <div id="viewport" hidden>

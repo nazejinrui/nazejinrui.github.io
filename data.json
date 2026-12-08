@@ -102,7 +102,8 @@
           "label": "賈湖の発酵飲料の研究（PNAS）",
           "url": "https://doi.org/10.1073/pnas.0407921102"
         }
-      ]
+      ],
+      "stonePeriod": "neolithic"
     },
     {
       "id": 8,
@@ -260,7 +261,8 @@
           "url": "https://doi.org/10.1073/pnas.1801071115"
         }
       ],
-      "art": "bread"
+      "art": "bread",
+      "stonePeriod": "transition"
     },
     {
       "id": 20,
@@ -279,7 +281,8 @@
         }
       ],
       "art": "gum",
-      "post": true
+      "post": true,
+      "stonePeriod": "neolithic"
     },
     {
       "id": 21,
@@ -342,7 +345,8 @@
           "url": "https://www.si.edu/newsdesk/releases/29-million-year-old-butchery-site-reopens-case-who-made-first-stone-tools"
         }
       ],
-      "art": "stone"
+      "art": "stone",
+      "stonePeriod": "paleolithic"
     },
     {
       "id": 24,
@@ -360,7 +364,8 @@
           "url": "https://humanorigins.si.edu/research/whats-hot-human-origins/our-species-arose-least-300000-years-ago"
         }
       ],
-      "art": "stone"
+      "art": "stone",
+      "stonePeriod": "paleolithic"
     },
     {
       "id": 25,
@@ -396,7 +401,8 @@
           "url": "https://www.historicenvironment.scot/visit/all/skara-brae/history-and-stories/"
         }
       ],
-      "art": "home"
+      "art": "home",
+      "stonePeriod": "neolithic"
     },
     {
       "id": 27,
@@ -414,7 +420,8 @@
           "url": "https://sannaimaruyama.pref.aomori.jp/english/about/remains-dwellings/"
         }
       ],
-      "art": "home"
+      "art": "home",
+      "stonePeriod": "jomon"
     },
     {
       "id": 28,
@@ -705,7 +712,8 @@
           "label": "テキサス大学：シュマント＝ベッセラによるトークンの研究",
           "url": "https://sites.utexas.edu/dsb/tokens/the-invention-of-tokens/"
         }
-      ]
+      ],
+      "stonePeriod": "neolithic"
     },
     {
       "id": 41,
@@ -940,7 +948,8 @@
           "label": "d’Erricoら：骨の刻みを調べた研究（Royal Society）",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29292345/"
         }
-      ]
+      ],
+      "stonePeriod": "paleolithic"
     },
     {
       "id": 52,
@@ -961,7 +970,8 @@
           "label": "Xu・Spelke：生後6か月の赤ちゃんと数（Cognition）",
           "url": "https://pubmed.ncbi.nlm.nih.gov/10594312/"
         }
-      ]
+      ],
+      "stonePeriod": "paleolithic"
     },
     {
       "id": 53,
@@ -982,7 +992,8 @@
           "label": "同研究所：刻みの用途は不明",
           "url": "https://ishango.naturalsciences.be/en/en-ishango-19.html"
         }
-      ]
+      ],
+      "stonePeriod": "paleolithic"
     },
     {
       "id": 54,
