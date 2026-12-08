@@ -423,6 +423,10 @@
         {
           "label": "ニューヨーク大学古代世界研究所：表の意味",
           "url": "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"
+        },
+        {
+          "label": "ニューサウスウェールズ大学：1行目の数の組",
+          "url": "https://www.unsw.edu.au/news/2017/08/mathematical-mystery-of-ancient-clay-tablet-solved"
         }
       ]
     },
@@ -1073,6 +1077,27 @@
           "url": "https://www.maths.ox.ac.uk/node/16338"
         }
       ]
+    },
+    {
+      "id": 62,
+      "title": "ガウスは、ずれを四角にして足した",
+      "sortYear": 1809,
+      "era": "1805年に先行発表・1809年にガウスが説明",
+      "place": "フランス・ドイツ",
+      "categories": [
+        "math"
+      ],
+      "summary": "同じものを測っても、毎回ぴったり同じ数字になるとは限らない。予想の位置と実際に見えた位置のずれを、四角の一辺にしてみよう。四角の面積を全部足して、いちばん小さくなる予想を選ぶ。これが「最小二乗法」。彗星の軌道を求める本でルジャンドルが1805年に先に発表し、ガウスも1809年に天体の軌道を扱う本で説明した。",
+      "sources": [
+        {
+          "label": "ヨーク大学：ルジャンドルによる最小二乗法（1805年・英訳）",
+          "url": "https://www.york.ac.uk/depts/maths/histstat/legendre.htm"
+        },
+        {
+          "label": "ロンドン大学ロイヤル・ホロウェイ：ガウス『天体運動論』の引用と資料",
+          "url": "https://www.gtfp.cs.rhul.ac.uk/pulskamp/Gauss/Gauss.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1683,6 +1708,14 @@
       "kind": "influence",
       "short": "10歳からの問いがつながる",
       "label": "図書館で出会った問題に夢中になったワイルズは、のちにその証明を完成させた。"
+    },
+    {
+      "id": 78,
+      "sourceId": 45,
+      "targetId": 62,
+      "kind": "theme",
+      "short": "同じ人の別の数学",
+      "label": "ガウスは正多角形の作図のほか、観測値から天体の軌道を推定することにも取り組んだ。"
     }
   ],
   "categories": [
