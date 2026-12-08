@@ -407,8 +407,9 @@ function pictureFor(id){
 }
 
 // Each person has one profile, shared by all of their stories.
-const peopleByStory={"72":["euler","fermat"],"73":["newton"],"74":["pythagoras"],"69":["euler"],"70":["babbage"],"71":["lovelace","babbage"],"67":["taniyama","shimura"],"68":["pascal"],"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann","euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat","taniyama","shimura"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler","riemann"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
+const peopleByStory={"75":["pascal"],"76":["eratosthenes"],"77":["euclid"],"78":["archimedes"],"72":["euler","fermat"],"73":["newton"],"74":["pythagoras"],"69":["euler"],"70":["babbage"],"71":["lovelace","babbage"],"67":["taniyama","shimura"],"68":["pascal"],"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann","euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat","taniyama","shimura"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler","riemann"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
 const peopleCards={
+  "eratosthenes":{"n":"エラトステネス","date":"紀元前3世紀ごろ · アレクサンドリアなど","desc":"2つの町の影を比べて、地球一周を見積もったと伝わる。","portrait":"assets/images/people/portrait-eratosthenes.svg"},
   "babbage":{"n":"チャールズ・バベッジ","date":"1791〜1871年 · イギリス","desc":"指示を変えれば別の計算ができる、歯車式の機械を設計した。","portrait":"assets/images/people/portrait-babbage.svg"},
   "lovelace":{"n":"エイダ・ラブレス","date":"1815〜1852年 · イギリス","desc":"未完成の解析機関に、どう計算させるかを注釈に書き残した。","portrait":"assets/images/people/portrait-lovelace.svg"},
   "taniyama":{"n":"谷山豊","date":"1927〜1958年 · 日本","desc":"別々に見える楕円曲線とモジュラー形式が、つながるのではないかと考えた。","portrait":"assets/images/people/portrait-taniyama.svg"},
@@ -474,6 +475,9 @@ const peopleCards={
 // A card can explain a different role in each story.
 const personRoleByStory={
   4:{fermat:"残りの試合の勝ち負けを数え、賞金の分け方を考えた。"},
+  75:{pascal:"数の三角形のきまりを調べ、確率の問題にも使った。"},
+  77:{euclid:"別の言葉に訳されることになった『原論』を書いた。"},
+  78:{archimedes:"シラクサで暮らした数学者。最期には後世の異なる伝承がある。"},
   72:{euler:"フェルマーの問いのうち、3乗の場合に取り組んだ。"},
   73:{newton:"空と地上の動きを、同じ引力で説明した。"},
   74:{pythagoras:"その名を受け継ぐピタゴラス派は、音の間隔を数の比で考えた。"},
