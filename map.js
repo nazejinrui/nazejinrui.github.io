@@ -21,7 +21,8 @@ const periodRange=(start,end)=>{
 const d=$("viewport"), g=$("graph");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
 const state={id:null,category:"all",trail:[]};
-const view={x:.5,y:.5,k:1};
+const view={x:.5,y:.5,k:1,ky:1};
+let activeBand=null;
 const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760"};
 const getCat=id=>byCat.get(id);
 const linkKind=e=>e.kind==="influence"?"影響・伝播":"共通点";
@@ -65,7 +66,7 @@ function makeLayout(){
 function buildGraph(){
   g.replaceChildren();
   const axis=svg("g",{"aria-hidden":"true"}), edges=svg("g",{"aria-hidden":"true"}), nodes=svg("g");
-  const headings=svg("g",{"aria-hidden":"true","pointer-events":"none"});
+  const headings=svg("g",{"aria-label":"年代を選んで拡大"});
   g.append(axis,edges,nodes,headings);
   for(const [i,b] of bands.entries()){
     b.background=svg("rect",{fill:i%2?"#f7f9fa":"#fff"});
@@ -76,7 +77,12 @@ function buildGraph(){
     b.text.setAttribute("stroke-width","2.7");
     b.text.setAttribute("stroke-linejoin","round");
     axis.append(b.background,b.sep);
-    headings.append(b.text,...b.years);
+    b.button=svg("g",{class:"era-button",role:"button",tabindex:0,"aria-label":b.label+"、"+b.range.wide,"aria-pressed":"false","data-era":i});
+    b.hit=svg("rect",{class:"era-hit",y:3,height:48,rx:7});
+    b.button.append(b.hit,b.text,...b.years);
+    b.button.addEventListener("click",e=>{if(!suppressClick)focusBand(b);e.stopPropagation()});
+    b.button.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();if(!e.repeat)focusBand(b)}});
+    headings.append(b.button);
   }
   relationships=model.edges.map(e=>{
     const line=svg("path",{class:"edge "+e.kind});edges.append(line);
@@ -97,7 +103,7 @@ function buildGraph(){
 }
 const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
 const sx=x=>w*(.5+(x-view.x)*view.k);
-const sy=y=>h*(.5+(y-view.y)*view.k);
+const sy=y=>h*(.5+(y-view.y)*view.ky);
 function fitHeading(node,label,x,width,base){
   const chars=[...label].reduce((sum,c)=>sum+(/[\x20-\x7e]/.test(c)?.58:1),0);
   const visible=Boolean(label)&&width>=23;
@@ -116,6 +122,10 @@ function draw(){
     const x=sx(b.start),z=sx(b.start+b.width),left=Math.max(x,2),right=Math.min(z,w-2),available=right-left-4,mid=(left+right)*.5;
     b.background.setAttribute("x",x);b.background.setAttribute("width",Math.max(0,z-x));b.background.setAttribute("height",h);
     b.sep.setAttribute("x1",x);b.sep.setAttribute("x2",x);b.sep.setAttribute("y2",h);
+    b.button.setAttribute("visibility",available>=23?"visible":"hidden");
+    b.button.setAttribute("tabindex",available>=23?"0":"-1");
+    b.button.setAttribute("aria-pressed",String(b===activeBand));
+    b.hit.setAttribute("x",left);b.hit.setAttribute("width",Math.max(0,right-left));
     fitHeading(b.text,available<100?b.short:b.label,mid,available,mobile?10:12);
     const lines=available<145?b.range.narrow:[b.range.wide];
     b.years.forEach((line,i)=>fitHeading(line,lines[i]??"",mid,available,mobile?9:10));
@@ -156,21 +166,33 @@ function draw(){
     p.t.classList.remove("omit");used.push(rect);
   }
 }
-function animate(x,y,k,motion=true){
+function animate(x,y,k,motion=true,ky=k){
   cancelAnimationFrame(frame);frame=0;
-  if(!motion||reduced.matches){Object.assign(view,{x,y,k});draw();return}
+  if(!motion||reduced.matches){Object.assign(view,{x,y,k,ky});draw();return}
   const first={...view}, start=performance.now();
   const step=t=>{
     const p=clamp((t-start)/540,0,1), f=1-(1-p)**3;
-    view.x=first.x+(x-first.x)*f;view.y=first.y+(y-first.y)*f;view.k=first.k+(k-first.k)*f;
+    view.x=first.x+(x-first.x)*f;view.y=first.y+(y-first.y)*f;view.k=first.k+(k-first.k)*f;view.ky=first.ky+(ky-first.ky)*f;
     draw();
     if(p<1)frame=requestAnimationFrame(step);else frame=0;
   };
   frame=requestAnimationFrame(step);
 }
+function focusBand(b){
+  const isActive=activeBand===b;
+  activeBand=isActive?null:b;
+  if(state.id){state.id=null;state.trail=[];url();drawIntro()}
+  $("selection-status").textContent=isActive?"全期間を表示しました。":b.label+"に拡大しました。";
+  if(isActive)animate(.5,.5,1);
+  else animate(b.start+b.width/2,.5,clamp(.94/b.width,1,4.5),true,1);
+}
 function go(motion=true,zoom=true){
+  activeBand=null;
   const n=current();
-  if(n)animate(n.x,n.y,zoom?Math.max(view.k,w<660?1.7:1.32):view.k,motion);
+  if(n){
+    const min=w<660?1.7:1.32;
+    animate(n.x,n.y,zoom?Math.max(view.k,min):view.k,motion,zoom?Math.max(view.ky,min):view.ky);
+  }
   else animate(.5,.5,1,motion);
 }
 function reset(){
@@ -254,9 +276,10 @@ function measure(){
   g.setAttribute("viewBox","0 0 "+w+" "+h);draw();
 }
 function setZoom(mult){
-  const k=clamp(view.k*mult,.7,4.5);
+  const k=clamp(view.k*mult,.7,4.5),ky=clamp(view.ky*k/view.k,.7,4.5);
+  activeBand=null;
   if(current())animate(current().x,current().y,k);
-  else animate(view.x,view.y,k);
+  else animate(view.x,view.y,k,true,ky);
 }
 function bindPinch(surface, camera, redraw, halt){
   let mode=null, start=null;
@@ -264,12 +287,13 @@ function bindPinch(surface, camera, redraw, halt){
     const r=surface.getBoundingClientRect();
     let px=Number.isFinite(x)&&x>=r.left&&x<=r.right?(x-r.left)/r.width:.5;
     let py=Number.isFinite(y)&&y>=r.top&&y<=r.bottom?(y-r.top)/r.height:.5;
-    return {px,py,wx:old.x+(px-.5)/old.k,wy:old.y+(py-.5)/old.k,k:old.k};
+    return {px,py,wx:old.x+(px-.5)/old.k,wy:old.y+(py-.5)/old.ky,k:old.k,ky:old.ky};
   }
   function zoom(base,k,px=base.px,py=base.py){
     if(!Number.isFinite(k)||k<=0)return;
     k=clamp(k,.7,4.5);
-    Object.assign(camera,{k,x:base.wx-(px-.5)/k,y:base.wy-(py-.5)/k});redraw();
+    const ky=clamp(base.ky*k/base.k,.7,4.5);
+    Object.assign(camera,{k,ky,x:base.wx-(px-.5)/k,y:base.wy-(py-.5)/ky});redraw();
   }
   // Chromium/Firefox on macOS represent a trackpad pinch as a Ctrl-modified wheel event.
   surface.addEventListener("wheel",e=>{
@@ -317,7 +341,7 @@ function bindPinch(surface, camera, redraw, halt){
 }
 function setInput(){
   bindPinch(d,view,draw,()=>{
-    cancelAnimationFrame(frame);frame=0;
+    activeBand=null;cancelAnimationFrame(frame);frame=0;
     if(drag&&d.hasPointerCapture(drag.id))d.releasePointerCapture(drag.id);
     if(drag){drag=null;suppressClick=true;d.classList.remove("dragging")}
   });
@@ -331,11 +355,11 @@ function setInput(){
     const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
     if(!drag.started&&Math.hypot(dx,dy)<6)return;
     if(!drag.started){
-      cancelAnimationFrame(frame);frame=0;drag.vx=view.x;drag.vy=view.y;drag.started=true;suppressClick=true;d.classList.add("dragging");
+      activeBand=null;cancelAnimationFrame(frame);frame=0;drag.vx=view.x;drag.vy=view.y;drag.started=true;suppressClick=true;d.classList.add("dragging");
       d.setPointerCapture(e.pointerId);
     }
     view.x=clamp(drag.vx-dx/(w*view.k),-.08,1.08);
-    view.y=clamp(drag.vy-dy/(h*view.k),-.06,1.06);draw();
+    view.y=clamp(drag.vy-dy/(h*view.ky),-.06,1.06);draw();
   });
   function finish(e){if(drag&&drag.id===e.pointerId){drag=null;d.classList.remove("dragging");setTimeout(()=>{suppressClick=false},0)}}
   d.addEventListener("pointerup",finish);d.addEventListener("pointercancel",finish);
