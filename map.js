@@ -317,6 +317,63 @@ function pictureFor(id){
   return fig;
 }
 
+// Each person has one profile, shared by all of their stories.
+const peopleByStory={"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"49":["galois"],"50":["wiles","fermat"]};
+const peopleCards={
+  "pythagoras": {
+    "n": "ピタゴラス",
+    "date": "紀元前6世紀ごろ · 古代ギリシャ世界",
+    "desc": "直角三角形の定理に名前が残る、古代ギリシャの思想家。",
+    "symbol": "△"
+  },
+  "fermat": {
+    "n": "ピエール・ド・フェルマー",
+    "date": "17世紀 · フランス",
+    "desc": "本の余白に、後の数学者を悩ませる問題を書いた。",
+    "symbol": "✎"
+  },
+  "gauss": {
+    "n": "カール・フリードリヒ・ガウス",
+    "date": "1777〜1855年 · ドイツ",
+    "desc": "図形と数を結びつけ、正17角形を描けることを示した。",
+    "symbol": "◷"
+  },
+  "galois": {
+    "n": "エヴァリスト・ガロア",
+    "date": "1811〜1832年 · フランス",
+    "desc": "方程式の答えどうしを入れ替えて、かくれたルールを見つけた。",
+    "symbol": "⇄"
+  },
+  "germain": {
+    "n": "ソフィー・ジェルマン",
+    "date": "1776〜1831年 · フランス",
+    "desc": "素数に目をつけ、フェルマーの問題をまとめて調べた。",
+    "symbol": "✦"
+  },
+  "wiles": {
+    "n": "アンドリュー・ワイルズ",
+    "date": "1953年生まれ · イギリス",
+    "desc": "別々に見えた数学の分野をつなぎ、フェルマーの問題に決着をつけた。",
+    "symbol": "∿"
+  }
+};
+function peopleForStory(id){
+  const ids=peopleByStory[id];if(!ids?.length)return null;
+  const section=el("section",undefined,"story-people");
+  const heading=el("h3","登場人物");heading.id="story-people-heading";
+  section.setAttribute("aria-labelledby",heading.id);
+  const cards=el("ul",undefined,"person-cards");
+  for(const slug of ids){
+    const {n,date,desc,symbol}=peopleCards[slug];
+    const item=el("li"),link=el("a",undefined,"person-card"),icon=el("span",symbol,"person-symbol"),copy=el("span",undefined,"person-card-copy");
+    link.href="person-"+slug+".html";icon.setAttribute("aria-hidden","true");
+    copy.append(el("strong",n),el("small",date),el("span",desc));
+    const arrow=el("span","→","person-arrow");arrow.setAttribute("aria-hidden","true");
+    link.append(icon, copy, arrow);item.append(link);cards.append(item);
+  }
+  section.append(heading,cards);return section;
+}
+
 function drawDetails(n){
   const view=$("details");view.replaceChildren();
   const story=el("div",undefined,"story");
@@ -330,6 +387,7 @@ function drawDetails(n){
   copy.append(tags,title,el("p",[n.era,n.place].filter(Boolean).join(" ・ "),"meta"));
   const picture=pictureFor(n.id);if(picture)copy.append(picture);
   copy.append(el("p",n.summary,"summary"));
+  const people=peopleForStory(n.id);if(people)copy.append(people);
   if(n.sources?.length){
     const refs=el("details",undefined,"sources"), list=el("ul");
     for(const s of n.sources){const l=el("li"),a=el("a",s.label);if(!/^https:\/\//i.test(s.url))continue;a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";l.append(a);list.append(l)}
