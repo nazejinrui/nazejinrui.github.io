@@ -393,7 +393,7 @@ function pictureFor(id){
 }
 
 // Each person has one profile, shared by all of their stories.
-const peopleByStory={"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"49":["galois"],"50":["wiles","fermat"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
+const peopleByStory={"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
 const peopleCards={
 "thales":{"n":"タレス","date":"紀元前6世紀ごろ · ミレトス","desc":"影の長さを比べてピラミッドを測った、と伝わる。","portrait":"portrait-thales.jpg"},
 "euclid":{"n":"ユークリッド","date":"紀元前300年ごろ · アレクサンドリア","desc":"図形のルールがなぜ正しいかを『原論』にまとめた。","portrait":"portrait-euclid.jpg"},
@@ -412,19 +412,24 @@ const peopleCards={
     "desc": "直角三角形の定理に名前が残る、古代ギリシャの思想家。",
     "symbol": "△"
   },
+  "abel":{"n":"ニールス・ヘンリック・アーベル","date":"1802〜1829年 · ノルウェー","desc":"5次方程式には、すべてに使える解の公式がないと示した。","symbol":"∿","portrait":"portrait-abel.jpg"},
+  "riemann":{"n":"ベルンハルト・リーマン","date":"1826〜1866年 · ドイツ","desc":"素数がどんな間隔で現れるかを調べる手がかりをつくった。","symbol":"✦","portrait":"portrait-riemann.jpg"},
   "fermat": {
+    "portrait": "portrait-fermat.jpg",
     "n": "ピエール・ド・フェルマー",
     "date": "17世紀 · フランス",
     "desc": "本の余白に、後の数学者を悩ませる問題を書いた。",
     "symbol": "✎"
   },
   "gauss": {
+    "portrait": "portrait-gauss.jpg",
     "n": "カール・フリードリヒ・ガウス",
     "date": "1777〜1855年 · ドイツ",
     "desc": "図形と数を結びつけ、正17角形を描けることを示した。",
     "symbol": "◷"
   },
   "galois": {
+    "portrait": "portrait-galois.jpg",
     "n": "エヴァリスト・ガロア",
     "date": "1811〜1832年 · フランス",
     "desc": "方程式の答えどうしを入れ替えて、かくれたルールを見つけた。",
@@ -438,6 +443,7 @@ const peopleCards={
     "symbol": "✦"
   },
   "wiles": {
+    "portrait": "portrait-wiles.jpg",
     "n": "アンドリュー・ワイルズ",
     "date": "1953年生まれ · イギリス",
     "desc": "別々に見えた数学の分野をつなぎ、フェルマーの問題に決着をつけた。",
