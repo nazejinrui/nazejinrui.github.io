@@ -393,11 +393,15 @@
       "categories": [
         "math"
       ],
-      "summary": "羊やヤギを何頭受け取ったか。約4000年前の人は、その取引をくさび形文字で粘土板に残した。指先ほどの板が、あとから数を確かめるための帳簿だった。",
+      "summary": "羊やヤギを何頭受け取ったか。約4000年前の人は、その取引をくさび形文字で粘土板に残した。指先ほどの板が、あとから数を確かめるための帳簿だった。 表の数量は3・4・1・1。合わせて何頭？ 左側面にも、9が「10から1を引く」形で記されている。",
       "sources": [
         {
           "label": "トレド美術館：羊の取引を記録した粘土板",
           "url": "https://emuseum.toledomuseum.org/objects/68882/sumerian-clay-tablet-recording-sheep-transaction"
+        },
+        {
+          "label": "CDLI：P104773の翻字、表面の数量と左側面",
+          "url": "https://cdli.earth/update-events/4481"
         }
       ]
     },
@@ -562,7 +566,7 @@
       "categories": [
         "math"
       ],
-      "summary": "数学者レヴェント・アルポゲは、AIのClaudeと取り組んだリーマン予想の証明を発表した。証明支援ソフトLeanで書かれ、LeanとMathlibのチームは、証明した命題が元の予想と同じであることも含めて検証した。クレイ数学研究所は12月4日、数学者が証明を理解していく過程を見守ると発表し、賞の評価は継続している。",
+      "summary": "数学者レヴェント・アルポゲは、AIのClaudeと取り組んだリーマン予想の証明を発表した。証明支援ソフトLeanで書かれ、LeanとMathlibのチームは、証明した命題が元の予想と同じであることも含めて検証した。クレイ数学研究所は12月4日、数学者が証明を読み解いていく過程を見守ると発表した。",
       "sources": [
         {
           "label": "発表者本人：証明発表のノート",
@@ -575,6 +579,263 @@
         {
           "label": "クレイ数学研究所：12月4日の声明",
           "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "指で数える",
+      "sortYear": 725,
+      "era": "指で数え始めた時期は不明・725年の記録",
+      "place": "イングランド",
+      "categories": [
+        "math"
+      ],
+      "summary": "指を1本ずつ折れば数を覚えておける。8世紀のベーダが記した方法では、指の曲げ方や当てる場所で十や百も表した。725年は書物の成立年で、指で数え始めた年ではない。",
+      "sources": [
+        {
+          "label": "グラスゴー大学図書館：ベーダ『時間の計算』の写本",
+          "url": "https://www.gla.ac.uk/myglasgow/library/files/special/teach/manuscripts/pragmatic.html"
+        },
+        {
+          "label": "大英図書館：『時間の計算』の9世紀写本",
+          "url": "https://searcharchives.bl.uk/catalog/041-001103227"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "小石を並べて数える",
+      "sortYear": -450,
+      "era": "紀元前5世紀の記述・4世紀ごろの計算盤",
+      "place": "地中海東部",
+      "categories": [
+        "math"
+      ],
+      "summary": "小石を一つずつ置けば、手を離しても数が残る。ヘロドトスはギリシャとエジプトで小石を使って計算したと記している。サラミス島で見つかった紀元前4世紀ごろの大理石板も、計算盤と考えられている。",
+      "sources": [
+        {
+          "label": "ヘロドトス『歴史』2.36：小石で計算",
+          "url": "https://www.clarehall.cam.ac.uk/wp-content/uploads/2024/02/Herodotus-Histories-selection.pdf#page=6"
+        },
+        {
+          "label": "コンピュータ歴史博物館：サラミスの計算盤",
+          "url": "https://www.computerhistory.org/revolution/artifact/1/128"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "粘土のトークンで数える",
+      "sortYear": -8000,
+      "era": "紀元前8000年ごろから（西アジアの例）",
+      "place": "西アジア",
+      "categories": [
+        "math"
+      ],
+      "summary": "丸や円すいにこねた小さな粘土片。発掘資料を調べた研究者は、形の異なる駒で、穀物など品物の種類と量を記録したと考えた。文字を刻む粘土板より古い時代の駒も見つかっている。",
+      "sources": [
+        {
+          "label": "テキサス大学：シュマント＝ベッセラによるトークンの研究",
+          "url": "https://sites.utexas.edu/dsb/tokens/the-invention-of-tokens/"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "粘土の封筒に駒を入れる",
+      "sortYear": -3300,
+      "era": "紀元前4千年紀末ごろ",
+      "place": "西アジア",
+      "categories": [
+        "math"
+      ],
+      "summary": "粘土の駒を、中が空洞の粘土玉に入れて封をする。中身が分かるように、外側に駒を押しつけて印を残した例もある。開けずに中を確かめる工夫だ。",
+      "sources": [
+        {
+          "label": "テキサス大学：トークン入りの封筒と表面の印",
+          "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "穀物の数を粘土板に",
+      "sortYear": -3100,
+      "era": "紀元前3100〜2900年ごろ",
+      "place": "メソポタミア",
+      "categories": [
+        "math"
+      ],
+      "summary": "大麦やエンマー小麦をどれだけ配ったか。平らな粘土板に、穀物の種類と量を示す記号で記録した。時間がたっても、同じ帳簿を読み直せる。",
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：大麦とエンマー小麦の配給の粘土板",
+          "url": "https://www.metmuseum.org/art/collection/search/327384"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "ピタゴラスの定理",
+      "sortYear": -525,
+      "era": "紀元前6世紀ごろ（ピタゴラスの時代）",
+      "place": "古代ギリシャ世界",
+      "categories": [
+        "math"
+      ],
+      "summary": "直角をはさむ2辺が3と4なら、いちばん長い辺は5。3²＋4²＝5²だ。ピタゴラスの名前で知られるが、本人が初めて証明したかは分からない。こうした数の組は、それ以前のバビロニアにも残る。",
+      "sources": [
+        {
+          "label": "『原論』第1巻・命題47：直角三角形の定理",
+          "url": "https://www.claymath.org/library/historical/euclid/files/elem.1.47.html"
+        },
+        {
+          "label": "スタンフォード哲学百科事典：ピタゴラスについての史料",
+          "url": "https://plato.stanford.edu/entries/pythagoras/"
+        },
+        {
+          "label": "ニューヨーク大学：バビロニアの粘土板",
+          "url": "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "フェルマーの最終定理",
+      "sortYear": 1670,
+      "era": "17世紀・余白の注記は1670年刊行",
+      "place": "フランス",
+      "categories": [
+        "math"
+      ],
+      "summary": "3²＋4²＝5²のような正の整数の組は、3乗や4乗でも見つかる？ フェルマーは「2より大きい整数乗では存在しない」と書き、証明を見つけたが余白が狭いと記した。その証明は残っていない。余白の注記は死後に刊行された。",
+      "sources": [
+        {
+          "label": "スイス連邦工科大学図書館：フェルマー注記つき『算術』1670年版",
+          "url": "https://www.e-rara.ch/doi/10.3931/e-rara-9423"
+        },
+        {
+          "label": "アーベル賞：定理と証明の背景",
+          "url": "https://abelprize.no/abel-prize-laureates/2016"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "ガウスと正17角形",
+      "sortYear": 1796,
+      "era": "1796年",
+      "place": "ドイツ",
+      "categories": [
+        "math"
+      ],
+      "summary": "目盛りのない定規とコンパスだけで正17角形を描ける？ 18歳のガウスは描けることを示した。円を等分する図形の問題を、整数や方程式の性質とつないだ。",
+      "sources": [
+        {
+          "label": "ゲッティンゲン大学図書館：ガウスの数学日記",
+          "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0057/LOG_0009.pdf#page=7"
+        },
+        {
+          "label": "国際数学者会議講演録：正17角形の発見",
+          "url": "https://epubs.siam.org/doi/full/10.1137/25M1806491"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "ガウスと余りの算数",
+      "sortYear": 1801,
+      "era": "1801年",
+      "place": "ドイツ",
+      "categories": [
+        "math"
+      ],
+      "summary": "時計では3時と15時は同じ位置。12で割るとどちらも余りが3だからだ。ガウスは『整数論』の冒頭で、同じ余りの数をひとまとめに扱う「合同」を整理した。大きな数も、余りに置き換えると調べやすい。",
+      "sources": [
+        {
+          "label": "スミソニアン図書館：ガウス『整数論』1801年初版",
+          "url": "https://library.si.edu/digital-library/book/disquisitionesa00gaus"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "ジェルマンの作戦",
+      "sortYear": 1823,
+      "era": "19世紀初め",
+      "place": "フランス",
+      "categories": [
+        "math"
+      ],
+      "summary": "全部を一気に証明できなくても、「この条件のときは解がない」とまとめられないか。ソフィー・ジェルマンは、素数の性質を使ってフェルマーの問題を攻めた。指数を一つずつ調べるだけとは違う道を開いた。",
+      "sources": [
+        {
+          "label": "フランス国立図書館：ジェルマンとフェルマーの最終定理",
+          "url": "https://www.bnf.fr/fr/mediatheque/sophie-germain-et-lhistoire-secrete-du-dernier-theoreme-de-fermat"
+        },
+        {
+          "label": "『Historia Mathematica』：ジェルマンの原稿に基づく研究",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0315086009001347"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "アーベルと5次方程式",
+      "sortYear": 1824,
+      "era": "1824年",
+      "place": "ノルウェー",
+      "categories": [
+        "math"
+      ],
+      "summary": "2次方程式には、係数を入れると答えが出る解の公式がある。アーベルは、5次方程式のすべてに通用する、四則演算と根号だけの解の公式はないと証明した。個別の5次方程式が解けない、という意味ではない。",
+      "sources": [
+        {
+          "label": "オスロ大学所蔵本のデジタル版：アーベルの1824年論文",
+          "url": "https://books.google.com/books?id=jUg0AQAAMAAJ"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "ガロアと解の入れ替え",
+      "sortYear": 1832,
+      "era": "1830年代初め・1832年の手紙",
+      "place": "フランス",
+      "categories": [
+        "math"
+      ],
+      "summary": "方程式の解を、解どうしの関係を壊さずに入れ替えられる？ ガロアは可能な入れ替えの集まりを調べ、どんな方程式なら足し算や平方根などを組み合わせて解けるかを判定した。この考え方は、いまの「群論」につながる。",
+      "sources": [
+        {
+          "label": "フランス学士院：ガロアの原稿と1832年の手紙",
+          "url": "https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois"
+        },
+        {
+          "label": "ガロア『根号による方程式の可解条件について』",
+          "url": "https://fr.wikisource.org/wiki/%C5%92uvres_math%C3%A9matiques/7"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "ワイルズが証明した",
+      "sortYear": 1995,
+      "era": "1994年に完成・1995年に刊行",
+      "place": "英国・米国",
+      "categories": [
+        "math"
+      ],
+      "summary": "ワイルズは、フェルマーの式を直接いじるのではなく、楕円曲線とモジュラー形式という別分野をつないだ。最初の発表には穴が見つかったが、リチャード・テイラーと修正し、1995年に証明が刊行された。余白の注記が公刊されてから325年後だ。",
+      "sources": [
+        {
+          "label": "Annals of Mathematics：ワイルズの証明論文",
+          "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+        },
+        {
+          "label": "Annals of Mathematics：テイラーとワイルズの論文",
+          "url": "https://annals.math.princeton.edu/1995/141-3/p02"
         }
       ]
     }
@@ -890,7 +1151,7 @@
       "targetId": 37,
       "kind": "influence",
       "short": "1859年の問いに挑む",
-      "label": "1859年に提示された予想を、2026年に発表された証明は直接の対象としている。機械検証と賞の評価は別。"
+      "label": "1859年に提示された予想を、2026年に発表された証明は直接の対象としている。機械検証と、数学者が証明を読み解く作業は別。"
     },
     {
       "id": 41,
@@ -907,6 +1168,134 @@
       "kind": "theme",
       "short": "仕事のための算術",
       "label": "フィボナッチの本も『九章算術』も、仕事に出てくる計算を解く方法を示す。両書の直接の伝承を示す線ではない。"
+    },
+    {
+      "id": 43,
+      "sourceId": 38,
+      "targetId": 39,
+      "kind": "theme",
+      "short": "手から外へ",
+      "label": "指の代わりに小石を置くと、手を休めても数が残る。数え方の比較で、指から小石に発達した年代を示す線ではない。"
+    },
+    {
+      "id": 44,
+      "sourceId": 39,
+      "targetId": 40,
+      "kind": "theme",
+      "short": "石と形付きの駒",
+      "label": "石を並べれば数が見える。形を区別した粘土の駒では、何を数えたかも記録したと考えられている。史料の年代はこの読順とは別。"
+    },
+    {
+      "id": 45,
+      "sourceId": 40,
+      "targetId": 41,
+      "kind": "influence",
+      "short": "駒を封じた実物",
+      "label": "紀元前4千年紀末には、粘土の駒を粘土製の封筒に入れ、中の数を表の印で示した例がある。"
+    },
+    {
+      "id": 46,
+      "sourceId": 41,
+      "targetId": 42,
+      "kind": "theme",
+      "short": "駒から印へ",
+      "label": "封筒につけた印と、粘土板に書いた記号。駒の会計と初期の文字をつなぐ説明の一つで、文字の始まり全体を説明するものではない。"
+    },
+    {
+      "id": 47,
+      "sourceId": 42,
+      "targetId": 28,
+      "kind": "theme",
+      "short": "穀物から羊の帳簿へ",
+      "label": "大麦や小麦の配給も、羊やヤギの取引も、粘土板の帳簿に残された。"
+    },
+    {
+      "id": 48,
+      "sourceId": 29,
+      "targetId": 43,
+      "kind": "theme",
+      "short": "3²＋4²＝5²",
+      "label": "直角三角形になる数の組はピタゴラスの時代より古いバビロニアにも残る。直接伝わった経路を示す線ではない。"
+    },
+    {
+      "id": 49,
+      "sourceId": 30,
+      "targetId": 43,
+      "kind": "theme",
+      "short": "証明は『原論』にある",
+      "label": "『原論』第1巻の命題47で、直角三角形の各辺を一辺とする正方形の面積を比べて証明している。"
+    },
+    {
+      "id": 50,
+      "sourceId": 43,
+      "targetId": 44,
+      "kind": "theme",
+      "short": "2乗を3乗にすると？",
+      "label": "2乗なら3²＋4²＝5²。フェルマーは指数を3以上にすると、同じ形を満たす正の整数の組がないと主張した。"
+    },
+    {
+      "id": 51,
+      "sourceId": 44,
+      "targetId": 47,
+      "kind": "influence",
+      "short": "難問への別の作戦",
+      "label": "ジェルマンはフェルマーの問題を直接研究し、補助的な素数を使って一定の解を除外する方法を考えた。"
+    },
+    {
+      "id": 52,
+      "sourceId": 44,
+      "targetId": 50,
+      "kind": "influence",
+      "short": "余白の問い、論文の答え",
+      "label": "1670年に公刊されたフェルマーの主張に、ワイルズの論文が証明を与えた。"
+    },
+    {
+      "id": 53,
+      "sourceId": 47,
+      "targetId": 50,
+      "kind": "theme",
+      "short": "同じ難問、別の道",
+      "label": "ジェルマンは素数の条件から、ワイルズは楕円曲線の性質から攻めた。"
+    },
+    {
+      "id": 54,
+      "sourceId": 30,
+      "targetId": 45,
+      "kind": "theme",
+      "short": "定規とコンパス",
+      "label": "『原論』の正三角形と、ガウスの正17角形。同じ道具で、描ける図形の世界が広がった。"
+    },
+    {
+      "id": 55,
+      "sourceId": 45,
+      "targetId": 46,
+      "kind": "theme",
+      "short": "同じ数学者、形と数",
+      "label": "正17角形の構成は、ガウスが合同を整理した1801年刊の『整数論』の後半にも登場する。"
+    },
+    {
+      "id": 56,
+      "sourceId": 2,
+      "targetId": 48,
+      "kind": "theme",
+      "short": "方程式と解の公式",
+      "label": "代数学では方程式をどう解くかを考える。5次まで進むと、2次のような万能の根号による公式はない。"
+    },
+    {
+      "id": 57,
+      "sourceId": 48,
+      "targetId": 49,
+      "kind": "theme",
+      "short": "万能公式から可解条件へ",
+      "label": "すべての5次に通用する根号の公式はない。それでも、どの式なら根号で解けるかはガロアの方法で調べられる。"
+    },
+    {
+      "id": 58,
+      "sourceId": 49,
+      "targetId": 50,
+      "kind": "influence",
+      "short": "ガロアの考えが現代へ",
+      "label": "ワイルズ論文では、ガロア群の働きを行列で表す「ガロア表現」が使われている。"
     }
   ],
   "categories": [
