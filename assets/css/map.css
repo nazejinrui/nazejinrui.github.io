@@ -124,3 +124,5 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .story-navigation{grid-column:1/-1}
 .map-return{min-height:44px;padding:7px 12px;border-radius:22px;color:var(--accent);background:var(--accent-bg);font-size:14px;font-weight:750}
 @media(max-width:680px){.story-navigation{margin-bottom:10px}}
+
+.story-picture .story-diagram{display:block;width:100%;height:auto;border-radius:10px}

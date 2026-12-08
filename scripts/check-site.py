@@ -50,6 +50,12 @@ for url in urls:
 pages = sorted(ROOT.glob("*.html"))
 for page in pages:
     HTMLLinks(page).feed(page.read_text(encoding="utf-8-sig"))
+for node in map_data["nodes"]:
+    if "diagram" in node:
+        diagram = node["diagram"]
+        check(ROOT / "index.html", diagram["src"])
+        if not all(diagram.get(key) for key in ("title", "alt", "caption")):
+            errors.append(f"Node {node['id']}: diagram needs a title, alt text, and caption")
 for src in (ROOT / "assets").rglob("*"):
     if src.suffix not in {".css", ".js"}:
         continue

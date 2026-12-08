@@ -22,7 +22,7 @@
 ## 話を増やす
 
 - categories: 追加したカテゴリはマップのフィルターに表示できます。
-- nodes: id は公開済みの値を変更しません。categories は複数可。sortYear は並べ順、era は表示用の年代表記、sources は出典、videos は関連動画です。
+- nodes: id は公開済みの値を変更しません。categories は複数可。sortYear は並べ順、era は表示用の年代表記、sources は出典、videos は関連動画です。diagram を追加すると assets/images/stories/math/ の図を、タイトル・代替テキスト・キャプション付きで表示できます。
 - edges: 共通点は theme（点線）、資料で確認できる影響・伝播は influence（矢印）。short は短い見出し、label は詳しい説明です。
 - #story-20 のように URL の末尾に話の ID を付けると、その話の説明まで直接移動できます。
 

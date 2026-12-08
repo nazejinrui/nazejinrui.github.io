@@ -14,7 +14,13 @@
           "youtubeId": "D1diYxlvvkw",
           "label": "ゼロという数字が生まれるまで"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "0が「空っぽの位」を示す",
+        "alt": "105の十の位には0が入り、15では1が十の位にある。",
+        "caption": "105の0は「十がない」という目印。0を書かずに15にすると、1の場所が百の位から十の位に移ってしまいます。",
+        "src": "assets/images/stories/math/story-1.svg"
+      }
     },
     {
       "id": 2,
@@ -34,7 +40,13 @@
           "youtubeId": "GXD0xtM1444",
           "label": "フワーリズミーと方程式の移項"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "箱の中の数を見つける",
+        "alt": "箱と3の合計が8。両側から3を除くと箱と5が残る。",
+        "caption": "わからない数を□にした現代の例。左と右から同じ数を引くと、等しいままです。",
+        "src": "assets/images/stories/math/story-2.svg"
+      }
     },
     {
       "id": 3,
@@ -54,6 +66,18 @@
       "summary": "賭けの途中で勝負がついたとき賞金をどう分けるか——その相談に答えたパスカルとフェルマーの往復書簡から、確率論が生まれた。「運」を数で考える学問の出発点。",
       "categories": [
         "math"
+      ],
+      "diagram": {
+        "title": "ここで勝負をやめたら？",
+        "alt": "先に3勝の試合がAの2勝、Bの1勝で止まる。残りを公平とすると4通り中Aが3、Bが1で勝つ。",
+        "caption": "Aが2勝、Bが1勝の時点で中断。もしこのあと公平な試合を2回行うと仮定すると、4通りのうち3通りでAが先に3勝します。賞金を3対1に分ける考え方です。",
+        "src": "assets/images/stories/math/story-4.svg"
+      },
+      "sources": [
+        {
+          "label": "パスカルとフェルマーの1654年の手紙（英訳）",
+          "url": "https://www.york.ac.uk/depts/maths/histstat/pascal.htm"
+        }
       ]
     },
     {
@@ -84,7 +108,13 @@
       "summary": "ケトレーらが、出生や犯罪といった社会の出来事にも統計の目を向けた。ばらばらに見える人々の営みにも、数で捉えられる規則性がある——その発想が社会科学を変えた。",
       "categories": [
         "math"
-      ]
+      ],
+      "diagram": {
+        "title": "平均は、だれか一人？",
+        "alt": "120、130、155センチメートルの平均は135センチメートルで、どの人とも異なる。",
+        "caption": "3人の身長を足して3で割ると135 cm。集団を一つの数で表せますが、だれか一人を表すわけではありません。図は説明用の例です。",
+        "src": "assets/images/stories/math/story-6.svg"
+      }
     },
     {
       "id": 7,
@@ -210,7 +240,23 @@
         "math",
         "tools"
       ],
-      "post": true
+      "post": true,
+      "diagram": {
+        "title": "寒いと、ゴムの戻り方が変わる",
+        "alt": "常温で押して離したゴムと、低温で押して離したゴムの戻り方の違いを示す模式図。",
+        "caption": "事故調査委員会は、低温ではゴムのシールが元に戻りにくくなることを報告しました。図はゴムの性質を説明する模式図で、実測データではありません。",
+        "src": "assets/images/stories/math/story-16.svg"
+      },
+      "sources": [
+        {
+          "label": "NASA掲載：チャレンジャー事故調査委員会報告書 第4章",
+          "url": "https://www.nasa.gov/history/rogersrep/v1ch4.htm"
+        },
+        {
+          "label": "NASA掲載：打ち上げ前の意思決定（報告書 第5章）",
+          "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm"
+        }
+      ]
     },
     {
       "id": 17,
@@ -442,7 +488,13 @@
           "label": "CDLI：P104773の翻字、表面の数量と左側面",
           "url": "https://cdli.earth/update-events/4481"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "粘土板の数を足してみよう",
+        "alt": "羊などの取引の記録にある四つの数量、3、4、1、1を足すと9になる。",
+        "caption": "粘土板に記された4つの数量を、今の数字に置き換えた図です。合計は9頭。側面にも同じ合計が記されました。",
+        "src": "assets/images/stories/math/story-28.svg"
+      }
     },
     {
       "id": 29,
@@ -519,7 +571,13 @@
           "label": "オックスフォード大学出版局：『九章算術』と劉徽注の翻訳",
           "url": "https://academic.oup.com/book/52966"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "三角の田は、長方形の半分",
+        "alt": "底辺6、高さ4の同じ三角形を二つ組み合わせると、6かける4の長方形になる。",
+        "caption": "同じ直角三角形を2つ合わせると、長方形ができます。長方形は6×4＝24、三角形1枚の広さは24÷2＝12。数字は説明用の例。",
+        "src": "assets/images/stories/math/story-31.svg"
+      }
     },
     {
       "id": 32,
@@ -561,7 +619,13 @@
           "label": "国立国会図書館：算額と現存する資料",
           "url": "https://www.ndl.go.jp/math/s1/c5.html"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "額にかざる図形クイズ",
+        "alt": "幅10の四角い枠に、同じ大きさの円が二つぴったり横に並ぶ。円一つの直径はいくつか。",
+        "caption": "円が2つで幅10なら、1つの直径は10÷2＝5。算額にならって作った練習問題で、実際に奉納された問題の写しではありません。",
+        "src": "assets/images/stories/math/story-33.svg"
+      }
     },
     {
       "id": 34,
@@ -616,7 +680,13 @@
           "label": "クレイ数学研究所：リーマン予想とは",
           "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "特別な点は、1本の線に並ぶ？",
+        "alt": "実部が2分の1の縦線に、ゼータ関数の特別な零点が並ぶという予想のイメージ。",
+        "caption": "点は素数そのものではなく、ゼータ関数の特別な零点。点の位置は模式図です。すべて線上なら、素数の個数の見積もりがどれだけずれるかを強く抑えられます。",
+        "src": "assets/images/stories/math/story-36.svg"
+      }
     },
     {
       "id": 37,
@@ -641,7 +711,13 @@
           "label": "クレイ数学研究所：12月4日の声明",
           "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "証明の発表と、そのあとの確認",
+        "alt": "11月20日に証明が発表され、21日に機械検証の確認、12月4日にクレイ数学研究所が声明。",
+        "caption": "証明を機械で検証したことと、数学者がその中身を読み解くこと、賞の審査は別です。図は2026年の発表と公表済みの確認を示しています。",
+        "src": "assets/images/stories/math/story-37.svg"
+      }
     },
     {
       "id": 38,
@@ -695,7 +771,13 @@
           "youtubeId": "gWVbkRwxNyQ",
           "label": "指や石で数えた、計算の歴史"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "羊1頭に、小石1つ",
+        "alt": "上の羊5頭と下の小石5個が、1つずつ対応している。",
+        "caption": "羊1頭に小石1つを置くと、羊が歩いていっても、小石で何頭いたか分かります。数え方の模式図です。",
+        "src": "assets/images/stories/math/story-39.svg"
+      }
     },
     {
       "id": 40,
@@ -751,7 +833,13 @@
           "label": "メトロポリタン美術館：大麦とエンマー小麦の配給の粘土板",
           "url": "https://www.metmuseum.org/art/collection/search/327384"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "穀物の名前と量を並べる",
+        "alt": "大麦とエンマー小麦を分け、量を丸で記す粘土板の模式図。",
+        "caption": "博物館によると、穀物の受け渡しの記録と考えられています。丸の数や絵は、実際の粘土板を写したものではありません。",
+        "src": "assets/images/stories/math/story-42.svg"
+      }
     },
     {
       "id": 43,
@@ -862,7 +950,13 @@
           "label": "『Historia Mathematica』：ジェルマンの原稿に基づく研究",
           "url": "https://www.sciencedirect.com/science/article/pii/S0315086009001347"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "共通の条件で、まとめて調べる",
+        "alt": "指数を一つずつ調べる方法と、共通の条件を満たす指数をまとめて調べる方法の比較。",
+        "caption": "ジェルマンは素数の性質を使い、一つずつではなく、共通の条件を満たす場合をまとめて調べました。図は考え方の模式図で、定理すべてを証明したという意味ではありません。",
+        "src": "assets/images/stories/math/story-47.svg"
+      }
     },
     {
       "id": 48,
@@ -879,7 +973,13 @@
           "label": "オスロ大学所蔵本のデジタル版：アーベルの1824年論文",
           "url": "https://books.google.com/books?id=jUg0AQAAMAAJ"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "すべてに使える公式はある？",
+        "alt": "2次には共通の解の公式がある。5次に共通の根号公式はないが、xの5乗が32なら2は解。",
+        "caption": "5次すべてに通用する、四則演算と根号だけの解の公式はありません。でも x⁵ = 32 のように、一つの式なら解が分かる場合もあります。",
+        "src": "assets/images/stories/math/story-48.svg"
+      }
     },
     {
       "id": 49,
@@ -900,7 +1000,13 @@
           "label": "ガロア『根号による方程式の可解条件について』",
           "url": "https://fr.wikisource.org/wiki/%C5%92uvres_math%C3%A9matiques/7"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "入れ替えても、決まりは同じ？",
+        "alt": "ルート2とマイナスルート2を入れ替えても、足すと0、かけるとマイナス2。",
+        "caption": "x² = 2 の答えは √2 と −√2。どちらを先にしても、2つの数の和と積は変わりません。これは解の入れ替えを考える入口の例です。",
+        "src": "assets/images/stories/math/story-49.svg"
+      }
     },
     {
       "id": 50,
@@ -1246,6 +1352,38 @@
           "url": "https://www.ndl.go.jp/math/s1/2.html"
         }
       ]
+    },
+    {
+      "id": 66,
+      "title": "山を目印に、日本地図をつなぐ",
+      "era": "江戸時代・享保年間（18世紀前半）",
+      "sortYear": 1720,
+      "summary": "江戸時代の大きな日本地図に、赤い線が約200本。何の線だろう？ 建部賢弘（たけべ かたひろ）たちが地図を整えたころ、人々は各地から山や島がどちらに見えるかを調べました。横3メートル36センチの現存する地図には、その向きを表す線が残っています。関孝和の弟子だった建部は、別の研究で円周率を小数点以下40桁以上まで求めました。",
+      "categories": [
+        "math",
+        "tools"
+      ],
+      "place": "日本",
+      "sources": [
+        {
+          "label": "広島県立歴史博物館：赤い線の残る「享保の日本図」",
+          "url": "https://jmapps.ne.jp/hrsmkrh/det.html?data_id=15209"
+        },
+        {
+          "label": "日本数学会：建部賢弘の数学と測量",
+          "url": "https://www.mathsoc.jp/overview/history/takebe/"
+        },
+        {
+          "label": "国立国会図書館：和算での円周率の計算",
+          "url": "https://www.ndl.go.jp/math/s1/c4.html"
+        }
+      ],
+      "diagram": {
+        "title": "同じ山を、2か所から見る",
+        "alt": "地点Aと地点Bからの赤い線が山の位置で交わる模式図。",
+        "caption": "同じ山でも、立つ場所が変わると見える向きが違います。2か所からの向きを地図に引くと、線が交わる場所が山の位置の手がかりになります。図は考え方を示す模式図です。",
+        "src": "assets/images/stories/math/story-66.svg"
+      }
     }
   ],
   "edges": [
@@ -1904,6 +2042,22 @@
       "kind": "theme",
       "short": "式にして調べる",
       "label": "線の長さや未知の数を文字や記号で表す、フランスと日本の別々の研究。"
+    },
+    {
+      "id": 83,
+      "sourceId": 65,
+      "targetId": 66,
+      "kind": "influence",
+      "short": "師匠と弟子",
+      "label": "建部賢弘は関孝和に学び、和算を発展させました。"
+    },
+    {
+      "id": 84,
+      "sourceId": 64,
+      "targetId": 66,
+      "kind": "theme",
+      "short": "円周率に近づく",
+      "label": "異なる時代の2人が円周率を調べました。直接の伝承を示す線ではありません。"
     }
   ],
   "categories": [

@@ -407,8 +407,10 @@ function pictureFor(id){
 }
 
 // Each person has one profile, shared by all of their stories.
-const peopleByStory={"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
+const peopleByStory={"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
 const peopleCards={
+  "leibniz":{"n":"ゴットフリート・ライプニッツ","date":"1646〜1716年 · ドイツ","desc":"小さな変化から曲がった線の傾きを調べ、微分の方法を1684年に発表した。","portrait":"assets/images/people/portrait-leibniz.jpg"},
+  "nightingale":{"n":"フローレンス・ナイチンゲール","date":"1820〜1910年 · イギリス","desc":"病気の被害を数字と花びらのような図で伝えた。","portrait":"assets/images/people/portrait-nightingale.jpg"},
 "thales":{"n":"タレス","date":"紀元前6世紀ごろ · ミレトス","desc":"影の長さを比べてピラミッドを測った、と伝わる。","portrait":"assets/images/people/portrait-thales.jpg"},
 "euclid":{"n":"ユークリッド","date":"紀元前300年ごろ · アレクサンドリア","desc":"図形のルールがなぜ正しいかを『原論』にまとめた。","portrait":"assets/images/people/portrait-euclid.jpg"},
 "archimedes":{"n":"アルキメデス","date":"紀元前3世紀 · シラクサ","desc":"円を多角形ではさんで、円周率の範囲をしぼった。","portrait":"assets/images/people/portrait-archimedes.jpg"},
@@ -493,6 +495,14 @@ function walkthrough(id){
   f.append(el("h3",d.title,"picture-title"),document.importNode(doc.documentElement,true),el("figcaption",d.caption));
   return f;
 }
+function storyDiagram(spec){
+  if(!spec||!/^assets\/images\/stories\/math\/story-\d+\.svg$/.test(spec.src))return null;
+  const fig=el("figure",undefined,"story-picture");
+  const img=el("img",undefined,"story-diagram");
+  img.src=spec.src;img.alt=spec.alt;img.width=400;img.height=174;
+  fig.append(el("h3",spec.title,"picture-title"),img,el("figcaption",spec.caption));
+  return fig;
+}
 function drawDetails(n){
   const view=$("details");view.replaceChildren();
   const actions=el("div",undefined,"story-navigation");
@@ -507,7 +517,8 @@ function drawDetails(n){
   if(n.post)tags.append(el("span","なぜ人類の投稿","tag post"));
   const title=el("h2",n.title);title.id="story-title";title.tabIndex=-1;
   copy.append(tags,title,el("p",[n.era,n.place].filter(Boolean).join(" ・ "),"meta"));
-  const picture=pictureFor(n.id)||walkthrough(n.id);if(picture)copy.append(picture);
+  const picture=storyDiagram(n.diagram)||pictureFor(n.id)||walkthrough(n.id);if(picture)copy.append(picture);
+  if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
   copy.append(el("p",n.summary,"summary"));
   if(n.videos?.length){
     const section=el("section",undefined,"story-video"),h=el("h3","YouTubeで見る");
@@ -696,7 +707,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=4.9",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.0",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
