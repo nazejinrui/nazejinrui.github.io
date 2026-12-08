@@ -47,7 +47,7 @@ const reduced=matchMedia("(prefers-reduced-motion: reduce)");
 const state={id:null,category:"all",timeline:"standard",q:"",trail:[]};
 const view={x:.5,y:.5,k:1,ky:1};
 let activeBand=null;
-const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760"};
+const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760",communication:"#69558e"};
 const getCat=id=>byCat.get(id);
 const linkKind=e=>e.kind==="influence"?"影響・伝播":"共通点";
 const neighbor=(e,id)=>e.sourceId===id?e.targetId:e.sourceId;
@@ -516,7 +516,7 @@ function walkthrough(id){
   return f;
 }
 function storyDiagram(spec){
-  if(!spec||!/^assets\/images\/stories\/math\/story-\d+\.svg$/.test(spec.src))return null;
+  if(!spec||!/^assets\/images\/stories\/(?:math|communication)\/story-\d+\.svg$/.test(spec.src))return null;
   const fig=el("figure",undefined,"story-picture");
   const img=el("img",undefined,"story-diagram");
   img.src=spec.src;img.alt=spec.alt;img.width=400;img.height=174;
@@ -727,7 +727,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=5.0",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.1",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
