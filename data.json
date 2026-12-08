@@ -1,0 +1,2459 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "title": "インドの「0」",
+      "era": "5〜7世紀",
+      "sortYear": 600,
+      "summary": "インドの数学者たちは「何もない」ことを一つの数として扱い、位取り記数法を完成させた。ブラフマグプタは628年の著書で、0を含む計算の規則を記している。",
+      "categories": [
+        "math"
+      ],
+      "videos": [
+        {
+          "youtubeId": "D1diYxlvvkw",
+          "label": "ゼロという数字が生まれるまで"
+        }
+      ],
+      "diagram": {
+        "title": "0が「空っぽの位」を示す",
+        "alt": "105の十の位には0が入り、15では1が十の位にある。",
+        "caption": "105の0は「十がない」という目印。0を書かずに15にすると、1の場所が百の位から十の位に移ってしまいます。",
+        "src": "assets/images/stories/math/story-1.svg"
+      }
+    },
+    {
+      "id": 2,
+      "title": "フワーリズミーと代数学",
+      "era": "9世紀",
+      "sortYear": 830,
+      "summary": "バグダードの学者フワーリズミーは、方程式の解法をまとめた『アル・ジャブル』を著した。「代数学（algebra）」の語源であり、彼の名は「アルゴリズム」の語源にもなった。インドの数字による計算の解説書も残している。",
+      "categories": [
+        "math"
+      ],
+      "videos": [
+        {
+          "youtubeId": "QZ2355m11o0",
+          "label": "フワーリズミーと代数学のはじまり"
+        },
+        {
+          "youtubeId": "GXD0xtM1444",
+          "label": "フワーリズミーと方程式の移項"
+        },
+        {
+          "youtubeId": "IWs62vV9C10",
+          "label": "なぜ人類：フワーリズミーの名とアルゴリズム"
+        }
+      ],
+      "diagram": {
+        "title": "箱の中の数を見つける",
+        "alt": "箱と3の合計が8。両側から3を除くと箱と5が残る。",
+        "caption": "わからない数を□にした現代の例。左と右から同じ数を引くと、等しいままです。",
+        "src": "assets/images/stories/math/story-2.svg"
+      }
+    },
+    {
+      "id": 3,
+      "title": "『算盤の書』と数字の伝来",
+      "era": "1202年",
+      "sortYear": 1202,
+      "summary": "ピサの数学者フィボナッチが『算盤の書』でインド・アラビア数字を使う計算法を紹介した。数字の位置で桁がわかるため、掛け算や割り算を筆算で進めやすい。本には、商人が使う両替や利益の計算も載っている。",
+      "categories": [
+        "math"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "確率論の誕生",
+      "era": "1654年",
+      "sortYear": 1654,
+      "summary": "勝負が途中で中断されたら、賞金をどう分ける？ 1654年、この問いをめぐってパスカルとフェルマーが手紙を交わした。「運」を数で考える近代の確率論が発展するきっかけの一つ。",
+      "categories": [
+        "math"
+      ],
+      "diagram": {
+        "title": "ここで勝負をやめたら？",
+        "alt": "先に3勝の試合がAの2勝、Bの1勝で止まる。残りを公平とすると4通り中Aが3、Bが1で勝つ。",
+        "caption": "Aが2勝、Bが1勝の時点で中断。もしこのあと公平な試合を2回行うと仮定すると、4通りのうち3通りでAが先に3勝します。賞金を3対1に分ける考え方です。",
+        "src": "assets/images/stories/math/story-4.svg"
+      },
+      "sources": [
+        {
+          "label": "パスカルとフェルマーの1654年の手紙（英訳）",
+          "url": "https://wiki.socr.umich.edu/images/b/bc/Probability_Expectation_Formulation_Pascal_Fermat_1654.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "微積分の発明",
+      "era": "17世紀後半",
+      "sortYear": 1675,
+      "summary": "自転車が今この瞬間、どれくらい速いかを知りたい。ニュートンは、時間とともに変わる量について、ある瞬間の変化の速さを調べる方法を考えた。ライプニッツも独立に微積分を発展させた。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "オックスフォード大学 Newton Project：1666年の草稿",
+          "url": "https://www.newtonproject.ox.ac.uk/catalogue/record/NATP00100"
+        },
+        {
+          "label": "ケンブリッジ大学：ニュートンの生涯",
+          "url": "https://www.newton.ac.uk/about/isaac-newton/isaac-newtons-life/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "統計と「平均人」",
+      "era": "19世紀",
+      "sortYear": 1835,
+      "summary": "ケトレーらが、出生や犯罪といった社会の出来事にも統計の目を向けた。ばらばらに見える人々の営みにも、数で捉えられる規則性がある——その発想が社会科学を変えた。",
+      "categories": [
+        "math"
+      ],
+      "diagram": {
+        "title": "平均は、だれか一人？",
+        "alt": "120、130、155センチメートルの平均は135センチメートルで、どの人とも異なる。",
+        "caption": "3人の身長を足して3で割ると135 cm。集団を一つの数で表せますが、だれか一人を表すわけではありません。図は説明用の例です。",
+        "src": "assets/images/stories/math/story-6.svg"
+      }
+    },
+    {
+      "id": 7,
+      "title": "賈湖の酒の痕跡",
+      "era": "約9000年前",
+      "sortYear": -7000,
+      "summary": "賈湖の土器に残っていた成分から、米・蜂蜜・果実を使った発酵飲料の痕跡が見つかった。器には飲み物そのものが残っていなくても、飲んでいたものを知る手がかりがある。",
+      "categories": [
+        "alcohol",
+        "tools"
+      ],
+      "place": "中国・河南省",
+      "sources": [
+        {
+          "label": "賈湖の発酵飲料の研究（PNAS）",
+          "url": "https://doi.org/10.1073/pnas.0407921102"
+        }
+      ],
+      "stonePeriod": "neolithic"
+    },
+    {
+      "id": 8,
+      "title": "ビールとシュメール",
+      "era": "紀元前3400年頃",
+      "sortYear": -3400,
+      "summary": "メソポタミアでは麦のパンとビールが食の中心だった。女神ニンカシへの賛歌にはビールの造り方が歌われ、労働への支払いがビールでなされた記録も残る。酒は文明の燃料でもあった。",
+      "categories": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "ワインと地中海世界",
+      "era": "古代",
+      "sortYear": -600,
+      "summary": "ブドウの酒はギリシャ・ローマ世界で交易品となり、酒神ディオニュソスの信仰とともに広がった。ワインの産地と航路は、地中海の地図そのものと重なっていく。",
+      "categories": [
+        "alcohol"
+      ],
+      "videos": [
+        {
+          "youtubeId": "twpDECf45uY",
+          "label": "古代のワインと地中海世界"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "蒸留と錬金術",
+      "era": "8〜12世紀",
+      "sortYear": 1100,
+      "summary": "中世イスラム世界の錬金術師たちが蒸留の技術を磨き、酒から高濃度のアルコールを取り出す道を開いた。やがてヨーロッパで「アクア・ヴィテ（命の水）」と呼ばれる蒸留酒が生まれる。",
+      "categories": [
+        "alcohol",
+        "tools"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "蒸留酒の広がり",
+      "era": "中世後期〜",
+      "sortYear": 1450,
+      "summary": "蒸留酒は当初、薬として広まった。各地の素材と結びついて、ワインからはブランデー、穀物からはウイスキーのように、その土地の蒸留酒が生まれていく。",
+      "categories": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "ラム酒と三角貿易",
+      "era": "17〜18世紀",
+      "sortYear": 1700,
+      "summary": "カリブ海のサトウキビ・プランテーションで生まれた副産物の糖蜜は、ニューイングランドへ運ばれてラム酒になった。ラム酒は大西洋をめぐる三角貿易の一角を担い、奴隷貿易とも結びついていた。",
+      "categories": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "禁酒法",
+      "era": "1920〜1933年",
+      "sortYear": 1920,
+      "summary": "アメリカで憲法修正第18条により酒の製造・販売が禁じられた。だが密造酒と、もぐりの酒場「スピークイージー」が広がり、1933年に廃止された。酒を法で消そうとした13年間の実験。",
+      "categories": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "パストゥールと発酵の科学",
+      "era": "19世紀",
+      "sortYear": 1860,
+      "summary": "パストゥールはワインとビールの腐敗に悩む造り手の相談から研究を進め、発酵が酵母の働きであることを示した。低温殺菌法（パストゥリゼーション）の考案者でもある。酒造りが「科学」になった転機。",
+      "categories": [
+        "alcohol"
+      ],
+      "sources": [
+        {
+          "label": "パストゥール研究所：発酵と保存",
+          "url": "https://www.pasteur.fr/en/whats-new/latest-news/features/louis-pasteur-universal-legacy"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "糖蜜タンク事故",
+      "era": "1919年",
+      "sortYear": 1919,
+      "summary": "ボストンで巨大な糖蜜タンクが決壊し、大量の糖蜜の波が街を襲った。タンクの持ち主は産業用アルコールの会社。なぜ人類で最も再生された投稿の一つで、お酒の歴史の糸とここで交わる。",
+      "categories": [
+        "alcohol",
+        "tools"
+      ],
+      "post": true
+    },
+    {
+      "id": 16,
+      "title": "チャレンジャー号の前夜",
+      "era": "1986年",
+      "sortYear": 1986,
+      "summary": "打ち上げ前夜の電話会議で、技術者たちは低温下でのOリングの危険を訴えた。だが打ち上げの決定は覆らなかった。「分かっていた人がいた」事故として、今も組織の判断を考えるときに引き合いに出される。",
+      "categories": [
+        "math",
+        "tools"
+      ],
+      "post": true,
+      "diagram": {
+        "title": "寒いと、ゴムの戻り方が変わる",
+        "alt": "常温で押して離したゴムと、低温で押して離したゴムの戻り方の違いを示す模式図。",
+        "caption": "事故調査委員会は、低温ではゴムのシールが元に戻りにくくなることを報告しました。図はゴムの性質を説明する模式図で、実測データではありません。",
+        "src": "assets/images/stories/math/story-16.svg"
+      },
+      "sources": [
+        {
+          "label": "NASA掲載：チャレンジャー事故調査委員会報告書 第4章",
+          "url": "https://www.nasa.gov/history/rogersrep/v1ch4.htm"
+        },
+        {
+          "label": "NASA掲載：打ち上げ前の意思決定（報告書 第5章）",
+          "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "バンドエイドの誕生",
+      "era": "1920年",
+      "sortYear": 1920,
+      "summary": "アール・ディクソンが、料理のたびに小さなけがをする妻ジョセフィンのために考案した。片手では貼れない不便を、あらかじめ貼り置く形で解決した工夫が、家庭の常備品になった。",
+      "categories": [
+        "tools"
+      ],
+      "post": true
+    },
+    {
+      "id": 18,
+      "title": "缶切りは缶詰より何年あと？",
+      "era": "1855・1858年",
+      "sortYear": 1855,
+      "summary": "金属缶を含む保存容器のイギリスでの特許（1810年）と、アメリカの缶切り特許（1858年）を比べると48年。イギリスでは1855年に缶切りの特許があるため、どの特許を比べるかで年数は変わる。",
+      "categories": [
+        "tools"
+      ],
+      "post": true,
+      "place": "イギリス・アメリカ",
+      "sources": [
+        {
+          "label": "米国国立公文書館：缶詰と特許",
+          "url": "https://www.archives.gov/publications/prologue/2013/fall-winter/tin-cans-and-patents"
+        },
+        {
+          "label": "食品保存技術史の論文",
+          "url": "https://doi.org/10.1016/j.foodres.2011.04.034"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "1万4400年前のパン",
+      "sortYear": -12400,
+      "era": "約1万4400年前",
+      "place": "ヨルダン北東部",
+      "categories": [
+        "tools"
+      ],
+      "summary": "炉に残っていた焦げかすから、約1万4400年前のパンのような食べ物が見つかった。農耕が広がるより前に、野生の植物を加工して食べていた手がかりだ。",
+      "sources": [
+        {
+          "label": "焦げたパン状食品の研究（PNAS）",
+          "url": "https://doi.org/10.1073/pnas.1801071115"
+        }
+      ],
+      "art": "bread",
+      "stonePeriod": "transition"
+    },
+    {
+      "id": 20,
+      "title": "5700年前のガム",
+      "sortYear": -3700,
+      "era": "約5700年前",
+      "place": "デンマーク",
+      "categories": [
+        "tools"
+      ],
+      "summary": "かみ跡のあるカバノキの樹皮から作られたタールから、人のDNAと、カモ・ヘーゼルナッツのDNAが見つかった。カモとヘーゼルナッツは食事の痕跡かもしれないが、食べたとまでは断定できない。",
+      "sources": [
+        {
+          "label": "カバノキの樹脂のDNA研究（Nature Communications）",
+          "url": "https://doi.org/10.1038/s41467-019-13549-9"
+        }
+      ],
+      "art": "gum",
+      "post": true,
+      "stonePeriod": "neolithic"
+    },
+    {
+      "id": 21,
+      "title": "アペールの瓶詰め",
+      "sortYear": 1809,
+      "era": "19世紀初頭",
+      "place": "フランス",
+      "categories": [
+        "tools"
+      ],
+      "summary": "ニコラ・アペールは、食品を密封したガラス容器に入れ、加熱して保存する方法を開発した。その方法を1810年に本で公開した。",
+      "sources": [
+        {
+          "label": "米国国立公文書館：缶詰と特許",
+          "url": "https://www.archives.gov/publications/prologue/2013/fall-winter/tin-cans-and-patents"
+        },
+        {
+          "label": "食品保存技術史の論文",
+          "url": "https://doi.org/10.1016/j.foodres.2011.04.034"
+        }
+      ],
+      "art": "jar"
+    },
+    {
+      "id": 22,
+      "title": "金属缶も使える保存特許",
+      "sortYear": 1810,
+      "era": "1810年",
+      "place": "イギリス",
+      "categories": [
+        "tools"
+      ],
+      "summary": "ピーター・デュランドは、金属缶を含む密封容器で食品を保存する方法の特許を取った。食べ物を運ぶ技術が進んでも、専用の開け方がすぐに発明されたわけではなかった。",
+      "sources": [
+        {
+          "label": "米国国立公文書館：缶詰と特許",
+          "url": "https://www.archives.gov/publications/prologue/2013/fall-winter/tin-cans-and-patents"
+        },
+        {
+          "label": "食品保存技術史の論文",
+          "url": "https://doi.org/10.1016/j.foodres.2011.04.034"
+        }
+      ],
+      "art": "jar"
+    },
+    {
+      "id": 23,
+      "title": "290万年前の石器",
+      "sortYear": -2900000,
+      "era": "約290万年前",
+      "place": "ケニア・ナヤヤンガ",
+      "categories": [
+        "tools",
+        "evolution"
+      ],
+      "summary": "石を割って作った道具と、切り跡のある動物の骨が見つかった。植物にも道具を使った痕跡がある。近くにはパラントロプスの歯もあったが、誰が道具を作ったかはまだわからない。",
+      "sources": [
+        {
+          "label": "スミソニアン：ナヤヤンガの石器",
+          "url": "https://www.si.edu/newsdesk/releases/29-million-year-old-butchery-site-reopens-case-who-made-first-stone-tools"
+        }
+      ],
+      "art": "stone",
+      "stonePeriod": "paleolithic"
+    },
+    {
+      "id": 24,
+      "title": "初期のホモ・サピエンス",
+      "sortYear": -300000,
+      "era": "約30万年前",
+      "place": "モロッコ・ジェベルイルード",
+      "categories": [
+        "evolution"
+      ],
+      "summary": "モロッコで約30万年前の初期ホモ・サピエンスの化石が見つかった。顔は私たちに似ている一方、頭蓋の形には違いがあり、今の姿の特徴が一度にそろったわけではない。",
+      "sources": [
+        {
+          "label": "スミソニアン：ジェベルイルードの化石",
+          "url": "https://humanorigins.si.edu/research/whats-hot-human-origins/our-species-arose-least-300000-years-ago"
+        }
+      ],
+      "art": "stone",
+      "stonePeriod": "paleolithic"
+    },
+    {
+      "id": 25,
+      "title": "ネアンデルタール人のDNA",
+      "sortYear": 2010,
+      "era": "2010年・研究発表",
+      "place": "欧州の化石を調査",
+      "categories": [
+        "evolution"
+      ],
+      "summary": "化石からネアンデルタール人のゲノムを読み取った研究から、私たちの祖先の一部とネアンデルタール人が交わったことがわかった。ここでの年は化石の年代ではなく、研究の発表年。",
+      "sources": [
+        {
+          "label": "ネアンデルタール人のゲノム研究（Science）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20448178/"
+        }
+      ],
+      "art": "stone"
+    },
+    {
+      "id": 26,
+      "title": "石の家具が残る家",
+      "sortYear": -3000,
+      "era": "約5000年前",
+      "place": "スコットランド・オークニー諸島",
+      "categories": [
+        "homes"
+      ],
+      "summary": "スカラ・ブレイには石の壁だけでなく、ベッドや棚に使われたとみられる石の家具も残っている。間取りと家具から、家の中での暮らしが想像できる。",
+      "sources": [
+        {
+          "label": "スコットランド歴史環境局：スカラ・ブレイ",
+          "url": "https://www.historicenvironment.scot/visit/all/skara-brae/history-and-stories/"
+        }
+      ],
+      "art": "home",
+      "stonePeriod": "neolithic"
+    },
+    {
+      "id": 27,
+      "title": "縄文の大きな竪穴建物",
+      "sortYear": -2800,
+      "era": "約4800年前",
+      "place": "青森・三内丸山遺跡",
+      "categories": [
+        "homes"
+      ],
+      "summary": "三内丸山遺跡には、地面を掘り下げて作った大型の竪穴建物の跡がある。長さ10メートルを超えるものもあり、どう使われたかは一つに決まっていない。",
+      "sources": [
+        {
+          "label": "三内丸山遺跡：大型竪穴建物跡",
+          "url": "https://sannaimaruyama.pref.aomori.jp/english/about/remains-dwellings/"
+        }
+      ],
+      "art": "home",
+      "stonePeriod": "jomon"
+    },
+    {
+      "id": 28,
+      "title": "羊の数を粘土板に",
+      "sortYear": -2043,
+      "era": "紀元前2043年",
+      "place": "メソポタミア（現在のイラク）",
+      "categories": [
+        "math"
+      ],
+      "summary": "羊やヤギを何頭受け取ったか。約4000年前の人は、その取引をくさび形文字で粘土板に残した。指先ほどの板が、あとから数を確かめるための帳簿だった。 表の数量は3・4・1・1。合わせて何頭？ 左側面にも、9が「10から1を引く」形で記されている。",
+      "sources": [
+        {
+          "label": "トレド美術館：羊の取引を記録した粘土板",
+          "url": "https://emuseum.toledomuseum.org/objects/68882/sumerian-clay-tablet-recording-sheep-transaction"
+        },
+        {
+          "label": "CDLI：P104773の翻字、表面の数量と左側面",
+          "url": "https://cdli.earth/update-events/4481"
+        }
+      ],
+      "diagram": {
+        "title": "粘土板の数を足してみよう",
+        "alt": "羊などの取引の記録にある四つの数量、3、4、1、1を足すと9になる。",
+        "caption": "粘土板に記された4つの数量を、今の数字に置き換えた図です。合計は9頭。側面にも同じ合計が記されました。",
+        "src": "assets/images/stories/math/story-28.svg"
+      }
+    },
+    {
+      "id": 29,
+      "title": "直角三角形の粘土板",
+      "sortYear": -1750,
+      "era": "紀元前1900〜1600年ごろ",
+      "place": "古バビロニア",
+      "categories": [
+        "math"
+      ],
+      "summary": "縦3、横4なら、斜めは5。古バビロニアの粘土板「プリンプトン322」には、こうした直角三角形の辺の関係をもつ数の組が並ぶ。板が何のために使われたかは、今も議論されている。",
+      "sources": [
+        {
+          "label": "コロンビア大学図書館：粘土板の実物",
+          "url": "https://exhibitions.library.columbia.edu/items/show/12082"
+        },
+        {
+          "label": "ニューヨーク大学古代世界研究所：表の意味",
+          "url": "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"
+        },
+        {
+          "label": "ニューサウスウェールズ大学：1行目の数の組",
+          "url": "https://www.unsw.edu.au/news/2017/08/mathematical-mystery-of-ancient-clay-tablet-solved"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "ユークリッドの『原論』",
+      "sortYear": -300,
+      "era": "紀元前300年ごろ",
+      "place": "アレクサンドリア（現在のエジプト）",
+      "categories": [
+        "math"
+      ],
+      "summary": "定規とコンパスで正三角形を作るには？ 『原論』は、言葉の定義や出発点となる約束から、一つずつ図形の性質を証明していく。答えだけでなく、なぜ正しいかをたどれる本だ。",
+      "sources": [
+        {
+          "label": "クレイ数学研究所：『原論』第1巻と写本",
+          "url": "https://www.claymath.org/library/historical/euclid/book01.html"
+        },
+        {
+          "label": "『原論』第1巻・命題1：正三角形の作図",
+          "url": "https://www.claymath.org/library/historical/euclid/files/elem.1.1.html"
+        },
+        {
+          "label": "トリニティ・カレッジ・ダブリン：第1巻・命題1（Heath訳）",
+          "url": "https://www.maths.tcd.ie/~dwilkins/Euclid/Elements_Heath1908/bk01_BookI/EuclidElementsBk01Prop01_Heath1908.php"
+        },
+        {
+          "label": "セント・アンドルーズ大学：ユークリッド",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "6D8Xw07aJis",
+          "label": "ユークリッドと、証明の始まり"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "田畑を測る『九章算術』",
+      "sortYear": 263,
+      "era": "古代中国・263年に劉徽が注釈",
+      "place": "中国",
+      "categories": [
+        "math"
+      ],
+      "summary": "形の違う田畑の広さや、税をどう計算するか。『九章算術』には暮らしや仕事に関わる246題と解き方が載る。3世紀の数学者・劉徽は、解き方がなぜ成り立つかを注釈で説明した。",
+      "sources": [
+        {
+          "label": "オックスフォード大学出版局：『九章算術』と劉徽注の翻訳",
+          "url": "https://academic.oup.com/book/52966"
+        }
+      ],
+      "diagram": {
+        "title": "三角の田は、長方形の半分",
+        "alt": "底辺6、高さ4の同じ三角形を二つ組み合わせると、6かける4の長方形になる。",
+        "caption": "同じ直角三角形を2つ合わせると、長方形ができます。長方形は6×4＝24、三角形1枚の広さは24÷2＝12。数字は説明用の例。",
+        "src": "assets/images/stories/math/story-31.svg"
+      }
+    },
+    {
+      "id": 32,
+      "title": "図形を式で描く",
+      "sortYear": 1637,
+      "era": "1637年",
+      "place": "フランス（著者）・ライデン（刊行）",
+      "categories": [
+        "math"
+      ],
+      "summary": "曲線を、図として眺めるだけでなく式で扱えたら？ デカルトは『幾何学』で図形の問題に代数学を使った。いま座標のグラフで式と図を行き来できるのは、その考え方の延長にある。",
+      "sources": [
+        {
+          "label": "米国議会図書館：デカルト『方法序説』初版と付録『幾何学』",
+          "url": "https://www.loc.gov/item/32034972/"
+        },
+        {
+          "label": "セント・アンドルーズ大学：『幾何学』の解説",
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Descartes_La_Geometrie/"
+        },
+        {
+          "label": "スタンフォード哲学百科事典：デカルトの数学",
+          "url": "https://plato.stanford.edu/entries/descartes-mathematics/"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "神社にかけた算数クイズ",
+      "sortYear": 1691,
+      "era": "江戸時代（17世紀以降）",
+      "place": "日本",
+      "categories": [
+        "math"
+      ],
+      "summary": "神社やお寺に、色のついた図形と数学の問題を描いた額を奉納した。これが「算額」。1691年に京都の八坂神社へ奉納された古い算額も残り、昔の人が図形の難問を楽しんだ跡を見られる。",
+      "sources": [
+        {
+          "label": "国立国会図書館：算額と現存する資料",
+          "url": "https://www.ndl.go.jp/math/s1/c5.html"
+        }
+      ],
+      "diagram": {
+        "title": "額にかざる図形クイズ",
+        "alt": "幅10の四角い枠に、同じ大きさの円が二つぴったり横に並ぶ。円一つの直径はいくつか。",
+        "caption": "円が2つで幅10なら、1つの直径は10÷2＝5。算額にならって作った練習問題で、実際に奉納された問題の写しではありません。",
+        "src": "assets/images/stories/math/story-33.svg"
+      }
+    },
+    {
+      "id": 34,
+      "title": "オイラーと7つの橋",
+      "sortYear": 1741,
+      "era": "18世紀（論文刊行は1741年）",
+      "place": "ケーニヒスベルク（現在のカリーニングラード）",
+      "categories": [
+        "math"
+      ],
+      "summary": "7つの橋を、どれも1回だけ渡れる？ オイラーは陸地を点、橋を線に置き換えた。途中の陸地では入る橋と出る橋がペアになる。ところが橋が奇数本つながる陸地が4つあり、出発点と終点の2つだけでは足りない。だから全てを1回ずつは渡れない。",
+      "sources": [
+        {
+          "label": "オイラー・アーカイブ：7つの橋を扱った原論文と英訳",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/53/"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "ナイチンゲールのバラ図",
+      "sortYear": 1858,
+      "era": "1858年",
+      "place": "英国",
+      "categories": [
+        "math"
+      ],
+      "summary": "ナイチンゲールは兵士たちが亡くなった原因を、月ごとに花びらのような図にした。色と面積で病気の被害の大きさを示し、衛生環境を改善する必要性を伝えた。数字を集めるだけでなく、見せ方も工夫した。",
+      "sources": [
+        {
+          "label": "英国科学博物館：1858年の原図と解説",
+          "url": "https://journal.sciencemuseum.ac.uk/article/nightingale-and-martineau/"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "リーマン予想と素数",
+      "sortYear": 1859,
+      "era": "1859年",
+      "place": "ドイツ",
+      "categories": [
+        "math"
+      ],
+      "summary": "2、3、5、7、11……。素数はばらばらに現れるように見える。リーマンは、オイラーが見つけた式を出発点に、ある数までに素数が何個あるかを「ゼータ関数」で調べた。予想の中身は、その関数の特別な零点がすべて同じ直線（実部1/2）に並ぶ、というもの。正しければ、素数の個数の見積もりがどれだけずれるかを厳しく抑えられる。",
+      "sources": [
+        {
+          "label": "リーマンの1859年の論文：冒頭でオイラーの式に言及（英訳）",
+          "url": "https://web.williams.edu/Mathematics/sjmiller/public_html/355Sp24/addcomments/RiemannPaper_1859_EZeta.pdf#page=2"
+        },
+        {
+          "label": "クレイ数学研究所：リーマンの1859年論文の英訳",
+          "url": "https://www.claymath.org/library/historical/riemann/english/1.pdf"
+        },
+        {
+          "label": "クレイ数学研究所：リーマン予想とは",
+          "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+        }
+      ],
+      "diagram": {
+        "title": "特別な点は、1本の線に並ぶ？",
+        "alt": "実部が2分の1の縦線に、ゼータ関数の特別な零点が並ぶという予想のイメージ。",
+        "caption": "点は素数そのものではなく、ゼータ関数の特別な零点。点の位置は模式図です。すべて線上なら、素数の個数の見積もりがどれだけずれるかを強く抑えられます。",
+        "src": "assets/images/stories/math/story-36.svg"
+      }
+    },
+    {
+      "id": 37,
+      "title": "リーマン予想の証明発表",
+      "sortYear": 2026,
+      "era": "2026年11月20日（12月4日続報）",
+      "place": "オンラインで公開",
+      "categories": [
+        "math"
+      ],
+      "summary": "数学者レヴェント・アルポゲは、AIのClaudeと取り組んだリーマン予想の証明を発表した。証明支援ソフトLeanで書かれ、LeanとMathlibのチームは、証明した命題が元の予想と同じであることも含めて検証した。クレイ数学研究所は12月4日、数学者が証明を読み解いていく過程を見守ると発表した。",
+      "sources": [
+        {
+          "label": "発表者本人：証明発表のノート",
+          "url": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "label": "Lean・Mathlib：機械検証の共同声明",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "label": "クレイ数学研究所：12月4日の声明",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+        }
+      ],
+      "diagram": {
+        "title": "証明の発表と、そのあとの確認",
+        "alt": "11月20日に証明が発表され、21日に機械検証の確認、12月4日にクレイ数学研究所が声明。",
+        "caption": "証明を機械で検証したことと、数学者がその中身を読み解くこと、賞の審査は別です。図は2026年の発表と公表済みの確認を示しています。",
+        "src": "assets/images/stories/math/story-37.svg"
+      }
+    },
+    {
+      "id": 38,
+      "title": "指で数える",
+      "sortYear": 725,
+      "era": "指で数え始めた時期は不明・725年の記録",
+      "place": "イングランド",
+      "categories": [
+        "math"
+      ],
+      "summary": "指を1本ずつ折れば数を覚えておける。8世紀のベーダが記した方法では、指の曲げ方や当てる場所で十や百も表した。725年は書物の成立年で、指で数え始めた年ではない。 「多い・少ない」を見分けるだけなら指はいらない。指を使うと、一つの物に一本ずつ対応させて途中の数がわかる。",
+      "sources": [
+        {
+          "label": "グラスゴー大学図書館：ベーダ『時間の計算』の写本",
+          "url": "https://www.gla.ac.uk/myglasgow/library/files/special/teach/manuscripts/pragmatic.html"
+        },
+        {
+          "label": "大英図書館：『時間の計算』の9世紀写本",
+          "url": "https://searcharchives.bl.uk/catalog/041-001103227"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "gWVbkRwxNyQ",
+          "label": "指や石で数えた、計算の歴史"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "小石を並べて数える",
+      "sortYear": -450,
+      "era": "紀元前5世紀の記述・4世紀ごろの計算盤",
+      "place": "地中海東部",
+      "categories": [
+        "math"
+      ],
+      "summary": "小石を一つずつ置けば、手を離しても数が残る。ヘロドトスはギリシャとエジプトで小石を使って計算したと記している。サラミス島で見つかった紀元前4世紀ごろの大理石板も、計算盤と考えられている。",
+      "sources": [
+        {
+          "label": "ヘロドトス『歴史』2.36：小石で計算",
+          "url": "https://www.clarehall.cam.ac.uk/wp-content/uploads/2024/02/Herodotus-Histories-selection.pdf#page=6"
+        },
+        {
+          "label": "コンピュータ歴史博物館：サラミスの計算盤",
+          "url": "https://www.computerhistory.org/revolution/artifact/1/128"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "gWVbkRwxNyQ",
+          "label": "指や石で数えた、計算の歴史"
+        }
+      ],
+      "diagram": {
+        "title": "羊1頭に、小石1つ",
+        "alt": "上の羊5頭と下の小石5個が、1つずつ対応している。",
+        "caption": "羊1頭に小石1つを置くと、羊が歩いていっても、小石で何頭いたか分かります。数え方の模式図です。",
+        "src": "assets/images/stories/math/story-39.svg"
+      }
+    },
+    {
+      "id": 40,
+      "title": "粘土のトークンで数える",
+      "sortYear": -8000,
+      "era": "紀元前8000年ごろから（西アジアの例）",
+      "place": "西アジア",
+      "categories": [
+        "math"
+      ],
+      "summary": "丸や円すいにこねた小さな粘土片。発掘資料を調べた研究者は、形の異なる駒で、穀物など品物の種類と量を記録したと考えた。文字を刻む粘土板より古い時代の駒も見つかっている。",
+      "sources": [
+        {
+          "label": "テキサス大学：シュマント＝ベッセラによるトークンの研究",
+          "url": "https://sites.utexas.edu/dsb/tokens/the-invention-of-tokens/"
+        }
+      ],
+      "stonePeriod": "neolithic"
+    },
+    {
+      "id": 41,
+      "title": "粘土の封筒に駒を入れる",
+      "sortYear": -3300,
+      "era": "紀元前4千年紀末ごろ",
+      "place": "西アジア",
+      "categories": [
+        "math"
+      ],
+      "summary": "粘土の駒を、中が空洞の粘土玉に入れて封をする。中身が分かるように、外側に駒を押しつけて印を残した例もある。開けずに中を確かめる工夫だ。",
+      "sources": [
+        {
+          "label": "テキサス大学：トークン入りの封筒と表面の印",
+          "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/"
+        },
+        {
+          "label": "ルーヴル美術館：駒入りの粘土玉（SB 1940）",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010175973"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "穀物の数を粘土板に",
+      "sortYear": -3100,
+      "era": "紀元前3100〜2900年ごろ",
+      "place": "メソポタミア",
+      "categories": [
+        "math"
+      ],
+      "summary": "大麦やエンマー小麦をどれだけ配ったか。平らな粘土板に、穀物の種類と量を示す記号で記録した。時間がたっても、同じ帳簿を読み直せる。",
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：大麦とエンマー小麦の配給の粘土板",
+          "url": "https://www.metmuseum.org/art/collection/search/327384"
+        }
+      ],
+      "diagram": {
+        "title": "穀物の名前と量を並べる",
+        "alt": "大麦とエンマー小麦を分け、量を丸で記す粘土板の模式図。",
+        "caption": "博物館によると、穀物の受け渡しの記録と考えられています。丸の数や絵は、実際の粘土板を写したものではありません。",
+        "src": "assets/images/stories/math/story-42.svg"
+      }
+    },
+    {
+      "id": 43,
+      "title": "ピタゴラスの定理",
+      "sortYear": -525,
+      "era": "紀元前6世紀ごろ（ピタゴラスの時代）",
+      "place": "古代ギリシャ世界",
+      "categories": [
+        "math"
+      ],
+      "summary": "直角をはさむ2辺が3と4なら、いちばん長い辺は5。3²＋4²＝5²だ。ピタゴラスの名前で知られるが、本人が初めて証明したかは分からない。こうした数の組は、それ以前のバビロニアにも残る。",
+      "sources": [
+        {
+          "label": "『原論』第1巻・命題47：直角三角形の定理",
+          "url": "https://www.claymath.org/library/historical/euclid/files/elem.1.47.html"
+        },
+        {
+          "label": "スタンフォード哲学百科事典：ピタゴラスについての史料",
+          "url": "https://plato.stanford.edu/entries/pythagoras/"
+        },
+        {
+          "label": "ニューヨーク大学：バビロニアの粘土板",
+          "url": "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "フェルマーの最終定理",
+      "sortYear": 1670,
+      "era": "17世紀・余白の注記は1670年刊行",
+      "place": "フランス",
+      "categories": [
+        "math"
+      ],
+      "summary": "3²＋4²＝5²のような正の整数の組は、3乗や4乗でも見つかる？ フェルマーは「2より大きい整数乗では存在しない」と書き、証明を見つけたが余白が狭いと記した。その証明は残っていない。余白の注記は死後に刊行された。",
+      "sources": [
+        {
+          "label": "スイス連邦工科大学図書館：フェルマー注記つき『算術』1670年版",
+          "url": "https://www.e-rara.ch/doi/10.3931/e-rara-9423"
+        },
+        {
+          "label": "アーベル賞：定理と証明の背景",
+          "url": "https://abelprize.no/abel-prize-laureates/2016"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "G7IDGW5xtbA",
+          "label": "フェルマーが余白に残した問題"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "ガウスと正17角形",
+      "sortYear": 1796,
+      "era": "1796年",
+      "place": "ドイツ",
+      "categories": [
+        "math"
+      ],
+      "summary": "目盛りのない定規とコンパスだけで正17角形を描ける？ 18歳のガウスは描けることを示した。円を等分する図形の問題を、整数や方程式の性質とつないだ。",
+      "sources": [
+        {
+          "label": "ゲッティンゲン大学図書館：ガウスの数学日記",
+          "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0057/LOG_0009.pdf#page=7"
+        },
+        {
+          "label": "国際数学者会議講演録：正17角形の発見",
+          "url": "https://epubs.siam.org/doi/full/10.1137/25M1806491"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "ガウスと余りの算数",
+      "sortYear": 1801,
+      "era": "1801年",
+      "place": "ドイツ",
+      "categories": [
+        "math"
+      ],
+      "summary": "時計では3時と15時は同じ位置。12で割るとどちらも余りが3だからだ。ガウスは『整数論』の冒頭で、同じ余りの数をひとまとめに扱う「合同」を整理した。大きな数も、余りに置き換えると調べやすい。",
+      "sources": [
+        {
+          "label": "スミソニアン図書館：ガウス『整数論』1801年初版",
+          "url": "https://library.si.edu/digital-library/book/disquisitionesa00gaus"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "ジェルマンの作戦",
+      "sortYear": 1823,
+      "era": "19世紀初め",
+      "place": "フランス",
+      "categories": [
+        "math"
+      ],
+      "summary": "全部を一気に証明できなくても、「この条件のときは解がない」とまとめられないか。ソフィー・ジェルマンは、素数の性質を使ってフェルマーの問題を攻めた。指数を一つずつ調べるだけとは違う道を開いた。",
+      "sources": [
+        {
+          "label": "フランス国立図書館：ジェルマンとフェルマーの最終定理",
+          "url": "https://www.bnf.fr/fr/mediatheque/sophie-germain-et-lhistoire-secrete-du-dernier-theoreme-de-fermat"
+        },
+        {
+          "label": "『Historia Mathematica』：ジェルマンの原稿に基づく研究",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0315086009001347"
+        }
+      ],
+      "diagram": {
+        "title": "共通の条件で、まとめて調べる",
+        "alt": "指数を一つずつ調べる方法と、共通の条件を満たす指数をまとめて調べる方法の比較。",
+        "caption": "ジェルマンは素数の性質を使い、一つずつではなく、共通の条件を満たす場合をまとめて調べました。図は考え方の模式図で、定理すべてを証明したという意味ではありません。",
+        "src": "assets/images/stories/math/story-47.svg"
+      }
+    },
+    {
+      "id": 48,
+      "title": "アーベルと5次方程式",
+      "sortYear": 1824,
+      "era": "1824年",
+      "place": "ノルウェー",
+      "categories": [
+        "math"
+      ],
+      "summary": "2次方程式には、係数を入れると答えが出る解の公式がある。アーベルは、5次方程式のすべてに通用する、四則演算と根号だけの解の公式はないと証明した。個別の5次方程式が解けない、という意味ではない。",
+      "sources": [
+        {
+          "label": "オスロ大学所蔵本のデジタル版：アーベルの1824年論文",
+          "url": "https://books.google.com/books?id=jUg0AQAAMAAJ"
+        }
+      ],
+      "diagram": {
+        "title": "すべてに使える公式はある？",
+        "alt": "2次には共通の解の公式がある。5次に共通の根号公式はないが、xの5乗が32なら2は解。",
+        "caption": "5次すべてに通用する、四則演算と根号だけの解の公式はありません。でも x⁵ = 32 のように、一つの式なら解が分かる場合もあります。",
+        "src": "assets/images/stories/math/story-48.svg"
+      }
+    },
+    {
+      "id": 49,
+      "title": "ガロアと解の入れ替え",
+      "sortYear": 1832,
+      "era": "1830年代初め・1832年の手紙",
+      "place": "フランス",
+      "categories": [
+        "math"
+      ],
+      "summary": "方程式の解を、解どうしの関係を壊さずに入れ替えられる？ ガロアは可能な入れ替えの集まりを調べ、どんな方程式なら足し算や平方根などを組み合わせて解けるかを判定した。この考え方は、いまの「群論」につながる。",
+      "sources": [
+        {
+          "label": "フランス学士院：ガロアの原稿と1832年の手紙",
+          "url": "https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois"
+        },
+        {
+          "label": "ガロア『根号による方程式の可解条件について』",
+          "url": "https://fr.wikisource.org/wiki/%C5%92uvres_math%C3%A9matiques/7"
+        }
+      ],
+      "diagram": {
+        "title": "入れ替えても、決まりは同じ？",
+        "alt": "ルート2とマイナスルート2を入れ替えても、足すと0、かけるとマイナス2。",
+        "caption": "x² = 2 の答えは √2 と −√2。どちらを先にしても、2つの数の和と積は変わりません。これは解の入れ替えを考える入口の例です。",
+        "src": "assets/images/stories/math/story-49.svg"
+      }
+    },
+    {
+      "id": 50,
+      "title": "ワイルズが証明した",
+      "sortYear": 1995,
+      "era": "1994年に完成・1995年に刊行",
+      "place": "英国・米国",
+      "categories": [
+        "math"
+      ],
+      "summary": "ワイルズは、フェルマーの式を直接いじるのではなく、楕円曲線とモジュラー形式という別分野をつないだ。最初の発表には穴が見つかったが、リチャード・テイラーと修正し、1995年に証明が刊行された。余白の注記が公刊されてから325年後だ。",
+      "sources": [
+        {
+          "label": "Annals of Mathematics：ワイルズの証明論文",
+          "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+        },
+        {
+          "label": "Annals of Mathematics：テイラーとワイルズの論文",
+          "url": "https://annals.math.princeton.edu/1995/141-3/p02"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "ZJill9W76go",
+          "label": "証明への道のり：谷山・志村予想"
+        },
+        {
+          "youtubeId": "xmHdOAJ-_5s",
+          "label": "ワイルズがたどりついた証明"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "骨の刻みは数のメモ？",
+      "sortYear": -64000,
+      "era": "約7万2000〜6万年前",
+      "place": "フランス・レ・プラデル",
+      "categories": [
+        "math"
+      ],
+      "summary": "ハイエナの太ももの骨に、似た刻み目が並んでいる。研究者が顕微鏡で観察し、実験でつけた刻みと比べると、同じ種類のものを一つずつ記録した跡かもしれないと分かった。何を刻んだのか、そもそも数の記録なのかは確定していない。",
+      "sources": [
+        {
+          "label": "d’Erricoら：骨の刻みを調べた研究（Royal Society）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29292345/"
+        }
+      ],
+      "stonePeriod": "paleolithic"
+    },
+    {
+      "id": 52,
+      "title": "マンモスは何頭いる？",
+      "sortYear": -31000,
+      "era": "旧石器時代・約3万年以上前の遺跡",
+      "place": "ロシア・シベリア北極圏のヤナ遺跡",
+      "categories": [
+        "math"
+      ],
+      "summary": "想像してみよう。離れたところにいるマンモスの群れを見て「こっちのほうが多そう」と思うのと、「こっちは8頭、あっちは16頭」と一頭ずつ数えるのは別のこと。現代の実験では、まだ数を唱えない生後6か月の赤ちゃんも、条件をそろえた8個と16個の点を見分けた。ヤナ遺跡には実際にマンモスを狩った痕跡があるが、当時の人がどう数えたか、数えることが狩りから始まったかは分からない。",
+      "sources": [
+        {
+          "label": "ヤナ遺跡のマンモス狩りの痕跡（考古学研究）",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305440313001957"
+        },
+        {
+          "label": "Xu・Spelke：生後6か月の赤ちゃんと数（Cognition）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10594312/"
+        }
+      ],
+      "stonePeriod": "paleolithic"
+    },
+    {
+      "id": 53,
+      "title": "イシャンゴの骨の刻み",
+      "sortYear": -18000,
+      "era": "約2万年前",
+      "place": "コンゴ民主共和国・イシャンゴ",
+      "categories": [
+        "math"
+      ],
+      "summary": "長さ約10センチの骨に、小さな刻みがまとまって並ぶ。ある列には3本と6本、4本と8本、5本と10本のまとまりがある。数を記録する道具だった可能性はあるけれど、2倍を計算していたとまでは言えない。",
+      "sources": [
+        {
+          "label": "ベルギー王立自然科学研究所：イシャンゴの骨",
+          "url": "https://www.naturalsciences.be/en/museum/exhibitions-activities/exhibitions/250-years-of-natural-sciences/the-ishango-bone"
+        },
+        {
+          "label": "同研究所：刻みの用途は不明",
+          "url": "https://ishango.naturalsciences.be/en/en-ishango-19.html"
+        }
+      ],
+      "stonePeriod": "paleolithic"
+    },
+    {
+      "id": 54,
+      "title": "赤と黒の棒でマイナスを表す",
+      "sortYear": 264,
+      "era": "263年ごろ（劉徽の注釈）",
+      "place": "中国",
+      "summary": "0より小さい数を、紙に「−」と書かずにどう表す？ 『九章算術』に注釈を書いた劉徽は、正の数には赤い算木、負の数には黒い算木を使うと説明した。色で見分けるほか、棒の向きで区別する方法も記している。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "『九章算術』と劉徽の注釈の翻訳（オックスフォード大学出版局）",
+          "url": "https://academic.oup.com/book/52966"
+        },
+        {
+          "label": "劉徽の原文を引用した算木の研究（Science in Context）",
+          "url": "https://www.cambridge.org/core/journals/science-in-context/article/interplay-between-textual-procedures-and-material-operations-from-the-viewpoint-of-chinese-mathematical-texts/06C147E9B095BCE649EB888DB93D5AC9"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "正方形をつくって式を解く",
+      "sortYear": 831,
+      "era": "9世紀前半ごろ",
+      "place": "バグダード",
+      "summary": "1辺がわからない正方形に、細長い長方形をつけたら面積が39。元の正方形の1辺は？ フワーリズミーは残った角に25の面積を足し、面積64の大きな正方形にして考えた。1辺が8とわかれば、足した幅5を引いて答えは3。図は解き方を現代向けに描き直したもの。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "『アル・ジャブル』Rosen 英訳・図で示した解き方",
+          "url": "https://en.wikisource.org/wiki/Page:The_Algebra_of_Mohammed_Ben_Musa_(1831).djvu/29"
+        },
+        {
+          "label": "Rosen 英訳（ケンブリッジ大学出版局）",
+          "url": "https://www.cambridge.org/core/books/algebra-of-mohammed-ben-musa/1AE0120BAC9F69EA1A089A60C261AC02"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "うさぎが増える数のパズル",
+      "sortYear": 1228,
+      "era": "13世紀初め・1228年改訂版",
+      "place": "イタリア",
+      "summary": "毎月うさぎが決まったきまりで増えると、何組になる？ フィボナッチの『算盤の書』には、後にフィボナッチ数列と呼ばれる数の並びが出てくる。1、1、2、3、5、8……。すぐ前の2つを足すと次の数がわかる。実際のうさぎの繁殖ではなく、計算のパズルだよ。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "『算盤の書』1857年ラテン語版、第12章 283〜284頁",
+          "url": "https://archive.org/details/bub_gb_CrdUBgtAZFoC"
+        },
+        {
+          "label": "原典の所蔵資料とウサギの問題（米国数学協会）",
+          "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-fibonacci-s-liber-abaci"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "サイコロの角・辺・面を数える",
+      "sortYear": 1758,
+      "era": "1758年刊行",
+      "place": "サンクトペテルブルクの学術誌",
+      "summary": "サイコロの角は8、辺は12、面は6。角−辺＋面を計算すると、8−12＋6＝2。三角形の面が4枚ある立体でも4−6＋4＝2になる。オイラーはこうした関係を論文にまとめた。凸多面体（へこみのない多面体）では、この値はいつも2。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "オイラー・アーカイブ：立体についての原論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/230/"
+        },
+        {
+          "label": "オイラー・アーカイブ：7つの橋の原論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/53/"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "素数をかけて、数をつくる",
+      "sortYear": 1737,
+      "era": "1737年執筆・1744年刊行",
+      "place": "サンクトペテルブルクの学術誌",
+      "categories": [
+        "math"
+      ],
+      "summary": "12は2×2×3、18は2×3×3。1より大きな整数は、素数を組み合わせて作れる。オイラーはこの性質を使い、1、2、3……それぞれから作った項を足す式と、素数から作った項をかける式がつながることを示した。リーマンは後に、この式を素数の現れ方を調べる出発点にした。",
+      "sources": [
+        {
+          "label": "オイラー・アーカイブ：素数の積が登場する原論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/72/"
+        },
+        {
+          "label": "クレイ数学研究所：リーマンの1859年論文（英訳）",
+          "url": "https://www.claymath.org/library/historical/riemann/english/1.pdf"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "板がゆれると、砂が絵をかく",
+      "sortYear": 1816,
+      "era": "1816年受賞・1821年刊行",
+      "place": "フランス・パリ",
+      "categories": [
+        "math"
+      ],
+      "summary": "細かい砂をまいた板をゆらすと、砂はよく動く場所からはじかれ、ゆれの小さいところに集まって模様をつくる。ソフィー・ジェルマンはクラドニの実験に触発され、板のゆれを数式で説明しようとした。1816年にこの研究で賞を受け、1821年に本を出した。",
+      "sources": [
+        {
+          "label": "スミソニアン国立アメリカ歴史博物館：クラドニの板",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_1421131"
+        },
+        {
+          "label": "ETH図書館：ジェルマンが1821年に刊行した本",
+          "url": "https://doi.org/10.3931/e-rara-62833"
+        },
+        {
+          "label": "フランス学士院の記念資料：研究と受賞",
+          "url": "https://www.france-memoire.fr/quand-sophie-germain-posait-les-bases-de-la-theorie-des-surfaces-elastiques/"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "分数を足したら、円周率が出た",
+      "sortYear": 1735,
+      "era": "1735年執筆・1740年刊行",
+      "place": "サンクトペテルブルクの学術誌",
+      "categories": [
+        "math"
+      ],
+      "summary": "1、1/4、1/9、1/16……。1、2、3、4……をそれぞれ2回かけた数で、1を割る。その分数をずっと足していくと、どこに近づく？ オイラーが見つけた答えは、円周率πを2回かけて6で割った数、約1.645。円が出てこない足し算から、円周率が現れた。",
+      "sources": [
+        {
+          "label": "オイラー・アーカイブ：逆数の和の原論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/41/"
+        },
+        {
+          "label": "オイラー・アーカイブ：別の方法で求めた論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/63/"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "title": "10歳のワイルズと、黄色い本",
+      "sortYear": 1963,
+      "era": "1960年代・10歳のころ（本人の回想）",
+      "place": "英国",
+      "categories": [
+        "math"
+      ],
+      "summary": "10歳のワイルズは、近所の図書館で黄色い本『The Last Problem』を見つけた。本を開かなくても、裏表紙にはフェルマーの問題が書いてある。3²＋4²＝5²みたいなことが、3乗以上でもできる？ この問いに夢中になった少年は、大人になってその答えを証明した。",
+      "sources": [
+        {
+          "label": "オックスフォード大学数学研究所：ワイルズ本人の受賞スピーチ",
+          "url": "https://www.maths.ox.ac.uk/node/16338"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "ガウスは、ずれを四角にして足した",
+      "sortYear": 1809,
+      "era": "1805年に先行発表・1809年にガウスが説明",
+      "place": "フランス・ドイツ",
+      "categories": [
+        "math"
+      ],
+      "summary": "同じものを測っても、毎回ぴったり同じ数字になるとは限らない。予想の位置と実際に見えた位置のずれを、四角の一辺にしてみよう。四角の面積を全部足して、いちばん小さくなる予想を選ぶ。これが「最小二乗法」。彗星の軌道を求める本でルジャンドルが1805年に先に発表し、ガウスも1809年に天体の軌道を扱う本で説明した。",
+      "sources": [
+        {
+          "label": "ヨーク大学：ルジャンドルによる最小二乗法（1805年・英訳）",
+          "url": "https://www.york.ac.uk/depts/maths/histstat/legendre.htm"
+        },
+        {
+          "label": "ロンドン大学ロイヤル・ホロウェイ：ガウス『天体運動論』の引用と資料",
+          "url": "https://www.gtfp.cs.rhul.ac.uk/pulskamp/Gauss/Gauss.html"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "ピラミッドを、影で測る？",
+      "sortYear": -580,
+      "era": "紀元前6世紀ごろの人物（後世の伝承）",
+      "place": "ミレトスのタレス・伝承の舞台はエジプト",
+      "summary": "ピラミッドに登らず、高さを測れる？ 後の時代の本には、タレスが棒とピラミッドの影を比べて測ったという話がある。たとえば高さ1 mの棒の影が2 mなら、同じ時刻に6 mの影をつくる物の高さは3 m。タレスが実際に測ったかは分かっていない。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "プルタルコス『七賢人の饗宴』147a（英訳）",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Dinner_of_the_Seven%2A.html"
+        },
+        {
+          "label": "セント・アンドルーズ大学：タレス",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "円をカクカクで、はさみうち",
+      "sortYear": -250,
+      "era": "紀元前3世紀ごろ",
+      "place": "シラクサ（現在のイタリア・シチリア島）",
+      "summary": "丸い円の周りを、どうやって測る？ アルキメデスは円の内側と外側から、多角形で円周をはさんだ。辺を増やして96角形まで計算すると、円周率がどのくらいの範囲に入るかをしぼれた。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "アルキメデス『円の計測』命題3（Heath訳）",
+          "url": "https://geometor.github.io/archimedes/measurement_of_a_circle/index.html"
+        },
+        {
+          "label": "ケンブリッジ大学出版局：『円の計測』",
+          "url": "https://www.cambridge.org/core/books/abs/works-of-archimedes/measurement-of-a-circle/90435ADCB58698B9227B79D4FB58D0A4"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "わからない数を、目印で書く",
+      "sortYear": 1674,
+      "era": "延宝2年（1674年ごろ）",
+      "place": "日本・江戸時代",
+      "summary": "□＋△＝10、△＝4。□はいくつ？ わからない数に目印をつけると、途中でも式に書いて計算できる。江戸時代の関孝和は、いくつも未知の数がある難問を扱い、『発微算法』で沢口一之の本に残された15問の答えを示した。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "国立天文台：所蔵の『発微算法』",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/exhibition/042/"
+        },
+        {
+          "label": "国立国会図書館：関孝和とその著作",
+          "url": "https://www.ndl.go.jp/math/s1/2.html"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "山を目印に、日本地図をつなぐ",
+      "era": "江戸時代・享保年間（18世紀前半）",
+      "sortYear": 1720,
+      "summary": "江戸時代の大きな日本地図に、赤い線が約200本。何の線だろう？ 建部賢弘（たけべ かたひろ）たちが地図を整えたころ、人々は各地から山や島がどちらに見えるかを調べました。横3メートル36センチの現存する地図には、その向きを表す線が残っています。関孝和の弟子だった建部は、別の研究で円周率を小数点以下40桁以上まで求めました。",
+      "categories": [
+        "math",
+        "tools"
+      ],
+      "place": "日本",
+      "sources": [
+        {
+          "label": "広島県立歴史博物館：赤い線の残る「享保の日本図」",
+          "url": "https://jmapps.ne.jp/hrsmkrh/det.html?data_id=15209"
+        },
+        {
+          "label": "日本数学会：建部賢弘の数学と測量",
+          "url": "https://www.mathsoc.jp/overview/history/takebe/"
+        },
+        {
+          "label": "国立国会図書館：和算での円周率の計算",
+          "url": "https://www.ndl.go.jp/math/s1/c4.html"
+        }
+      ],
+      "diagram": {
+        "title": "同じ山を、2か所から見る",
+        "alt": "地点Aと地点Bからの赤い線が山の位置で交わる模式図。",
+        "caption": "同じ山でも、立つ場所が変わると見える向きが違います。2か所からの向きを地図に引くと、線が交わる場所が山の位置の手がかりになります。図は考え方を示す模式図です。",
+        "src": "assets/images/stories/math/story-66.svg"
+      }
+    },
+    {
+      "id": 67,
+      "title": "谷山・志村予想",
+      "era": "1955年の問いから",
+      "sortYear": 1955,
+      "place": "日本",
+      "summary": "曲線を調べる数学と、特別な規則をもつ式を調べる数学。別々に見える2つが、同じ数の情報でつながるのでは？ 1955年、谷山豊が問いを出し、志村五郎らが考えを発展させた。のちにワイルズはフェルマーの最終定理に必要な範囲の対応を証明した。テイラーとの修正を経て1995年に論文が刊行された。",
+      "categories": [
+        "math"
+      ],
+      "diagram": {
+        "title": "別の道から、同じ情報へ",
+        "alt": "楕円曲線とモジュラー形式の別の図から同じ印の並びが現れる模式図",
+        "caption": "左は楕円曲線、右はモジュラー形式の式をイメージしたもの。両方から取り出した数の情報が対応するという考えを、同じ印で表した模式図です。",
+        "src": "assets/images/stories/math/story-67.svg"
+      },
+      "sources": [
+        {
+          "label": "志村五郎による谷山豊の回想",
+          "url": "https://mathshistory.st-andrews.ac.uk/LMS/taniyama_lms_obit.pdf"
+        },
+        {
+          "label": "プリンストン大学：志村五郎とその研究",
+          "url": "https://www.princeton.edu/news/2019/05/08/goro-shimura-giant-number-theory-dies-89"
+        },
+        {
+          "label": "ワイルズの1995年の証明論文",
+          "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "歯車でくり上がる計算機、パスカリーヌ",
+      "era": "1642年から",
+      "sortYear": 1642,
+      "place": "フランス",
+      "summary": "9に1を足すと、となりのけたが1つ進む。これを人の代わりに機械にやらせたのが、パスカルの計算機「パスカリーヌ」。1642年、税の計算をする父を助けるために作り始めた。歯車や小さな部品が動いて、けたをまたぐ「くり上がり」を伝える仕組みだった。",
+      "categories": [
+        "math"
+      ],
+      "diagram": {
+        "title": "09 ＋ 1 が 10 になる仕組み",
+        "alt": "一の位が9から0に戻ると、十の位が0から1に進む。",
+        "caption": "一の位を9の次まで進めると0に戻り、機械が十の位を1つ進める。数字の窓だけにしぼって仕組みを描いた図です。",
+        "src": "assets/images/stories/math/story-68.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "ofDnX30ap9g",
+          "label": "なぜ人類：19歳の親孝行が、コンピューターの歴史を開けた日"
+        }
+      ],
+      "sources": [
+        {
+          "label": "フランス国立工芸博物館：現存するパスカルの計算機と1642年の背景",
+          "url": "https://www.arts-et-metiers.net/musee/machine-arithmetique-de-pascal-6-chiffres-sans-sous-ni-deniers"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "オイラーの等式：半回転で−1",
+      "sortYear": 1748,
+      "era": "1748年の著書",
+      "categories": [
+        "math"
+      ],
+      "summary": "右向きの矢印を半回転させたら、左向きになる。数を地図の点のように置くと、右端は1で、左端は−1。オイラーの公式では、この半回転が「eのiπ乗」にあたる。だから、eのiπ乗は−1で、1を足すと0。円の角度と、数のべき乗がひとつの式でつながった。",
+      "diagram": {
+        "title": "1から半周すると−1",
+        "alt": "単位円の右端1から反時計回りに半周して左端マイナス1へ移動する。",
+        "caption": "ここでは複素数を図の点に置いています。πは半回転の角度（ラジアン）。公式を使うと e の iπ 乗は左端の−1です。",
+        "src": "assets/images/stories/math/story-69.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "qsjb547lMh0",
+          "label": "なぜ人類：天才オイラー② オイラーの等式"
+        }
+      ],
+      "sources": [
+        {
+          "label": "オイラーの1748年の著書（Euler Archive）",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/101/"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "バベッジの解析機関",
+      "sortYear": 1837,
+      "era": "1830年代半ばから",
+      "place": "イギリス",
+      "categories": [
+        "math",
+        "tools"
+      ],
+      "summary": "同じ機械で、足し算だけでなく、指示を入れ替えて別の計算もできないだろうか。チャールズ・バベッジは、数を置く場所と計算する場所を分け、穴のあいたカードで操作を指示する「解析機関」を設計した。生前に機械全体は完成しなかったが、試作の一部とカードが残っている。",
+      "diagram": {
+        "title": "カードで「何をするか」を伝える",
+        "alt": "穴のあいた指示カード、数を置く場所、計算する場所の関係図。",
+        "caption": "カードの穴で、機械に仕事を指示する構想。実物の歯車やカード配置を再現した図ではありません。",
+        "src": "assets/images/stories/math/story-70.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "Ue3XSRcgn2M",
+          "label": "なぜ人類：歯車で思考する機械"
+        }
+      ],
+      "sources": [
+        {
+          "label": "英国科学博物館グループ：解析機関の試作部分",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model-analytical-engine-mill"
+        },
+        {
+          "label": "英国科学博物館グループ：解析機関のパンチカード",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62248/punched-cards-for-babbages-analytical-engine"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "エイダが書いた計算の手順",
+      "sortYear": 1843,
+      "era": "1843年に刊行",
+      "place": "イギリス",
+      "categories": [
+        "math"
+      ],
+      "summary": "答えだけでなく、機械がどんな順に計算すればいいかを書く。エイダ・ラブレスはバベッジの解析機関の記事を英訳し、長い注釈を添えた。注釈Gには、ベルヌーイ数を求める操作の表がある。実機で動いた記録ではないが、機械に与える計算の手順を説明した早い例だ。",
+      "diagram": {
+        "title": "答えの前に、手順を書く",
+        "alt": "数を取り出す、計算する、結果を戻すという三段階の例。",
+        "caption": "図は機械への指示の考え方を示す作例で、エイダが書いたベルヌーイ数の計算表そのものではありません。",
+        "src": "assets/images/stories/math/story-71.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "v6HnIwOwRuU",
+          "label": "なぜ人類：詩人の娘とプログラム"
+        }
+      ],
+      "sources": [
+        {
+          "label": "エイダ・ラブレスの1843年の英訳と注釈G（翻刻）",
+          "url": "https://www.fourmilab.ch/babbage/sketch.html"
+        },
+        {
+          "label": "コンピュータ歴史博物館：エイダ・ラブレス",
+          "url": "https://www.computerhistory.org/babbage/adalovelace/"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "オイラーと、3乗だけのフェルマー問題",
+      "sortYear": 1770,
+      "era": "1770年の著書",
+      "categories": [
+        "math"
+      ],
+      "summary": "3²＋4²＝5²。では、3乗でもできる？ オイラーは「3乗の場合」に取り組み、正の整数ではできないことを示す議論を1770年の著書に載せた。説明には補うべき箇所があったけれど、難問の一部分を別に解く大きな一歩だった。すべての指数について解決したのは、もっと後のこと。",
+      "diagram": {
+        "title": "3乗の場合だけにしぼる",
+        "alt": "3と4と5では、2乗の足し算は成り立つが、3乗の足し算では成り立たない。",
+        "caption": "これは3・4・5を試した例。どの正の整数でも成り立たないと示すには、例を試すだけでは足りません。",
+        "src": "assets/images/stories/math/story-72.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "_lWoju0zCOM",
+          "label": "なぜ人類：オイラーとフェルマーの難問"
+        }
+      ],
+      "sources": [
+        {
+          "label": "オイラーの代数学の著書・第2巻（1770年）",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/388/"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "落ちるリンゴと、地球を回る月",
+      "sortYear": 1687,
+      "era": "1687年『プリンキピア』刊行",
+      "categories": [
+        "math"
+      ],
+      "summary": "リンゴを手から離すと地面へ落ちる。月はどうして地球のまわりを回り続ける？ ニュートンは、リンゴも月も地球に引かれると考えた。月は横へも進んでいるので、引かれながら道を曲げ、地球を回る。空と地上の動きを同じ引力で説明したのが万有引力。リンゴの話は後の回想で、落ちた瞬間に理論が完成したという記録ではない。",
+      "diagram": {
+        "title": "月も地球へ引かれている",
+        "alt": "リンゴと月は両方とも地球の方へ引かれる。月は進む向きにも速さがある。",
+        "caption": "茶の矢印は引かれる向き。月には横へ進む速さもあるので、地球のまわりを回ります。",
+        "src": "assets/images/stories/math/story-73.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "Mna-xH6Cweo",
+          "label": "なぜ人類：リンゴの落下と万有引力"
+        }
+      ],
+      "sources": [
+        {
+          "label": "英国王立協会：ステュークリのニュートン伝（1752年の手稿）",
+          "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?src=CalmView.Catalog&id=MS%2F142"
+        },
+        {
+          "label": "ケンブリッジ大学図書館所蔵：『プリンキピア』",
+          "url": "https://artsandculture.google.com/asset/philosophi%C3%A6-naturalis-principia-mathematica-adv-b-39-1-newton-isaac-sir-1642-1727/qQHMJoCGQtnFdQ?hl=en"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "弦を半分にすると、音はどうなる？",
+      "sortYear": -500,
+      "era": "古代ギリシャ（後世の記述）",
+      "categories": [
+        "math"
+      ],
+      "summary": "同じ弦の振動する長さを半分にすると、音は1オクターブ高くなる。長さを数で比べると2対1。古代ギリシャでは、音の間隔にも数の比があることが注目された。アリストテレスはピタゴラス派と音の比の関係を書き残している。ピタゴラス本人がいつどう発見したかは分からない。",
+      "diagram": {
+        "title": "弦の長さで音をくらべる",
+        "alt": "元の弦と、同じ弦を途中で押さえて振動する部分を半分にした比較。",
+        "caption": "太さと張りが同じなら、振動する部分を半分にすると1秒あたりの振動数が2倍。1オクターブ高く聞こえます。",
+        "src": "assets/images/stories/math/story-74.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "Yk1QpFnp0gA",
+          "label": "なぜ人類：ピタゴラスと数で見た世界"
+        }
+      ],
+      "sources": [
+        {
+          "label": "アリストテレス『形而上学』第1巻第5章（英訳）",
+          "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": 1,
+      "sourceId": 1,
+      "targetId": 2,
+      "label": "フワーリズミーはインドの計算についての本を著し、0を含む数字の使い方をイスラム世界へ広めた。",
+      "kind": "influence",
+      "short": "数字の伝播"
+    },
+    {
+      "id": 2,
+      "sourceId": 2,
+      "targetId": 3,
+      "label": "その数字は数百年後、フィボナッチの『算盤の書』を通じてヨーロッパの商人たちへ届いた。",
+      "kind": "influence",
+      "short": "記数法の伝播"
+    },
+    {
+      "id": 3,
+      "sourceId": 3,
+      "targetId": 4,
+      "label": "数字と筆算が商売や賭博の現場に広がり、「運の損得を計算する」という発想の下地になった。",
+      "kind": "theme",
+      "short": "計算と商い"
+    },
+    {
+      "id": 4,
+      "sourceId": 4,
+      "targetId": 6,
+      "label": "サイコロの問題から生まれた確率論は、やがて社会全体を数で捉える統計学へと育っていった。",
+      "kind": "theme",
+      "short": "不確かさを数で読む"
+    },
+    {
+      "id": 5,
+      "sourceId": 2,
+      "targetId": 5,
+      "label": "どちらも数の関係を式で考える数学。代数学のこの本から直接、微積分が生まれたという意味ではない。",
+      "kind": "theme",
+      "short": "数式で考える"
+    },
+    {
+      "id": 6,
+      "sourceId": 10,
+      "targetId": 2,
+      "label": "同じ時代・同じ地域——中世イスラム世界から、蒸留の技術と「0と数字」の両方がヨーロッパへ渡っていった。お酒の糸と数学の糸が交わる交点。",
+      "kind": "theme",
+      "short": "同じ時代・地域"
+    },
+    {
+      "id": 7,
+      "sourceId": 7,
+      "targetId": 8,
+      "label": "発酵の発見は各地で起きた。穀物を育てる暮らしが定着すると、穀物の酒が文明とともに育っていく。",
+      "kind": "theme",
+      "short": "土器に残る発酵"
+    },
+    {
+      "id": 8,
+      "sourceId": 8,
+      "targetId": 9,
+      "label": "地中海世界ではブドウの酒が中心となり、ワインが交易と信仰の主役になった。",
+      "kind": "theme",
+      "short": "各地の酒文化"
+    },
+    {
+      "id": 9,
+      "sourceId": 9,
+      "targetId": 10,
+      "label": "地中海のワインと蒸留を、飲み物を加工する技術というテーマで比べる。ワインの交易が蒸留技術を直接生んだという意味ではない。",
+      "kind": "theme",
+      "short": "酒と加工技術"
+    },
+    {
+      "id": 10,
+      "sourceId": 10,
+      "targetId": 11,
+      "label": "蒸留で得た強い酒は「アクア・ヴィテ（命の水）」と呼ばれ、薬としてヨーロッパに広がった。",
+      "kind": "influence",
+      "short": "蒸留技術の広がり"
+    },
+    {
+      "id": 11,
+      "sourceId": 11,
+      "targetId": 12,
+      "label": "蒸留酒づくりがカリブのサトウキビ栽培と結びつき、糖蜜を原料とするラム酒が生まれた。",
+      "kind": "influence",
+      "short": "蒸留と原料"
+    },
+    {
+      "id": 12,
+      "sourceId": 12,
+      "targetId": 13,
+      "label": "酒が大西洋の商業に組み込まれた時代と、アメリカで規制の対象になった時代。前者が直接、禁酒法を生んだという意味ではない。",
+      "kind": "theme",
+      "short": "酒と社会"
+    },
+    {
+      "id": 13,
+      "sourceId": 8,
+      "targetId": 14,
+      "label": "パストゥールはビールとワインの腐敗の相談を受け、発酵が酵母のはたらきであることを突き止めた。",
+      "kind": "theme",
+      "short": "発酵の仕組み"
+    },
+    {
+      "id": 14,
+      "sourceId": 14,
+      "targetId": 17,
+      "label": "発酵や腐敗の研究と傷を清潔に保つ工夫には、目に見えない微生物に目を向けるという共通点がある。絆創膏の直接の発明理由ではない。",
+      "kind": "theme",
+      "short": "微生物と衛生"
+    },
+    {
+      "id": 15,
+      "sourceId": 12,
+      "targetId": 15,
+      "label": "ラム酒の原料、糖蜜。その巨大タンクが1919年のボストンで決壊し、街を波が襲った。",
+      "kind": "theme",
+      "short": "同じ原料・糖蜜"
+    },
+    {
+      "id": 16,
+      "sourceId": 15,
+      "targetId": 13,
+      "label": "事故は1919年、禁酒法が施行される前年。酒をめぐる時代の空気が大きく変わる、ちょうどその直前の出来事だった。",
+      "kind": "theme",
+      "short": "同時期の出来事"
+    },
+    {
+      "id": 18,
+      "sourceId": 6,
+      "targetId": 16,
+      "label": "事故の検証では、部品が「失敗する確率」を関係者がどう見積もっていたかが問われた。確率と統計の糸が、宇宙開発の現場に届いている。",
+      "kind": "theme",
+      "short": "不確かさと判断"
+    },
+    {
+      "id": 19,
+      "sourceId": 19,
+      "targetId": 20,
+      "kind": "theme",
+      "short": "昔の食の痕跡",
+      "label": "炉の焦げかすと、かまれた樹脂に残ったDNA。食べ物がそのまま残らなくても、別々の手がかりから昔の食を調べられる。"
+    },
+    {
+      "id": 20,
+      "sourceId": 7,
+      "targetId": 20,
+      "kind": "theme",
+      "short": "昔の食の痕跡",
+      "label": "土器に染みた成分と、樹脂に残ったDNA。違う素材から昔の食や飲み物の手がかりが見つかった。"
+    },
+    {
+      "id": 21,
+      "sourceId": 21,
+      "targetId": 22,
+      "kind": "influence",
+      "short": "保存容器の変化",
+      "label": "アペールの密封・加熱による保存に続いて、デュランドの特許は金属缶を含む容器を対象にした。"
+    },
+    {
+      "id": 22,
+      "sourceId": 22,
+      "targetId": 18,
+      "kind": "theme",
+      "short": "容器と開け方",
+      "label": "保存する容器の特許が先。専用の道具の特許は数十年あとだった。"
+    },
+    {
+      "id": 23,
+      "sourceId": 23,
+      "targetId": 19,
+      "kind": "theme",
+      "short": "食べ物を加工する",
+      "label": "石器の使用痕と炉の焦げかすは、時代も場所も違うが、食べ物の加工を知る手がかりになる。"
+    },
+    {
+      "id": 24,
+      "sourceId": 23,
+      "targetId": 24,
+      "kind": "theme",
+      "short": "人類史を読む手がかり",
+      "label": "石器と化石は、どちらも人類史を知る証拠。ケニアの石器の作り手をホモ・サピエンスだと示す線ではない。"
+    },
+    {
+      "id": 25,
+      "sourceId": 24,
+      "targetId": 25,
+      "kind": "theme",
+      "short": "化石とDNA",
+      "label": "化石の形と古いDNAを調べると、それぞれ別の角度から人類の歴史がわかる。"
+    },
+    {
+      "id": 26,
+      "sourceId": 26,
+      "targetId": 27,
+      "kind": "theme",
+      "short": "家のつくりを比較",
+      "label": "石の壁や家具が残る家と、地面を掘って作った大型建物。伝わった関係ではなく、別々の土地で建物を作った例を比べている。"
+    },
+    {
+      "id": 27,
+      "sourceId": 20,
+      "targetId": 26,
+      "kind": "theme",
+      "short": "暮らしの痕跡",
+      "label": "かまれた樹脂は人の行動の跡、石の家具は家の中での暮らしの跡。歴史の資料になるのは、文字だけではない。"
+    },
+    {
+      "id": 28,
+      "sourceId": 20,
+      "targetId": 25,
+      "kind": "theme",
+      "short": "古いDNAを読む",
+      "label": "両方とも古いDNAを調べるが、かまれた樹脂と化石という別の資料から手がかりを得ている。"
+    },
+    {
+      "id": 29,
+      "sourceId": 9,
+      "targetId": 21,
+      "kind": "theme",
+      "short": "液体を入れる容器",
+      "label": "ワインを入れる容器と、食品を保存するアペールのガラス容器。ここでは容器の使い方に注目する。"
+    },
+    {
+      "id": 30,
+      "sourceId": 28,
+      "targetId": 29,
+      "kind": "theme",
+      "short": "同じ粘土、違う使い道",
+      "label": "羊の取引の帳簿と、直角三角形の数の表。粘土板には仕事の記録だけでなく、数の関係も残った。"
+    },
+    {
+      "id": 31,
+      "sourceId": 28,
+      "targetId": 31,
+      "kind": "theme",
+      "short": "暮らしの計算",
+      "label": "羊やヤギの受け渡しを記録する。田畑の広さや税を計算する。数は、仕事や暮らしを支えていた。"
+    },
+    {
+      "id": 32,
+      "sourceId": 29,
+      "targetId": 30,
+      "kind": "theme",
+      "short": "直角三角形",
+      "label": "バビロニアの粘土板は辺の長さの組を並べ、『原論』第1巻は直角三角形の辺の関係を証明した。伝わった経路を示す線ではない。"
+    },
+    {
+      "id": 33,
+      "sourceId": 30,
+      "targetId": 31,
+      "kind": "theme",
+      "short": "証明と計算法",
+      "label": "『原論』は出発点から図形の性質を証明し、『九章算術』は田畑などの実用問題を解く手順を示す。別の地域の数学書を読み比べられる。"
+    },
+    {
+      "id": 34,
+      "sourceId": 30,
+      "targetId": 33,
+      "kind": "theme",
+      "short": "図形の問題",
+      "label": "正三角形を作る古代ギリシャの命題と、寺社に掲げた江戸の図形問題。時代も場所も異なるが、どちらも図形の関係を考える。"
+    },
+    {
+      "id": 35,
+      "sourceId": 2,
+      "targetId": 32,
+      "kind": "theme",
+      "short": "式を使って解く",
+      "label": "方程式を解く代数学は、図形の関係を式で扱うときにも使える。"
+    },
+    {
+      "id": 36,
+      "sourceId": 32,
+      "targetId": 5,
+      "kind": "theme",
+      "short": "曲線を式で調べる",
+      "label": "曲線を式で表すと、その曲線の傾きや曲線の下の面積も計算で調べられる。"
+    },
+    {
+      "id": 37,
+      "sourceId": 30,
+      "targetId": 34,
+      "kind": "theme",
+      "short": "図から何を残す？",
+      "label": "『原論』の図形では辺や角に注目する。7つの橋では長さや角度を捨て、どの陸地につながるかだけを見る。"
+    },
+    {
+      "id": 38,
+      "sourceId": 6,
+      "targetId": 35,
+      "kind": "theme",
+      "short": "社会の数字を読む",
+      "label": "人々の暮らしを数で調べた統計と、死亡原因の違いを見える図にして衛生改革を訴えた統計を比べる。"
+    },
+    {
+      "id": 39,
+      "sourceId": 28,
+      "targetId": 36,
+      "kind": "theme",
+      "short": "何個ある？",
+      "label": "羊の帳簿では実物を数え、リーマンはある数までに素数が何個あるかを関数から調べた。「何個ある？」は同じでも、数え方が違う。"
+    },
+    {
+      "id": 40,
+      "sourceId": 36,
+      "targetId": 37,
+      "kind": "influence",
+      "short": "1859年の問いに挑む",
+      "label": "1859年に提示された予想を、2026年に発表された証明は直接の対象としている。機械検証と、数学者が証明を読み解く作業は別。"
+    },
+    {
+      "id": 41,
+      "sourceId": 30,
+      "targetId": 37,
+      "kind": "theme",
+      "short": "証明をどう確かめる？",
+      "label": "『原論』では人が推論を一段ずつたどる。Leanの形式化では、各段の推論を計算機でも検査できる。"
+    },
+    {
+      "id": 42,
+      "sourceId": 3,
+      "targetId": 31,
+      "kind": "theme",
+      "short": "仕事のための算術",
+      "label": "フィボナッチの本も『九章算術』も、仕事に出てくる計算を解く方法を示す。両書の直接の伝承を示す線ではない。"
+    },
+    {
+      "id": 43,
+      "sourceId": 38,
+      "targetId": 39,
+      "kind": "theme",
+      "short": "手から外へ",
+      "label": "指の代わりに小石を置くと、手を休めても数が残る。数え方の比較で、指から小石に発達した年代を示す線ではない。"
+    },
+    {
+      "id": 44,
+      "sourceId": 39,
+      "targetId": 40,
+      "kind": "theme",
+      "short": "石と形付きの駒",
+      "label": "石を並べれば数が見える。形を区別した粘土の駒では、何を数えたかも記録したと考えられている。史料の年代はこの読順とは別。"
+    },
+    {
+      "id": 45,
+      "sourceId": 40,
+      "targetId": 41,
+      "kind": "influence",
+      "short": "駒を封じた実物",
+      "label": "紀元前4千年紀末には、粘土の駒を粘土製の封筒に入れ、中の数を表の印で示した例がある。"
+    },
+    {
+      "id": 46,
+      "sourceId": 41,
+      "targetId": 42,
+      "kind": "theme",
+      "short": "駒から印へ",
+      "label": "封筒につけた印と、粘土板に書いた記号。駒の会計と初期の文字をつなぐ説明の一つで、文字の始まり全体を説明するものではない。"
+    },
+    {
+      "id": 47,
+      "sourceId": 42,
+      "targetId": 28,
+      "kind": "theme",
+      "short": "穀物から羊の帳簿へ",
+      "label": "大麦や小麦の配給も、羊やヤギの取引も、粘土板の帳簿に残された。"
+    },
+    {
+      "id": 48,
+      "sourceId": 29,
+      "targetId": 43,
+      "kind": "theme",
+      "short": "3²＋4²＝5²",
+      "label": "直角三角形になる数の組はピタゴラスの時代より古いバビロニアにも残る。直接伝わった経路を示す線ではない。"
+    },
+    {
+      "id": 49,
+      "sourceId": 30,
+      "targetId": 43,
+      "kind": "theme",
+      "short": "証明は『原論』にある",
+      "label": "『原論』第1巻の命題47で、直角三角形の各辺を一辺とする正方形の面積を比べて証明している。"
+    },
+    {
+      "id": 50,
+      "sourceId": 43,
+      "targetId": 44,
+      "kind": "theme",
+      "short": "2乗を3乗にすると？",
+      "label": "2乗なら3²＋4²＝5²。フェルマーは指数を3以上にすると、同じ形を満たす正の整数の組がないと主張した。"
+    },
+    {
+      "id": 51,
+      "sourceId": 44,
+      "targetId": 47,
+      "kind": "influence",
+      "short": "難問への別の作戦",
+      "label": "ジェルマンはフェルマーの問題を直接研究し、補助的な素数を使って一定の解を除外する方法を考えた。"
+    },
+    {
+      "id": 52,
+      "sourceId": 44,
+      "targetId": 50,
+      "kind": "influence",
+      "short": "余白の問い、論文の答え",
+      "label": "1670年に公刊されたフェルマーの主張に、ワイルズの論文が証明を与えた。"
+    },
+    {
+      "id": 53,
+      "sourceId": 47,
+      "targetId": 50,
+      "kind": "theme",
+      "short": "同じ難問、別の道",
+      "label": "ジェルマンは素数の条件から、ワイルズは楕円曲線の性質から攻めた。"
+    },
+    {
+      "id": 54,
+      "sourceId": 30,
+      "targetId": 45,
+      "kind": "theme",
+      "short": "定規とコンパス",
+      "label": "『原論』の正三角形と、ガウスの正17角形。同じ道具で、描ける図形の世界が広がった。"
+    },
+    {
+      "id": 55,
+      "sourceId": 45,
+      "targetId": 46,
+      "kind": "theme",
+      "short": "同じ数学者、形と数",
+      "label": "正17角形の構成は、ガウスが合同を整理した1801年刊の『整数論』の後半にも登場する。"
+    },
+    {
+      "id": 56,
+      "sourceId": 2,
+      "targetId": 48,
+      "kind": "theme",
+      "short": "方程式と解の公式",
+      "label": "代数学では方程式をどう解くかを考える。5次まで進むと、2次のような万能の根号による公式はない。"
+    },
+    {
+      "id": 57,
+      "sourceId": 48,
+      "targetId": 49,
+      "kind": "theme",
+      "short": "万能公式から可解条件へ",
+      "label": "すべての5次に通用する根号の公式はない。それでも、どの式なら根号で解けるかはガロアの方法で調べられる。"
+    },
+    {
+      "id": 58,
+      "sourceId": 49,
+      "targetId": 50,
+      "kind": "influence",
+      "short": "ガロアの考えが現代へ",
+      "label": "ワイルズ論文では、ガロア群の働きを行列で表す「ガロア表現」が使われている。"
+    },
+    {
+      "id": 59,
+      "sourceId": 52,
+      "targetId": 38,
+      "kind": "theme",
+      "short": "見比べる・一つずつ数える",
+      "label": "「向こうの群れのほうが多そう」と見当をつけることと、指一本に一頭を対応させて数えることは違う。後者は方法をイメージするための例で、ヤナ遺跡の人が指を使った証拠ではない。"
+    },
+    {
+      "id": 60,
+      "sourceId": 52,
+      "targetId": 51,
+      "kind": "theme",
+      "short": "見た数をあとで思い出す",
+      "label": "その場で多いと気づくのと、あとで見返せる印にするのは別の工夫。骨の印に何を残したかは分からない。"
+    },
+    {
+      "id": 61,
+      "sourceId": 51,
+      "targetId": 53,
+      "kind": "theme",
+      "short": "骨に残った印",
+      "label": "フランスとコンゴに残った別々の出土例。どちらも骨に刻みがあるが、同じ使い方だったことや技術が伝わったことを示すわけではない。"
+    },
+    {
+      "id": 62,
+      "sourceId": 53,
+      "targetId": 40,
+      "kind": "theme",
+      "short": "数を手元に残す",
+      "label": "刻んだ骨は用途に諸説がある。西アジアでは後の時代に、品物の数を記録したと考えられる粘土の駒が現れる。"
+    },
+    {
+      "id": 63,
+      "sourceId": 52,
+      "targetId": 28,
+      "kind": "theme",
+      "short": "何頭いたかを残す",
+      "label": "ヤナではマンモスをどう数えたか不明だが、メソポタミアの羊の取引では頭数を記した帳簿が残っている。"
+    },
+    {
+      "id": 64,
+      "sourceId": 31,
+      "targetId": 54,
+      "kind": "theme",
+      "short": "同じ本の別の章",
+      "label": "同じ『九章算術』。面積を測る問題とは別に、正負の数を扱う章もある。"
+    },
+    {
+      "id": 65,
+      "sourceId": 39,
+      "targetId": 54,
+      "kind": "theme",
+      "short": "道具で数を見える形に",
+      "label": "小石も算木も、手元に並べて数を扱う道具。ここでは時代や地域を越えた共通点としてつないだ。"
+    },
+    {
+      "id": 66,
+      "sourceId": 2,
+      "targetId": 55,
+      "kind": "theme",
+      "short": "本に残る解き方",
+      "label": "『アル・ジャブル』の方程式を、正方形や長方形を並べて解く例。"
+    },
+    {
+      "id": 67,
+      "sourceId": 43,
+      "targetId": 55,
+      "kind": "theme",
+      "short": "図の面積で考える",
+      "label": "使う定理は別だが、どちらも図の大きさに目を向けると数どうしの関係が見える。"
+    },
+    {
+      "id": 68,
+      "sourceId": 3,
+      "targetId": 56,
+      "kind": "theme",
+      "short": "同じ本の中のパズル",
+      "label": "筆算や商売の計算を紹介した『算盤の書』には、うさぎが増える問題も載っている。"
+    },
+    {
+      "id": 69,
+      "sourceId": 34,
+      "targetId": 57,
+      "kind": "theme",
+      "short": "同じ数学者の視点",
+      "label": "橋の地図も立体も、目立つ形に惑わされないよう、点や線などに分けて考えた。"
+    },
+    {
+      "id": 70,
+      "sourceId": 30,
+      "targetId": 57,
+      "kind": "theme",
+      "short": "立体の見方",
+      "label": "『原論』では正多面体を作る方法を、オイラーの論文では角・辺・面を数えたときの関係を読める。"
+    },
+    {
+      "id": 71,
+      "sourceId": 58,
+      "targetId": 36,
+      "kind": "influence",
+      "short": "素数を調べる出発点",
+      "label": "リーマンは1859年の論文の冒頭で、オイラーの式を出発点として挙げ、ある数より小さな素数がいくつあるかを調べた。"
+    },
+    {
+      "id": 72,
+      "sourceId": 58,
+      "targetId": 47,
+      "kind": "theme",
+      "short": "素数を手がかりに",
+      "label": "オイラーは整数を組み立てる部品として、ジェルマンはフェルマーの難問を調べる手がかりとして素数を使った。"
+    },
+    {
+      "id": 73,
+      "sourceId": 47,
+      "targetId": 59,
+      "kind": "theme",
+      "short": "同じ数学者の別の研究",
+      "label": "ソフィー・ジェルマンは、フェルマーの問題だけでなく、板の振動を数式で表す研究にも取り組んだ。"
+    },
+    {
+      "id": 74,
+      "sourceId": 60,
+      "targetId": 58,
+      "kind": "theme",
+      "short": "円周率と素数をつなぐ式",
+      "label": "1/1²＋1/2²＋1/3²＋……という和は、指数を2にしたオイラーの積の公式でも表せる。"
+    },
+    {
+      "id": 75,
+      "sourceId": 60,
+      "targetId": 36,
+      "kind": "theme",
+      "short": "ゼータ関数の値の一つ",
+      "label": "この分数の和は、リーマンが扱うゼータ関数に2を入れたときの値。"
+    },
+    {
+      "id": 76,
+      "sourceId": 44,
+      "targetId": 61,
+      "kind": "influence",
+      "short": "裏表紙にあった問い",
+      "label": "ワイルズは、E・T・ベルの本の裏表紙でフェルマーの問題を知ったと受賞時に語った。"
+    },
+    {
+      "id": 77,
+      "sourceId": 61,
+      "targetId": 50,
+      "kind": "influence",
+      "short": "10歳からの問いがつながる",
+      "label": "図書館で出会った問題に夢中になったワイルズは、のちにその証明を完成させた。"
+    },
+    {
+      "id": 78,
+      "sourceId": 45,
+      "targetId": 62,
+      "kind": "theme",
+      "short": "同じ人の別の数学",
+      "label": "ガウスは正多角形の作図のほか、観測値から天体の軌道を推定することにも取り組んだ。"
+    },
+    {
+      "id": 78,
+      "sourceId": 63,
+      "targetId": 30,
+      "kind": "theme",
+      "short": "図形で理由を考える",
+      "label": "影の長さを比べる伝承と、図形の性質を論理で示す『原論』。直接の影響を示す線ではない。"
+    },
+    {
+      "id": 79,
+      "sourceId": 30,
+      "targetId": 64,
+      "kind": "theme",
+      "short": "図形で長さを考える",
+      "label": "『原論』は図形の性質を証明し、アルキメデスは多角形を使って円周の範囲をしぼった。"
+    },
+    {
+      "id": 80,
+      "sourceId": 64,
+      "targetId": 60,
+      "kind": "theme",
+      "short": "同じ円周率、違う求め方",
+      "label": "多角形ではさんで範囲を示した話と、分数の無限の和に円周率が現れた話。"
+    },
+    {
+      "id": 81,
+      "sourceId": 65,
+      "targetId": 33,
+      "kind": "theme",
+      "short": "江戸時代の数学",
+      "label": "関孝和の研究も算額を奉納する文化も、同じ時代に広がった和算の異なる一面。"
+    },
+    {
+      "id": 82,
+      "sourceId": 32,
+      "targetId": 65,
+      "kind": "theme",
+      "short": "式にして調べる",
+      "label": "線の長さや未知の数を文字や記号で表す、フランスと日本の別々の研究。"
+    },
+    {
+      "id": 83,
+      "sourceId": 65,
+      "targetId": 66,
+      "kind": "influence",
+      "short": "師匠と弟子",
+      "label": "建部賢弘は関孝和に学び、和算を発展させました。"
+    },
+    {
+      "id": 84,
+      "sourceId": 64,
+      "targetId": 66,
+      "kind": "theme",
+      "short": "円周率に近づく",
+      "label": "異なる時代の2人が円周率を調べました。直接の伝承を示す線ではありません。"
+    },
+    {
+      "id": 85,
+      "sourceId": 67,
+      "targetId": 50,
+      "kind": "influence",
+      "short": "予想が証明の鍵に",
+      "label": "楕円曲線とモジュラー形式の対応のうち、フェルマーの最終定理に必要な範囲がワイルズの証明につながった。"
+    },
+    {
+      "id": 86,
+      "sourceId": 68,
+      "targetId": 4,
+      "kind": "theme",
+      "short": "同じ人物の別の仕事",
+      "label": "パスカルは、父の計算を助ける機械を作り、後にはフェルマーとの手紙で賞金の分け方を考えた。"
+    },
+    {
+      "id": 87,
+      "sourceId": 3,
+      "targetId": 68,
+      "kind": "theme",
+      "short": "けたが1つ進む",
+      "label": "位取りのある計算では、となりのけたへの繰り上がりが大切。パスカリーヌはこの操作を機械で行う。"
+    },
+    {
+      "id": 88,
+      "sourceId": 69,
+      "targetId": 60,
+      "kind": "theme",
+      "short": "式に円周率が現れる",
+      "label": "オイラーの別々の研究。片方は円の回転、もう片方は分数の足し算から円周率に出会う。"
+    },
+    {
+      "id": 89,
+      "sourceId": 68,
+      "targetId": 70,
+      "kind": "theme",
+      "short": "歯車で行う計算",
+      "label": "パスカリーヌと解析機関は、歯車で計算する二つの取り組み。直接の発明の継承を示す線ではない。"
+    },
+    {
+      "id": 90,
+      "sourceId": 70,
+      "targetId": 71,
+      "kind": "influence",
+      "short": "機械の案から、手順の表へ",
+      "label": "エイダはバベッジの解析機関について説明し、その機械で計算する操作を表にした。"
+    },
+    {
+      "id": 91,
+      "sourceId": 44,
+      "targetId": 72,
+      "kind": "influence",
+      "short": "3乗の問題にしぼる",
+      "label": "フェルマーの最終定理のうち、オイラーは指数が3の場合を調べました。"
+    },
+    {
+      "id": 92,
+      "sourceId": 72,
+      "targetId": 50,
+      "kind": "theme",
+      "short": "一部の証明から全体へ",
+      "label": "同じフェルマーの問いを、オイラーは3乗にしぼり、ワイルズはすべての指数に決着をつけました。"
+    },
+    {
+      "id": 93,
+      "sourceId": 5,
+      "targetId": 73,
+      "kind": "theme",
+      "short": "ニュートンと運動",
+      "label": "変化を測る数学と、物体の運動を説明する引力。ニュートンの別々の仕事をたどる線です。"
+    },
+    {
+      "id": 94,
+      "sourceId": 74,
+      "targetId": 43,
+      "kind": "theme",
+      "short": "形も音も数でくらべる",
+      "label": "ピタゴラスにちなむ図形の定理と、ピタゴラス派が注目した音の比。発見者や年代を断定する線ではありません。"
+    }
+  ],
+  "categories": [
+    {
+      "id": "math",
+      "label": "数学の歴史",
+      "color": "#76dff5",
+      "icon": "∑"
+    },
+    {
+      "id": "alcohol",
+      "label": "酒の歴史",
+      "color": "#ffc378",
+      "icon": "◒"
+    },
+    {
+      "id": "evolution",
+      "label": "進化の歴史",
+      "color": "#bca8fc",
+      "icon": "⌁"
+    },
+    {
+      "id": "tools",
+      "label": "道具の歴史",
+      "color": "#67e5bd",
+      "icon": "◇"
+    },
+    {
+      "id": "homes",
+      "label": "家の歴史",
+      "color": "#ff9ea6",
+      "icon": "⌂"
+    }
+  ],
+  "featured": [
+    {
+      "id": 52,
+      "label": "マンモスは何頭？"
+    },
+    {
+      "id": 20,
+      "label": "5700年前のガム",
+      "route": [
+        19,
+        7,
+        20
+      ]
+    },
+    {
+      "id": 18,
+      "label": "缶詰はどう開けた？",
+      "route": [
+        21,
+        22,
+        18
+      ]
+    },
+    {
+      "id": 1,
+      "label": "数字の0",
+      "route": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}
