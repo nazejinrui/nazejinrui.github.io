@@ -318,8 +318,13 @@ function pictureFor(id){
 }
 
 // Each person has one profile, shared by all of their stories.
-const peopleByStory={"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"49":["galois"],"50":["wiles","fermat"]};
+const peopleByStory={"2":["al-khwarizmi"],"3":["fibonacci"],"31":["liu-hui"],"34":["euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"49":["galois"],"50":["wiles","fermat"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"]};
 const peopleCards={
+  "liu-hui":{"n":"劉徽（りゅうき）","date":"3世紀 · 中国","desc":"『九章算術』の解き方に「どうして？」の答えを添えた。","portrait":"portrait-liu-hui.jpg"},
+  "al-khwarizmi":{"n":"フワーリズミー","date":"9世紀 · バグダード","desc":"わからない長さを、正方形を組み立てて求めた。","portrait":"portrait-al-khwarizmi.jpg"},
+  "fibonacci":{"n":"フィボナッチ（ピサのレオナルド）","date":"12〜13世紀 · イタリア","desc":"新しい数字の使い方を本にまとめ、うさぎが増える問題も載せた。","portrait":"portrait-fibonacci.jpg"},
+  "euler":{"n":"レオンハルト・オイラー","date":"1707〜1783年 · スイス出身","desc":"橋を点と線に、立体を角・辺・面の数に置き換えた。","portrait":"portrait-euler.jpg"},
+
   "pythagoras": {
     "n": "ピタゴラス",
     "date": "紀元前6世紀ごろ · 古代ギリシャ世界",
@@ -364,12 +369,12 @@ function peopleForStory(id){
   section.setAttribute("aria-labelledby",heading.id);
   const cards=el("ul",undefined,"person-cards");
   for(const slug of ids){
-    const {n,date,desc,symbol}=peopleCards[slug];
+    const {n,date,desc,symbol,portrait}=peopleCards[slug];
     const item=el("li"),link=el("a",undefined,"person-card"),icon=el("span",symbol,"person-symbol"),copy=el("span",undefined,"person-card-copy");
     link.href="person-"+slug+".html";icon.setAttribute("aria-hidden","true");
     let badge=icon;
-    if(slug==="pythagoras"){
-      badge=el("img",undefined,"person-thumb");badge.src="portrait-pythagoras.jpg";badge.alt="";badge.width=48;badge.height=48;badge.loading="lazy";
+    if(portrait||slug==="pythagoras"){
+      badge=el("img",undefined,"person-thumb");badge.src=portrait||"portrait-pythagoras.jpg";badge.alt="";badge.width=48;badge.height=48;badge.loading="lazy";
     }
     copy.append(el("strong",n),el("small",date),el("span",desc));
     const arrow=el("span","→","person-arrow");arrow.setAttribute("aria-hidden","true");
@@ -378,6 +383,14 @@ function peopleForStory(id){
   section.append(heading,cards);return section;
 }
 
+// Source-controlled diagrams, never loaded as HTML from data.json.
+const mathWalkthrough={"54":{"title":"赤と黒を1本ずつ合わせよう","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" role=\"img\" aria-label=\"赤い棒が2本と黒い棒が3本。赤と黒を1本ずつ取り除くと、黒が1本残る。\"><rect width=\"380\" height=\"164\" rx=\"12\" fill=\"#faf0e2\"/><g stroke-linecap=\"round\" stroke-width=\"9\"><path d=\"M58 35v58m25-58v58\" stroke=\"#a34031\"/><path d=\"M149 35v58m24-58v58m24-58v58m112-58v58\" stroke=\"#493a36\"/></g><g text-anchor=\"middle\" fill=\"#56352c\" font-size=\"15\"><text x=\"70\" y=\"126\">＋2</text><text x=\"174\" y=\"126\">−3</text><text x=\"252\" y=\"72\" font-size=\"22\">→</text><text x=\"309\" y=\"126\">−1</text></g></svg>","caption":"赤と黒を1本ずつ取ると、黒が1本残る。"},"55":{"title":"欠けた角を足すと、正方形になる","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" role=\"img\" aria-label=\"左上に元の正方形。右と下に幅5の長方形を置き、右下に5かける5の角を足す。\"><rect width=\"380\" height=\"164\" rx=\"12\" fill=\"#faf0e2\"/><g stroke=\"#694834\" stroke-width=\"1.5\"><path d=\"M24 21h42v42H24z\" fill=\"#a9b899\"/><path d=\"M66 21h70v42H66zm-42 42h42v70H24z\" fill=\"#dbb891\"/><path d=\"M66 63h70v70H66z\" fill=\"#fae8d1\" stroke-dasharray=\"4 4\"/><path d=\"M238 21h42v42h-42z\" fill=\"#a9b899\"/><path d=\"M280 21h70v42h-70zm-42 42h42v70h-42z\" fill=\"#dbb891\"/><path d=\"M280 63h70v70h-70z\" fill=\"#bd7254\"/></g><g fill=\"#56352c\" font-size=\"14\" text-anchor=\"middle\"><text x=\"176\" y=\"46\">＋25</text><text x=\"186\" y=\"86\" font-size=\"23\">→</text><text x=\"80\" y=\"153\">面積39</text><text x=\"295\" y=\"153\">面積64</text></g><text x=\"314\" y=\"103\" text-anchor=\"middle\" fill=\"#fff9ed\" font-size=\"16\">5×5</text></svg>","caption":"面積は39＋25＝64。1辺は8なので、もとの1辺は8−5＝3。"},"56":{"title":"次の数は、となりの2つを足す","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" role=\"img\" aria-label=\"1、1、2、3、5、8、13。5と8を足すと13。\"><rect width=\"380\" height=\"164\" rx=\"12\" fill=\"#faf0e2\"/><g fill=\"#eed5af\"><rect x=\"12\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/><rect x=\"63\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/><rect x=\"114\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/><rect x=\"165\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/></g><g fill=\"#d9e1cb\"><rect x=\"216\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/><rect x=\"267\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/></g><rect x=\"318\" y=\"45\" width=\"49\" height=\"44\" rx=\"8\" fill=\"#ba7354\"/><g text-anchor=\"middle\" font-size=\"19\" fill=\"#51372c\"><text x=\"33\" y=\"73\">1</text><text x=\"84\" y=\"73\">1</text><text x=\"135\" y=\"73\">2</text><text x=\"186\" y=\"73\">3</text><text x=\"237\" y=\"73\">5</text><text x=\"288\" y=\"73\">8</text><text x=\"342\" y=\"73\" fill=\"#fff9ed\">13</text><text x=\"290\" y=\"124\">5 ＋ 8 ＝ 13</text></g></svg>","caption":"5＋8＝13。その次は8＋13で21。"},"57":{"title":"サイコロを3つの数で見る","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" role=\"img\" aria-label=\"サイコロの図。角8、辺12、面6なので、角引く辺足す面は2。\"><rect width=\"380\" height=\"164\" rx=\"12\" fill=\"#faf0e2\"/><g stroke=\"#805840\" stroke-width=\"2.5\" stroke-linejoin=\"round\"><path d=\"M48 52l37-24h73l-38 24z\" fill=\"#ecc78d\"/><path d=\"M120 52l38-24v73l-38 25z\" fill=\"#bc765b\"/><path d=\"M48 52h72v74H48z\" fill=\"#f4dbb5\"/></g><path d=\"M85 28v73m0 0-37 25m37-25h73\" fill=\"none\" stroke=\"#805840\" stroke-dasharray=\"4 4\" opacity=\".58\"/><g fill=\"#526847\"><circle cx=\"85\" cy=\"101\" r=\"3\" opacity=\".6\"/><circle cx=\"48\" cy=\"52\" r=\"4\"/><circle cx=\"120\" cy=\"52\" r=\"4\"/><circle cx=\"48\" cy=\"126\" r=\"4\"/><circle cx=\"120\" cy=\"126\" r=\"4\"/><circle cx=\"85\" cy=\"28\" r=\"4\"/><circle cx=\"158\" cy=\"28\" r=\"4\"/><circle cx=\"158\" cy=\"101\" r=\"4\"/></g><g fill=\"#56352c\" font-size=\"18\"><text x=\"200\" y=\"46\">角 8</text><text x=\"245\" y=\"46\">辺 12</text><text x=\"311\" y=\"46\">面 6</text><text x=\"201\" y=\"98\" font-size=\"23\">8 − 12 ＋ 6 ＝ 2</text></g></svg>","caption":"奥に隠れている角や辺も数えると、角8・辺12・面6。"}};
+function walkthrough(id){
+  const d=mathWalkthrough[id];if(!d)return null;
+  const f=el("figure",undefined,"story-picture"),doc=new DOMParser().parseFromString(d.svg,"image/svg+xml");
+  f.append(el("h3",d.title,"picture-title"),document.importNode(doc.documentElement,true),el("figcaption",d.caption));
+  return f;
+}
 function drawDetails(n){
   const view=$("details");view.replaceChildren();
   const story=el("div",undefined,"story");
@@ -389,7 +402,7 @@ function drawDetails(n){
   if(n.post)tags.append(el("span","なぜ人類の投稿","tag post"));
   const title=el("h2",n.title);title.id="story-title";title.tabIndex=-1;
   copy.append(tags,title,el("p",[n.era,n.place].filter(Boolean).join(" ・ "),"meta"));
-  const picture=pictureFor(n.id);if(picture)copy.append(picture);
+  const picture=pictureFor(n.id)||walkthrough(n.id);if(picture)copy.append(picture);
   copy.append(el("p",n.summary,"summary"));
   const people=peopleForStory(n.id);if(people)copy.append(people);
   if(n.sources?.length){
@@ -518,7 +531,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data.json?v=4.1",{cache:"no-cache"});if(!res.ok)throw new Error("data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data.json?v=4.2",{cache:"no-cache"});if(!res.ok)throw new Error("data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));

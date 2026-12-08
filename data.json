@@ -25,7 +25,7 @@
       "title": "『算盤の書』と数字の伝来",
       "era": "1202年",
       "sortYear": 1202,
-      "summary": "ピサの商人フィボナッチが『算盤の書』でインド・アラビア数字をヨーロッパに紹介した。ローマ数字では困難だった掛け算や割り算が筆算でできるようになり、商人の計算を一変させた。",
+      "summary": "ピサの数学者フィボナッチが『算盤の書』でインド・アラビア数字を使う計算法を紹介した。数字の位置で桁がわかるため、掛け算や割り算を筆算で進めやすい。本には、商人が使う両替や利益の計算も載っている。",
       "categories": [
         "math"
       ]
@@ -897,6 +897,90 @@
           "url": "https://ishango.naturalsciences.be/en/en-ishango-19.html"
         }
       ]
+    },
+    {
+      "id": 54,
+      "title": "赤と黒の棒でマイナスを表す",
+      "sortYear": 264,
+      "era": "263年ごろ（劉徽の注釈）",
+      "place": "中国",
+      "summary": "0より小さい数を、紙に「−」と書かずにどう表す？ 『九章算術』に注釈を書いた劉徽は、正の数には赤い算木、負の数には黒い算木を使うと説明した。色で見分けるほか、棒の向きで区別する方法も記している。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "『九章算術』と劉徽の注釈の翻訳（オックスフォード大学出版局）",
+          "url": "https://academic.oup.com/book/52966"
+        },
+        {
+          "label": "劉徽の原文を引用した算木の研究（Science in Context）",
+          "url": "https://www.cambridge.org/core/journals/science-in-context/article/interplay-between-textual-procedures-and-material-operations-from-the-viewpoint-of-chinese-mathematical-texts/06C147E9B095BCE649EB888DB93D5AC9"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "正方形をつくって式を解く",
+      "sortYear": 831,
+      "era": "9世紀前半ごろ",
+      "place": "バグダード",
+      "summary": "1辺がわからない正方形に、細長い長方形をつけたら面積が39。元の正方形の1辺は？ フワーリズミーは残った角に25の面積を足し、面積64の大きな正方形にして考えた。1辺が8とわかれば、足した幅5を引いて答えは3。図は解き方を現代向けに描き直したもの。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "『アル・ジャブル』Rosen 英訳・図で示した解き方",
+          "url": "https://en.wikisource.org/wiki/Page:The_Algebra_of_Mohammed_Ben_Musa_(1831).djvu/29"
+        },
+        {
+          "label": "Rosen 英訳（ケンブリッジ大学出版局）",
+          "url": "https://www.cambridge.org/core/books/algebra-of-mohammed-ben-musa/1AE0120BAC9F69EA1A089A60C261AC02"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "うさぎが増える数のパズル",
+      "sortYear": 1228,
+      "era": "13世紀初め・1228年改訂版",
+      "place": "イタリア",
+      "summary": "毎月うさぎが決まったきまりで増えると、何組になる？ フィボナッチの『算盤の書』には、後にフィボナッチ数列と呼ばれる数の並びが出てくる。1、1、2、3、5、8……。すぐ前の2つを足すと次の数がわかる。実際のうさぎの繁殖ではなく、計算のパズルだよ。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "『算盤の書』1857年ラテン語版、第12章 283〜284頁",
+          "url": "https://archive.org/details/bub_gb_CrdUBgtAZFoC"
+        },
+        {
+          "label": "原典の所蔵資料とウサギの問題（米国数学協会）",
+          "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-fibonacci-s-liber-abaci"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "サイコロの角・辺・面を数える",
+      "sortYear": 1758,
+      "era": "1758年刊行",
+      "place": "サンクトペテルブルクの学術誌",
+      "summary": "サイコロの角は8、辺は12、面は6。角−辺＋面を計算すると、8−12＋6＝2。三角形の面が4枚ある立体でも4−6＋4＝2になる。オイラーはこうした関係を論文にまとめた。凸多面体（へこみのない多面体）では、この値はいつも2。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "オイラー・アーカイブ：立体についての原論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/230/"
+        },
+        {
+          "label": "オイラー・アーカイブ：7つの橋の原論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/53/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1395,6 +1479,62 @@
       "kind": "theme",
       "short": "何頭いたかを残す",
       "label": "ヤナではマンモスをどう数えたか不明だが、メソポタミアの羊の取引では頭数を記した帳簿が残っている。"
+    },
+    {
+      "id": 64,
+      "sourceId": 31,
+      "targetId": 54,
+      "kind": "theme",
+      "short": "同じ本の別の章",
+      "label": "同じ『九章算術』。面積を測る問題とは別に、正負の数を扱う章もある。"
+    },
+    {
+      "id": 65,
+      "sourceId": 39,
+      "targetId": 54,
+      "kind": "theme",
+      "short": "道具で数を見える形に",
+      "label": "小石も算木も、手元に並べて数を扱う道具。ここでは時代や地域を越えた共通点としてつないだ。"
+    },
+    {
+      "id": 66,
+      "sourceId": 2,
+      "targetId": 55,
+      "kind": "theme",
+      "short": "本に残る解き方",
+      "label": "『アル・ジャブル』の方程式を、正方形や長方形を並べて解く例。"
+    },
+    {
+      "id": 67,
+      "sourceId": 43,
+      "targetId": 55,
+      "kind": "theme",
+      "short": "図の面積で考える",
+      "label": "使う定理は別だが、どちらも図の大きさに目を向けると数どうしの関係が見える。"
+    },
+    {
+      "id": 68,
+      "sourceId": 3,
+      "targetId": 56,
+      "kind": "theme",
+      "short": "同じ本の中のパズル",
+      "label": "筆算や商売の計算を紹介した『算盤の書』には、うさぎが増える問題も載っている。"
+    },
+    {
+      "id": 69,
+      "sourceId": 34,
+      "targetId": 57,
+      "kind": "theme",
+      "short": "同じ数学者の視点",
+      "label": "橋の地図も立体も、目立つ形に惑わされないよう、点や線などに分けて考えた。"
+    },
+    {
+      "id": 70,
+      "sourceId": 30,
+      "targetId": 57,
+      "kind": "theme",
+      "short": "立体の見方",
+      "label": "『原論』では正多面体を作る方法を、オイラーの論文では角・辺・面を数えたときの関係を読める。"
     }
   ],
   "categories": [
