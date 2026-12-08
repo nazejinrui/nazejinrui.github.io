@@ -253,7 +253,14 @@ function reset(){
   state.id=null;state.category="all";state.q="";state.trail=[];url();drawControls();drawIntro();go();
   $("selection-status").textContent="全期間の関連図を表示しました。";
 }
-function openStory(id,fromDetails=false){
+function scrollToSection(section,target=section){
+  target.focus({preventScroll:true});
+  section.scrollIntoView({block:"start",behavior:reduced.matches?"instant":"smooth"});
+}
+function returnToMap(){
+  scrollToSection(d,art.find(p=>p.n.id===state.id&&p.node.getAttribute("tabindex")==="0")?.node??d);
+}
+function openStory(id){
   if(!byId.has(id))return;
   if(state.id!==id)state.trail.push({id:state.id,category:state.category,q:state.q});
   if(hasFilter()&&!matches(byId.get(id))){
@@ -262,13 +269,15 @@ function openStory(id,fromDetails=false){
   }
   state.id=id;url();drawControls();drawDetails(current());go();
   $("selection-status").textContent=current().title+"を選択しました。";
-  if(fromDetails&&d.getBoundingClientRect().bottom<80)d.scrollIntoView({block:"center",behavior:reduced.matches?"instant":"smooth"});
+  scrollToSection($("details"),$("story-title"));
 }
 function back(){
   const prev=state.trail.pop();if(!prev)return;
   Object.assign(state,prev);url();drawControls();
   if(current())drawDetails(current());else drawIntro();
   go();
+  if(current())scrollToSection($("details"),$("story-title"));
+  else returnToMap();
 }
 function drawControls(){
   const isStandard=state.timeline==="standard",isJapan=state.timeline==="japan";
@@ -298,16 +307,16 @@ function drawControls(){
   }
 }
 function drawIntro(){
-  const p=el("div",undefined,"intro");p.append(el("h2","どの話から見てみる？"),el("p","地図の点を押すと、その話が地図の中央に移動します。"));
+  const p=el("div",undefined,"intro");p.append(el("h2","どの話から見てみる？"),el("p","地図の点を押すと、その話の説明に移動します。"));
   const f=el("div",undefined,"featured");
   if(hasFilter()){
     const stories=matchingStories(), heading="「"+state.q.trim()+"」の検索結果";
     p.replaceChildren(el("h2",heading),el("p",stories.length?"地図の点か、下の話を選べます。":"見つかりませんでした。検索する言葉か、カテゴリを変えてみてね。"));
-    for(const item of stories)f.append(bt(item.title,()=>openStory(item.id,true),"pill"));
-  }else for(const item of model.featured)f.append(bt(item.label,()=>openStory(item.id,true),"pill"));
+    for(const item of stories)f.append(bt(item.title,()=>openStory(item.id),"pill"));
+  }else for(const item of model.featured)f.append(bt(item.label,()=>openStory(item.id),"pill"));
   $("details").replaceChildren(p,f);
 }
-const artFor={gum:"art-gum.svg",bread:"art-bread.svg",jar:"art-jar.svg",stone:"art-stone.svg",home:"art-home.svg"};
+const artFor={gum:"assets/images/stories/art-gum.svg",bread:"assets/images/stories/art-bread.svg",jar:"assets/images/stories/art-jar.svg",stone:"assets/images/stories/art-stone.svg",home:"assets/images/stories/art-home.svg"};
 
 const pictureNotes={
   52:["どっちが おおい？","雪原の左と右にいるマンモスのくらべっこ。","かぞえてみよう。","左に4頭、右に8頭。右が4頭多いね。これは数くらべのための想像図だよ。"],
@@ -395,16 +404,16 @@ function pictureFor(id){
 // Each person has one profile, shared by all of their stories.
 const peopleByStory={"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
 const peopleCards={
-"thales":{"n":"タレス","date":"紀元前6世紀ごろ · ミレトス","desc":"影の長さを比べてピラミッドを測った、と伝わる。","portrait":"portrait-thales.jpg"},
-"euclid":{"n":"ユークリッド","date":"紀元前300年ごろ · アレクサンドリア","desc":"図形のルールがなぜ正しいかを『原論』にまとめた。","portrait":"portrait-euclid.jpg"},
-"archimedes":{"n":"アルキメデス","date":"紀元前3世紀 · シラクサ","desc":"円を多角形ではさんで、円周率の範囲をしぼった。","portrait":"portrait-archimedes.jpg"},
-"descartes":{"n":"ルネ・デカルト","date":"1596〜1650年 · フランス出身","desc":"線の長さを文字で表して、図形を式で考えた。","portrait":"portrait-descartes.jpg"},
-"newton":{"n":"アイザック・ニュートン","date":"1643〜1727年（現行暦） · イングランド","desc":"「今この瞬間」の変化を測る方法を考えた。","portrait":"portrait-newton.jpg"},
-"seki":{"n":"関孝和（せき たかかず）","date":"江戸時代（生年不明〜1708年） · 日本","desc":"まだ分からない数を表し、むずかしい問題を順に解いた。","portrait":"portrait-seki.jpg"},
-  "liu-hui":{"n":"劉徽（りゅうき）","date":"3世紀 · 中国","desc":"『九章算術』の解き方に「どうして？」の答えを添えた。","portrait":"portrait-liu-hui.jpg"},
-  "al-khwarizmi":{"n":"フワーリズミー","date":"9世紀 · バグダード","desc":"わからない長さを、正方形を組み立てて求めた。","portrait":"portrait-al-khwarizmi.jpg"},
-  "fibonacci":{"n":"フィボナッチ（ピサのレオナルド）","date":"12〜13世紀 · イタリア","desc":"新しい数字の使い方を本にまとめ、うさぎが増える問題も載せた。","portrait":"portrait-fibonacci.jpg"},
-  "euler":{"n":"レオンハルト・オイラー","date":"1707〜1783年 · スイス出身","desc":"橋を点と線に、立体を角・辺・面の数に置き換えた。","portrait":"portrait-euler.jpg"},
+"thales":{"n":"タレス","date":"紀元前6世紀ごろ · ミレトス","desc":"影の長さを比べてピラミッドを測った、と伝わる。","portrait":"assets/images/people/portrait-thales.jpg"},
+"euclid":{"n":"ユークリッド","date":"紀元前300年ごろ · アレクサンドリア","desc":"図形のルールがなぜ正しいかを『原論』にまとめた。","portrait":"assets/images/people/portrait-euclid.jpg"},
+"archimedes":{"n":"アルキメデス","date":"紀元前3世紀 · シラクサ","desc":"円を多角形ではさんで、円周率の範囲をしぼった。","portrait":"assets/images/people/portrait-archimedes.jpg"},
+"descartes":{"n":"ルネ・デカルト","date":"1596〜1650年 · フランス出身","desc":"線の長さを文字で表して、図形を式で考えた。","portrait":"assets/images/people/portrait-descartes.jpg"},
+"newton":{"n":"アイザック・ニュートン","date":"1643〜1727年（現行暦） · イングランド","desc":"「今この瞬間」の変化を測る方法を考えた。","portrait":"assets/images/people/portrait-newton.jpg"},
+"seki":{"n":"関孝和（せき たかかず）","date":"江戸時代（生年不明〜1708年） · 日本","desc":"まだ分からない数を表し、むずかしい問題を順に解いた。","portrait":"assets/images/people/portrait-seki.jpg"},
+  "liu-hui":{"n":"劉徽（りゅうき）","date":"3世紀 · 中国","desc":"『九章算術』の解き方に「どうして？」の答えを添えた。","portrait":"assets/images/people/portrait-liu-hui.jpg"},
+  "al-khwarizmi":{"n":"フワーリズミー","date":"9世紀 · バグダード","desc":"わからない長さを、正方形を組み立てて求めた。","portrait":"assets/images/people/portrait-al-khwarizmi.jpg"},
+  "fibonacci":{"n":"フィボナッチ（ピサのレオナルド）","date":"12〜13世紀 · イタリア","desc":"新しい数字の使い方を本にまとめ、うさぎが増える問題も載せた。","portrait":"assets/images/people/portrait-fibonacci.jpg"},
+  "euler":{"n":"レオンハルト・オイラー","date":"1707〜1783年 · スイス出身","desc":"橋を点と線に、立体を角・辺・面の数に置き換えた。","portrait":"assets/images/people/portrait-euler.jpg"},
 
   "pythagoras": {
     "n": "ピタゴラス",
@@ -412,38 +421,38 @@ const peopleCards={
     "desc": "直角三角形の定理に名前が残る、古代ギリシャの思想家。",
     "symbol": "△"
   },
-  "abel":{"n":"ニールス・ヘンリック・アーベル","date":"1802〜1829年 · ノルウェー","desc":"5次方程式には、すべてに使える解の公式がないと示した。","symbol":"∿","portrait":"portrait-abel.jpg"},
-  "riemann":{"n":"ベルンハルト・リーマン","date":"1826〜1866年 · ドイツ","desc":"素数がどんな間隔で現れるかを調べる手がかりをつくった。","symbol":"✦","portrait":"portrait-riemann.jpg"},
+  "abel":{"n":"ニールス・ヘンリック・アーベル","date":"1802〜1829年 · ノルウェー","desc":"5次方程式には、すべてに使える解の公式がないと示した。","symbol":"∿","portrait":"assets/images/people/portrait-abel.jpg"},
+  "riemann":{"n":"ベルンハルト・リーマン","date":"1826〜1866年 · ドイツ","desc":"素数がどんな間隔で現れるかを調べる手がかりをつくった。","symbol":"✦","portrait":"assets/images/people/portrait-riemann.jpg"},
   "fermat": {
-    "portrait": "portrait-fermat.jpg",
+    "portrait": "assets/images/people/portrait-fermat.jpg",
     "n": "ピエール・ド・フェルマー",
     "date": "17世紀 · フランス",
     "desc": "本の余白に、後の数学者を悩ませる問題を書いた。",
     "symbol": "✎"
   },
   "gauss": {
-    "portrait": "portrait-gauss.jpg",
+    "portrait": "assets/images/people/portrait-gauss.jpg",
     "n": "カール・フリードリヒ・ガウス",
     "date": "1777〜1855年 · ドイツ",
     "desc": "図形と数を結びつけ、正17角形を描けることを示した。",
     "symbol": "◷"
   },
   "galois": {
-    "portrait": "portrait-galois.jpg",
+    "portrait": "assets/images/people/portrait-galois.jpg",
     "n": "エヴァリスト・ガロア",
     "date": "1811〜1832年 · フランス",
     "desc": "方程式の答えどうしを入れ替えて、かくれたルールを見つけた。",
     "symbol": "⇄"
   },
   "germain": {
-    "portrait": "portrait-germain.jpg",
+    "portrait": "assets/images/people/portrait-germain.jpg",
     "n": "ソフィー・ジェルマン",
     "date": "1776〜1831年 · フランス",
     "desc": "素数に目をつけ、フェルマーの問題をまとめて調べた。",
     "symbol": "✦"
   },
   "wiles": {
-    "portrait": "portrait-wiles.jpg",
+    "portrait": "assets/images/people/portrait-wiles.jpg",
     "n": "アンドリュー・ワイルズ",
     "date": "1953年生まれ · イギリス",
     "desc": "別々に見えた数学の分野をつなぎ、フェルマーの問題に決着をつけた。",
@@ -462,7 +471,7 @@ function peopleForStory(id){
     link.href="person-"+slug+".html";icon.setAttribute("aria-hidden","true");
     let badge=icon;
     if(portrait||slug==="pythagoras"){
-      badge=el("img",undefined,"person-thumb");badge.src=portrait||"portrait-pythagoras.jpg";badge.alt="";badge.width=48;badge.height=48;badge.loading="lazy";
+      badge=el("img",undefined,"person-thumb");badge.src=portrait||"assets/images/people/portrait-pythagoras.jpg";badge.alt="";badge.width=48;badge.height=48;badge.loading="lazy";
     }
     copy.append(el("strong",n),el("small",date),el("span",desc));
     const arrow=el("span","→","person-arrow guide-end");arrow.setAttribute("aria-hidden","true");
@@ -481,6 +490,9 @@ function walkthrough(id){
 }
 function drawDetails(n){
   const view=$("details");view.replaceChildren();
+  const actions=el("div",undefined,"story-navigation");
+  actions.append(bt("↑ マップに戻る",returnToMap,"map-return"));
+  view.append(actions);
   const story=el("div",undefined,"story");
   if(artFor[n.art]){
     const img=el("img",undefined,"specimen");img.alt="";img.src=artFor[n.art];img.width=140;img.height=140;story.append(img);
@@ -521,7 +533,7 @@ function drawDetails(n){
   if(!ordered.length)rows.append(el("p","この話のつながりは、これから追加します。","why"));
   for(const e of ordered){
     const other=byId.get(neighbor(e,n.id));
-    const b=bt(undefined,()=>openStory(other.id,true),"linkcard");b.dataset.target=other.id;
+    const b=bt(undefined,()=>openStory(other.id),"linkcard");b.dataset.target=other.id;
     b.append(el("span",linkKind(e)+" · "+e.short,"relation-name "+e.kind),el("b",other.title),el("small",e.label));rows.append(b);
   }
   rs.append(rows);view.append(rs);
@@ -533,7 +545,7 @@ function drawDetails(n){
     catch{notice.replaceChildren(el("label","この話のリンク："));const i=el("input");i.readOnly=true;i.value=url;i.setAttribute("aria-label","この話のリンク");notice.append(i);i.select()}
   });
   const notice=el("span",undefined,"copy-status");notice.setAttribute("role","status");
-  bottom.append(previous,bt("全体表示",reset),share,notice);view.append(bottom);
+  bottom.append(previous,bt("↑ マップに戻る",returnToMap),share,notice);view.append(bottom);
 }
 function measure(){
   w=d.clientWidth||1;h=d.clientHeight||1;
@@ -664,8 +676,8 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data.json?v=4.9",{cache:"no-cache"});if(!res.ok)throw new Error("data.json "+res.status);model=await res.json()}
-    // Temporarily unpublished categories stay in data.json so they can be restored.
+    else {const res=await fetch("data/data.json?v=4.9",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
     const visibleNodes=model.nodes.map(n=>({...n,categories:n.categories.filter(c=>!hiddenCategories.has(c))})).filter(n=>n.categories.length);

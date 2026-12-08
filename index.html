@@ -7,17 +7,17 @@
 <meta name="theme-color" content="#fbf5e9">
 <title>人類の歴史マップ | なぜ人類</title>
 <link rel="canonical" href="https://nazejinrui.github.io/">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="map.css?v=4.12">
-<link rel="stylesheet" href="guide-ui.css?v=1">
-<script src="guide-ui.js?v=1" defer></script>
-<script src="map.js?v=4.19" defer></script>
+<link rel="icon" href="assets/images/brand/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/map.css?v=4.13">
+<link rel="stylesheet" href="assets/css/guide-ui.css?v=1">
+<script src="assets/js/guide-ui.js?v=1" defer></script>
+<script src="assets/js/map.js?v=4.20" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
 <header class="mast shell">
   <div class="mast-copy">
-    <div class="mast-brand"><span class="brand-avatar"><img src="nazejinrui-avatar.jpg" alt="" width="42" height="42"></span><span class="brand">なぜ人類</span></div>
+    <div class="mast-brand"><span class="brand-avatar"><img src="assets/images/brand/nazejinrui-avatar.jpg" alt="" width="42" height="42"></span><span class="brand">なぜ人類</span></div>
     <h1>人類の歴史マップ</h1>
     <p>昔の人はどうやって数えた？ 点を押して、昔と今のつながりをたどろう。</p>
     <nav class="socials" aria-label="人物図鑑とSNS"><a class="social-profile" href="https://www.instagram.com/nazejinrui/" target="_blank" rel="noopener noreferrer" aria-label="なぜ人類のInstagram（新しいタブ）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram<span aria-hidden="true">↗</span></a><a class="social-profile" href="https://www.youtube.com/channel/UCPO3UbQ3FvPWQXJGDxaTjYw" target="_blank" rel="noopener noreferrer" aria-label="なぜ人類のYouTube（新しいタブ）"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 8.5 16 12l-6 3.5Z" fill="#fffaf2"/></svg>YouTube<span aria-hidden="true">↗</span></a><a class="social-profile" href="people.html">人物図鑑<span aria-hidden="true">→</span></a></nav>
@@ -61,15 +61,15 @@
       <span id="search-count" class="era-count"></span>
     </div>
     <p id="load-status" role="status">話を読み込んでいます…</p>
-    <div id="viewport" hidden>
+    <div id="viewport" tabindex="-1" aria-label="人類の歴史マップ" hidden>
       <svg id="graph" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="年代と話のつながり"></svg>
     </div>
     <div class="legend"><span class="reading">昔 ⟶ 今</span><span><i class="dotted"></i>共通点</span><span><i></i>影響・伝播</span><span class="scale-note">年代名を押すと拡大。ピンチでも拡大・縮小。年代の区切りはこの図での目安。間隔は年数に比例しません。</span><span class="touch-tip">ページを動かすときは地図の外をスワイプ。</span></div>
   </section>
   <p id="selection-status" class="sr-only" role="status"></p>
-  <article id="details" class="details" aria-label="選んだ話の詳細"><div class="intro"><h2>どの話から見てみる？</h2><p>地図の点を押すと、その話が地図の中央に移動します。</p></div><div id="featured" class="featured"></div></article>
-  <section class="details" aria-label="図解で読む"><div class="intro"><h2>図解で読む</h2><nav class="guide-grid" aria-label="読める図解"><a class="guide-row" href="pythagorean-theorem.html"><span class="guide-icon math" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="guide-icons.svg#math"></use></svg></span><span class="guide-label"><strong>ピタゴラスの定理</strong><small>3・4・5の三角形と3つの正方形で見る</small></span><span class="guide-end" aria-hidden="true">→</span></a>
-<a class="guide-row" href="ancient-gum.html"><span class="guide-icon source" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="guide-icons.svg#source"></use></svg></span><span class="guide-label"><strong>5700年前のガム</strong><small>DNAからわかったこと、まだわからないこと</small></span><span class="guide-end" aria-hidden="true">→</span></a></nav></div></section>
+  <article id="details" class="details" aria-label="選んだ話の詳細"><div class="intro"><h2>どの話から見てみる？</h2><p>地図の点を押すと、その話の説明に移動します。</p></div><div id="featured" class="featured"></div></article>
+  <section class="details" aria-label="図解で読む"><div class="intro"><h2>図解で読む</h2><nav class="guide-grid" aria-label="読める図解"><a class="guide-row" href="pythagorean-theorem.html"><span class="guide-icon math" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#math"></use></svg></span><span class="guide-label"><strong>ピタゴラスの定理</strong><small>3・4・5の三角形と3つの正方形で見る</small></span><span class="guide-end" aria-hidden="true">→</span></a>
+<a class="guide-row" href="ancient-gum.html"><span class="guide-icon source" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#source"></use></svg></span><span class="guide-label"><strong>5700年前のガム</strong><small>DNAからわかったこと、まだわからないこと</small></span><span class="guide-end" aria-hidden="true">→</span></a></nav></div></section>
   <footer class="history-footer"><span aria-hidden="true">✦</span> なぜ人類 <span class="footer-note">昔と今をつなぐ、小さな歴史図鑑。</span></footer>
 </main>
 <noscript>この関連図を開くにはJavaScriptを有効にしてください。</noscript>

@@ -4,7 +4,7 @@
   function rowContents(kind,title,description,arrow){
     const badge=span("guide-icon "+kind);badge.setAttribute("aria-hidden","true");
     const ns="http://www.w3.org/2000/svg", svg=document.createElementNS(ns,"svg"), use=document.createElementNS(ns,"use");
-    svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("focusable","false");use.setAttribute("href","guide-icons.svg#"+kind);svg.append(use);badge.append(svg);
+    svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("focusable","false");use.setAttribute("href","assets/icons/guide-icons.svg#"+kind);svg.append(use);badge.append(svg);
     const copy=span("guide-label"), heading=document.createElement("strong"), note=document.createElement("small"), end=span("guide-end",arrow);
     heading.textContent=title;note.textContent=description;copy.append(heading,note);end.setAttribute("aria-hidden","true");
     if(!arrow)end.append(span("guide-plus"));

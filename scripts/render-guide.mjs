@@ -4,7 +4,7 @@ const kinds = new Set(["book", "math", "life", "map", "source", "video", "try", 
 const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function contents({ kind, title, description }, arrow) {
   if (!kinds.has(kind) || !title) throw new TypeError("Provide a valid icon and title");
-  return `<span class="guide-icon ${kind}" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="guide-icons.svg#${kind}"></use></svg></span><span class="guide-label"><strong>${esc(title)}</strong>${description ? `<small>${esc(description)}</small>` : ""}</span><span class="guide-end" aria-hidden="true">${arrow || '<span class="guide-plus"></span>'}</span>`;
+  return `<span class="guide-icon ${kind}" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#${kind}"></use></svg></span><span class="guide-label"><strong>${esc(title)}</strong>${description ? `<small>${esc(description)}</small>` : ""}</span><span class="guide-end" aria-hidden="true">${arrow || '<span class="guide-plus"></span>'}</span>`;
 }
 export function guideLink({ href, external = false, ...copy }) {
   if (!href || !/^(https:\/\/[^\s]+|(?:\.\/)?(?:[\w.-]+\.html(?:#[\w-]+)?|#[\w-]+)|\.\/)$/u.test(href)) throw new TypeError("Provide a local HTML/fragment or HTTPS link");

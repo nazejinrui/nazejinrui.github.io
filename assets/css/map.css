@@ -23,7 +23,7 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .mast p{font-size:clamp(12px,1.4vw,15px);line-height:1.6;margin:6px 0 0;max-width:37em}
 .mast-brand{display:flex;align-items:center;gap:9px}
 .mast .brand{border:0;padding:0;font-size:14px;color:#82472f}
-.brand-avatar{display:block;width:42px;height:42px;flex:none;border-radius:50%;overflow:hidden;background:#e9c1a0 url(mark.svg) center/cover no-repeat}
+.brand-avatar{display:block;width:42px;height:42px;flex:none;border-radius:50%;overflow:hidden;background:#e9c1a0 url(../images/brand/mark.svg) center/cover no-repeat}
 .brand-avatar img{display:block;width:100%;height:100%;object-fit:cover}
 .mast-art{width:100%;max-height:156px;justify-self:end;display:block}
 .socials{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
@@ -118,3 +118,9 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 #timeline-toggle{min-height:40px;color:#614430}#timeline-toggle[aria-pressed=true]{color:#15564d}#timeline-note[hidden]{display:none}@media(max-width:680px){#timeline-toggle{min-height:44px}#timeline-state{flex-basis:auto}#timeline-note{flex-basis:100%}}
 
 .timeline-buttons{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap}.timeline-buttons button{min-height:40px}.timeline-jump{display:flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:700;color:#513d32;min-width:0}.timeline-jump select{box-sizing:border-box;min-height:40px;max-width:min(64vw,19rem);font:inherit;border:1px solid #af9582;border-radius:.5rem;background:#fff;color:#513d32;padding:.4rem}.timeline-jump select:focus-visible{outline:2px solid #20635b;outline-offset:2px}.timeline-jump[hidden],#timeline-note[hidden]{display:none}@media(max-width:680px){.timeline-buttons button,.timeline-jump select{min-height:44px}.timeline-jump select{font-size:16px}#timeline-note{flex-basis:100%}}
+
+/* Section navigation keeps reading separate from panning and zooming the graph. */
+#details,#viewport{scroll-margin-top:12px}
+.story-navigation{grid-column:1/-1}
+.map-return{min-height:44px;padding:7px 12px;border-radius:22px;color:var(--accent);background:var(--accent-bg);font-size:14px;font-weight:750}
+@media(max-width:680px){.story-navigation{margin-bottom:10px}}
