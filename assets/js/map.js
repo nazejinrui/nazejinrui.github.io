@@ -407,8 +407,10 @@ function pictureFor(id){
 }
 
 // Each person has one profile, shared by all of their stories.
-const peopleByStory={"67":["taniyama","shimura"],"68":["pascal"],"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann","euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat","taniyama","shimura"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler","riemann"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
+const peopleByStory={"72":["euler","fermat"],"73":["newton"],"74":["pythagoras"],"69":["euler"],"70":["babbage"],"71":["lovelace","babbage"],"67":["taniyama","shimura"],"68":["pascal"],"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann","euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat","taniyama","shimura"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler","riemann"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
 const peopleCards={
+  "babbage":{"n":"チャールズ・バベッジ","date":"1791〜1871年 · イギリス","desc":"指示を変えれば別の計算ができる、歯車式の機械を設計した。","portrait":"assets/images/people/portrait-babbage.svg"},
+  "lovelace":{"n":"エイダ・ラブレス","date":"1815〜1852年 · イギリス","desc":"未完成の解析機関に、どう計算させるかを注釈に書き残した。","portrait":"assets/images/people/portrait-lovelace.svg"},
   "taniyama":{"n":"谷山豊","date":"1927〜1958年 · 日本","desc":"別々に見える楕円曲線とモジュラー形式が、つながるのではないかと考えた。","portrait":"assets/images/people/portrait-taniyama.svg"},
   "shimura":{"n":"志村五郎","date":"1930〜2019年 · 日本","desc":"谷山豊と研究し、楕円曲線とモジュラー形式を結ぶ予想を発展させた。","portrait":"assets/images/people/portrait-shimura.svg"},
   "pascal":{"n":"ブレーズ・パスカル","date":"1623〜1662年 · フランス","desc":"勝負を途中でやめたら、賞金をどう分ける？ フェルマーと手紙で考えた。","portrait":"assets/images/people/portrait-pascal.svg"},
@@ -472,6 +474,10 @@ const peopleCards={
 // A card can explain a different role in each story.
 const personRoleByStory={
   4:{fermat:"残りの試合の勝ち負けを数え、賞金の分け方を考えた。"},
+  72:{euler:"フェルマーの問いのうち、3乗の場合に取り組んだ。"},
+  73:{newton:"空と地上の動きを、同じ引力で説明した。"},
+  74:{pythagoras:"その名を受け継ぐピタゴラス派は、音の間隔を数の比で考えた。"},
+  69:{euler:"円の回転と数のべき乗を、ひとつの式で結びつけた。"},
   68:{pascal:"父の計算を助けるため、自動でくり上がる計算機を作った。"},
   36:{euler:"リーマンより前に、素数のかけ算と、整数から作った足し算を結びつけた。"},
   58:{euler:"素数から作ったかけ算と、整数から作った足し算がつながることを示した。",riemann:"オイラーの式を出発点に、素数がどう現れるかを調べた。"}
