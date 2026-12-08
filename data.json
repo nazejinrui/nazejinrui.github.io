@@ -8,6 +8,12 @@
       "summary": "インドの数学者たちは「何もない」ことを一つの数として扱い、位取り記数法を完成させた。ブラフマグプタは628年の著書で、0を含む計算の規則を記している。",
       "categories": [
         "math"
+      ],
+      "videos": [
+        {
+          "youtubeId": "D1diYxlvvkw",
+          "label": "ゼロという数字が生まれるまで"
+        }
       ]
     },
     {
@@ -18,6 +24,16 @@
       "summary": "バグダードの学者フワーリズミーは、方程式の解法をまとめた『アル・ジャブル』を著した。「代数学（algebra）」の語源であり、彼の名は「アルゴリズム」の語源にもなった。インドの数字による計算の解説書も残している。",
       "categories": [
         "math"
+      ],
+      "videos": [
+        {
+          "youtubeId": "QZ2355m11o0",
+          "label": "フワーリズミーと代数学のはじまり"
+        },
+        {
+          "youtubeId": "GXD0xtM1444",
+          "label": "フワーリズミーと方程式の移項"
+        }
       ]
     },
     {
@@ -45,9 +61,19 @@
       "title": "微積分の発明",
       "era": "17世紀後半",
       "sortYear": 1675,
-      "summary": "ニュートンとライプニッツが、それぞれ独立に微積分を築いた。運動や変化を数式で扱えるようになり、物理学の言葉になった。どちらが先かをめぐる優先権論争でも知られる。",
+      "summary": "自転車が今この瞬間、どれくらい速いかを知りたい。ニュートンは、時間とともに変わる量について、ある瞬間の変化の速さを調べる方法を考えた。ライプニッツも独立に微積分を発展させた。",
       "categories": [
         "math"
+      ],
+      "sources": [
+        {
+          "label": "オックスフォード大学 Newton Project：1666年の草稿",
+          "url": "https://www.newtonproject.ox.ac.uk/catalogue/record/NATP00100"
+        },
+        {
+          "label": "ケンブリッジ大学：ニュートンの生涯",
+          "url": "https://www.newton.ac.uk/about/isaac-newton/isaac-newtons-life/"
+        }
       ]
     },
     {
@@ -96,6 +122,12 @@
       "summary": "ブドウの酒はギリシャ・ローマ世界で交易品となり、酒神ディオニュソスの信仰とともに広がった。ワインの産地と航路は、地中海の地図そのものと重なっていく。",
       "categories": [
         "alcohol"
+      ],
+      "videos": [
+        {
+          "youtubeId": "twpDECf45uY",
+          "label": "古代のワインと地中海世界"
+        }
       ]
     },
     {
@@ -452,6 +484,16 @@
         {
           "label": "トリニティ・カレッジ・ダブリン：第1巻・命題1（Heath訳）",
           "url": "https://www.maths.tcd.ie/~dwilkins/Euclid/Elements_Heath1908/bk01_BookI/EuclidElementsBk01Prop01_Heath1908.php"
+        },
+        {
+          "label": "セント・アンドルーズ大学：ユークリッド",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "6D8Xw07aJis",
+          "label": "ユークリッドと、証明の始まり"
         }
       ]
     },
@@ -490,6 +532,10 @@
         {
           "label": "セント・アンドルーズ大学：『幾何学』の解説",
           "url": "https://mathshistory.st-andrews.ac.uk/Extras/Descartes_La_Geometrie/"
+        },
+        {
+          "label": "スタンフォード哲学百科事典：デカルトの数学",
+          "url": "https://plato.stanford.edu/entries/descartes-mathematics/"
         }
       ]
     },
@@ -609,6 +655,12 @@
           "label": "大英図書館：『時間の計算』の9世紀写本",
           "url": "https://searcharchives.bl.uk/catalog/041-001103227"
         }
+      ],
+      "videos": [
+        {
+          "youtubeId": "gWVbkRwxNyQ",
+          "label": "指や石で数えた、計算の歴史"
+        }
       ]
     },
     {
@@ -629,6 +681,12 @@
         {
           "label": "コンピュータ歴史博物館：サラミスの計算盤",
           "url": "https://www.computerhistory.org/revolution/artifact/1/128"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "gWVbkRwxNyQ",
+          "label": "指や石で数えた、計算の歴史"
         }
       ]
     },
@@ -730,6 +788,12 @@
         {
           "label": "アーベル賞：定理と証明の背景",
           "url": "https://abelprize.no/abel-prize-laureates/2016"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "G7IDGW5xtbA",
+          "label": "フェルマーが余白に残した問題"
         }
       ]
     },
@@ -848,6 +912,16 @@
         {
           "label": "Annals of Mathematics：テイラーとワイルズの論文",
           "url": "https://annals.math.princeton.edu/1995/141-3/p02"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "ZJill9W76go",
+          "label": "証明への道のり：谷山・志村予想"
+        },
+        {
+          "youtubeId": "xmHdOAJ-_5s",
+          "label": "ワイルズがたどりついた証明"
         }
       ]
     },
@@ -1096,6 +1170,69 @@
         {
           "label": "ロンドン大学ロイヤル・ホロウェイ：ガウス『天体運動論』の引用と資料",
           "url": "https://www.gtfp.cs.rhul.ac.uk/pulskamp/Gauss/Gauss.html"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "ピラミッドを、影で測る？",
+      "sortYear": -580,
+      "era": "紀元前6世紀ごろの人物（後世の伝承）",
+      "place": "ミレトスのタレス・伝承の舞台はエジプト",
+      "summary": "ピラミッドに登らず、高さを測れる？ 後の時代の本には、タレスが棒とピラミッドの影を比べて測ったという話がある。たとえば高さ1 mの棒の影が2 mなら、同じ時刻に6 mの影をつくる物の高さは3 m。タレスが実際に測ったかは分かっていない。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "プルタルコス『七賢人の饗宴』147a（英訳）",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Dinner_of_the_Seven%2A.html"
+        },
+        {
+          "label": "セント・アンドルーズ大学：タレス",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "円をカクカクで、はさみうち",
+      "sortYear": -250,
+      "era": "紀元前3世紀ごろ",
+      "place": "シラクサ（現在のイタリア・シチリア島）",
+      "summary": "丸い円の周りを、どうやって測る？ アルキメデスは円の内側と外側から、多角形で円周をはさんだ。辺を増やして96角形まで計算すると、円周率がどのくらいの範囲に入るかをしぼれた。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "アルキメデス『円の計測』命題3（Heath訳）",
+          "url": "https://geometor.github.io/archimedes/measurement_of_a_circle/index.html"
+        },
+        {
+          "label": "ケンブリッジ大学出版局：『円の計測』",
+          "url": "https://www.cambridge.org/core/books/abs/works-of-archimedes/measurement-of-a-circle/90435ADCB58698B9227B79D4FB58D0A4"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "わからない数を、目印で書く",
+      "sortYear": 1674,
+      "era": "延宝2年（1674年ごろ）",
+      "place": "日本・江戸時代",
+      "summary": "□＋△＝10、△＝4。□はいくつ？ わからない数に目印をつけると、途中でも式に書いて計算できる。江戸時代の関孝和は、いくつも未知の数がある難問を扱い、『発微算法』で沢口一之の本に残された15問の答えを示した。",
+      "categories": [
+        "math"
+      ],
+      "sources": [
+        {
+          "label": "国立天文台：所蔵の『発微算法』",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/exhibition/042/"
+        },
+        {
+          "label": "国立国会図書館：関孝和とその著作",
+          "url": "https://www.ndl.go.jp/math/s1/2.html"
         }
       ]
     }
@@ -1716,6 +1853,46 @@
       "kind": "theme",
       "short": "同じ人の別の数学",
       "label": "ガウスは正多角形の作図のほか、観測値から天体の軌道を推定することにも取り組んだ。"
+    },
+    {
+      "id": 78,
+      "sourceId": 63,
+      "targetId": 30,
+      "kind": "theme",
+      "short": "図形で理由を考える",
+      "label": "影の長さを比べる伝承と、図形の性質を論理で示す『原論』。直接の影響を示す線ではない。"
+    },
+    {
+      "id": 79,
+      "sourceId": 30,
+      "targetId": 64,
+      "kind": "theme",
+      "short": "図形で長さを考える",
+      "label": "『原論』は図形の性質を証明し、アルキメデスは多角形を使って円周の範囲をしぼった。"
+    },
+    {
+      "id": 80,
+      "sourceId": 64,
+      "targetId": 60,
+      "kind": "theme",
+      "short": "同じ円周率、違う求め方",
+      "label": "多角形ではさんで範囲を示した話と、分数の無限の和に円周率が現れた話。"
+    },
+    {
+      "id": 81,
+      "sourceId": 65,
+      "targetId": 33,
+      "kind": "theme",
+      "short": "江戸時代の数学",
+      "label": "関孝和の研究も算額を奉納する文化も、同じ時代に広がった和算の異なる一面。"
+    },
+    {
+      "id": 82,
+      "sourceId": 32,
+      "targetId": 65,
+      "kind": "theme",
+      "short": "式にして調べる",
+      "label": "線の長さや未知の数を文字や記号で表す、フランスと日本の別々の研究。"
     }
   ],
   "categories": [

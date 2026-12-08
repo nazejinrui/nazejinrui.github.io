@@ -108,3 +108,5 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .person-portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid #e1c3a3;border-radius:18px;background:#f8e4c3}
 .person-portrait figcaption{margin:.35rem 0 0;text-align:center;font-size:.73rem;color:#745346}
 @media(max-width:540px){.person-hero.with-portrait{grid-template-columns:1fr;gap:.8rem}.person-portrait{width:min(100%,195px);justify-self:center}}
+
+.story-video{margin:1.15rem 0}.story-video h3{margin:0 0 .55rem;color:#56362a;font-size:1.05rem}.video-links{list-style:none;margin:.4rem 0;padding:0;display:grid;gap:.4rem}.video-link{display:flex;align-items:center;gap:.62rem;min-height:44px;border:1px solid #e3bdad;border-radius:.7rem;padding:.55rem .7rem;background:#fff6ef;color:#6c3026;text-decoration:none;font-weight:650;line-height:1.45}.video-link:hover{background:#ffece0;text-decoration:underline}.video-link:focus-visible{outline:3px solid #983b2a;outline-offset:2px}.video-icon{border-radius:.38rem;padding:.08rem .32rem;background:#9c392d;color:#fff;flex:none}.video-arrow{margin-left:auto;flex:none}
