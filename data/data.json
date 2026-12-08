@@ -39,6 +39,10 @@
         {
           "youtubeId": "GXD0xtM1444",
           "label": "フワーリズミーと方程式の移項"
+        },
+        {
+          "youtubeId": "IWs62vV9C10",
+          "label": "なぜ人類：フワーリズミーの名とアルゴリズム"
         }
       ],
       "diagram": {
@@ -1448,6 +1452,189 @@
           "url": "https://www.arts-et-metiers.net/musee/machine-arithmetique-de-pascal-6-chiffres-sans-sous-ni-deniers"
         }
       ]
+    },
+    {
+      "id": 69,
+      "title": "オイラーの等式：半回転で−1",
+      "sortYear": 1748,
+      "era": "1748年の著書",
+      "categories": [
+        "math"
+      ],
+      "summary": "右向きの矢印を半回転させたら、左向きになる。数を地図の点のように置くと、右端は1で、左端は−1。オイラーの公式では、この半回転が「eのiπ乗」にあたる。だから、eのiπ乗は−1で、1を足すと0。円の角度と、数のべき乗がひとつの式でつながった。",
+      "diagram": {
+        "title": "1から半周すると−1",
+        "alt": "単位円の右端1から反時計回りに半周して左端マイナス1へ移動する。",
+        "caption": "ここでは複素数を図の点に置いています。πは半回転の角度（ラジアン）。公式を使うと e の iπ 乗は左端の−1です。",
+        "src": "assets/images/stories/math/story-69.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "qsjb547lMh0",
+          "label": "なぜ人類：天才オイラー② オイラーの等式"
+        }
+      ],
+      "sources": [
+        {
+          "label": "オイラーの1748年の著書（Euler Archive）",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/101/"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "バベッジの解析機関",
+      "sortYear": 1837,
+      "era": "1830年代半ばから",
+      "place": "イギリス",
+      "categories": [
+        "math",
+        "tools"
+      ],
+      "summary": "同じ機械で、足し算だけでなく、指示を入れ替えて別の計算もできないだろうか。チャールズ・バベッジは、数を置く場所と計算する場所を分け、穴のあいたカードで操作を指示する「解析機関」を設計した。生前に機械全体は完成しなかったが、試作の一部とカードが残っている。",
+      "diagram": {
+        "title": "カードで「何をするか」を伝える",
+        "alt": "穴のあいた指示カード、数を置く場所、計算する場所の関係図。",
+        "caption": "カードの穴で、機械に仕事を指示する構想。実物の歯車やカード配置を再現した図ではありません。",
+        "src": "assets/images/stories/math/story-70.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "Ue3XSRcgn2M",
+          "label": "なぜ人類：歯車で思考する機械"
+        }
+      ],
+      "sources": [
+        {
+          "label": "英国科学博物館グループ：解析機関の試作部分",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model-analytical-engine-mill"
+        },
+        {
+          "label": "英国科学博物館グループ：解析機関のパンチカード",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62248/punched-cards-for-babbages-analytical-engine"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "エイダが書いた計算の手順",
+      "sortYear": 1843,
+      "era": "1843年に刊行",
+      "place": "イギリス",
+      "categories": [
+        "math"
+      ],
+      "summary": "答えだけでなく、機械がどんな順に計算すればいいかを書く。エイダ・ラブレスはバベッジの解析機関の記事を英訳し、長い注釈を添えた。注釈Gには、ベルヌーイ数を求める操作の表がある。実機で動いた記録ではないが、機械に与える計算の手順を説明した早い例だ。",
+      "diagram": {
+        "title": "答えの前に、手順を書く",
+        "alt": "数を取り出す、計算する、結果を戻すという三段階の例。",
+        "caption": "図は機械への指示の考え方を示す作例で、エイダが書いたベルヌーイ数の計算表そのものではありません。",
+        "src": "assets/images/stories/math/story-71.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "v6HnIwOwRuU",
+          "label": "なぜ人類：詩人の娘とプログラム"
+        }
+      ],
+      "sources": [
+        {
+          "label": "エイダ・ラブレスの1843年の英訳と注釈G（翻刻）",
+          "url": "https://www.fourmilab.ch/babbage/sketch.html"
+        },
+        {
+          "label": "コンピュータ歴史博物館：エイダ・ラブレス",
+          "url": "https://www.computerhistory.org/babbage/adalovelace/"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "オイラーと、3乗だけのフェルマー問題",
+      "sortYear": 1770,
+      "era": "1770年の著書",
+      "categories": [
+        "math"
+      ],
+      "summary": "3²＋4²＝5²。では、3乗でもできる？ オイラーは「3乗の場合」に取り組み、正の整数ではできないことを示す議論を1770年の著書に載せた。説明には補うべき箇所があったけれど、難問の一部分を別に解く大きな一歩だった。すべての指数について解決したのは、もっと後のこと。",
+      "diagram": {
+        "title": "3乗の場合だけにしぼる",
+        "alt": "3と4と5では、2乗の足し算は成り立つが、3乗の足し算では成り立たない。",
+        "caption": "これは3・4・5を試した例。どの正の整数でも成り立たないと示すには、例を試すだけでは足りません。",
+        "src": "assets/images/stories/math/story-72.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "_lWoju0zCOM",
+          "label": "なぜ人類：オイラーとフェルマーの難問"
+        }
+      ],
+      "sources": [
+        {
+          "label": "オイラーの代数学の著書・第2巻（1770年）",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/388/"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "落ちるリンゴと、地球を回る月",
+      "sortYear": 1687,
+      "era": "1687年『プリンキピア』刊行",
+      "categories": [
+        "math"
+      ],
+      "summary": "リンゴを手から離すと地面へ落ちる。月はどうして地球のまわりを回り続ける？ ニュートンは、リンゴも月も地球に引かれると考えた。月は横へも進んでいるので、引かれながら道を曲げ、地球を回る。空と地上の動きを同じ引力で説明したのが万有引力。リンゴの話は後の回想で、落ちた瞬間に理論が完成したという記録ではない。",
+      "diagram": {
+        "title": "月も地球へ引かれている",
+        "alt": "リンゴと月は両方とも地球の方へ引かれる。月は進む向きにも速さがある。",
+        "caption": "茶の矢印は引かれる向き。月には横へ進む速さもあるので、地球のまわりを回ります。",
+        "src": "assets/images/stories/math/story-73.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "Mna-xH6Cweo",
+          "label": "なぜ人類：リンゴの落下と万有引力"
+        }
+      ],
+      "sources": [
+        {
+          "label": "英国王立協会：ステュークリのニュートン伝（1752年の手稿）",
+          "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?src=CalmView.Catalog&id=MS%2F142"
+        },
+        {
+          "label": "ケンブリッジ大学図書館所蔵：『プリンキピア』",
+          "url": "https://artsandculture.google.com/asset/philosophi%C3%A6-naturalis-principia-mathematica-adv-b-39-1-newton-isaac-sir-1642-1727/qQHMJoCGQtnFdQ?hl=en"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "弦を半分にすると、音はどうなる？",
+      "sortYear": -500,
+      "era": "古代ギリシャ（後世の記述）",
+      "categories": [
+        "math"
+      ],
+      "summary": "同じ弦の振動する長さを半分にすると、音は1オクターブ高くなる。長さを数で比べると2対1。古代ギリシャでは、音の間隔にも数の比があることが注目された。アリストテレスはピタゴラス派と音の比の関係を書き残している。ピタゴラス本人がいつどう発見したかは分からない。",
+      "diagram": {
+        "title": "弦の長さで音をくらべる",
+        "alt": "元の弦と、同じ弦を途中で押さえて振動する部分を半分にした比較。",
+        "caption": "太さと張りが同じなら、振動する部分を半分にすると1秒あたりの振動数が2倍。1オクターブ高く聞こえます。",
+        "src": "assets/images/stories/math/story-74.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "Yk1QpFnp0gA",
+          "label": "なぜ人類：ピタゴラスと数で見た世界"
+        }
+      ],
+      "sources": [
+        {
+          "label": "アリストテレス『形而上学』第1巻第5章（英訳）",
+          "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -2146,6 +2333,62 @@
       "kind": "theme",
       "short": "けたが1つ進む",
       "label": "位取りのある計算では、となりのけたへの繰り上がりが大切。パスカリーヌはこの操作を機械で行う。"
+    },
+    {
+      "id": 88,
+      "sourceId": 69,
+      "targetId": 60,
+      "kind": "theme",
+      "short": "式に円周率が現れる",
+      "label": "オイラーの別々の研究。片方は円の回転、もう片方は分数の足し算から円周率に出会う。"
+    },
+    {
+      "id": 89,
+      "sourceId": 68,
+      "targetId": 70,
+      "kind": "theme",
+      "short": "歯車で行う計算",
+      "label": "パスカリーヌと解析機関は、歯車で計算する二つの取り組み。直接の発明の継承を示す線ではない。"
+    },
+    {
+      "id": 90,
+      "sourceId": 70,
+      "targetId": 71,
+      "kind": "influence",
+      "short": "機械の案から、手順の表へ",
+      "label": "エイダはバベッジの解析機関について説明し、その機械で計算する操作を表にした。"
+    },
+    {
+      "id": 91,
+      "sourceId": 44,
+      "targetId": 72,
+      "kind": "influence",
+      "short": "3乗の問題にしぼる",
+      "label": "フェルマーの最終定理のうち、オイラーは指数が3の場合を調べました。"
+    },
+    {
+      "id": 92,
+      "sourceId": 72,
+      "targetId": 50,
+      "kind": "theme",
+      "short": "一部の証明から全体へ",
+      "label": "同じフェルマーの問いを、オイラーは3乗にしぼり、ワイルズはすべての指数に決着をつけました。"
+    },
+    {
+      "id": 93,
+      "sourceId": 5,
+      "targetId": 73,
+      "kind": "theme",
+      "short": "ニュートンと運動",
+      "label": "変化を測る数学と、物体の運動を説明する引力。ニュートンの別々の仕事をたどる線です。"
+    },
+    {
+      "id": 94,
+      "sourceId": 74,
+      "targetId": 43,
+      "kind": "theme",
+      "short": "形も音も数でくらべる",
+      "label": "ピタゴラスにちなむ図形の定理と、ピタゴラス派が注目した音の比。発見者や年代を断定する線ではありません。"
     }
   ],
   "categories": [
