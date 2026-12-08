@@ -17,8 +17,13 @@ function inEra(n,era=state.era){
   return PERIOD_IDS[periodIndex(n)]===era;
 }
 const categoryMatches=n=>state.category==="all"||n.categories.includes(state.category);
-const matches=n=>inEra(n)&&categoryMatches(n);
-const strictMatch=n=>state.era==="all"||matches(n);
+const normalizeSearch=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\u30A1-\u30F6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
+const searchWords=()=>normalizeSearch(state.q).trim().split(/\s+/).filter(Boolean);
+const searchIndex=new Map;
+const hasSearch=()=>Boolean(state.q.trim());
+const hasFilter=()=>state.era!=="all"||hasSearch();
+const matches=n=>inEra(n)&&categoryMatches(n)&&searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
+const strictMatch=n=>!hasFilter()||matches(n);
 const eraStories=()=>model.nodes.filter(matches).sort(sort);
 function guideYear(y){
   if(y>=0)return y+"年";
@@ -34,7 +39,7 @@ const periodRange=(start,end)=>{
 };
 const d=$("viewport"), g=$("graph");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
-const state={id:null,category:"all",era:"all",trail:[]};
+const state={id:null,category:"all",era:"all",q:"",trail:[]};
 const view={x:.5,y:.5,k:1,ky:1};
 let activeBand=null;
 const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760"};
@@ -48,8 +53,9 @@ const hash=id=>"#story-"+id;
 let model, byId, byCat, edgesById, bands=[], points=[], art=[], relationships=[], w=1, h=1, frame=0, drag=null, suppressClick=false;
 function url(push=true){
   const filter=new URLSearchParams;
-  if(state.era!=="all"){
+  if(hasFilter()){
     filter.set("era",state.era);
+    if(hasSearch())filter.set("q",state.q.trim());
     if(state.category!=="all")filter.set("category",state.category);
     if(state.id)filter.set("story",state.id);
   }
@@ -62,11 +68,12 @@ function readURL(){
   state.id=s&&byId.has(Number(s[1]))?Number(s[1]):null;
   const c=model.categories.find(c=>"#category-"+encodeURIComponent(c.id)===location.hash);
   state.category=c?.id??"all";
-  state.era="all";
+  state.era="all";state.q="";
   if(location.hash.startsWith("#era=")){
     const p=new URLSearchParams(location.hash.slice(1));
     const era=p.get("era"), category=p.get("category"), id=Number(p.get("story"));
     if(ERA_OPTIONS.has(era))state.era=era;
+    state.q=(p.get("q")??"").slice(0,100);
     if(model.categories.some(c=>c.id===category))state.category=category;
     if(byId.has(id)&&matches(byId.get(id)))state.id=id;
   }
@@ -145,13 +152,13 @@ function fitHeading(node,label,x,width,base){
 function draw(){
   const active=state.id, nearby=new Set(active?links(active).map(e=>neighbor(e,active)):[]);
   const mobile=w<660;
-  const periodHasMatches=state.era==="all"?null:new Set(eraStories().map(periodIndex));
+  const periodHasMatches=hasFilter()?new Set(eraStories().map(periodIndex)):null;
   for(const b of bands){
     const x=sx(b.start),z=sx(b.start+b.width),left=Math.max(x,2),right=Math.min(z,w-2),available=right-left-4,mid=(left+right)*.5;
     b.background.setAttribute("x",x);b.background.setAttribute("width",Math.max(0,z-x));b.background.setAttribute("height",h);
     b.sep.setAttribute("x1",x);b.sep.setAttribute("x2",x);b.sep.setAttribute("y2",h);
     b.button.setAttribute("visibility",available>=23?"visible":"hidden");
-    const navigable=state.era==="all"||periodHasMatches.has(b.index);
+    const navigable=!periodHasMatches||periodHasMatches.has(b.index);
     b.button.setAttribute("aria-disabled",String(!navigable));
     b.button.setAttribute("tabindex",available>=23&&navigable?"0":"-1");
     b.button.setAttribute("aria-pressed",String(b===activeBand));
@@ -212,7 +219,7 @@ function animate(x,y,k,motion=true,ky=k){
   frame=requestAnimationFrame(step);
 }
 function focusBand(b){
-  if(state.era!=="all"&&!eraStories().some(n=>periodIndex(n)===b.index))return;
+  if(hasFilter()&&!eraStories().some(n=>periodIndex(n)===b.index))return;
   const isActive=activeBand===b;
   activeBand=isActive?null:b;
   if(state.id){state.id=null;state.trail=[];url();drawIntro()}
@@ -227,7 +234,7 @@ function go(motion=true,zoom=true){
     const min=w<660?1.7:1.32;
     animate(n.x,n.y,zoom?Math.max(view.k,min):view.k,motion,zoom?Math.max(view.ky,min):view.ky);
   }
-  else if(state.era!=="all"){
+  else if(hasFilter()){
     const selected=eraStories();
     if(!selected.length){animate(.5,.5,1,motion);return;}
     const lo=Math.min(...selected.map(n=>n.x)), hi=Math.max(...selected.map(n=>n.x));
@@ -236,14 +243,14 @@ function go(motion=true,zoom=true){
   else animate(.5,.5,1,motion);
 }
 function reset(){
-  state.id=null;state.category="all";state.era="all";state.trail=[];url();drawControls();drawIntro();go();
+  state.id=null;state.category="all";state.era="all";state.q="";state.trail=[];url();drawControls();drawIntro();go();
   $("selection-status").textContent="全期間の関連図を表示しました。";
 }
 function openStory(id,fromDetails=false){
   if(!byId.has(id))return;
-  if(state.id!==id)state.trail.push({id:state.id,category:state.category,era:state.era});
-  if(state.era!=="all"&&!matches(byId.get(id))){
-    state.era="all";
+  if(state.id!==id)state.trail.push({id:state.id,category:state.category,era:state.era,q:state.q});
+  if(hasFilter()&&!matches(byId.get(id))){
+    state.era="all";state.q="";
     if(!categoryMatches(byId.get(id)))state.category="all";
   }
   state.id=id;url();drawControls();drawDetails(current());go();
@@ -259,13 +266,16 @@ function back(){
 function drawControls(){
   const era=$("era-filter");
   era.value=state.era;
-  $("era-count").textContent=state.era==="all"?"":eraStories().length+"話";
+  $("era-count").textContent=state.era==="all"||hasSearch()?"":eraStories().length+"話";
+  const search=$("story-search");if(search.value!==state.q)search.value=state.q;
+  $("search-clear").hidden=!state.q;
+  $("search-count").textContent=hasSearch()?eraStories().length+"話":"";
   const cs=$("categories");cs.replaceChildren();
   for(const c of [{id:"all",label:"すべて"},...model.categories]){
     const b=bt(c.label,()=>{
       state.category=c.id;
       if(state.id&&!matches(current())){state.id=null;state.trail=[];drawIntro();go()}
-      else if(!state.id&&state.era!=="all"){drawIntro();go()}
+      else if(!state.id&&hasFilter()){drawIntro();go()}
       else draw();
       url();drawControls();
       [...cs.children].find(node=>node.dataset.category===c.id)?.focus({preventScroll:true});
@@ -277,9 +287,10 @@ function drawControls(){
 function drawIntro(){
   const p=el("div",undefined,"intro");p.append(el("h2","どの話から見てみる？"),el("p","地図の点を押すと、その話が地図の中央に移動します。"));
   const f=el("div",undefined,"featured");
-  if(state.era!=="all"){
+  if(hasFilter()){
     const stories=eraStories(), label=$("era-filter").selectedOptions[0]?.textContent??"この時代";
-    p.replaceChildren(el("h2",label+"の話"),el("p",stories.length?"地図の点か、下の話を選べます。":"この時代とカテゴリに合う話はまだありません。時代かカテゴリを切り替えてみてね。"));
+    const heading=hasSearch()?"「"+state.q.trim()+"」の検索結果":label+"の話";
+    p.replaceChildren(el("h2",heading),el("p",stories.length?"地図の点か、下の話を選べます。":"見つかりませんでした。検索する言葉や、時代・カテゴリを変えてみてね。"));
     for(const item of stories)f.append(bt(item.title,()=>openStory(item.id,true),"pill"));
   }else for(const item of model.featured)f.append(bt(item.label,()=>openStory(item.id,true),"pill"));
   $("details").replaceChildren(p,f);
@@ -578,6 +589,18 @@ function setInput(){
     if(drag&&d.hasPointerCapture(drag.id))d.releasePointerCapture(drag.id);
     if(drag){drag=null;suppressClick=true;d.classList.remove("dragging")}
   });
+  const search=$("story-search");
+  search.disabled=false;
+  const searchFor=(q,first=false)=>{
+    if(q===state.q)return;
+    state.q=q;state.id=null;state.trail=[];
+    drawControls();drawIntro();url(first);go();
+    $("selection-status").textContent=hasSearch()?"該当する話は"+eraStories().length+"話です。":"検索を解除しました。";
+  };
+  search.addEventListener("input",e=>{if(!e.isComposing)searchFor(search.value,!hasSearch())});
+  search.addEventListener("compositionend",()=>searchFor(search.value,!hasSearch()));
+  search.addEventListener("keydown",e=>{if(e.key==="Escape"&&!e.isComposing&&search.value){e.preventDefault();searchFor("",true);}});
+  $("search-clear").onclick=()=>{searchFor("",true);search.focus();};
   $("era-filter").disabled=false;
   $("era-filter").addEventListener("change",e=>{
     if(!ERA_OPTIONS.has(e.target.value))return;
@@ -621,6 +644,11 @@ async function init(){
       featured:model.featured.filter(f=>visibleIds.has(f.id))};
     byId=new Map(model.nodes.map(n=>[n.id,n]));
     byCat=new Map(model.categories.map(c=>[c.id,c]));
+    for(const n of model.nodes){
+      const person=(peopleByStory[n.id]??[]).map(slug=>peopleCards[slug]?.n);
+      const categories=n.categories.map(id=>byCat.get(id)?.label);
+      searchIndex.set(n.id,normalizeSearch([n.title,n.summary,n.place,n.era,...person,...categories].filter(Boolean).join(" ")));
+    }
     edgesById=new Map;
     for(const e of model.edges)for(const id of [e.sourceId,e.targetId]){
       if(!edgesById.has(id))edgesById.set(id,[]);

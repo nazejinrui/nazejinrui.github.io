@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#fbf5e9">
 <title>人類の歴史マップ | なぜ人類</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="map.css?v=4.10">
-<script src="map.js?v=4.15" defer></script>
+<link rel="stylesheet" href="map.css?v=4.11">
+<script src="map.js?v=4.16" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
@@ -58,6 +58,12 @@
       </select></label>
       <span id="era-count" class="era-count"></span>
       <p id="era-note" class="era-note">石器時代の区切りは地域によって異なります。</p>
+    </div>
+    <div class="search-toolbar" role="search" aria-label="マップの話を検索">
+      <label for="story-search">話を探す</label>
+      <input type="search" id="story-search" placeholder="例：アルキメデス" maxlength="100" autocomplete="off" enterkeyhint="search" disabled>
+      <button type="button" id="search-clear" aria-label="検索をクリア" hidden>クリア</button>
+      <span id="search-count" class="era-count"></span>
     </div>
     <p id="load-status" role="status">話を読み込んでいます…</p>
     <div id="viewport" hidden>
