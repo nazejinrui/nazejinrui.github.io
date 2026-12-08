@@ -670,8 +670,12 @@
       "categories": [
         "math"
       ],
-      "summary": "2、3、5、7、11……。素数はばらばらに現れるように見える。リーマンは、ある数までに素数が何個あるかを「ゼータ関数」で調べた。予想の中身は、その関数の特別な零点がすべて同じ直線（実部1/2）に並ぶ、というもの。正しければ、素数の個数の見積もりがどれだけずれるかを厳しく抑えられる。",
+      "summary": "2、3、5、7、11……。素数はばらばらに現れるように見える。リーマンは、オイラーが見つけた式を出発点に、ある数までに素数が何個あるかを「ゼータ関数」で調べた。予想の中身は、その関数の特別な零点がすべて同じ直線（実部1/2）に並ぶ、というもの。正しければ、素数の個数の見積もりがどれだけずれるかを厳しく抑えられる。",
       "sources": [
+        {
+          "label": "リーマンの1859年の論文：冒頭でオイラーの式に言及（英訳）",
+          "url": "https://web.williams.edu/Mathematics/sjmiller/public_html/355Sp24/addcomments/RiemannPaper_1859_EZeta.pdf#page=2"
+        },
         {
           "label": "クレイ数学研究所：リーマンの1859年論文の英訳",
           "url": "https://www.claymath.org/library/historical/riemann/english/1.pdf"
@@ -1384,6 +1388,66 @@
         "caption": "同じ山でも、立つ場所が変わると見える向きが違います。2か所からの向きを地図に引くと、線が交わる場所が山の位置の手がかりになります。図は考え方を示す模式図です。",
         "src": "assets/images/stories/math/story-66.svg"
       }
+    },
+    {
+      "id": 67,
+      "title": "谷山・志村予想",
+      "era": "1955年の問いから",
+      "sortYear": 1955,
+      "place": "日本",
+      "summary": "曲線を調べる数学と、特別な規則をもつ式を調べる数学。別々に見える2つが、同じ数の情報でつながるのでは？ 1955年、谷山豊が問いを出し、志村五郎らが考えを発展させた。のちにワイルズはフェルマーの最終定理に必要な範囲の対応を証明した。テイラーとの修正を経て1995年に論文が刊行された。",
+      "categories": [
+        "math"
+      ],
+      "diagram": {
+        "title": "別の道から、同じ情報へ",
+        "alt": "楕円曲線とモジュラー形式の別の図から同じ印の並びが現れる模式図",
+        "caption": "左は楕円曲線、右はモジュラー形式の式をイメージしたもの。両方から取り出した数の情報が対応するという考えを、同じ印で表した模式図です。",
+        "src": "assets/images/stories/math/story-67.svg"
+      },
+      "sources": [
+        {
+          "label": "志村五郎による谷山豊の回想",
+          "url": "https://mathshistory.st-andrews.ac.uk/LMS/taniyama_lms_obit.pdf"
+        },
+        {
+          "label": "プリンストン大学：志村五郎とその研究",
+          "url": "https://www.princeton.edu/news/2019/05/08/goro-shimura-giant-number-theory-dies-89"
+        },
+        {
+          "label": "ワイルズの1995年の証明論文",
+          "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "歯車でくり上がる計算機、パスカリーヌ",
+      "era": "1642年から",
+      "sortYear": 1642,
+      "place": "フランス",
+      "summary": "9に1を足すと、となりのけたが1つ進む。これを人の代わりに機械にやらせたのが、パスカルの計算機「パスカリーヌ」。1642年、税の計算をする父を助けるために作り始めた。歯車や小さな部品が動いて、けたをまたぐ「くり上がり」を伝える仕組みだった。",
+      "categories": [
+        "math"
+      ],
+      "diagram": {
+        "title": "09 ＋ 1 が 10 になる仕組み",
+        "alt": "一の位が9から0に戻ると、十の位が0から1に進む。",
+        "caption": "一の位を9の次まで進めると0に戻り、機械が十の位を1つ進める。数字の窓だけにしぼって仕組みを描いた図です。",
+        "src": "assets/images/stories/math/story-68.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "ofDnX30ap9g",
+          "label": "なぜ人類：19歳の親孝行が、コンピューターの歴史を開けた日"
+        }
+      ],
+      "sources": [
+        {
+          "label": "フランス国立工芸博物館：現存するパスカルの計算機と1642年の背景",
+          "url": "https://www.arts-et-metiers.net/musee/machine-arithmetique-de-pascal-6-chiffres-sans-sous-ni-deniers"
+        }
+      ]
     }
   ],
   "edges": [
@@ -2058,6 +2122,30 @@
       "kind": "theme",
       "short": "円周率に近づく",
       "label": "異なる時代の2人が円周率を調べました。直接の伝承を示す線ではありません。"
+    },
+    {
+      "id": 85,
+      "sourceId": 67,
+      "targetId": 50,
+      "kind": "influence",
+      "short": "予想が証明の鍵に",
+      "label": "楕円曲線とモジュラー形式の対応のうち、フェルマーの最終定理に必要な範囲がワイルズの証明につながった。"
+    },
+    {
+      "id": 86,
+      "sourceId": 68,
+      "targetId": 4,
+      "kind": "theme",
+      "short": "同じ人物の別の仕事",
+      "label": "パスカルは、父の計算を助ける機械を作り、後にはフェルマーとの手紙で賞金の分け方を考えた。"
+    },
+    {
+      "id": 87,
+      "sourceId": 3,
+      "targetId": 68,
+      "kind": "theme",
+      "short": "けたが1つ進む",
+      "label": "位取りのある計算では、となりのけたへの繰り上がりが大切。パスカリーヌはこの操作を機械で行う。"
     }
   ],
   "categories": [
