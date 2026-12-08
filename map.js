@@ -5,6 +5,19 @@ const bt=(text,fn,cls)=>{const b=el("button",text,cls);b.type="button";b.addEven
 const svg=(tag,attrs={})=>{const x=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,v);return x};
 const sort=(a,b)=>a.sortYear-b.sortYear||a.id-b.id;
 const PERIODS=[["人類のはじまり","人類史",-15000],["先史","先史",-3200],["古代","古代",600],["中世","中世",1500],["近世","近世",1800],["近代","近代",1945],["現代","現代",Infinity]];
+// The history bands are approximate guideposts, not a universal periodization.
+function guideYear(y){
+  if(y>=0)return y+"年";
+  const n=-y;
+  return "紀元前"+(n===15000?"1万5000":n)+"年";
+}
+const periodRange=(start,end)=>{
+  if(!Number.isFinite(start))return {wide:guideYear(end)+"ごろまで",narrow:["〜紀元前",guideYear(end).replace("紀元前","")]};
+  if(!Number.isFinite(end))return {wide:guideYear(start)+"〜現在",narrow:[guideYear(start)+"〜"]};
+  const a=guideYear(start), b=start<0&&end<0?(-end)+"年":guideYear(end);
+  const wide=a+"〜"+(start<0&&end>=0?"西暦":"")+b+"ごろ";
+  return {wide,narrow:[(start===-15000?"紀元前1.5万年":a)+"〜",b]};
+};
 const d=$("viewport"), g=$("graph");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
 const state={id:null,category:"all",trail:[]};
@@ -46,17 +59,24 @@ function makeLayout(){
       const variants=[0,-.050,.055,-.09,.090];
       n.x=x;n.y=Math.max(.17,Math.min(.905,(lane.get(row)??.50)+variants[index%variants.length]));
     }
-    return {start,width,label:p[0],short:p[1],count:ns.length};
+    return {start,width,label:p[0],short:p[1],count:ns.length,range:periodRange(PERIODS[i-1]?.[2]??-Infinity,p[2])};
   });
 }
 function buildGraph(){
   g.replaceChildren();
   const axis=svg("g",{"aria-hidden":"true"}), edges=svg("g",{"aria-hidden":"true"}), nodes=svg("g");
-  g.append(axis,edges,nodes);
+  const headings=svg("g",{"aria-hidden":"true","pointer-events":"none"});
+  g.append(axis,edges,nodes,headings);
   for(const [i,b] of bands.entries()){
     b.background=svg("rect",{fill:i%2?"#f7f9fa":"#fff"});
     b.sep=svg("line",{class:"era-separator"});b.text=svg("text",{class:"era-title","text-anchor":"middle",y:22});
-    axis.append(b.background,b.sep,b.text);
+    b.years=[34,45].map(y=>svg("text",{"text-anchor":"middle",y,fill:"#556576","paint-order":"stroke",stroke:"#fff","stroke-width":"2.7","stroke-linejoin":"round"}));
+    b.text.setAttribute("paint-order","stroke");
+    b.text.setAttribute("stroke","#fff");
+    b.text.setAttribute("stroke-width","2.7");
+    b.text.setAttribute("stroke-linejoin","round");
+    axis.append(b.background,b.sep);
+    headings.append(b.text,...b.years);
   }
   relationships=model.edges.map(e=>{
     const line=svg("path",{class:"edge "+e.kind});edges.append(line);
@@ -78,15 +98,27 @@ function buildGraph(){
 const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
 const sx=x=>w*(.5+(x-view.x)*view.k);
 const sy=y=>h*(.5+(y-view.y)*view.k);
+function fitHeading(node,label,x,width,base){
+  const chars=[...label].reduce((sum,c)=>sum+(/[\x20-\x7e]/.test(c)?.58:1),0);
+  const visible=Boolean(label)&&width>=23;
+  node.setAttribute("visibility",visible?"visible":"hidden");
+  if(!visible)return;
+  node.textContent=label;
+  node.setAttribute("x",x);
+  node.style.fontSize=Math.max(7.5,Math.min(base,width/Math.max(1,chars)))+"px";
+  if(chars*7.5>width){node.setAttribute("textLength",width);node.setAttribute("lengthAdjust","spacingAndGlyphs");}
+  else{node.removeAttribute("textLength");node.removeAttribute("lengthAdjust");}
+}
 function draw(){
   const active=state.id, nearby=new Set(active?links(active).map(e=>neighbor(e,active)):[]);
   const mobile=w<660;
   for(const b of bands){
-    const x=sx(b.start),z=sx(b.start+b.width),mid=clamp((x+z)*.5,16,w-16);
+    const x=sx(b.start),z=sx(b.start+b.width),left=Math.max(x,2),right=Math.min(z,w-2),available=right-left-4,mid=(left+right)*.5;
     b.background.setAttribute("x",x);b.background.setAttribute("width",Math.max(0,z-x));b.background.setAttribute("height",h);
     b.sep.setAttribute("x1",x);b.sep.setAttribute("x2",x);b.sep.setAttribute("y2",h);
-    b.text.setAttribute("x",mid);b.text.textContent=mobile?b.short:b.label;
-    b.text.setAttribute("visibility",z<24||x>w-24?"hidden":"visible");
+    fitHeading(b.text,available<100?b.short:b.label,mid,available,mobile?10:12);
+    const lines=available<145?b.range.narrow:[b.range.wide];
+    b.years.forEach((line,i)=>fitHeading(line,lines[i]??"",mid,available,mobile?9:10));
   }
   for(const {e,line,a} of relationships){
     const from=byId.get(e.sourceId),to=byId.get(e.targetId);
@@ -104,7 +136,7 @@ function draw(){
   const placements=[];
   for(const p of art){
     const {n,node,dot,hit,t}=p, selected=n.id===active, direct=nearby.has(n.id);
-    const x=sx(n.x),y=sy(n.y),visible=x>6&&x<w-6&&y>32&&y<h-7;
+    const x=sx(n.x),y=sy(n.y),visible=x>6&&x<w-6&&y>54&&y<h-7;
     node.setAttribute("transform","translate("+x+" "+y+")");
     node.setAttribute("class",["node",selected?"selected":active&&!direct?"dim":"",!selected&&!direct&&!matches(n)?"filtered":"",visible?"":"offscreen"].join(" "));
     node.setAttribute("aria-pressed",String(selected));node.setAttribute("tabindex",visible?"0":"-1");
