@@ -3,10 +3,38 @@
 <link rel="canonical" href="https://nazejinrui.github.io/book-galois.html"><link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="map.css?v=4.12">
 <style>
 .book{max-width:52rem}.book .person-hero{margin-bottom:1.4rem}.book-nav{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;justify-content:space-between}.book-nav a,.book-start{display:inline-block;border:1px solid #b68e66;background:#fff8eb;border-radius:.55rem;padding:.55rem .8rem;color:#633f2c;font-weight:650;text-decoration:none}.book-nav a:hover,.book-start:hover{text-decoration:underline}.book-spread{margin:1.5rem 0 2rem;overflow:hidden;background:#fffaf1;border:1px solid #d8bc9e;border-radius:1rem;scroll-margin-top:.75rem}.book-picture{width:100%;height:auto;display:block;background:#eddbc0}.book-caption{padding:clamp(.85rem,3vw,1.6rem)}.book-caption h2{margin:.15rem 0 .5rem}.book-caption p{font-size:clamp(1rem,3.7vw,1.22rem);line-height:1.8;margin:.3rem 0 1rem}.book-caption .page-number{font-size:.82rem;color:#704b34;margin:0}.book .cover{width:clamp(6.5rem,25vw,10rem);height:auto;margin:.5rem 0;border-radius:.75rem}.book-note{margin:1.3rem 0}.book-nav a:focus-visible,.book-start:focus-visible{outline:3px solid #855142;outline-offset:3px}
+.book-reader-ui[hidden]{display:none}
+.book.is-reader{max-width:50rem;padding-top:clamp(.5rem,2vw,1.25rem)}
+.book.is-reader .person-nav{margin-bottom:.5rem}
+.book-reader-ui{display:grid;grid-template-columns:minmax(4rem,1fr) auto minmax(4rem,1fr);align-items:center;gap:.3rem;position:sticky;top:0;z-index:2;padding:.35rem 0;background:#fff8eb}
+.book-reader-ui button{min-height:44px;border:1px solid #b68e66;border-radius:.65rem;background:#fffdf8;color:#633f2c;font:inherit;font-weight:700;cursor:pointer;padding:.35rem .5rem}
+.book-reader-ui button:disabled{opacity:.42;cursor:default}
+.book-reader-ui button:focus-visible,.book-rail:focus-visible{outline:3px solid #855142;outline-offset:2px}
+.book-reader-status{text-align:center;color:#704b34;white-space:nowrap;font-size:.86rem}
+.book-reader-status small{display:block;font-size:.68rem}
+.book.is-reader .book-rail{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-width:none;border-radius:1rem}
+.book.is-reader .book-rail::-webkit-scrollbar{display:none}
+.book.is-reader .book-rail> *{flex:0 0 100%;box-sizing:border-box;min-width:0;margin:0;scroll-snap-align:start;scroll-snap-stop:always}
+.book.is-reader .book-spread{border:none;background:#fffaf1}
+.book.is-reader .book-cover-page{display:block;padding:clamp(.75rem,2vw,1.35rem);border:1px solid #d8bc9e;border-radius:1rem;background:#fffaf1;text-align:center}
+.book.is-reader .book-cover-page p{margin:.4rem auto .6rem;max-width:33em}
+.book.is-reader .book-cover-page h1{font-size:clamp(1.45rem,4vw,2.4rem);margin:.45rem 0}
+.book.is-reader .book-picture{width:100%;height:auto;max-height:56vh;max-height:56svh;object-fit:contain;background:#f2e1cb}
+.book.is-reader .book-caption{padding:.65rem clamp(.85rem,3vw,1.4rem) .8rem}
+.book.is-reader .book-caption h2{font-size:clamp(1.05rem,3.8vw,1.35rem)}
+.book.is-reader .book-caption p{margin:.15rem 0;font-size:clamp(.95rem,3.8vw,1.12rem);line-height:1.7}
+.book.is-reader .book-caption .page-number,.book.is-reader .book-nav{display:none}
+.book.is-reader .book-note{padding:clamp(.85rem,3vw,1.4rem)}
+.book.is-reader .history-footer{margin-top:.65rem;padding-top:.3rem;padding-bottom:.3rem}
+@media(max-height:500px) and (orientation:landscape){.book.is-reader .book-picture{max-height:42svh}}
+@media print{.book-reader-ui{display:none!important}.book.is-reader .book-rail{display:block;height:auto!important;overflow:visible}.book.is-reader .book-spread{break-inside:avoid;margin-bottom:1rem}}
+
 </style></head>
-<body><main class="person-page book" id="top">
+<body><main class="person-page book">
 <nav class="person-nav" aria-label="サイト内リンク"><a href="./">歴史マップ</a><a href="people.html">人物図鑑</a><a href="person-galois.html">ガロアの人物ページ</a></nav>
-<header class="person-hero"><div><p class="person-eyebrow">なぜ人類の人物絵本 ／ 全編無料</p><h1>ガロアと、未来にとどいた手紙</h1><p>数学に夢中だった少年は、20歳で友だちに手紙を残しました。その手紙は、どうやって未来にとどいたのでしょう。</p><img class="cover" src="portrait-galois.jpg?v=2" width="512" height="512" alt="ガロアのイメージイラスト"><p><a class="book-start" href="#p1">さいしょのページへ ↓</a></p></div></header>
+<div class="book-reader-ui" role="group" aria-label="ページをめくる" hidden><button type="button" id="reader-prev" aria-controls="book-rail">← まえ</button><div class="book-reader-status"><span id="reader-status" aria-live="polite"></span><small>左右にスワイプ・← → キー</small></div><button type="button" id="reader-next" aria-controls="book-rail">読む →</button></div>
+<div class="book-rail" id="book-rail" role="region" aria-label="絵本のページ" tabindex="0">
+<header class="person-hero book-cover-page" id="top"><div><p class="person-eyebrow">なぜ人類の人物絵本 ／ 全編無料</p><h1>ガロアと、未来にとどいた手紙</h1><p>数学に夢中だった少年は、20歳で友だちに手紙を残しました。その手紙は、どうやって未来にとどいたのでしょう。</p><img class="cover" src="portrait-galois.jpg?v=2" width="512" height="512" alt="ガロアのイメージイラスト"><p><a class="book-start" href="#p1">さいしょのページへ →</a></p></div></header>
 <section class="book-spread" id="p1" aria-labelledby="book-scene-1"><img class="book-picture" src="galois-age-boy.jpg" width="624" height="416" fetchpriority="high" decoding="async" alt="大きな椅子に腰かけた少年ガロア。足が床にとどかず、机の上の色つきの三角形を見つめている。"><div class="book-caption"><p class="page-number">1 ／ 7</p><h2 id="book-scene-1">少年ガロア</h2><p>数学に夢中だった少年ガロア。「形を入れかえても、変わらないものってあるのかな？」</p><nav class="book-nav" aria-label="1場面目の移動"><span></span><a href="#p2">つぎへ →</a></nav></div></section>
 <section class="book-spread" id="p2" aria-labelledby="book-scene-2"><img class="book-picture" src="galois-age-twenty.jpg" width="624" height="416" loading="lazy" decoding="async" alt="長い赤茶の上着を着たガロア。ろうそくの明かりで紙にきまりを書いている。"><div class="book-caption"><p class="page-number">2 ／ 7</p><h2 id="book-scene-2">数年後、20歳のガロア</h2><p>大きくなったガロアは、式の答えを入れかえても変わらないきまりを調べました。</p><nav class="book-nav" aria-label="2場面目の移動"><a href="#p1">← まえへ</a><a href="#p3">つぎへ →</a></nav></div></section>
 <section class="book-spread" id="p3" aria-labelledby="book-scene-3"><img class="book-picture" src="galois-seal-v3.jpg" width="624" height="416" loading="lazy" decoding="async" alt="赤茶のコートを着たガロアが、友だちへの手紙に赤い封ろうを押す。"><div class="book-caption"><p class="page-number">3 ／ 7</p><h2 id="book-scene-3">友だちへの手紙</h2><p>ガロアは見つけたきまりを、友だちへの手紙に書き残しました。</p><nav class="book-nav" aria-label="3場面目の移動"><a href="#p2">← まえへ</a><a href="#duel">つぎへ →</a></nav></div></section>
@@ -16,5 +44,98 @@
 <section class="book-spread" id="p6" aria-labelledby="book-scene-7"><img class="book-picture" src="galois-spread-6.jpg" width="624" height="416" loading="lazy" decoding="async" alt="明るい部屋で、黄色い服の女の子が本を開き、色のついたコマを動かす。"><div class="book-caption"><p class="page-number">7 ／ 7</p><h2 id="book-scene-7">また、だれかの「どうして？」</h2><p>今度はきみの番。コマを入れかえて、変わるものと変わらないものを見つけてみよう。</p><nav class="book-nav" aria-label="7場面目の移動"><a href="#p5">← まえへ</a><a href="#afterword">おわりに ↓</a></nav></div></section>
 <section id="afterword" class="person-section book-note"><h2>おわりに</h2><p>ガロアは1832年5月29日、友人オーギュスト・シュヴァリエに手紙を残しました。翌日の決闘で負傷し、その翌日に20歳で亡くなりました。1846年、ジョゼフ・リウヴィルが主な論文を発表しました。決闘になった詳しい理由は、今もわかっていません。コマ遊び、決闘の直後や手紙を開く場面の描写は、この絵本のための演出です。</p><ul class="person-related"><li><a href="person-galois.html">ガロアの人生をもう少しくわしく →</a></li><li><a href="./#story-49">歴史マップで「ガロアと解の入れ替え」を見る →</a></li><li><a href="#top">表紙に戻る ↑</a></li></ul>
 <details class="person-sources"><summary>出典を見る</summary><ul><li><a href="https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois">フランス学士院：ガロアの原稿と1832年5月29日の手紙</a></li><li><a href="https://www.academie-sciences.fr/pdf/eloges/galois_tits.pdf">フランス科学アカデミー：ジャック・ティッツによるガロアの伝記</a></li><li><a href="https://www.numdam.org/article/ASENS_1896_3_13__197_0.pdf">ポール・デュピュイ『ガロアの生涯』</a></li></ul></details></section>
-<footer class="history-footer"><span aria-hidden="true">✦</span> なぜ人類</footer></main></body></html>
+</div>
+<footer class="history-footer"><span aria-hidden="true">✦</span> なぜ人類</footer></main>
+<script>
+(() => {
+  const book = document.querySelector('.book');
+  const rail = document.querySelector('.book-rail');
+  const ui = document.querySelector('.book-reader-ui');
+  if (!book || !rail || !ui) return;
+  const slides = [...rail.children];
+  const prev = document.getElementById('reader-prev');
+  const next = document.getElementById('reader-next');
+  const status = document.getElementById('reader-status');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let index = 0, timer, pending = null;
+  const find = () => {
+    const id = location.hash.slice(1);
+    return Math.max(0, slides.findIndex(s => s.id === id ||
+      (id && [...s.querySelectorAll('[id]')].some(node => node.id === id))));
+  };
+  const size = () => {
+    // Allow the note to grow when its source disclosure is opened.
+    rail.style.height = Math.ceil(slides[index].getBoundingClientRect().height) + 'px';
+  };
+  function render(i, updateHash) {
+    index = i;
+    slides.forEach((s, k) => {
+      s.inert = k !== i;
+      if (k !== i) s.setAttribute('aria-hidden','true');
+      else s.removeAttribute('aria-hidden');
+    });
+    prev.disabled = i === 0;
+    next.disabled = i === slides.length - 1;
+    next.textContent = i === 0 ? '読む →' : 'つぎ →';
+    status.textContent = i === 0 ? '表紙' : i === slides.length - 1 ? 'おわりに' : i + ' / ' + (slides.length - 2);
+    size();
+    const hash = '#' + slides[i].id;
+    if (updateHash && location.hash !== hash) history.replaceState(history.state, '', hash);
+  }
+  function go(i, smooth = true, updateHash = true) {
+    if (i < 0 || i >= slides.length) return;
+    const focused = document.activeElement;
+    if (slides[index].contains(focused)) rail.focus({preventScroll:true});
+    pending = smooth && !motion.matches ? i : null;
+    render(i, updateHash);
+    rail.scrollTo({left: i * rail.clientWidth, behavior: pending === null ? 'auto' : 'smooth'});
+    if ((focused === prev && prev.disabled) || (focused === next && next.disabled)) {
+      (prev.disabled ? next : prev).focus({preventScroll:true});
+    }
+  }
+  book.classList.add('is-reader');
+  ui.hidden = false;
+  go(find(), false, false);
+  const observer = new ResizeObserver(entries => {
+    if (entries.some(entry => entry.target === slides[index])) size();
+  });
+  slides.forEach(slide => observer.observe(slide));
+  prev.addEventListener('click', () => go(index - 1));
+  next.addEventListener('click', () => go(index + 1));
+  rail.addEventListener('touchstart', () => { pending = null; }, {passive:true});
+  rail.addEventListener('wheel', () => { pending = null; }, {passive:true});
+  rail.addEventListener('scroll', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      const target = Math.max(0, Math.min(slides.length - 1, Math.round(rail.scrollLeft / rail.clientWidth)));
+      if (pending !== null && target !== pending) return;
+      pending = null;
+      if (target !== index) {
+        if (slides[index].contains(document.activeElement)) rail.focus({preventScroll:true});
+        render(target, true);
+      }
+    }, 105);
+  }, {passive:true});
+  addEventListener('resize', () => go(index, false, false), {passive:true});
+  addEventListener('hashchange', () => go(find(), false, false));
+  addEventListener('keydown', e => {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey ||
+        e.target.closest?.('input,textarea,select,[contenteditable]')) return;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault();
+      go(index + (e.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+  book.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const i = slides.findIndex(slide => '#' + slide.id === a.getAttribute('href'));
+    if (i < 0) return;
+    e.preventDefault();
+    go(i);
+  });
+})();
+</script>
+</body></html>
+
 
