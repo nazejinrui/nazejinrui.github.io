@@ -6,29 +6,34 @@ const svg=(tag,attrs={})=>{const x=document.createElementNS("http://www.w3.org/2
 const sort=(a,b)=>a.sortYear-b.sortYear||a.id-b.id;
 const PERIODS=[["人類のはじまり","人類史",-15000],["先史","先史",-3200],["古代","古代",600],["中世","中世",1500],["近世","近世",1800],["近代","近代",1945],["現代","現代",Infinity]];
 // The history bands are approximate guideposts, not a universal periodization.
-const PERIOD_IDS=["origins","prehistory","ancient","medieval","early-modern","modern","contemporary"];
-const STONE_PERIODS=new Set(["paleolithic","transition","neolithic","jomon"]);
-const ERA_OPTIONS=new Set(["all","stone-age","paleolithic","transition","neolithic",...PERIOD_IDS]);
-const periodIndex=n=>PERIODS.findIndex(p=>n.sortYear<p[2]);
-function inEra(n,era=state.era){
-  if(era==="all")return true;
-  if(era==="stone-age")return STONE_PERIODS.has(n.stonePeriod);
-  if(STONE_PERIODS.has(era))return n.stonePeriod===era;
-  return PERIOD_IDS[periodIndex(n)]===era;
-}
+// Display-only reference bands. Archaeological periods overlap and differ between regions.
+const DETAIL_PERIODS=[
+  ["旧石器時代","旧石器",-10000],["中石器時代","中石器",-8000],["新石器時代","新石器",-3300],
+  ["青銅器時代","青銅器",-1200],["鉄器時代","鉄器",-500],
+  ...PERIODS.slice(2)
+];
+const JAPAN_PERIODS=[
+  ["縄文以前","縄文前",-14000],["縄文時代","縄文",-800],["弥生時代","弥生",250],["古墳時代","古墳",592],
+  ["飛鳥時代","飛鳥",710],["奈良時代","奈良",794],["平安時代","平安",1185],["鎌倉時代","鎌倉",1333],
+  ["建武・南北朝","南北朝",1392],["室町時代","室町",1573],["安土桃山時代","桃山",1603],["江戸時代","江戸",1868],
+  ["明治","明治",1912],["大正","大正",1926],["昭和","昭和",1989],["平成","平成",2019],["令和","令和",Infinity]
+];
+const TIMELINES={standard:PERIODS,detailed:DETAIL_PERIODS,japan:JAPAN_PERIODS};
+const timeline=()=>TIMELINES[state.timeline];
+const periodIndex=(n,periods=timeline())=>periods.findIndex(p=>n.sortYear<p[2]);
 const categoryMatches=n=>state.category==="all"||n.categories.includes(state.category);
 const normalizeSearch=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\u30A1-\u30F6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
 const searchWords=()=>normalizeSearch(state.q).trim().split(/\s+/).filter(Boolean);
 const searchIndex=new Map;
 const hasSearch=()=>Boolean(state.q.trim());
-const hasFilter=()=>state.era!=="all"||hasSearch();
-const matches=n=>inEra(n)&&categoryMatches(n)&&searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
+const hasFilter=hasSearch;
+const matches=n=>categoryMatches(n)&&searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
 const strictMatch=n=>!hasFilter()||matches(n);
-const eraStories=()=>model.nodes.filter(matches).sort(sort);
+const matchingStories=()=>model.nodes.filter(matches).sort(sort);
 function guideYear(y){
   if(y>=0)return y+"年";
   const n=-y;
-  return "紀元前"+(n===15000?"1万5000":n)+"年";
+  return "紀元前"+(n>=10000?Math.floor(n/10000)+"万"+(n%10000||""):n)+"年";
 }
 const periodRange=(start,end)=>{
   if(!Number.isFinite(start))return {wide:guideYear(end)+"ごろまで",narrow:["〜紀元前",guideYear(end).replace("紀元前","")]};
@@ -39,7 +44,7 @@ const periodRange=(start,end)=>{
 };
 const d=$("viewport"), g=$("graph");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
-const state={id:null,category:"all",era:"all",q:"",trail:[]};
+const state={id:null,category:"all",timeline:"standard",q:"",trail:[]};
 const view={x:.5,y:.5,k:1,ky:1};
 let activeBand=null;
 const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760"};
@@ -53,8 +58,8 @@ const hash=id=>"#story-"+id;
 let model, byId, byCat, edgesById, bands=[], points=[], art=[], relationships=[], w=1, h=1, frame=0, drag=null, suppressClick=false;
 function url(push=true){
   const filter=new URLSearchParams;
-  if(hasFilter()){
-    filter.set("era",state.era);
+  if(hasSearch()||state.timeline!=="standard"){
+    if(state.timeline!=="standard")filter.set("view",state.timeline);
     if(hasSearch())filter.set("q",state.q.trim());
     if(state.category!=="all")filter.set("category",state.category);
     if(state.id)filter.set("story",state.id);
@@ -68,23 +73,23 @@ function readURL(){
   state.id=s&&byId.has(Number(s[1]))?Number(s[1]):null;
   const c=model.categories.find(c=>"#category-"+encodeURIComponent(c.id)===location.hash);
   state.category=c?.id??"all";
-  state.era="all";state.q="";
-  if(location.hash.startsWith("#era=")){
+  state.timeline="standard";state.q="";
+  if(/^#(?:view|q|era)=/.test(location.hash)){
     const p=new URLSearchParams(location.hash.slice(1));
-    const era=p.get("era"), category=p.get("category"), id=Number(p.get("story"));
-    if(ERA_OPTIONS.has(era))state.era=era;
+    const category=p.get("category"), id=Number(p.get("story"));
+    if(Object.hasOwn(TIMELINES,p.get("view")))state.timeline=p.get("view");
     state.q=(p.get("q")??"").slice(0,100);
     if(model.categories.some(c=>c.id===category))state.category=category;
     if(byId.has(id)&&matches(byId.get(id)))state.id=id;
   }
 }
 function makeLayout(){
-  const grouped=PERIODS.map(()=>[]);
-  for(const n of [...model.nodes].sort(sort)) grouped[PERIODS.findIndex(p=>n.sortYear<p[2])].push(n);
-  const weights=grouped.map(ns=>1+Math.sqrt(ns.length)*.44), total=weights.reduce((a,b)=>a+b,0);
+  const periods=timeline(),grouped=periods.map(()=>[]);
+  for(const n of [...model.nodes].sort(sort)) grouped[periodIndex(n,periods)].push(n);
+  const weights=grouped.map(ns=>1+Math.sqrt(ns.length)*(state.timeline==="japan"?.25:.44)), total=weights.reduce((a,b)=>a+b,0);
   let acc=.012;
   const lane=new Map(model.categories.map((c,i)=>[c.id,.255+i*.57/Math.max(1,model.categories.length-1)]));
-  bands=PERIODS.map((p,i)=>{
+  bands=periods.map((p,i)=>{
     const width=weights[i]*.976/total,start=acc;acc+=width;
     const ns=grouped[i], ys=new Map();
     for(let j=0;j<ns.length;j++){
@@ -94,7 +99,7 @@ function makeLayout(){
       const variants=[0,-.050,.055,-.09,.090];
       n.x=x;n.y=Math.max(.17,Math.min(.905,(lane.get(row)??.50)+variants[index%variants.length]));
     }
-    return {start,width,index:i,label:p[0],short:p[1],count:ns.length,range:periodRange(PERIODS[i-1]?.[2]??-Infinity,p[2])};
+    return {start,width,index:i,label:p[0],short:p[1],count:ns.length,range:periodRange(periods[i-1]?.[2]??-Infinity,p[2])};
   });
 }
 function buildGraph(){
@@ -152,7 +157,7 @@ function fitHeading(node,label,x,width,base){
 function draw(){
   const active=state.id, nearby=new Set(active?links(active).map(e=>neighbor(e,active)):[]);
   const mobile=w<660;
-  const periodHasMatches=hasFilter()?new Set(eraStories().map(periodIndex)):null;
+  const periodHasMatches=hasFilter()?new Set(matchingStories().map(n=>periodIndex(n))):null;
   for(const b of bands){
     const x=sx(b.start),z=sx(b.start+b.width),left=Math.max(x,2),right=Math.min(z,w-2),available=right-left-4,mid=(left+right)*.5;
     b.background.setAttribute("x",x);b.background.setAttribute("width",Math.max(0,z-x));b.background.setAttribute("height",h);
@@ -219,23 +224,25 @@ function animate(x,y,k,motion=true,ky=k){
   frame=requestAnimationFrame(step);
 }
 function focusBand(b){
-  if(hasFilter()&&!eraStories().some(n=>periodIndex(n)===b.index))return;
+  if(hasFilter()&&!matchingStories().some(n=>periodIndex(n)===b.index))return;
   const isActive=activeBand===b;
   activeBand=isActive?null:b;
   if(state.id){state.id=null;state.trail=[];url();drawIntro()}
   $("selection-status").textContent=isActive?"ズームを戻しました。":b.label+"に拡大しました。";
+  $("timeline-jump").value=isActive?"":String(b.index);
   if(isActive)go();
   else animate(b.start+b.width/2,.5,clamp(.94/b.width,1,4.5),true,1);
 }
 function go(motion=true,zoom=true){
   activeBand=null;
+  $("timeline-jump").value="";
   const n=current();
   if(n){
     const min=w<660?1.7:1.32;
     animate(n.x,n.y,zoom?Math.max(view.k,min):view.k,motion,zoom?Math.max(view.ky,min):view.ky);
   }
   else if(hasFilter()){
-    const selected=eraStories();
+    const selected=matchingStories();
     if(!selected.length){animate(.5,.5,1,motion);return;}
     const lo=Math.min(...selected.map(n=>n.x)), hi=Math.max(...selected.map(n=>n.x));
     animate((lo+hi)/2,.5,clamp(.75/Math.max(.16,hi-lo),1,4.5),motion,1);
@@ -243,14 +250,14 @@ function go(motion=true,zoom=true){
   else animate(.5,.5,1,motion);
 }
 function reset(){
-  state.id=null;state.category="all";state.era="all";state.q="";state.trail=[];url();drawControls();drawIntro();go();
+  state.id=null;state.category="all";state.q="";state.trail=[];url();drawControls();drawIntro();go();
   $("selection-status").textContent="全期間の関連図を表示しました。";
 }
 function openStory(id,fromDetails=false){
   if(!byId.has(id))return;
-  if(state.id!==id)state.trail.push({id:state.id,category:state.category,era:state.era,q:state.q});
+  if(state.id!==id)state.trail.push({id:state.id,category:state.category,q:state.q});
   if(hasFilter()&&!matches(byId.get(id))){
-    state.era="all";state.q="";
+    state.q="";
     if(!categoryMatches(byId.get(id)))state.category="all";
   }
   state.id=id;url();drawControls();drawDetails(current());go();
@@ -264,12 +271,18 @@ function back(){
   go();
 }
 function drawControls(){
-  const era=$("era-filter");
-  era.value=state.era;
-  $("era-count").textContent=state.era==="all"||hasSearch()?"":eraStories().length+"話";
+  const isStandard=state.timeline==="standard",isJapan=state.timeline==="japan";
+  for(const b of document.querySelectorAll("[data-timeline]"))b.setAttribute("aria-pressed",String(b.dataset.timeline===state.timeline));
+  $("timeline-note").hidden=isStandard;
+  $("timeline-note").textContent=isJapan?"世界の話も、同じ年代の日本の時代に並べています。区切りの年は目安です。":"石器・金属器の時代は地域によって異なります。年はこのマップの目安です。";
+  const jump=$("timeline-jump");
+  $("timeline-jump-wrap").hidden=isStandard;
+  jump.replaceChildren(new Option("時代と年の範囲を選ぶ",""));
+  for(const b of bands)jump.add(new Option(b.label+"｜"+b.range.wide,String(b.index)));
+  if(activeBand)jump.value=String(activeBand.index);
   const search=$("story-search");if(search.value!==state.q)search.value=state.q;
   $("search-clear").hidden=!state.q;
-  $("search-count").textContent=hasSearch()?eraStories().length+"話":"";
+  $("search-count").textContent=hasSearch()?matchingStories().length+"話":"";
   const cs=$("categories");cs.replaceChildren();
   for(const c of [{id:"all",label:"すべて"},...model.categories]){
     const b=bt(c.label,()=>{
@@ -288,9 +301,8 @@ function drawIntro(){
   const p=el("div",undefined,"intro");p.append(el("h2","どの話から見てみる？"),el("p","地図の点を押すと、その話が地図の中央に移動します。"));
   const f=el("div",undefined,"featured");
   if(hasFilter()){
-    const stories=eraStories(), label=$("era-filter").selectedOptions[0]?.textContent??"この時代";
-    const heading=hasSearch()?"「"+state.q.trim()+"」の検索結果":label+"の話";
-    p.replaceChildren(el("h2",heading),el("p",stories.length?"地図の点か、下の話を選べます。":"見つかりませんでした。検索する言葉や、時代・カテゴリを変えてみてね。"));
+    const stories=matchingStories(), heading="「"+state.q.trim()+"」の検索結果";
+    p.replaceChildren(el("h2",heading),el("p",stories.length?"地図の点か、下の話を選べます。":"見つかりませんでした。検索する言葉か、カテゴリを変えてみてね。"));
     for(const item of stories)f.append(bt(item.title,()=>openStory(item.id,true),"pill"));
   }else for(const item of model.featured)f.append(bt(item.label,()=>openStory(item.id,true),"pill"));
   $("details").replaceChildren(p,f);
@@ -595,19 +607,30 @@ function setInput(){
     if(q===state.q)return;
     state.q=q;state.id=null;state.trail=[];
     drawControls();drawIntro();url(first);go();
-    $("selection-status").textContent=hasSearch()?"該当する話は"+eraStories().length+"話です。":"検索を解除しました。";
+    $("selection-status").textContent=hasSearch()?"該当する話は"+matchingStories().length+"話です。":"検索を解除しました。";
   };
   search.addEventListener("input",e=>{if(!e.isComposing)searchFor(search.value,!hasSearch())});
   search.addEventListener("compositionend",()=>searchFor(search.value,!hasSearch()));
   search.addEventListener("keydown",e=>{if(e.key==="Escape"&&!e.isComposing&&search.value){e.preventDefault();searchFor("",true);}});
   $("search-clear").onclick=()=>{searchFor("",true);search.focus();};
-  $("era-filter").disabled=false;
-  $("era-filter").addEventListener("change",e=>{
-    if(!ERA_OPTIONS.has(e.target.value))return;
-    state.era=e.target.value;state.id=null;state.trail=[];
-    url();drawControls();drawIntro();go();
-    $("selection-status").textContent=e.target.selectedOptions[0].textContent+"。"+eraStories().length+"話。";
-  });
+  for(const button of document.querySelectorAll("[data-timeline]")){
+    button.disabled=false;
+    button.onclick=()=>{
+      const next=button.dataset.timeline;
+      if(!Object.hasOwn(TIMELINES,next)||next===state.timeline)return;
+      state.timeline=next;activeBand=null;
+      url();makeLayout();buildGraph();drawControls();go(false);
+      $("selection-status").textContent=button.textContent+"の年表を表示しました。";
+    };
+  }
+  $("timeline-jump").onchange=e=>{
+    if(e.target.value===""){go();return;}
+    const band=bands[Number(e.target.value)];
+    if(band){
+      if(activeBand===band)activeBand=null;
+      focusBand(band);
+    }
+  };
   $("reset").onclick=reset;$("zoom-in").onclick=()=>setZoom(1.34);$("zoom-out").onclick=()=>setZoom(1/1.34);
   d.addEventListener("pointerdown",e=>{
     if(e.button!==0||!e.isPrimary)return;
@@ -627,7 +650,7 @@ function setInput(){
   function finish(e){if(drag&&drag.id===e.pointerId){drag=null;d.classList.remove("dragging");setTimeout(()=>{suppressClick=false},0)}}
   d.addEventListener("pointerup",finish);d.addEventListener("pointercancel",finish);
   d.addEventListener("pointerleave",e=>{if(drag&&!drag.started)finish(e)});
-  addEventListener("popstate",()=>{state.trail=[];readURL();drawControls();if(current())drawDetails(current());else drawIntro();go()});
+  addEventListener("popstate",()=>{const before=state.timeline;state.trail=[];readURL();if(before!==state.timeline){makeLayout();buildGraph();}drawControls();if(current())drawDetails(current());else drawIntro();go()});
 }
 async function init(){
   try{
