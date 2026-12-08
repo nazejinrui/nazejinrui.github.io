@@ -1,0 +1,755 @@
+"use strict";
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x};
+const bt=(text,fn,cls)=>{const b=el("button",text,cls);b.type="button";b.addEventListener("click",fn);return b};
+const svg=(tag,attrs={})=>{const x=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,v);return x};
+const sort=(a,b)=>a.sortYear-b.sortYear||a.id-b.id;
+const PERIODS=[["人類のはじまり","人類史",-15000],["先史","先史",-3200],["古代","古代",600],["中世","中世",1500],["近世","近世",1800],["近代","近代",1945],["現代","現代",Infinity]];
+// The history bands are approximate guideposts, not a universal periodization.
+// Display-only reference bands. Archaeological periods overlap and differ between regions.
+const DETAIL_PERIODS=[
+  ["旧石器時代","旧石器",-10000],["中石器時代","中石器",-8000],["新石器時代","新石器",-3300],
+  ["青銅器時代","青銅器",-1200],["鉄器時代","鉄器",-500],
+  ...PERIODS.slice(2)
+];
+const JAPAN_PERIODS=[
+  ["縄文以前","縄文前",-14000],["縄文時代","縄文",-800],["弥生時代","弥生",250],["古墳時代","古墳",592],
+  ["飛鳥時代","飛鳥",710],["奈良時代","奈良",794],["平安時代","平安",1185],["鎌倉時代","鎌倉",1333],
+  ["建武・南北朝","南北朝",1392],["室町時代","室町",1573],["安土桃山時代","桃山",1603],["江戸時代","江戸",1868],
+  ["明治","明治",1912],["大正","大正",1926],["昭和","昭和",1989],["平成","平成",2019],["令和","令和",Infinity]
+];
+const TIMELINES={standard:PERIODS,detailed:DETAIL_PERIODS,japan:JAPAN_PERIODS};
+const timeline=()=>TIMELINES[state.timeline];
+const periodIndex=(n,periods=timeline())=>periods.findIndex(p=>n.sortYear<p[2]);
+const categoryMatches=n=>state.category==="all"||n.categories.includes(state.category);
+const normalizeSearch=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\u30A1-\u30F6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
+const searchWords=()=>normalizeSearch(state.q).trim().split(/\s+/).filter(Boolean);
+const searchIndex=new Map;
+const hasSearch=()=>Boolean(state.q.trim());
+const hasFilter=hasSearch;
+const matches=n=>categoryMatches(n)&&searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
+const strictMatch=n=>!hasFilter()||matches(n);
+const matchingStories=()=>model.nodes.filter(matches).sort(sort);
+function guideYear(y){
+  if(y>=0)return y+"年";
+  const n=-y;
+  return "紀元前"+(n>=10000?Math.floor(n/10000)+"万"+(n%10000||""):n)+"年";
+}
+const periodRange=(start,end)=>{
+  if(!Number.isFinite(start))return {wide:guideYear(end)+"ごろまで",narrow:["〜紀元前",guideYear(end).replace("紀元前","")]};
+  if(!Number.isFinite(end))return {wide:guideYear(start)+"〜現在",narrow:[guideYear(start)+"〜"]};
+  const a=guideYear(start), b=start<0&&end<0?(-end)+"年":guideYear(end);
+  const wide=a+"〜"+(start<0&&end>=0?"西暦":"")+b+"ごろ";
+  return {wide,narrow:[(start===-15000?"紀元前1.5万年":a)+"〜",b]};
+};
+const d=$("viewport"), g=$("graph");
+const reduced=matchMedia("(prefers-reduced-motion: reduce)");
+const state={id:null,category:"all",timeline:"standard",q:"",trail:[]};
+const view={x:.5,y:.5,k:1,ky:1};
+let activeBand=null;
+const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760"};
+const getCat=id=>byCat.get(id);
+const linkKind=e=>e.kind==="influence"?"影響・伝播":"共通点";
+const neighbor=(e,id)=>e.sourceId===id?e.targetId:e.sourceId;
+const links=id=>edgesById.get(id)||[];
+const current=()=>byId.get(state.id);
+const color=n=>paintColors[n.categories[0]]??getCat(n.categories[0]).color;
+const hash=id=>"#story-"+id;
+let model, byId, byCat, edgesById, bands=[], points=[], art=[], relationships=[], w=1, h=1, frame=0, drag=null, suppressClick=false;
+function url(push=true){
+  const filter=new URLSearchParams;
+  if(hasSearch()||state.timeline!=="standard"||(state.id&&state.category!=="all")){
+    if(state.timeline!=="standard")filter.set("view",state.timeline);
+    if(hasSearch())filter.set("q",state.q.trim());
+    if(state.category!=="all")filter.set("category",state.category);
+    if(state.id)filter.set("story",state.id);
+  }
+  const next=filter.size?"#"+filter:(state.id?hash(state.id):(state.category==="all"?"": "#category-"+encodeURIComponent(state.category)));
+  if(location.hash===next)return;
+  history[push?"pushState":"replaceState"](null,"",location.pathname+location.search+next);
+}
+function readURL(){
+  const s=/^#story-(\d+)$/.exec(location.hash);
+  state.id=s&&byId.has(Number(s[1]))?Number(s[1]):null;
+  const c=model.categories.find(c=>"#category-"+encodeURIComponent(c.id)===location.hash);
+  state.category=c?.id??"all";
+  state.timeline="standard";state.q="";
+  if(/^#(?:view|q|era|category)=/.test(location.hash)){
+    const p=new URLSearchParams(location.hash.slice(1));
+    const category=p.get("category"), id=Number(p.get("story"));
+    if(Object.hasOwn(TIMELINES,p.get("view")))state.timeline=p.get("view");
+    state.q=(p.get("q")??"").slice(0,100);
+    if(model.categories.some(c=>c.id===category))state.category=category;
+    // A category highlights nodes without hiding them unless there is also a search.
+    if(byId.has(id)&&(!hasFilter()||matches(byId.get(id))))state.id=id;
+  }
+}
+function makeLayout(){
+  const periods=timeline(),grouped=periods.map(()=>[]);
+  for(const n of [...model.nodes].sort(sort)) grouped[periodIndex(n,periods)].push(n);
+  const weights=grouped.map(ns=>1+Math.sqrt(ns.length)*(state.timeline==="japan"?.25:.44)), total=weights.reduce((a,b)=>a+b,0);
+  let acc=.012;
+  const lane=new Map(model.categories.map((c,i)=>[c.id,.255+i*.57/Math.max(1,model.categories.length-1)]));
+  bands=periods.map((p,i)=>{
+    const width=weights[i]*.976/total,start=acc;acc+=width;
+    const ns=grouped[i], ys=new Map();
+    for(let j=0;j<ns.length;j++){
+      const n=ns[j], x=start+width*(.15+.70*(ns.length===1?.5:j/(ns.length-1)));
+      const row=n.categories[0],index=ys.get(row)??0;ys.set(row,index+1);
+      // Alternate the subrows so neighbouring nodes in a lane never share a dense horizontal line.
+      const variants=[0,-.050,.055,-.09,.090];
+      n.x=x;n.y=Math.max(.17,Math.min(.905,(lane.get(row)??.50)+variants[index%variants.length]));
+    }
+    return {start,width,index:i,label:p[0],short:p[1],count:ns.length,range:periodRange(periods[i-1]?.[2]??-Infinity,p[2])};
+  });
+}
+function buildGraph(){
+  g.replaceChildren();
+  const axis=svg("g",{"aria-hidden":"true"}), edges=svg("g",{"aria-hidden":"true"}), nodes=svg("g");
+  const headings=svg("g",{"aria-label":"年代を選んで拡大"});
+  g.append(axis,edges,nodes,headings);
+  for(const [i,b] of bands.entries()){
+    b.background=svg("rect",{fill:i%2?"#f7f9fa":"#fff"});
+    b.sep=svg("line",{class:"era-separator"});b.text=svg("text",{class:"era-title","text-anchor":"middle",y:22});
+    b.years=[34,45].map(y=>svg("text",{"text-anchor":"middle",y,fill:"#556576","paint-order":"stroke",stroke:"#fff","stroke-width":"2.7","stroke-linejoin":"round"}));
+    b.text.setAttribute("paint-order","stroke");
+    b.text.setAttribute("stroke","#fff");
+    b.text.setAttribute("stroke-width","2.7");
+    b.text.setAttribute("stroke-linejoin","round");
+    axis.append(b.background,b.sep);
+    b.button=svg("g",{class:"era-button",role:"button",tabindex:0,"aria-label":b.label+"、"+b.range.wide,"aria-pressed":"false","data-era":i});
+    b.hit=svg("rect",{class:"era-hit",y:3,height:48,rx:7});
+    b.button.append(b.hit,b.text,...b.years);
+    b.button.addEventListener("click",e=>{if(!suppressClick)focusBand(b);e.stopPropagation()});
+    b.button.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();if(!e.repeat)focusBand(b)}});
+    headings.append(b.button);
+  }
+  relationships=model.edges.map(e=>{
+    const line=svg("path",{class:"edge "+e.kind});edges.append(line);
+    const a=e.kind==="influence"?svg("path",{class:"arrow"}):null;if(a)edges.append(a);
+    return {e,line,a};
+  });
+  points=[...model.nodes].sort(sort).map(n=>{
+    const node=svg("g",{class:"node",role:"button",tabindex:0,"aria-pressed":"false","aria-label":n.title+"、"+n.era,"data-node":n.id});
+    const title=svg("title");title.textContent=n.title+"｜"+n.era;
+    const hit=svg("circle",{class:"hit",r:14}), halo=svg("circle",{class:"halo",r:11}), dot=svg("circle",{class:"point",r:6});
+    const t=svg("text",{class:"node-label",x:11,y:4,"aria-hidden":"true"});t.textContent=n.title;
+    node.style.setProperty("--tone",color(n));node.append(title,halo,dot,t,hit);
+    node.addEventListener("click",ev=>{if(!suppressClick)openStory(n.id);ev.stopPropagation()});
+    node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openStory(n.id)}});
+    nodes.append(node);return {n,node,hit,halo,dot,t};
+  });
+  art=points;
+}
+const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
+const sx=x=>w*(.5+(x-view.x)*view.k);
+const sy=y=>h*(.5+(y-view.y)*view.ky);
+function fitHeading(node,label,x,width,base){
+  const chars=[...label].reduce((sum,c)=>sum+(/[\x20-\x7e]/.test(c)?.58:1),0);
+  const visible=Boolean(label)&&width>=23;
+  node.setAttribute("visibility",visible?"visible":"hidden");
+  if(!visible)return;
+  node.textContent=label;
+  node.setAttribute("x",x);
+  node.style.fontSize=Math.max(7.5,Math.min(base,width/Math.max(1,chars)))+"px";
+  if(chars*7.5>width){node.setAttribute("textLength",width);node.setAttribute("lengthAdjust","spacingAndGlyphs");}
+  else{node.removeAttribute("textLength");node.removeAttribute("lengthAdjust");}
+}
+function draw(){
+  const active=state.id, nearby=new Set(active?links(active).map(e=>neighbor(e,active)):[]);
+  const mobile=w<660;
+  const periodHasMatches=hasFilter()?new Set(matchingStories().map(n=>periodIndex(n))):null;
+  for(const b of bands){
+    const x=sx(b.start),z=sx(b.start+b.width),left=Math.max(x,2),right=Math.min(z,w-2),available=right-left-4,mid=(left+right)*.5;
+    b.background.setAttribute("x",x);b.background.setAttribute("width",Math.max(0,z-x));b.background.setAttribute("height",h);
+    b.sep.setAttribute("x1",x);b.sep.setAttribute("x2",x);b.sep.setAttribute("y2",h);
+    b.button.setAttribute("visibility",available>=23?"visible":"hidden");
+    const navigable=!periodHasMatches||periodHasMatches.has(b.index);
+    b.button.setAttribute("aria-disabled",String(!navigable));
+    b.button.setAttribute("tabindex",available>=23&&navigable?"0":"-1");
+    b.button.setAttribute("aria-pressed",String(b===activeBand));
+    b.hit.setAttribute("x",left);b.hit.setAttribute("width",Math.max(0,right-left));
+    fitHeading(b.text,available<100?b.short:b.label,mid,available,mobile?10:12);
+    const lines=available<145?b.range.narrow:[b.range.wide];
+    b.years.forEach((line,i)=>fitHeading(line,lines[i]??"",mid,available,mobile?9:10));
+  }
+  for(const {e,line,a} of relationships){
+    const from=byId.get(e.sourceId),to=byId.get(e.targetId);
+    const x=sx(from.x),y=sy(from.y),z=sx(to.x),v=sy(to.y),middle=(x+z)/2;
+    const direct=e.sourceId===active||e.targetId===active;
+    const classes=[direct?"active":active?"dim":"",!direct&&!matches(from)&&!matches(to)?"filtered":""].join(" ");
+    const hidden=!strictMatch(from)||!strictMatch(to);
+    line.classList.toggle("era-excluded",hidden);
+    line.setAttribute("class","edge "+e.kind+" "+classes+(hidden?" era-excluded":""));
+    line.setAttribute("d","M"+x+" "+y+" C"+middle+" "+y+","+middle+" "+v+","+z+" "+v);
+    if(a){
+      const dx=z-x,dy=v-y,L=Math.hypot(dx,dy)||1,ax=dx/L,ay=dy/L;
+      const tx=z-11*ax,ty=v-11*ay, bx=tx-7*ax,by=ty-7*ay;
+      a.setAttribute("class","arrow "+classes+(hidden?" era-excluded":""));a.setAttribute("d","M"+tx+" "+ty+" L"+(bx-3*ay)+" "+(by+3*ax)+" L"+(bx+3*ay)+" "+(by-3*ax)+" Z");
+    }
+  }
+  const placements=[];
+  for(const p of art){
+    const {n,node,dot,hit,t}=p, selected=n.id===active, direct=nearby.has(n.id);
+    const x=sx(n.x),y=sy(n.y),visible=x>6&&x<w-6&&y>54&&y<h-7;
+    const excluded=!strictMatch(n);
+    node.setAttribute("transform","translate("+x+" "+y+")");
+    node.setAttribute("class",["node",selected?"selected":active&&!direct?"dim":"",!selected&&!direct&&!matches(n)?"filtered":"",visible?"":"offscreen",excluded?"era-excluded":""].join(" "));
+    node.setAttribute("aria-pressed",String(selected));node.setAttribute("tabindex",visible&&!excluded?"0":"-1");
+    dot.setAttribute("r",selected?"7.5":mobile?"4.4":"5.7");hit.setAttribute("r",mobile?"12":"15");
+    t.classList.add("omit");
+    // Selected and connected labels win, but every node dot is still drawn.
+    if(visible&&!excluded&&(selected||matches(n)||direct)){
+      const width=Math.min(mobile?139:210,n.title.length*(selected?(mobile?12:13):(mobile?9.5:11.4))+8),left=x+13+width>w-4;
+      const rect={l:left?x-12-width:x+12,r:left?x-12:x+12+width,u:y-10,b:y+10};
+      placements.push({p,x,y,width,left,rect,rank:selected?100:direct?80:model.featured.some(f=>f.id===n.id)?30:10});
+    }
+  }
+  const used=[];
+  for(const {p,left,rect,rank} of placements.sort((a,b)=>b.rank-a.rank)){
+    if(rank!==100&&(rect.l<4||rect.r>w-4||used.some(r=>rect.l<r.r+4&&rect.r>r.l-4&&rect.u<r.b&&rect.b>r.u)))continue;
+    p.t.setAttribute("x",left?"-12":"12");p.t.setAttribute("text-anchor",left?"end":"start");
+    p.t.classList.remove("omit");used.push(rect);
+  }
+}
+function animate(x,y,k,motion=true,ky=k){
+  cancelAnimationFrame(frame);frame=0;
+  if(!motion||reduced.matches){Object.assign(view,{x,y,k,ky});draw();return}
+  const first={...view}, start=performance.now();
+  const step=t=>{
+    const p=clamp((t-start)/540,0,1), f=1-(1-p)**3;
+    view.x=first.x+(x-first.x)*f;view.y=first.y+(y-first.y)*f;view.k=first.k+(k-first.k)*f;view.ky=first.ky+(ky-first.ky)*f;
+    draw();
+    if(p<1)frame=requestAnimationFrame(step);else frame=0;
+  };
+  frame=requestAnimationFrame(step);
+}
+function focusBand(b){
+  if(hasFilter()&&!matchingStories().some(n=>periodIndex(n)===b.index))return;
+  const isActive=activeBand===b;
+  activeBand=isActive?null:b;
+  if(state.id){state.id=null;state.trail=[];url();drawIntro()}
+  $("selection-status").textContent=isActive?"ズームを戻しました。":b.label+"に拡大しました。";
+  $("timeline-jump").value=isActive?"":String(b.index);
+  if(isActive)go();
+  else animate(b.start+b.width/2,.5,clamp(.94/b.width,1,4.5),true,1);
+}
+function go(motion=true,zoom=true){
+  activeBand=null;
+  $("timeline-jump").value="";
+  const n=current();
+  if(n){
+    const min=w<660?1.7:1.32;
+    animate(n.x,n.y,zoom?Math.max(view.k,min):view.k,motion,zoom?Math.max(view.ky,min):view.ky);
+  }
+  else if(hasFilter()){
+    const selected=matchingStories();
+    if(!selected.length){animate(.5,.5,1,motion);return;}
+    const lo=Math.min(...selected.map(n=>n.x)), hi=Math.max(...selected.map(n=>n.x));
+    animate((lo+hi)/2,.5,clamp(.75/Math.max(.16,hi-lo),1,4.5),motion,1);
+  }
+  else animate(.5,.5,1,motion);
+}
+function reset(){
+  state.id=null;state.category="all";state.q="";state.trail=[];url();drawControls();drawIntro();go();
+  $("selection-status").textContent="全期間の関連図を表示しました。";
+}
+function scrollToSection(section,target=section){
+  target.focus({preventScroll:true});
+  section.scrollIntoView({block:"start",behavior:reduced.matches?"instant":"smooth"});
+}
+function scrollToStory(){
+  const title=$("story-title");
+  if(title)scrollToSection($("details"),title);
+}
+function returnToMap(){
+  scrollToSection(d,art.find(p=>p.n.id===state.id&&p.node.getAttribute("tabindex")==="0")?.node??d);
+}
+function openStory(id){
+  if(!byId.has(id))return;
+  if(state.id!==id)state.trail.push({id:state.id,category:state.category,q:state.q});
+  if(hasFilter()&&!matches(byId.get(id))){
+    state.q="";
+    if(!categoryMatches(byId.get(id)))state.category="all";
+  }
+  state.id=id;url();drawControls();drawDetails(current());go();
+  $("selection-status").textContent=current().title+"を選択しました。";
+  scrollToStory();
+}
+function back(){
+  const prev=state.trail.pop();if(!prev)return;
+  Object.assign(state,prev);url();drawControls();
+  if(current())drawDetails(current());else drawIntro();
+  go();
+  if(current())scrollToStory();
+  else returnToMap();
+}
+function drawControls(){
+  const isStandard=state.timeline==="standard",isJapan=state.timeline==="japan";
+  for(const b of document.querySelectorAll("[data-timeline]"))b.setAttribute("aria-pressed",String(b.dataset.timeline===state.timeline));
+  $("timeline-note").hidden=isStandard;
+  $("timeline-note").textContent=isJapan?"世界の話も、同じ年代の日本の時代に並べています。区切りの年は目安です。":"石器・金属器の時代は地域によって異なります。年はこのマップの目安です。";
+  const jump=$("timeline-jump");
+  $("timeline-jump-wrap").hidden=isStandard;
+  jump.replaceChildren(new Option("時代と年の範囲を選ぶ",""));
+  for(const b of bands)jump.add(new Option(b.label+"｜"+b.range.wide,String(b.index)));
+  if(activeBand)jump.value=String(activeBand.index);
+  const search=$("story-search");if(search.value!==state.q)search.value=state.q;
+  $("search-clear").hidden=!state.q;
+  $("search-count").textContent=hasSearch()?matchingStories().length+"話":"";
+  const cs=$("categories");cs.replaceChildren();
+  for(const c of [{id:"all",label:"すべて"},...model.categories]){
+    const b=bt(c.label,()=>{
+      state.category=c.id;
+      if(state.id&&!matches(current())){state.id=null;state.trail=[];drawIntro();go()}
+      else if(!state.id&&hasFilter()){drawIntro();go()}
+      else draw();
+      url();drawControls();
+      [...cs.children].find(node=>node.dataset.category===c.id)?.focus({preventScroll:true});
+    },"pill");
+    b.dataset.category=c.id;b.setAttribute("aria-pressed",String(state.category===c.id));
+    const dot=el("span",undefined,"dot");dot.style.setProperty("--tone",paintColors[c.id]??c.color??"#627788");dot.setAttribute("aria-hidden","true");b.prepend(dot);cs.append(b);
+  }
+}
+function drawIntro(){
+  const p=el("div",undefined,"intro");p.append(el("h2","どの話から見てみる？"),el("p","地図の点を押すと、その話の説明に移動します。"));
+  const f=el("div",undefined,"featured");
+  if(hasFilter()){
+    const stories=matchingStories(), heading="「"+state.q.trim()+"」の検索結果";
+    p.replaceChildren(el("h2",heading),el("p",stories.length?"地図の点か、下の話を選べます。":"見つかりませんでした。検索する言葉か、カテゴリを変えてみてね。"));
+    for(const item of stories)f.append(bt(item.title,()=>openStory(item.id),"pill"));
+  }else for(const item of model.featured)f.append(bt(item.label,()=>openStory(item.id),"pill"));
+  $("details").replaceChildren(p,f);
+}
+const artFor={gum:"assets/images/stories/art-gum.svg",bread:"assets/images/stories/art-bread.svg",jar:"assets/images/stories/art-jar.svg",stone:"assets/images/stories/art-stone.svg",home:"assets/images/stories/art-home.svg"};
+
+const pictureNotes={
+  52:["どっちが おおい？","雪原の左と右にいるマンモスのくらべっこ。","かぞえてみよう。","左に4頭、右に8頭。右が4頭多いね。これは数くらべのための想像図だよ。"],
+  38:["1つに ゆび1本","3本の指に、それぞれ木の実を1つずつ対応させる図。","木の実1つにつき、ゆびを1本使ってみよう。"],
+  51:["ほねに しるしを のこす","骨の表面にある刻み目のイメージ。","刻み目をつけると、あとで見直せるね。これは仕組みを示す図で、本物の刻み目の数や形とはちがうよ。"],
+  53:["3と6、4と8、5と10","イシャンゴの骨の一列で報告された刻みのまとまりを、3組に分けて描いた図。","右は左の何ばいかな？","右はどれも2ばい。昔の人がそれを計算したかは分からないよ。図は刻みのまとまりだけを抜き出したものだよ。"],
+  40:["こまで かずを のこす","粘土の丸い駒と円すい形の駒を並べたイメージ。","形がちがうと分けやすいね。これは駒の形のイメージで、実物を写した絵ではないよ。"]
+};
+function pictureFor(id){
+  const spec=pictureNotes[id];
+  if(!spec)return null;
+  const [title,alt,caption,answer]=spec;
+  const fig=el("figure",undefined,"story-picture"), s=svg("svg",{viewBox:"0 0 400 188",role:"img","aria-label":alt});
+  const add=(tag,attrs,parent=s)=>{const part=svg(tag,attrs);parent.append(part);return part};
+  const rect=(x,y,w,h,fill,rx=12)=>add("rect",{x,y,width:w,height:h,rx,fill});
+  const circle=(cx,cy,r,fill,parent=s)=>add("circle",{cx,cy,r,fill},parent);
+  const path=(d,fill,stroke="none",sw=1,parent=s)=>add("path",{d,fill,stroke,"stroke-width":sw,"stroke-linecap":"round","stroke-linejoin":"round"},parent);
+  const label=(content,x,y,fill="#254a4a",size=15)=>{
+    const t=add("text",{x,y,fill,"font-size":size,"font-weight":800,"text-anchor":"middle"});
+    t.textContent=content;
+  };
+  if(id===52){
+    const mammoth=(x,y)=>{
+      const g=add("g",{class:"drawn-mammoth",transform:"translate("+x+" "+y+") scale(.72)"});
+      add("ellipse",{cx:23,cy:42,rx:24,ry:3.5,fill:"#abc7d2",opacity:.55},g);
+      path("M6 20Q1 31 2 34M13 29v9M20 30v9M30 29v9M36 27v10","none","#755141",6,g);
+      path("M6 25Q5 5 22 7Q29 6 35 12Q47 10 47 23Q47 31 38 32L32 35L27 32L22 35L17 32L12 34Z","#a26c4f","#664636",1.6,g);
+      path("M44 22Q42 34 50 33Q53 32 53 29","none","#a26c4f",5,g);
+      path("M39 26Q49 29 52 22Q52 32 41 31Z","#fff6de","#765644",.6,g);
+      circle(41,20,1.5,"#28201b",g);circle(34,21,4,"#855840",g);
+      path("M14 15l-2 7m7-9l-2 11m7-13l-2 9","none","#bb896b",1.2,g);
+    };
+    for(const [x,count] of [[8,4],[204,8]]){
+      rect(x,8,188,170,"#e5f3f7");
+      path("M"+(x+4)+" 91l39-35 28 24 31-30 65 46","none","#b3d6df",2);
+      label(x===8?"ひだり":"みぎ",x+94,35);
+      for(let i=0;i<count;i++){
+        const cols=count===4?2:4;
+        mammoth(x+12+(i%cols)*(count===4?44:42)+(count===4?35:0),59+Math.floor(i/cols)*49);
+      }
+    }
+  }else if(id===38){
+    rect(8,8,384,170,"#fff4df");
+    const g=add("g",{transform:"translate(48 5)"});
+    path("M65 165v-24l-18-25-16-31q-4-9 3-13 7-4 13 4l15 19V35q0-10 8-10t8 9v48h6V19q0-10 8-10t8 10v61h6V28q0-10 8-10t8 10v57h6V53q0-8 7-8t8 8v58q0 20-16 33v21Z","#f5bf91","#915b3c",2,g);
+    for(const [i,x,y,yd] of [[1,118,35,43],[2,140,24,89],[3,162,33,135]]){
+      path("M"+(x+9)+" "+y+" Q200 "+y+" 235 "+yd,"none","#d3a16e",1.5);
+      circle(x,y,9,"#8f4c32");label(String(i),x,y+4,"#fff",11);
+      add("ellipse",{cx:263,cy:yd,rx:11,ry:8,fill:"#b87742",stroke:"#77512d",transform:"rotate(-22 263 "+yd+")"});
+      path("M271 "+(yd-5)+"q3-4 7-3","none","#52754d",2);
+      label(String(i),301,yd+5);
+    }
+  }else if(id===51){
+    rect(8,8,384,170,"#f4eee3");
+    path("M87 108q-24 5-32-11-11-10-3-25 7-16 26-13 13 2 24 12 105 3 196-19 22-7 33 8 14 8 12 22-1 20-24 21-11 0-25-5-86 7-195 3-7 5-12 7Z","#dfbd90","#8e694b",2);
+    path("M112 89q87 6 170-13","none","#f2d8af",6);
+    for(let i=0;i<7;i++)path("M"+(162+12*i)+" "+(73-i)+"l-4 21","none","#825a3c",2.6);
+    path("M203 104v24","none","#8e694b",1.5);label("きざみ目",203,152,"#684b3b");
+  }else if(id===53){
+    rect(8,8,384,170,"#f4eee3");
+    for(const [i,n] of [3,4,5].entries()){
+      const y=22+i*52;rect(27,y,346,42,"#ead1af",11);
+      for(const [start,k] of [[54,n],[206,n*2]]){
+        for(let j=0;j<k;j++)path("M"+(start+j*12)+" "+(y+12)+"l-2 17","none","#744933",2.6);
+      }
+      label("→",170,y+28,"#744933",18);
+    }
+  }else if(id===40){
+    rect(8,8,384,170,"#f6eee5");
+    for(const [x,count] of [[43,3],[244,2]])for(let i=0;i<count;i++){
+      const cx=x+i*53;
+      add("ellipse",{cx,cy:119,rx:19,ry:5,fill:"#a5634d",opacity:.21});
+      if(count===3){circle(cx,97,19,"#b76a4d");path("M"+(cx-12)+" 93q5-11 14-10","none","#dc9b73",3);}
+      else{path("M"+(cx-18)+" 109l15-38q4-7 8 1l14 37q-16 17-37 0Z","#b76a4d","#824731",1.5);path("M"+(cx-9)+" 102l10-24","none","#dc9b73",2.4);}
+    }
+    label("まるい こま",95,150,"#684533");
+    label("とがった こま",272,150,"#684533");
+  }
+  const description=el("figcaption",caption);
+  fig.append(el("h3",title,"picture-title"),s,description);
+  if(answer){const reveal=el("details",undefined,"picture-answer");reveal.append(el("summary","こたえを みる"),el("p",answer));fig.append(reveal)}
+  return fig;
+}
+
+// Each person has one profile, shared by all of their stories.
+const peopleByStory={"72":["euler","fermat"],"73":["newton"],"74":["pythagoras"],"69":["euler"],"70":["babbage"],"71":["lovelace","babbage"],"67":["taniyama","shimura"],"68":["pascal"],"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann","euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat","taniyama","shimura"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler","riemann"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
+const peopleCards={
+  "babbage":{"n":"チャールズ・バベッジ","date":"1791〜1871年 · イギリス","desc":"指示を変えれば別の計算ができる、歯車式の機械を設計した。","portrait":"assets/images/people/portrait-babbage.svg"},
+  "lovelace":{"n":"エイダ・ラブレス","date":"1815〜1852年 · イギリス","desc":"未完成の解析機関に、どう計算させるかを注釈に書き残した。","portrait":"assets/images/people/portrait-lovelace.svg"},
+  "taniyama":{"n":"谷山豊","date":"1927〜1958年 · 日本","desc":"別々に見える楕円曲線とモジュラー形式が、つながるのではないかと考えた。","portrait":"assets/images/people/portrait-taniyama.svg"},
+  "shimura":{"n":"志村五郎","date":"1930〜2019年 · 日本","desc":"谷山豊と研究し、楕円曲線とモジュラー形式を結ぶ予想を発展させた。","portrait":"assets/images/people/portrait-shimura.svg"},
+  "pascal":{"n":"ブレーズ・パスカル","date":"1623〜1662年 · フランス","desc":"勝負を途中でやめたら、賞金をどう分ける？ フェルマーと手紙で考えた。","portrait":"assets/images/people/portrait-pascal.svg"},
+  "leibniz":{"n":"ゴットフリート・ライプニッツ","date":"1646〜1716年 · ドイツ","desc":"小さな変化から曲がった線の傾きを調べ、微分の方法を1684年に発表した。","portrait":"assets/images/people/portrait-leibniz.jpg"},
+  "nightingale":{"n":"フローレンス・ナイチンゲール","date":"1820〜1910年 · イギリス","desc":"病気の被害を数字と花びらのような図で伝えた。","portrait":"assets/images/people/portrait-nightingale.jpg"},
+"thales":{"n":"タレス","date":"紀元前6世紀ごろ · ミレトス","desc":"影の長さを比べてピラミッドを測った、と伝わる。","portrait":"assets/images/people/portrait-thales.jpg"},
+"euclid":{"n":"ユークリッド","date":"紀元前300年ごろ · アレクサンドリア","desc":"図形のルールがなぜ正しいかを『原論』にまとめた。","portrait":"assets/images/people/portrait-euclid.jpg"},
+"archimedes":{"n":"アルキメデス","date":"紀元前3世紀 · シラクサ","desc":"円を多角形ではさんで、円周率の範囲をしぼった。","portrait":"assets/images/people/portrait-archimedes.jpg"},
+"descartes":{"n":"ルネ・デカルト","date":"1596〜1650年 · フランス出身","desc":"線の長さを文字で表して、図形を式で考えた。","portrait":"assets/images/people/portrait-descartes.jpg"},
+"newton":{"n":"アイザック・ニュートン","date":"1643〜1727年（現行暦） · イングランド","desc":"「今この瞬間」の変化を測る方法を考えた。","portrait":"assets/images/people/portrait-newton.jpg"},
+"seki":{"n":"関孝和（せき たかかず）","date":"江戸時代（生年不明〜1708年） · 日本","desc":"まだ分からない数を表し、むずかしい問題を順に解いた。","portrait":"assets/images/people/portrait-seki.jpg"},
+  "liu-hui":{"n":"劉徽（りゅうき）","date":"3世紀 · 中国","desc":"『九章算術』の解き方に「どうして？」の答えを添えた。","portrait":"assets/images/people/portrait-liu-hui.jpg"},
+  "al-khwarizmi":{"n":"フワーリズミー","date":"9世紀 · バグダード","desc":"わからない長さを、正方形を組み立てて求めた。","portrait":"assets/images/people/portrait-al-khwarizmi.jpg"},
+  "fibonacci":{"n":"フィボナッチ（ピサのレオナルド）","date":"12〜13世紀 · イタリア","desc":"新しい数字の使い方を本にまとめ、うさぎが増える問題も載せた。","portrait":"assets/images/people/portrait-fibonacci.jpg"},
+  "euler":{"n":"レオンハルト・オイラー","date":"1707〜1783年 · スイス出身","desc":"橋を点と線に、立体を角・辺・面の数に置き換えた。","portrait":"assets/images/people/portrait-euler.jpg"},
+
+  "pythagoras": {
+    "n": "ピタゴラス",
+    "date": "紀元前6世紀ごろ · 古代ギリシャ世界",
+    "desc": "直角三角形の定理に名前が残る、古代ギリシャの思想家。",
+    "symbol": "△"
+  },
+  "abel":{"n":"ニールス・ヘンリック・アーベル","date":"1802〜1829年 · ノルウェー","desc":"5次方程式には、すべてに使える解の公式がないと示した。","symbol":"∿","portrait":"assets/images/people/portrait-abel.jpg"},
+  "riemann":{"n":"ベルンハルト・リーマン","date":"1826〜1866年 · ドイツ","desc":"素数がどんな間隔で現れるかを調べる手がかりをつくった。","symbol":"✦","portrait":"assets/images/people/portrait-riemann.jpg"},
+  "fermat": {
+    "portrait": "assets/images/people/portrait-fermat.jpg",
+    "n": "ピエール・ド・フェルマー",
+    "date": "17世紀 · フランス",
+    "desc": "本の余白に、後の数学者を悩ませる問題を書いた。",
+    "symbol": "✎"
+  },
+  "gauss": {
+    "portrait": "assets/images/people/portrait-gauss.jpg",
+    "n": "カール・フリードリヒ・ガウス",
+    "date": "1777〜1855年 · ドイツ",
+    "desc": "図形と数を結びつけ、正17角形を描けることを示した。",
+    "symbol": "◷"
+  },
+  "galois": {
+    "portrait": "assets/images/people/portrait-galois.jpg",
+    "n": "エヴァリスト・ガロア",
+    "date": "1811〜1832年 · フランス",
+    "desc": "方程式の答えどうしを入れ替えて、かくれたルールを見つけた。",
+    "symbol": "⇄"
+  },
+  "germain": {
+    "portrait": "assets/images/people/portrait-germain.jpg",
+    "n": "ソフィー・ジェルマン",
+    "date": "1776〜1831年 · フランス",
+    "desc": "素数に目をつけ、フェルマーの問題をまとめて調べた。",
+    "symbol": "✦"
+  },
+  "wiles": {
+    "portrait": "assets/images/people/portrait-wiles.jpg",
+    "n": "アンドリュー・ワイルズ",
+    "date": "1953年生まれ · イギリス",
+    "desc": "別々に見えた数学の分野をつなぎ、フェルマーの問題に決着をつけた。",
+    "symbol": "∿"
+  }
+};
+// A card can explain a different role in each story.
+const personRoleByStory={
+  4:{fermat:"残りの試合の勝ち負けを数え、賞金の分け方を考えた。"},
+  72:{euler:"フェルマーの問いのうち、3乗の場合に取り組んだ。"},
+  73:{newton:"空と地上の動きを、同じ引力で説明した。"},
+  74:{pythagoras:"その名を受け継ぐピタゴラス派は、音の間隔を数の比で考えた。"},
+  69:{euler:"円の回転と数のべき乗を、ひとつの式で結びつけた。"},
+  68:{pascal:"父の計算を助けるため、自動でくり上がる計算機を作った。"},
+  36:{euler:"リーマンより前に、素数のかけ算と、整数から作った足し算を結びつけた。"},
+  58:{euler:"素数から作ったかけ算と、整数から作った足し算がつながることを示した。",riemann:"オイラーの式を出発点に、素数がどう現れるかを調べた。"}
+};
+function peopleForStory(id){
+  const ids=peopleByStory[id];if(!ids?.length)return null;
+  const section=el("section",undefined,"story-people");
+  const heading=el("h3","登場人物");heading.id="story-people-heading";
+  section.setAttribute("aria-labelledby",heading.id);
+  const cards=el("ul",undefined,"person-cards");
+  for(const slug of ids){
+    const {n,date,desc,symbol,portrait}=peopleCards[slug];
+    const item=el("li"),link=el("a",undefined,"person-card guide-row"),icon=el("span",symbol,"person-symbol"),copy=el("span",undefined,"person-card-copy guide-label");
+    link.href="person-"+slug+".html";icon.setAttribute("aria-hidden","true");
+    let badge=icon;
+    if(portrait||slug==="pythagoras"){
+      badge=el("img",undefined,"person-thumb");badge.src=portrait||"assets/images/people/portrait-pythagoras.jpg";badge.alt="";badge.width=48;badge.height=48;badge.loading="lazy";
+    }
+    copy.append(el("strong",n),el("small",date),el("span",personRoleByStory[id]?.[slug] ?? desc));
+    const arrow=el("span","→","person-arrow guide-end");arrow.setAttribute("aria-hidden","true");
+    link.append(badge, copy, arrow);item.append(link);cards.append(item);
+  }
+  section.append(heading,cards);return section;
+}
+
+// Source-controlled diagrams, never loaded as HTML from data.json.
+const mathWalkthrough={"3":{"title":"407の「0」は、十の位の目印","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"407は百が4、十が0、一が7。0は十の位に何もないことを示す。\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"160\" rx=\"8\" fill=\"#faf0e2\"/><rect x=\"30\" y=\"38\" width=\"88\" height=\"66\" rx=\"8\" fill=\"#eed6ae\"/><text x=\"74\" y=\"29\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">百のくらい</text><text x=\"74\" y=\"80\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"31\" font-family=\"system-ui,sans-serif\">4</text><rect x=\"148\" y=\"38\" width=\"88\" height=\"66\" rx=\"8\" fill=\"#d6e0cd\"/><text x=\"192\" y=\"29\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">十のくらい</text><text x=\"192\" y=\"80\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"31\" font-family=\"system-ui,sans-serif\">0</text><rect x=\"266\" y=\"38\" width=\"88\" height=\"66\" rx=\"8\" fill=\"#eed6ae\"/><text x=\"310\" y=\"29\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">一のくらい</text><text x=\"310\" y=\"80\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"31\" font-family=\"system-ui,sans-serif\">7</text><text x=\"190\" y=\"137\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">400 ＋ 0 ＋ 7</text></svg>","caption":"0を抜くと47になって、4の位置も意味も変わる。"},"5":{"title":"今の前後を、ぐっと短くする","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"時間と移動距離のグラフで、広い区間から今の前後の短い区間に注目する\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><path d=\"M60 24v105h258\" fill=\"none\" stroke=\"#7a6554\" stroke-width=\"2\"/><path d=\"M63 124Q150 122 208 84Q267 46 300 24\" fill=\"none\" stroke=\"#4b8e80\" stroke-width=\"4\"/><path d=\"M119 113l153-68\" fill=\"none\" stroke=\"#b47251\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><path d=\"M189 96l37-24M208 84v44\" fill=\"none\" stroke=\"#51476f\" stroke-width=\"3\"/><circle cx=\"208\" cy=\"84\" r=\"5\" fill=\"#51476f\"/><text x=\"209\" y=\"149\" font-size=\"13\">今</text><text x=\"320\" y=\"148\" font-size=\"13\">時間</text><text x=\"29\" y=\"53\" font-size=\"12\">距離</text></g></svg>","caption":"曲がった線は、進んだ距離。今の前後の平均の速さを調べる区間を短くしていくと、その瞬間の速さに近づきます。今のグラフで描いた例です。"},"29":{"title":"粘土板の数で三角形を描く","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"縦119、横120、ななめ169の直角三角形\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><path d='M50 127V32L146 127Z' fill='#f4d19d' stroke='#895741' stroke-width='3'/><path d='M50 115h12v12' stroke='#895741' stroke-width='2' fill='none'/><text x='29' y='83' font-size='12'>119</text><text x='99' y='145' font-size='12'>120</text><text x='111' y='69' font-size='12'>169</text><rect x='178' y='49' width='177' height='61' rx='9' fill='#f0dfd0'/><text x='267' y='76' font-size='13'>粘土板の1行目から</text><text x='267' y='98' font-size='16'>119²＋120²＝169²</text></g></svg>","caption":"粘土板の1行目が表す関係を、今の数字にして描いた図です。119・120・169は、3・4・5と同じように直角三角形の辺になります。"},"30":{"title":"同じ大きさの円を2つ描く","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"線の両端を中心に同じ半径の円を描き、交点を結ぶと正三角形になる\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><circle cx='154' cy='96' r='60' fill='none' stroke='#c57751' stroke-width='2' stroke-dasharray='4 4'/><circle cx='214' cy='96' r='60' fill='none' stroke='#64968d' stroke-width='2' stroke-dasharray='4 4'/><path d='M154 96L184 44.04L214 96Z' fill='#ffe1a290' stroke='#695243' stroke-width='3'/><path d='M164 67l8 5m23 0 8-5m-19 25v8' stroke='#695243' stroke-width='2'/><g fill='#695243'><circle cx='154' cy='96' r='4'/><circle cx='214' cy='96' r='4'/><circle cx='184' cy='44.04' r='4'/></g><text x='303' y='69' font-size='13'>3つの辺が</text><text x='303' y='89' font-size='13'>同じ長さ！</text></g></svg>","caption":"線の両端にコンパスの針を置き、線の長さを半径にした円を描きます。上の交点と両端を結ぶと、3辺がどれも円の半径と同じになります。"},"32":{"title":"右へ1、上へ2。点を並べると線になる","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"座標の図。原点と右1上2、右2上4を結ぶ直線。現代の例は y=2x。\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"160\" rx=\"8\" fill=\"#faf0e2\"/><g stroke=\"#ddc5a6\" stroke-width=\"1\"><path d=\"M50 27v105M50 27h126\"/><path d=\"M71 27v105M50 48h126\"/><path d=\"M92 27v105M50 69h126\"/><path d=\"M113 27v105M50 90h126\"/><path d=\"M134 27v105M50 111h126\"/></g><path d=\"M176 132H50V19\" fill=\"none\" stroke=\"#795946\" stroke-width=\"2\"/><path d=\"M50 132l56-112\" stroke=\"#a75c46\" stroke-width=\"3\"/><g fill=\"#5b7659\"><circle cx=\"71\" cy=\"90\" r=\"4\"/><circle cx=\"92\" cy=\"48\" r=\"4\"/></g><text x=\"236\" y=\"60\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"18\" font-family=\"system-ui,sans-serif\">右に1 → 上に2</text><text x=\"236\" y=\"94\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"18\" font-family=\"system-ui,sans-serif\">右に2 → 上に4</text><text x=\"236\" y=\"132\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">式で書くと y＝2x</text></svg>","caption":"場所を2つの数で表すと、点の並びを1つの式で表せる。図は現代の書き方。"},"34":{"title":"4つの陸地と7本の橋","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 166\" role=\"img\" aria-label=\"4つの陸地を点で表す。中心につながる橋は5本、ほかの3点につながる橋はそれぞれ3本。\"><rect width=\"380\" height=\"166\" rx=\"14\" fill=\"#faf0e2\"/><g fill=\"none\" stroke=\"#a46a4d\" stroke-width=\"3.3\" stroke-linecap=\"round\"><path d=\"M87 38Q114 38 167 81 M87 38Q147 29 167 81 M87 133Q115 130 167 81 M87 133Q146 142 167 81 M167 81H290 M87 38Q200 0 290 81 M87 133Q200 169 290 81\"/></g><circle cx=\"87\" cy=\"38\" r=\"17\" fill=\"#6d8066\"/><text x=\"87\" y=\"43\" text-anchor=\"middle\" fill=\"#fffaf0\" font-size=\"16\" font-family=\"system-ui\">3</text><circle cx=\"87\" cy=\"133\" r=\"17\" fill=\"#6d8066\"/><text x=\"87\" y=\"138\" text-anchor=\"middle\" fill=\"#fffaf0\" font-size=\"16\" font-family=\"system-ui\">3</text><circle cx=\"167\" cy=\"81\" r=\"17\" fill=\"#6d8066\"/><text x=\"167\" y=\"86\" text-anchor=\"middle\" fill=\"#fffaf0\" font-size=\"16\" font-family=\"system-ui\">5</text><circle cx=\"290\" cy=\"81\" r=\"17\" fill=\"#6d8066\"/><text x=\"290\" y=\"86\" text-anchor=\"middle\" fill=\"#fffaf0\" font-size=\"16\" font-family=\"system-ui\">3</text></svg>","caption":"数字は、その陸地につながる橋の本数。4つの点が全部奇数なので、7本を1回ずつは渡れない。"},"35":{"title":"花びらの広さで数の違いを見る","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"同じ角度で大きさの違う3枚の扇形。資料の実測値ではない作例\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><g transform='translate(103 103)' stroke='#775647' stroke-width='1.5'><path d='M0 0L0 -34A34 34 0 0 1 29.445 17Z' fill='#799eaf'/><path d='M0 0L46.765 27A54 54 0 0 1 -46.765 27Z' fill='#799eaf'/><path d='M0 0L-62.354 36A72 72 0 0 1 0 -72Z' fill='#799eaf'/></g><text x='264' y='65' font-size='15'>ひと月に1枚</text><text x='264' y='90' font-size='15'>面積が広いほど多い</text><text x='264' y='120' font-size='12'>見方を示す作例</text></g></svg>","caption":"ナイチンゲールは、ひと月を同じ角度の花びらで表し、原因を色、人数を色の面積で見せました。この図は青1色で面積だけを比べる作例で、史料の人数ではありません。"},"41":{"title":"そとの印を読むと、中がわかる？","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" role=\"img\" aria-label=\"外側に丸い印が3つと長い印が3つ。中には丸い駒3つと棒の形の駒3つ。\"><rect width=\"380\" height=\"170\" rx=\"14\" fill=\"#faf0e2\"/><circle cx=\"88\" cy=\"77\" r=\"50\" fill=\"#d79b70\" stroke=\"#a46e48\" stroke-width=\"2\"/><path d=\"M242 78a50 50 0 1 1 100 0a50 50 0 1 1-100 0Z\" fill=\"#f0c8a2\" stroke=\"#a46e48\" stroke-width=\"4\" stroke-dasharray=\"5 3\"/><circle cx=\"66\" cy=\"64\" r=\"5\" fill=\"none\" stroke=\"#75492f\" stroke-width=\"2\"/><path d=\"M66 83v14\" stroke=\"#75492f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"270\" cy=\"64\" r=\"7\" fill=\"#a96248\"/><rect x=\"266\" y=\"83\" width=\"8\" height=\"20\" rx=\"3\" fill=\"#ac7755\"/><circle cx=\"88\" cy=\"64\" r=\"5\" fill=\"none\" stroke=\"#75492f\" stroke-width=\"2\"/><path d=\"M88 83v14\" stroke=\"#75492f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"292\" cy=\"64\" r=\"7\" fill=\"#a96248\"/><rect x=\"288\" y=\"83\" width=\"8\" height=\"20\" rx=\"3\" fill=\"#ac7755\"/><circle cx=\"110\" cy=\"64\" r=\"5\" fill=\"none\" stroke=\"#75492f\" stroke-width=\"2\"/><path d=\"M110 83v14\" stroke=\"#75492f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"314\" cy=\"64\" r=\"7\" fill=\"#a96248\"/><rect x=\"310\" y=\"83\" width=\"8\" height=\"20\" rx=\"3\" fill=\"#ac7755\"/><text x=\"191\" y=\"83\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"26\" font-family=\"system-ui,sans-serif\">→</text><text x=\"88\" y=\"149\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"15\" font-family=\"system-ui,sans-serif\">そとの しるし</text><text x=\"292\" y=\"149\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"15\" font-family=\"system-ui,sans-serif\">なかの こま</text></svg>","caption":"ルーヴル美術館の実物をもとに、数の印と駒だけを描いた図。丸3つ、棒3つ。"},"43":{"title":"たて3、よこ4、ななめは？","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" role=\"img\" aria-label=\"高さ3、底辺4、斜辺5の直角三角形。3かける3と4かける4を足すと5かける5になる。\"><rect width=\"380\" height=\"170\" rx=\"14\" fill=\"#faf0e2\"/><path d=\"M79 38v96h128Z\" fill=\"#edd7a8\" stroke=\"#9b5d45\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M79 121h13v13\" fill=\"none\" stroke=\"#76503e\" stroke-width=\"2\"/><text x=\"59\" y=\"86\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"22\" font-family=\"system-ui,sans-serif\">3</text><text x=\"141\" y=\"159\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"22\" font-family=\"system-ui,sans-serif\">4</text><text x=\"155\" y=\"77\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"22\" font-family=\"system-ui,sans-serif\">5</text><text x=\"278\" y=\"70\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"15\" font-family=\"system-ui,sans-serif\">3×3 ＋ 4×4</text><text x=\"278\" y=\"107\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">＝ 5×5</text></svg>","caption":"9と16を合わせると25。5×5と同じになる。"},"44":{"title":"2乗では見つかる。3乗では？","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"3の2乗と4の2乗を足すと5の2乗。3乗では3の3乗と4の3乗を足しても5の3乗にはならない。\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"160\" rx=\"8\" fill=\"#faf0e2\"/><rect x=\"22\" y=\"18\" width=\"336\" height=\"53\" rx=\"8\" fill=\"#dee4cf\"/><rect x=\"22\" y=\"87\" width=\"336\" height=\"54\" rx=\"8\" fill=\"#f1d5b9\"/><text x=\"190\" y=\"50\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"22\" font-family=\"system-ui,sans-serif\">3² ＋ 4² ＝ 5²</text><text x=\"190\" y=\"118\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"22\" font-family=\"system-ui,sans-serif\">3³ ＋ 4³ ≠ 5³</text></svg>","caption":"3、4、5では3乗の式は合わない。『どの正の整数でも合わない』と示すには証明が必要。"},"45":{"title":"円を同じ間隔で17に分ける","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" role=\"img\" aria-label=\"円の上の17個の点を同じ間隔に並べ、順番につないだ正17角形。\"><rect width=\"380\" height=\"170\" rx=\"14\" fill=\"#faf0e2\"/><circle cx=\"117\" cy=\"81\" r=\"63\" fill=\"none\" stroke=\"#ab8c6b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><polygon points=\"117.00,18.00 139.76,22.25 159.44,34.44 173.40,52.92 179.73,75.19 177.60,98.24 167.28,118.97 150.17,134.56 128.58,142.93 105.42,142.93 83.83,134.56 66.72,118.97 56.40,98.24 54.27,75.19 60.60,52.92 74.56,34.44 94.24,22.25\" fill=\"#ead7ab\" fill-opacity=\".48\" stroke=\"#9b5d45\" stroke-width=\"2\"/><circle cx=\"117.00\" cy=\"18.00\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"139.76\" cy=\"22.25\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"159.44\" cy=\"34.44\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"173.40\" cy=\"52.92\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"179.73\" cy=\"75.19\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"177.60\" cy=\"98.24\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"167.28\" cy=\"118.97\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"150.17\" cy=\"134.56\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"128.58\" cy=\"142.93\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"105.42\" cy=\"142.93\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"83.83\" cy=\"134.56\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"66.72\" cy=\"118.97\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"56.40\" cy=\"98.24\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"54.27\" cy=\"75.19\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"60.60\" cy=\"52.92\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"74.56\" cy=\"34.44\" r=\"3\" fill=\"#4c644f\"/><circle cx=\"94.24\" cy=\"22.25\" r=\"3\" fill=\"#4c644f\"/><text x=\"274\" y=\"69\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"17\" font-family=\"system-ui,sans-serif\">円の上に 17の点</text><text x=\"274\" y=\"102\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"15\" font-family=\"system-ui,sans-serif\">順番に線で つなぐ</text></svg>","caption":"できあがりを示した図。ガウスは、目盛りのない定規とコンパスでこの点を作れると示した。"},"46":{"title":"3時と15時は、同じところ","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 166\" role=\"img\" aria-label=\"時計の3の位置を短い針が指す。3時と15時はどちらも3の位置。\"><rect width=\"380\" height=\"166\" rx=\"14\" fill=\"#faf0e2\"/><circle cx=\"101\" cy=\"80\" r=\"56\" fill=\"#f2dfba\" stroke=\"#9b674d\" stroke-width=\"2\"/><path d=\"M101 80H133\" stroke=\"#657d65\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"101\" cy=\"80\" r=\"4\" fill=\"#657d65\"/><text x=\"101\" y=\"41\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">12</text><text x=\"145\" y=\"85\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">3</text><text x=\"101\" y=\"126\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">6</text><text x=\"56\" y=\"85\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">9</text><text x=\"266\" y=\"64\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">3 ＝ 0×12 ＋ 3</text><text x=\"266\" y=\"104\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">15 ＝ 1×12 ＋ 3</text></svg>","caption":"12で割った余りは、どちらも3。時計の針が一周すると同じ数字を指す。"},"50":{"title":"別々の数学をつないで証明する","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"楕円曲線とモジュラー形式をつないで、フェルマーの最終定理の証明へ\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><rect x='22' y='23' width='134' height='48' rx='11' fill='#e0ede1'/><rect x='224' y='23' width='134' height='48' rx='11' fill='#f7dfaa'/><text x='89' y='52' font-size='15'>楕円曲線</text><text x='291' y='52' font-size='15'>モジュラー形式</text><path d='M160 47h60m-13-6 13 6-13 6m-34-12-13 6 13 6M190 64v30m-5-6 5 6 5-6' stroke='#8d6040' stroke-width='2.5' fill='none'/><rect x='76' y='103' width='228' height='44' rx='11' fill='#f3d8cd'/><text x='190' y='130' font-size='15'>フェルマーの最終定理を証明</text></g></svg>","caption":"本当なら「結びつく曲線」が、フェルマーの式に答えがあると「結びつかない」。その食い違いで、式に答えはないと分かります。図は証明の大まかな道すじです。"},"54":{"title":"赤と黒を1本ずつ合わせよう","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" role=\"img\" aria-label=\"赤い棒が2本と黒い棒が3本。赤と黒を1本ずつ取り除くと、黒が1本残る。\"><rect width=\"380\" height=\"164\" rx=\"12\" fill=\"#faf0e2\"/><g stroke-linecap=\"round\" stroke-width=\"9\"><path d=\"M58 35v58m25-58v58\" stroke=\"#a34031\"/><path d=\"M149 35v58m24-58v58m24-58v58m112-58v58\" stroke=\"#493a36\"/></g><g text-anchor=\"middle\" fill=\"#56352c\" font-size=\"15\"><text x=\"70\" y=\"126\">＋2</text><text x=\"174\" y=\"126\">−3</text><text x=\"252\" y=\"72\" font-size=\"22\">→</text><text x=\"309\" y=\"126\">−1</text></g></svg>","caption":"赤と黒を1本ずつ取ると、黒が1本残る。"},"55":{"title":"欠けた角を足すと、正方形になる","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" role=\"img\" aria-label=\"左上に元の正方形。右と下に幅5の長方形を置き、右下に5かける5の角を足す。\"><rect width=\"380\" height=\"164\" rx=\"12\" fill=\"#faf0e2\"/><g stroke=\"#694834\" stroke-width=\"1.5\"><path d=\"M24 21h42v42H24z\" fill=\"#a9b899\"/><path d=\"M66 21h70v42H66zm-42 42h42v70H24z\" fill=\"#dbb891\"/><path d=\"M66 63h70v70H66z\" fill=\"#fae8d1\" stroke-dasharray=\"4 4\"/><path d=\"M238 21h42v42h-42z\" fill=\"#a9b899\"/><path d=\"M280 21h70v42h-70zm-42 42h42v70h-42z\" fill=\"#dbb891\"/><path d=\"M280 63h70v70h-70z\" fill=\"#bd7254\"/></g><g fill=\"#56352c\" font-size=\"14\" text-anchor=\"middle\"><text x=\"176\" y=\"46\">＋25</text><text x=\"186\" y=\"86\" font-size=\"23\">→</text><text x=\"80\" y=\"153\">面積39</text><text x=\"295\" y=\"153\">面積64</text></g><text x=\"314\" y=\"103\" text-anchor=\"middle\" fill=\"#fff9ed\" font-size=\"16\">5×5</text></svg>","caption":"面積は39＋25＝64。1辺は8なので、もとの1辺は8−5＝3。"},"56":{"title":"次の数は、となりの2つを足す","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" role=\"img\" aria-label=\"1、1、2、3、5、8、13。5と8を足すと13。\"><rect width=\"380\" height=\"164\" rx=\"12\" fill=\"#faf0e2\"/><g fill=\"#eed5af\"><rect x=\"12\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/><rect x=\"63\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/><rect x=\"114\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/><rect x=\"165\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/></g><g fill=\"#d9e1cb\"><rect x=\"216\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/><rect x=\"267\" y=\"45\" width=\"43\" height=\"44\" rx=\"8\"/></g><rect x=\"318\" y=\"45\" width=\"49\" height=\"44\" rx=\"8\" fill=\"#ba7354\"/><g text-anchor=\"middle\" font-size=\"19\" fill=\"#51372c\"><text x=\"33\" y=\"73\">1</text><text x=\"84\" y=\"73\">1</text><text x=\"135\" y=\"73\">2</text><text x=\"186\" y=\"73\">3</text><text x=\"237\" y=\"73\">5</text><text x=\"288\" y=\"73\">8</text><text x=\"342\" y=\"73\" fill=\"#fff9ed\">13</text><text x=\"290\" y=\"124\">5 ＋ 8 ＝ 13</text></g></svg>","caption":"5＋8＝13。その次は8＋13で21。"},"57":{"title":"サイコロを3つの数で見る","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" role=\"img\" aria-label=\"サイコロの図。角8、辺12、面6なので、角引く辺足す面は2。\"><rect width=\"380\" height=\"164\" rx=\"12\" fill=\"#faf0e2\"/><g stroke=\"#805840\" stroke-width=\"2.5\" stroke-linejoin=\"round\"><path d=\"M48 52l37-24h73l-38 24z\" fill=\"#ecc78d\"/><path d=\"M120 52l38-24v73l-38 25z\" fill=\"#bc765b\"/><path d=\"M48 52h72v74H48z\" fill=\"#f4dbb5\"/></g><path d=\"M85 28v73m0 0-37 25m37-25h73\" fill=\"none\" stroke=\"#805840\" stroke-dasharray=\"4 4\" opacity=\".58\"/><g fill=\"#526847\"><circle cx=\"85\" cy=\"101\" r=\"3\" opacity=\".6\"/><circle cx=\"48\" cy=\"52\" r=\"4\"/><circle cx=\"120\" cy=\"52\" r=\"4\"/><circle cx=\"48\" cy=\"126\" r=\"4\"/><circle cx=\"120\" cy=\"126\" r=\"4\"/><circle cx=\"85\" cy=\"28\" r=\"4\"/><circle cx=\"158\" cy=\"28\" r=\"4\"/><circle cx=\"158\" cy=\"101\" r=\"4\"/></g><g fill=\"#56352c\" font-size=\"18\"><text x=\"200\" y=\"46\">角 8</text><text x=\"245\" y=\"46\">辺 12</text><text x=\"311\" y=\"46\">面 6</text><text x=\"201\" y=\"98\" font-size=\"23\">8 − 12 ＋ 6 ＝ 2</text></g></svg>","caption":"奥に隠れている角や辺も数えると、角8・辺12・面6。"},"58":{"title":"素数のブロックで数をつくる","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" role=\"img\" aria-label=\"2と2と3をかけると12。2と3と3をかけると18。\"><rect width=\"380\" height=\"170\" rx=\"14\" fill=\"#faf0e2\"/><rect x=\"25\" y=\"32\" width=\"43\" height=\"38\" rx=\"7\" fill=\"#d8e1c9\"/><text x=\"46\" y=\"57\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">2</text><text x=\"78\" y=\"57\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"16\" font-family=\"system-ui,sans-serif\">×</text><rect x=\"90\" y=\"32\" width=\"43\" height=\"38\" rx=\"7\" fill=\"#d8e1c9\"/><text x=\"111\" y=\"57\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">2</text><text x=\"143\" y=\"57\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"16\" font-family=\"system-ui,sans-serif\">×</text><rect x=\"155\" y=\"32\" width=\"43\" height=\"38\" rx=\"7\" fill=\"#efd1aa\"/><text x=\"176\" y=\"57\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">3</text><text x=\"226\" y=\"57\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">＝</text><text x=\"292\" y=\"57\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"24\" font-family=\"system-ui,sans-serif\">12</text><rect x=\"25\" y=\"98\" width=\"43\" height=\"38\" rx=\"7\" fill=\"#d8e1c9\"/><text x=\"46\" y=\"123\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">2</text><text x=\"78\" y=\"123\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"16\" font-family=\"system-ui,sans-serif\">×</text><rect x=\"90\" y=\"98\" width=\"43\" height=\"38\" rx=\"7\" fill=\"#efd1aa\"/><text x=\"111\" y=\"123\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">3</text><text x=\"143\" y=\"123\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"16\" font-family=\"system-ui,sans-serif\">×</text><rect x=\"155\" y=\"98\" width=\"43\" height=\"38\" rx=\"7\" fill=\"#efd1aa\"/><text x=\"176\" y=\"123\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">3</text><text x=\"226\" y=\"123\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"20\" font-family=\"system-ui,sans-serif\">＝</text><text x=\"292\" y=\"123\" text-anchor=\"middle\" fill=\"#52372c\" font-size=\"24\" font-family=\"system-ui,sans-serif\">18</text></svg>","caption":"同じ2や3でも、使う個数が変わると別の数ができる。"},"59":{"title":"砂が集まる線を見てみよう","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 166\" role=\"img\" aria-label=\"左は砂がばらばら。右はゆれの小さい線に沿って砂が集まる。\"><rect width=\"380\" height=\"166\" rx=\"14\" fill=\"#faf0e2\"/><rect x=\"38\" y=\"22\" width=\"100\" height=\"100\" rx=\"7\" fill=\"#6b7883\"/><rect x=\"241\" y=\"22\" width=\"100\" height=\"100\" rx=\"7\" fill=\"#6b7883\"/><circle cx=\"44\" cy=\"28\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"87\" cy=\"57\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"130\" cy=\"86\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"84\" cy=\"115\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"127\" cy=\"55\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"81\" cy=\"84\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"124\" cy=\"113\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"78\" cy=\"53\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"121\" cy=\"82\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"75\" cy=\"111\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"118\" cy=\"51\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"72\" cy=\"80\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"115\" cy=\"109\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"69\" cy=\"49\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"112\" cy=\"78\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"66\" cy=\"107\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"109\" cy=\"47\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"63\" cy=\"76\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"106\" cy=\"105\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"60\" cy=\"45\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"103\" cy=\"74\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"57\" cy=\"103\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"100\" cy=\"43\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"54\" cy=\"72\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"97\" cy=\"101\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"51\" cy=\"41\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"94\" cy=\"70\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"48\" cy=\"99\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"91\" cy=\"39\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"45\" cy=\"68\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"88\" cy=\"97\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"131\" cy=\"37\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"85\" cy=\"66\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"128\" cy=\"95\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"82\" cy=\"35\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"125\" cy=\"64\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"79\" cy=\"93\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"122\" cy=\"33\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"76\" cy=\"62\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"119\" cy=\"91\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"73\" cy=\"31\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"116\" cy=\"60\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"70\" cy=\"89\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"113\" cy=\"29\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"67\" cy=\"58\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"110\" cy=\"87\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"251\" cy=\"32\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"331\" cy=\"32\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"255.3\" cy=\"36.3\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"326.7\" cy=\"36.3\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"259.6\" cy=\"40.6\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"322.4\" cy=\"40.6\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"263.9\" cy=\"44.9\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"318.1\" cy=\"44.9\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"268.2\" cy=\"49.2\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"313.8\" cy=\"49.2\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"272.5\" cy=\"53.5\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"309.5\" cy=\"53.5\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"276.8\" cy=\"57.8\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"305.2\" cy=\"57.8\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"281.1\" cy=\"62.099999999999994\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"300.9\" cy=\"62.099999999999994\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"285.4\" cy=\"66.4\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"296.6\" cy=\"66.4\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"289.7\" cy=\"70.69999999999999\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"292.3\" cy=\"70.69999999999999\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"294\" cy=\"75\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"288\" cy=\"75\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"298.3\" cy=\"79.3\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"283.7\" cy=\"79.3\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"302.6\" cy=\"83.6\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"279.4\" cy=\"83.6\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"306.9\" cy=\"87.9\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"275.1\" cy=\"87.9\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"311.2\" cy=\"92.19999999999999\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"270.8\" cy=\"92.19999999999999\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"315.5\" cy=\"96.5\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"266.5\" cy=\"96.5\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"319.8\" cy=\"100.8\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"262.2\" cy=\"100.8\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"324.1\" cy=\"105.1\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"257.9\" cy=\"105.1\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"328.4\" cy=\"109.39999999999999\" r=\"1.65\" fill=\"#f9dca8\"/><circle cx=\"253.60000000000002\" cy=\"109.39999999999999\" r=\"1.65\" fill=\"#f9dca8\"/><text x=\"190\" y=\"74\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"25\" font-family=\"system-ui,sans-serif\">→</text><text x=\"89\" y=\"146\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">ゆらす前</text><text x=\"291\" y=\"146\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">ゆらした後</text></svg>","caption":"砂はゆれの小さな場所に集まる。模様はゆらし方で変わる（模式図）。"},"60":{"title":"足す分は、どんどん小さくなる","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"1、4分の1、9分の1、16分の1を足しつづけると、およそ1.645に近づく。\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"160\" rx=\"8\" fill=\"#faf0e2\"/><rect x=\"20\" y=\"27\" width=\"55\" height=\"39\" rx=\"8\" fill=\"#edcda0\"/><text x=\"47\" y=\"53\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">1</text><text x=\"86\" y=\"52\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">＋</text><rect x=\"100\" y=\"27\" width=\"55\" height=\"39\" rx=\"8\" fill=\"#d2dec8\"/><text x=\"127\" y=\"53\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">1/4</text><text x=\"166\" y=\"52\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">＋</text><rect x=\"180\" y=\"27\" width=\"55\" height=\"39\" rx=\"8\" fill=\"#efdabb\"/><text x=\"207\" y=\"53\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">1/9</text><text x=\"246\" y=\"52\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">＋</text><rect x=\"260\" y=\"27\" width=\"55\" height=\"39\" rx=\"8\" fill=\"#eadcce\"/><text x=\"287\" y=\"53\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">1/16</text><text x=\"326\" y=\"52\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"17\" font-family=\"system-ui,sans-serif\">＋</text><text x=\"360\" y=\"52\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">…</text><text x=\"190\" y=\"109\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"21\" font-family=\"system-ui,sans-serif\">近づく数 ＝ π² ÷ 6</text><text x=\"190\" y=\"136\" text-anchor=\"middle\" fill=\"#54372b\" font-size=\"15\" font-family=\"system-ui,sans-serif\">約 1.645</text></svg>","caption":"図の箱は項の順番を示すもの。分数をいくら足しても、和はこの値に近づいていく。"},"61":{"title":"黄色い本を、くるっと裏返す","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"左に黄色い表紙。右にフェルマーの問いがある裏表紙\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><rect x='36' y='22' width='119' height='105' rx='8' fill='#f6cc55' stroke='#80602d' stroke-width='2'/><path d='M48 22V127' stroke='#aa7333' stroke-width='3'/><text x='100' y='68' font-size='15'>黄色い本</text><text x='100' y='89' font-size='11'>おもて</text><path d='M169 70h37l-9-8m9 8-9 8' stroke='#8d6040' fill='none' stroke-width='2.5'/><rect x='222' y='22' width='124' height='105' rx='8' fill='#ffe494' stroke='#80602d' stroke-width='2'/><text x='284' y='63' font-size='15'>3乗以上でも？</text><text x='284' y='87' font-size='14'>a³＋b³＝c³</text><text x='284' y='146' font-size='11'>うら</text></g></svg>","caption":"裏表紙で出会った問いを、3乗の例で描きました。本の表紙は実物ではなくイメージです。"},"62":{"title":"ずれを四角の面積にする","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"測った値が4・6の例。予想4の面積は0と4、予想5の面積は1と1\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><text x='190' y='23' font-size='14'>測った値：4 と 6</text><rect x='23' y='36' width='158' height='111' rx='9' fill='#f8e0c9'/><rect x='199' y='36' width='158' height='111' rx='9' fill='#dceade'/><text x='102' y='56' font-size='14'>予想が 4 なら</text><text x='278' y='56' font-size='14'>予想が 5 なら</text><text x='69' y='92' font-size='13'>0</text><rect x='102' y='68' width='42' height='42' fill='#efb07b' stroke='#8e6040'/><path d='M123 68v42m-21-21h42' stroke='#8e6040'/><rect x='242' y='79' width='21' height='21' fill='#a9cdb6' stroke='#517960'/><rect x='293' y='79' width='21' height='21' fill='#a9cdb6' stroke='#517960'/><text x='102' y='134' font-size='14'>0＋4＝4</text><text x='278' y='134' font-size='14'>1＋1＝2</text></g></svg>","caption":"4と6を測ったときの例です。予想が4なら、ずれは0と2。ずれを一辺にした四角の面積は0と4です。予想を5にすると、合計は4より小さい2になります。"},"63":{"title":"同じ時刻に、影をくらべる","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"高さ1メートルの棒の影は2メートル。高さ不明の物の影は6メートル。\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><path d=\"M33 111h67m-67 0V77.5m0 0 67 33.5M161 111h201m-201 0V10.5m0 0 201 100.5\" fill=\"none\" stroke=\"#8b5e48\" stroke-width=\"3\"/><text x=\"62\" y=\"77\" font-size=\"14\">1 m</text><text x=\"71\" y=\"138\" font-size=\"14\">影 2 m</text><text x=\"182\" y=\"52\" font-size=\"15\">？</text><text x=\"257\" y=\"138\" font-size=\"14\">影 6 m</text></g></svg>","caption":"同じ時刻にくらべる作例です。ピラミッドで考えるとき、影の全長は頂上の真下から影の先まで。"},"64":{"title":"円を内と外からはさむ","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"円を内接する六角形と外接する六角形ではさむ\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><polygon points=\"176,20 228,50 228,110 176,140 124,110 124,50\" fill=\"none\" stroke=\"#ad7559\" stroke-width=\"3\"/><circle cx=\"176\" cy=\"80\" r=\"52\" fill=\"none\" stroke=\"#51476f\" stroke-width=\"3\"/><polygon points=\"176,28 221,54 221,106 176,132 131,106 131,54\" fill=\"none\" stroke=\"#388174\" stroke-width=\"2\"/><path d=\"M102 48h25m130 61h-39\" stroke=\"#97775e\" stroke-width=\"2\"/><text x=\"77\" y=\"45\" font-size=\"14\">外側</text><text x=\"280\" y=\"108\" font-size=\"14\">内側</text><text x=\"65\" y=\"142\" font-size=\"12\">図は六角形</text></g></svg>","caption":"円周の長さは、内側の六角形の周りより長く、外側の六角形の周りより短い。アルキメデスは96角形まで計算しました。"},"65":{"title":"分からない数に、目印をつける","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" role=\"img\" aria-label=\"四角たす三角は10。三角は4。四角たす4は10になる。\"><rect width=\"380\" height=\"160\" rx=\"16\" fill=\"#fbf2e4\"/><g font-family=\"system-ui, sans-serif\" fill=\"#463528\" text-anchor=\"middle\"><rect x=\"30\" y=\"39\" width=\"132\" height=\"62\" rx=\"10\" fill=\"#f4d4a6\"/><rect x=\"221\" y=\"39\" width=\"131\" height=\"62\" rx=\"10\" fill=\"#dbebdf\"/><text x=\"96\" y=\"78\" font-size=\"24\">□＋△＝10</text><text x=\"287\" y=\"78\" font-size=\"24\">□＋4＝10</text><path d=\"M173 69h36l-7-7m7 7-7 7\" fill=\"none\" stroke=\"#a37248\" stroke-width=\"2\"/><text x=\"99\" y=\"129\" font-size=\"15\">△＝4を使う</text><text x=\"289\" y=\"129\" font-size=\"15\">□はいくつ？</text></g></svg>","caption":"知っている数を置き換えて、分からない数を減らします。関孝和の実際の問題ではなく、考え方を示す現代の例です。"}};
+function walkthrough(id){
+  const d=mathWalkthrough[id];if(!d)return null;
+  const f=el("figure",undefined,"story-picture"),doc=new DOMParser().parseFromString(d.svg,"image/svg+xml");
+  f.append(el("h3",d.title,"picture-title"),document.importNode(doc.documentElement,true),el("figcaption",d.caption));
+  return f;
+}
+function storyDiagram(spec){
+  if(!spec||!/^assets\/images\/stories\/math\/story-\d+\.svg$/.test(spec.src))return null;
+  const fig=el("figure",undefined,"story-picture");
+  const img=el("img",undefined,"story-diagram");
+  img.src=spec.src;img.alt=spec.alt;img.width=400;img.height=174;
+  fig.append(el("h3",spec.title,"picture-title"),img,el("figcaption",spec.caption));
+  return fig;
+}
+function drawDetails(n){
+  const view=$("details");view.replaceChildren();
+  const actions=el("div",undefined,"story-navigation");
+  actions.append(bt("↑ マップに戻る",returnToMap,"map-return"));
+  view.append(actions);
+  const story=el("div",undefined,"story");
+  if(artFor[n.art]){
+    const img=el("img",undefined,"specimen");img.alt="";img.src=artFor[n.art];img.width=140;img.height=140;story.append(img);
+  }
+  const copy=el("div",undefined,"copy"),tags=el("div",undefined,"tags");
+  for(const cid of n.categories){const c=getCat(cid);const tag=el("span",c.label,"tag");tag.style.setProperty("--tone",paintColors[c.id]??c.color);tags.append(tag)}
+  if(n.post)tags.append(el("span","なぜ人類の投稿","tag post"));
+  const title=el("h2",n.title);title.id="story-title";title.tabIndex=-1;
+  copy.append(tags,title,el("p",[n.era,n.place].filter(Boolean).join(" ・ "),"meta"));
+  const picture=storyDiagram(n.diagram)||pictureFor(n.id)||walkthrough(n.id);if(picture)copy.append(picture);
+  if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
+  copy.append(el("p",n.summary,"summary"));
+  if(n.videos?.length){
+    const section=el("section",undefined,"story-video"),h=el("h3","YouTubeで見る");
+    h.id="story-video-heading";section.setAttribute("aria-labelledby",h.id);
+    const list=el("ul",undefined,"guide-list");
+    for(const v of n.videos){
+      if(!/^[A-Za-z0-9_-]{11}$/.test(v.youtubeId))continue;
+      const li=el("li");
+      li.append(HistoryGuide.link({href:"https://www.youtube.com/shorts/"+v.youtubeId,kind:"video",title:v.label,description:"YouTubeで動画を見る",external:true}));
+      list.append(li);
+    }
+    if(list.childElementCount){section.append(h,list);copy.append(section);}
+  }
+  const people=peopleForStory(n.id);if(people)copy.append(people);
+  if(n.sources?.length){
+    const list=el("ul");
+    for(const s of n.sources){const l=el("li"),a=el("a",s.label);if(!/^https:\/\//i.test(s.url))continue;a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";l.append(a);list.append(l)}
+    if(list.childElementCount){
+      const refs=HistoryGuide.fold({kind:"source",title:"出典を見る",description:"選んだ話の参考資料",body:list});
+      refs.classList.add("story-guide-sources");copy.append(refs);
+    }
+  }
+  story.append(copy);view.append(story);
+  const rs=el("section",undefined,"routes");
+  rs.append(el("h3","なぜつながる？"),el("p","関連する話を選んで、つながりをたどる。","why"));
+  const rows=el("div",undefined,"connection-list");
+  const ordered=[...links(n.id)].sort((a,b)=>a.id-b.id);
+  if(!ordered.length)rows.append(el("p","この話のつながりは、これから追加します。","why"));
+  for(const e of ordered){
+    const other=byId.get(neighbor(e,n.id));
+    const b=bt(undefined,()=>openStory(other.id),"linkcard");b.dataset.target=other.id;
+    b.append(el("span",linkKind(e)+" · "+e.short,"relation-name "+e.kind),el("b",other.title),el("small",e.label));rows.append(b);
+  }
+  rs.append(rows);view.append(rs);
+  const bottom=el("nav",undefined,"bottom");bottom.setAttribute("aria-label","閲覧履歴と共有");
+  const previous=bt("‹ ひとつ前へ",back);previous.id="previous";previous.disabled=!state.trail.length;
+  const share=bt("この話のリンクをコピー",async()=>{
+    const url=new URL(hash(n.id),location.href).href;
+    try{await navigator.clipboard.writeText(url);notice.textContent="リンクをコピーしました。"}
+    catch{notice.replaceChildren(el("label","この話のリンク："));const i=el("input");i.readOnly=true;i.value=url;i.setAttribute("aria-label","この話のリンク");notice.append(i);i.select()}
+  });
+  const notice=el("span",undefined,"copy-status");notice.setAttribute("role","status");
+  bottom.append(previous,bt("↑ マップに戻る",returnToMap),share,notice);view.append(bottom);
+}
+function measure(){
+  w=d.clientWidth||1;h=d.clientHeight||1;
+  g.setAttribute("viewBox","0 0 "+w+" "+h);draw();
+}
+function setZoom(mult){
+  const k=clamp(view.k*mult,.7,4.5),ky=clamp(view.ky*k/view.k,.7,4.5);
+  activeBand=null;
+  if(current())animate(current().x,current().y,k);
+  else animate(view.x,view.y,k,true,ky);
+}
+function bindPinch(surface, camera, redraw, halt){
+  let mode=null, start=null;
+  function anchor(x,y,old){
+    const r=surface.getBoundingClientRect();
+    let px=Number.isFinite(x)&&x>=r.left&&x<=r.right?(x-r.left)/r.width:.5;
+    let py=Number.isFinite(y)&&y>=r.top&&y<=r.bottom?(y-r.top)/r.height:.5;
+    return {px,py,wx:old.x+(px-.5)/old.k,wy:old.y+(py-.5)/old.ky,k:old.k,ky:old.ky};
+  }
+  function zoom(base,k,px=base.px,py=base.py){
+    if(!Number.isFinite(k)||k<=0)return;
+    k=clamp(k,.7,4.5);
+    const ky=clamp(base.ky*k/base.k,.7,4.5);
+    Object.assign(camera,{k,ky,x:base.wx-(px-.5)/k,y:base.wy-(py-.5)/ky});redraw();
+  }
+  // Chromium/Firefox on macOS represent a trackpad pinch as a Ctrl-modified wheel event.
+  surface.addEventListener("wheel",e=>{
+    if(!e.ctrlKey||!e.cancelable)return;
+    e.preventDefault();
+    if(mode)return;
+    halt();
+    const factor=e.deltaMode===1?16:e.deltaMode===2?100:1;
+    const rate=Math.exp(clamp(-e.deltaY*factor*.012,-.6,.6));
+    const a=anchor(e.clientX,e.clientY,camera);zoom(a,a.k*rate);
+  },{passive:false});
+  // Safari emits cumulative scales relative to gesturestart.
+  surface.addEventListener("gesturestart",e=>{
+    if(e.cancelable)e.preventDefault();
+    if(mode==="touch")return;
+    halt();
+    mode="safari";start=anchor(e.clientX,e.clientY,camera);
+  },{passive:false});
+  surface.addEventListener("gesturechange",e=>{
+    if(e.cancelable)e.preventDefault();
+    if(mode==="safari"&&start)zoom(start,start.k*e.scale);
+  },{passive:false});
+  surface.addEventListener("gestureend",e=>{
+    if(e.cancelable)e.preventDefault();
+    if(mode==="safari"){mode=null;start=null}
+  },{passive:false});
+  const touchData=ts=>{
+    const a=ts[0],b=ts[1];
+    return {x:(a.clientX+b.clientX)/2,y:(a.clientY+b.clientY)/2,dist:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)};
+  };
+  surface.addEventListener("touchstart",e=>{
+    if(e.touches.length!==2)return;
+    if(e.cancelable)e.preventDefault();
+    const p=touchData(e.touches);if(p.dist<1)return;
+    halt();mode="touch";start={...anchor(p.x,p.y,camera),dist:p.dist};
+  },{passive:false});
+  surface.addEventListener("touchmove",e=>{
+    if(mode!=="touch"||e.touches.length!==2||!start)return;
+    if(e.cancelable)e.preventDefault();
+    const p=touchData(e.touches),point=anchor(p.x,p.y,camera);
+    zoom(start,start.k*p.dist/start.dist,point.px,point.py);
+  },{passive:false});
+  function end(e){if(mode==="touch"&&e.touches.length<2){mode=null;start=null}}
+  surface.addEventListener("touchend",end,{passive:true});surface.addEventListener("touchcancel",end,{passive:true});
+}
+function setInput(){
+  bindPinch(d,view,draw,()=>{
+    activeBand=null;cancelAnimationFrame(frame);frame=0;
+    if(drag&&d.hasPointerCapture(drag.id))d.releasePointerCapture(drag.id);
+    if(drag){drag=null;suppressClick=true;d.classList.remove("dragging")}
+  });
+  const search=$("story-search");
+  search.disabled=false;
+  const searchFor=(q,first=false)=>{
+    if(q===state.q)return;
+    state.q=q;state.id=null;state.trail=[];
+    drawControls();drawIntro();url(first);go();
+    $("selection-status").textContent=hasSearch()?"該当する話は"+matchingStories().length+"話です。":"検索を解除しました。";
+  };
+  search.addEventListener("input",e=>{if(!e.isComposing)searchFor(search.value,!hasSearch())});
+  search.addEventListener("compositionend",()=>searchFor(search.value,!hasSearch()));
+  search.addEventListener("keydown",e=>{if(e.key==="Escape"&&!e.isComposing&&search.value){e.preventDefault();searchFor("",true);}});
+  $("search-clear").onclick=()=>{searchFor("",true);search.focus();};
+  for(const button of document.querySelectorAll("[data-timeline]")){
+    button.disabled=false;
+    button.onclick=()=>{
+      const next=button.dataset.timeline;
+      if(!Object.hasOwn(TIMELINES,next)||next===state.timeline)return;
+      state.timeline=next;activeBand=null;
+      url();makeLayout();buildGraph();drawControls();go(false);
+      $("selection-status").textContent=button.textContent+"の年表を表示しました。";
+    };
+  }
+  $("timeline-jump").onchange=e=>{
+    if(e.target.value===""){go();return;}
+    const band=bands[Number(e.target.value)];
+    if(band){
+      if(activeBand===band)activeBand=null;
+      focusBand(band);
+    }
+  };
+  $("reset").onclick=reset;$("zoom-in").onclick=()=>setZoom(1.34);$("zoom-out").onclick=()=>setZoom(1/1.34);
+  d.addEventListener("pointerdown",e=>{
+    if(e.button!==0||!e.isPrimary)return;
+    suppressClick=false;drag={id:e.pointerId,x:e.clientX,y:e.clientY,vx:view.x,vy:view.y,started:false};
+  });
+  d.addEventListener("pointermove",e=>{
+    if(!drag||drag.id!==e.pointerId)return;
+    const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+    if(!drag.started&&Math.hypot(dx,dy)<6)return;
+    if(!drag.started){
+      activeBand=null;cancelAnimationFrame(frame);frame=0;drag.vx=view.x;drag.vy=view.y;drag.started=true;suppressClick=true;d.classList.add("dragging");
+      d.setPointerCapture(e.pointerId);
+    }
+    view.x=clamp(drag.vx-dx/(w*view.k),-.08,1.08);
+    view.y=clamp(drag.vy-dy/(h*view.ky),-.06,1.06);draw();
+  });
+  function finish(e){if(drag&&drag.id===e.pointerId){drag=null;d.classList.remove("dragging");setTimeout(()=>{suppressClick=false},0)}}
+  d.addEventListener("pointerup",finish);d.addEventListener("pointercancel",finish);
+  d.addEventListener("pointerleave",e=>{if(drag&&!drag.started)finish(e)});
+  let urlFrame=0;
+  const syncURL=()=>{
+    cancelAnimationFrame(urlFrame);
+    // Run after the browser's history scroll restoration; both events can fire for one move.
+    urlFrame=requestAnimationFrame(()=>{
+      const before=state.timeline;
+      state.trail=[];readURL();
+      if(before!==state.timeline){makeLayout();buildGraph();}
+      drawControls();
+      if(current())drawDetails(current());else drawIntro();
+      go();
+      if(current())scrollToStory();
+    });
+  };
+  addEventListener("popstate",syncURL);
+  addEventListener("hashchange",syncURL);
+}
+async function init(){
+  try{
+    const inline=$("map-data");
+    if(inline)model=JSON.parse(inline.textContent);
+    else {const res=await fetch("data/data.json?v=5.0",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    // Temporarily unpublished categories stay in data/data.json so they can be restored.
+    const hiddenCategories=new Set(["evolution","homes"]);
+    const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
+    const visibleNodes=model.nodes.map(n=>({...n,categories:n.categories.filter(c=>!hiddenCategories.has(c))})).filter(n=>n.categories.length);
+    const visibleIds=new Set(visibleNodes.map(n=>n.id));
+    model={...model,categories:visibleCategories,nodes:visibleNodes,
+      edges:model.edges.filter(e=>visibleIds.has(e.sourceId)&&visibleIds.has(e.targetId)),
+      featured:model.featured.filter(f=>visibleIds.has(f.id))};
+    byId=new Map(model.nodes.map(n=>[n.id,n]));
+    byCat=new Map(model.categories.map(c=>[c.id,c]));
+    for(const n of model.nodes){
+      const person=(peopleByStory[n.id]??[]).map(slug=>peopleCards[slug]?.n);
+      const categories=n.categories.map(id=>byCat.get(id)?.label);
+      searchIndex.set(n.id,normalizeSearch([n.title,n.summary,n.place,n.era,...person,...categories].filter(Boolean).join(" ")));
+    }
+    edgesById=new Map;
+    for(const e of model.edges)for(const id of [e.sourceId,e.targetId]){
+      if(!edgesById.has(id))edgesById.set(id,[]);
+      edgesById.get(id).push(e);
+    }
+    readURL();makeLayout();buildGraph();setInput();drawControls();
+    $("load-status").hidden=true;d.hidden=false;
+    measure();new ResizeObserver(measure).observe(d);
+    if(current())drawDetails(current());else drawIntro();
+    go(false);
+    if(current())requestAnimationFrame(scrollToStory);
+  }catch(err){console.error(err);$("load-status").textContent="話を読み込めませんでした。ページを再読み込みしてください。"}
+}
+init();
