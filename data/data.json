@@ -63,7 +63,7 @@
       "title": "確率論の誕生",
       "era": "1654年",
       "sortYear": 1654,
-      "summary": "賭けの途中で勝負がついたとき賞金をどう分けるか——その相談に答えたパスカルとフェルマーの往復書簡から、確率論が生まれた。「運」を数で考える学問の出発点。",
+      "summary": "勝負が途中で中断されたら、賞金をどう分ける？ 1654年、この問いをめぐってパスカルとフェルマーが手紙を交わした。「運」を数で考える近代の確率論が発展するきっかけの一つ。",
       "categories": [
         "math"
       ],
@@ -76,7 +76,7 @@
       "sources": [
         {
           "label": "パスカルとフェルマーの1654年の手紙（英訳）",
-          "url": "https://www.york.ac.uk/depts/maths/histstat/pascal.htm"
+          "url": "https://wiki.socr.umich.edu/images/b/bc/Probability_Expectation_Formulation_Pascal_Fermat_1654.pdf#page=2"
         }
       ]
     },

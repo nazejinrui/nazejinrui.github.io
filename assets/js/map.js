@@ -407,8 +407,9 @@ function pictureFor(id){
 }
 
 // Each person has one profile, shared by all of their stories.
-const peopleByStory={"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
+const peopleByStory={"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler"],"59":["germain"],"60":["euler"],"61":["wiles"],"62":["gauss"],"63":["thales"],"64":["archimedes"],"65":["seki"]};
 const peopleCards={
+  "pascal":{"n":"ブレーズ・パスカル","date":"1623〜1662年 · フランス","desc":"勝負を途中でやめたら、賞金をどう分ける？ フェルマーと手紙で考えた。","portrait":"assets/images/people/portrait-pascal.svg"},
   "leibniz":{"n":"ゴットフリート・ライプニッツ","date":"1646〜1716年 · ドイツ","desc":"小さな変化から曲がった線の傾きを調べ、微分の方法を1684年に発表した。","portrait":"assets/images/people/portrait-leibniz.jpg"},
   "nightingale":{"n":"フローレンス・ナイチンゲール","date":"1820〜1910年 · イギリス","desc":"病気の被害を数字と花びらのような図で伝えた。","portrait":"assets/images/people/portrait-nightingale.jpg"},
 "thales":{"n":"タレス","date":"紀元前6世紀ごろ · ミレトス","desc":"影の長さを比べてピラミッドを測った、と伝わる。","portrait":"assets/images/people/portrait-thales.jpg"},
@@ -480,7 +481,7 @@ function peopleForStory(id){
     if(portrait||slug==="pythagoras"){
       badge=el("img",undefined,"person-thumb");badge.src=portrait||"assets/images/people/portrait-pythagoras.jpg";badge.alt="";badge.width=48;badge.height=48;badge.loading="lazy";
     }
-    copy.append(el("strong",n),el("small",date),el("span",desc));
+    copy.append(el("strong",n),el("small",date),el("span",id===4 && slug==="fermat" ? "残りの試合の勝ち負けを数え、賞金の分け方を考えた。" : desc));
     const arrow=el("span","→","person-arrow guide-end");arrow.setAttribute("aria-hidden","true");
     link.append(badge, copy, arrow);item.append(link);cards.append(item);
   }

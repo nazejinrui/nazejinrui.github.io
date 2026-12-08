@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><radialGradient id="paper"><stop stop-color="#fff2d6"/><stop offset="1" stop-color="#e5ba82"/></radialGradient><linearGradient id="hair" x2="1" y2="1"><stop stop-color="#986649"/><stop offset="1" stop-color="#543725"/></linearGradient><radialGradient id="skin" cx=".5" cy=".4" r=".65"><stop stop-color="#ffdca8"/><stop offset="1" stop-color="#e9aa77"/></radialGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" seed="19" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
+<rect width="512" height="512" fill="url(#paper)"/>
+<g stroke="#513325" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<path fill="url(#hair)" d="M256 49C309 22 379 52 404 116c15 35 4 53 22 80 16 25 17 41 4 65 25 38 12 98-19 113-17 24-53 15-72 4H158c-39 17-72-3-80-38-16-61 19-71 6-118-8-27 15-62 20-85 11-66 69-117 152-88Z"/>
+<path fill="#594557" d="M34 512c4-83 60-141 149-166l129-5c94 17 151 74 165 171Z"/>
+<path fill="url(#skin)" d="M193 311v64l64 38 51-42v-65Z"/>
+<path fill="#ffebcd" d="M190 347c16 19 37 29 67 42l-57 72-54-98Z"/>
+<path fill="#ffebcd" d="M309 348c-11 17-31 33-52 41l44 70 61-94Z"/>
+<path fill="url(#skin)" d="M132 221c-26-23-45 20-27 45 9 13 19 16 33 11 12 46 57 84 123 80 66-4 103-47 111-114 9-79-24-143-72-160-38-22-126 4-155 40-21 23-18 66-13 98Z"/>
+<path fill="url(#hair)" d="M128 222c-12 6-17 6-25 0 2-72 22-147 103-166 38-10 61-4 76 7 52-22 101 22 109 83 3 23-7 54-20 70-1-38-15-85-41-107-17-13-29-20-48-23-7 22-28 33-64 41-44 10-70 46-78 89Z"/>
+<path d="M164 182q21-18 44-5m79-4q23-14 43 2" fill="none" stroke-width="7"/>
+<ellipse cx="194" cy="209" rx="10" ry="15" fill="#513325" stroke="none"/><ellipse cx="310" cy="207" rx="10" ry="15" fill="#513325" stroke="none"/>
+<path d="M256 216q-4 23 10 30-11 12-29 10m-19 29q26 21 55 1" fill="none" stroke-width="5"/>
+<path d="M155 241l-7 10m20-7-7 11m160-16-7 10m20-7-7 11" fill="none" stroke="#d77959" stroke-width="5"/>
+<path d="M147 91q29-26 73-27m-84 319q-28 30-43 87m281-83q32 32 45 85" fill="none" opacity=".45"/>
+<g fill="#bd936d" stroke-width="5"><circle cx="256" cy="462" r="8"/><circle cx="256" cy="493" r="8"/></g>
+</g><rect width="512" height="512" filter="url(#grain)" opacity=".13" style="mix-blend-mode:multiply"/>
+</svg>
