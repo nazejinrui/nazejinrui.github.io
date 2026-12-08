@@ -367,9 +367,13 @@ function peopleForStory(id){
     const {n,date,desc,symbol}=peopleCards[slug];
     const item=el("li"),link=el("a",undefined,"person-card"),icon=el("span",symbol,"person-symbol"),copy=el("span",undefined,"person-card-copy");
     link.href="person-"+slug+".html";icon.setAttribute("aria-hidden","true");
+    let badge=icon;
+    if(slug==="pythagoras"){
+      badge=el("img",undefined,"person-thumb");badge.src="portrait-pythagoras.jpg";badge.alt="";badge.width=48;badge.height=48;badge.loading="lazy";
+    }
     copy.append(el("strong",n),el("small",date),el("span",desc));
     const arrow=el("span","→","person-arrow");arrow.setAttribute("aria-hidden","true");
-    link.append(icon, copy, arrow);item.append(link);cards.append(item);
+    link.append(badge, copy, arrow);item.append(link);cards.append(item);
   }
   section.append(heading,cards);return section;
 }

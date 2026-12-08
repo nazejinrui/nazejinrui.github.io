@@ -102,3 +102,9 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .person-figure{margin:.7rem 0;color:#6c493a}
 .person-figure svg{display:block;max-width:100%;width:325px;height:auto;background:#faf0e0;border-radius:14px}
 .person-figure figcaption{font-size:.83rem;margin-top:.3rem}
+
+.person-thumb{display:block;flex:none;width:2.65rem;height:2.65rem;object-fit:cover;object-position:center 37%;border:1px solid #d7b68e;border-radius:50%;background:#f8e4c3}
+.person-portrait{width:clamp(128px,25vw,216px);max-width:100%;margin:0}
+.person-portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid #e1c3a3;border-radius:18px;background:#f8e4c3}
+.person-portrait figcaption{margin:.35rem 0 0;text-align:center;font-size:.73rem;color:#745346}
+@media(max-width:540px){.person-hero.with-portrait{grid-template-columns:1fr;gap:.8rem}.person-portrait{width:min(100%,195px);justify-self:center}}
