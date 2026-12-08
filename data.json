@@ -655,6 +655,10 @@
         {
           "label": "テキサス大学：トークン入りの封筒と表面の印",
           "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/"
+        },
+        {
+          "label": "ルーヴル美術館：駒入りの粘土玉（SB 1940）",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010175973"
         }
       ]
     },
@@ -979,6 +983,27 @@
         {
           "label": "オイラー・アーカイブ：7つの橋の原論文",
           "url": "https://scholarlycommons.pacific.edu/euler-works/53/"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "素数をかけて、数をつくる",
+      "sortYear": 1737,
+      "era": "1737年執筆・1744年刊行",
+      "place": "サンクトペテルブルクの学術誌",
+      "categories": [
+        "math"
+      ],
+      "summary": "12は2×2×3、18は2×3×3。1より大きな整数は、素数を組み合わせて作れる。オイラーはこの性質を使い、1、2、3……それぞれから作った項を足す式と、素数から作った項をかける式がつながることを示した。リーマンは後に、この式を素数の現れ方を調べる出発点にした。",
+      "sources": [
+        {
+          "label": "オイラー・アーカイブ：素数の積が登場する原論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/72/"
+        },
+        {
+          "label": "クレイ数学研究所：リーマンの1859年論文（英訳）",
+          "url": "https://www.claymath.org/library/historical/riemann/english/1.pdf"
         }
       ]
     }
@@ -1535,6 +1560,22 @@
       "kind": "theme",
       "short": "立体の見方",
       "label": "『原論』では正多面体を作る方法を、オイラーの論文では角・辺・面を数えたときの関係を読める。"
+    },
+    {
+      "id": 71,
+      "sourceId": 58,
+      "targetId": 36,
+      "kind": "influence",
+      "short": "素数を調べる出発点",
+      "label": "リーマンは1859年の論文の冒頭で、オイラーの式を出発点として挙げ、ある数より小さな素数がいくつあるかを調べた。"
+    },
+    {
+      "id": 72,
+      "sourceId": 58,
+      "targetId": 47,
+      "kind": "theme",
+      "short": "素数を手がかりに",
+      "label": "オイラーは整数を組み立てる部品として、ジェルマンはフェルマーの難問を調べる手がかりとして素数を使った。"
     }
   ],
   "categories": [
