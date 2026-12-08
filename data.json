@@ -1006,6 +1006,31 @@
           "url": "https://www.claymath.org/library/historical/riemann/english/1.pdf"
         }
       ]
+    },
+    {
+      "id": 59,
+      "title": "板がゆれると、砂が絵をかく",
+      "sortYear": 1816,
+      "era": "1816年受賞・1821年刊行",
+      "place": "フランス・パリ",
+      "categories": [
+        "math"
+      ],
+      "summary": "細かい砂をまいた板をゆらすと、砂はよく動く場所からはじかれ、ゆれの小さいところに集まって模様をつくる。ソフィー・ジェルマンはクラドニの実験に触発され、板のゆれを数式で説明しようとした。1816年にこの研究で賞を受け、1821年に本を出した。",
+      "sources": [
+        {
+          "label": "スミソニアン国立アメリカ歴史博物館：クラドニの板",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_1421131"
+        },
+        {
+          "label": "ETH図書館：ジェルマンが1821年に刊行した本",
+          "url": "https://doi.org/10.3931/e-rara-62833"
+        },
+        {
+          "label": "フランス学士院の記念資料：研究と受賞",
+          "url": "https://www.france-memoire.fr/quand-sophie-germain-posait-les-bases-de-la-theorie-des-surfaces-elastiques/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1576,6 +1601,14 @@
       "kind": "theme",
       "short": "素数を手がかりに",
       "label": "オイラーは整数を組み立てる部品として、ジェルマンはフェルマーの難問を調べる手がかりとして素数を使った。"
+    },
+    {
+      "id": 73,
+      "sourceId": 47,
+      "targetId": 59,
+      "kind": "theme",
+      "short": "同じ数学者の別の研究",
+      "label": "ソフィー・ジェルマンは、フェルマーの問題だけでなく、板の振動を数式で表す研究にも取り組んだ。"
     }
   ],
   "categories": [
