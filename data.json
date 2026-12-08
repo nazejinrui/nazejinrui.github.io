@@ -444,6 +444,10 @@
         {
           "label": "『原論』第1巻・命題1：正三角形の作図",
           "url": "https://www.claymath.org/library/historical/euclid/files/elem.1.1.html"
+        },
+        {
+          "label": "トリニティ・カレッジ・ダブリン：第1巻・命題1（Heath訳）",
+          "url": "https://www.maths.tcd.ie/~dwilkins/Euclid/Elements_Heath1908/bk01_BookI/EuclidElementsBk01Prop01_Heath1908.php"
         }
       ]
     },
@@ -1052,6 +1056,23 @@
           "url": "https://scholarlycommons.pacific.edu/euler-works/63/"
         }
       ]
+    },
+    {
+      "id": 61,
+      "title": "10歳のワイルズと、黄色い本",
+      "sortYear": 1963,
+      "era": "1960年代・10歳のころ（本人の回想）",
+      "place": "英国",
+      "categories": [
+        "math"
+      ],
+      "summary": "10歳のワイルズは、近所の図書館で黄色い本『The Last Problem』を見つけた。本を開かなくても、裏表紙にはフェルマーの問題が書いてある。3²＋4²＝5²みたいなことが、3乗以上でもできる？ この問いに夢中になった少年は、大人になってその答えを証明した。",
+      "sources": [
+        {
+          "label": "オックスフォード大学数学研究所：ワイルズ本人の受賞スピーチ",
+          "url": "https://www.maths.ox.ac.uk/node/16338"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1646,6 +1667,22 @@
       "kind": "theme",
       "short": "ゼータ関数の値の一つ",
       "label": "この分数の和は、リーマンが扱うゼータ関数に2を入れたときの値。"
+    },
+    {
+      "id": 76,
+      "sourceId": 44,
+      "targetId": 61,
+      "kind": "influence",
+      "short": "裏表紙にあった問い",
+      "label": "ワイルズは、E・T・ベルの本の裏表紙でフェルマーの問題を知ったと受賞時に語った。"
+    },
+    {
+      "id": 77,
+      "sourceId": 61,
+      "targetId": 50,
+      "kind": "influence",
+      "short": "10歳からの問いがつながる",
+      "label": "図書館で出会った問題に夢中になったワイルズは、のちにその証明を完成させた。"
     }
   ],
   "categories": [
