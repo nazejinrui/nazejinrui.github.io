@@ -458,14 +458,14 @@ function peopleForStory(id){
   const cards=el("ul",undefined,"person-cards");
   for(const slug of ids){
     const {n,date,desc,symbol,portrait}=peopleCards[slug];
-    const item=el("li"),link=el("a",undefined,"person-card"),icon=el("span",symbol,"person-symbol"),copy=el("span",undefined,"person-card-copy");
+    const item=el("li"),link=el("a",undefined,"person-card guide-row"),icon=el("span",symbol,"person-symbol"),copy=el("span",undefined,"person-card-copy guide-label");
     link.href="person-"+slug+".html";icon.setAttribute("aria-hidden","true");
     let badge=icon;
     if(portrait||slug==="pythagoras"){
       badge=el("img",undefined,"person-thumb");badge.src=portrait||"portrait-pythagoras.jpg";badge.alt="";badge.width=48;badge.height=48;badge.loading="lazy";
     }
     copy.append(el("strong",n),el("small",date),el("span",desc));
-    const arrow=el("span","→","person-arrow");arrow.setAttribute("aria-hidden","true");
+    const arrow=el("span","→","person-arrow guide-end");arrow.setAttribute("aria-hidden","true");
     link.append(badge, copy, arrow);item.append(link);cards.append(item);
   }
   section.append(heading,cards);return section;
@@ -495,21 +495,23 @@ function drawDetails(n){
   if(n.videos?.length){
     const section=el("section",undefined,"story-video"),h=el("h3","YouTubeで見る");
     h.id="story-video-heading";section.setAttribute("aria-labelledby",h.id);
-    const list=el("ul",undefined,"video-links");
+    const list=el("ul",undefined,"guide-list");
     for(const v of n.videos){
       if(!/^[A-Za-z0-9_-]{11}$/.test(v.youtubeId))continue;
-      const li=el("li"),a=el("a",undefined,"video-link");
-      a.href="https://www.youtube.com/shorts/"+v.youtubeId;a.target="_blank";a.rel="noopener noreferrer";
-      const icon=el("span","▶","video-icon");icon.setAttribute("aria-hidden","true");
-      a.append(icon,el("span",v.label),el("span","↗","video-arrow"));li.append(a);list.append(li);
+      const li=el("li");
+      li.append(HistoryGuide.link({href:"https://www.youtube.com/shorts/"+v.youtubeId,kind:"video",title:v.label,description:"YouTubeで動画を見る",external:true}));
+      list.append(li);
     }
     if(list.childElementCount){section.append(h,list);copy.append(section);}
   }
   const people=peopleForStory(n.id);if(people)copy.append(people);
   if(n.sources?.length){
-    const refs=el("details",undefined,"sources"), list=el("ul");
+    const list=el("ul");
     for(const s of n.sources){const l=el("li"),a=el("a",s.label);if(!/^https:\/\//i.test(s.url))continue;a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";l.append(a);list.append(l)}
-    refs.append(el("summary","出典を見る"),list);copy.append(refs);
+    if(list.childElementCount){
+      const refs=HistoryGuide.fold({kind:"source",title:"出典を見る",description:"選んだ話の参考資料",body:list});
+      refs.classList.add("story-guide-sources");copy.append(refs);
+    }
   }
   story.append(copy);view.append(story);
   const rs=el("section",undefined,"routes");
