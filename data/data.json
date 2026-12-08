@@ -480,7 +480,8 @@
       "era": "紀元前2043年",
       "place": "メソポタミア（現在のイラク）",
       "categories": [
-        "math"
+        "math",
+        "communication"
       ],
       "summary": "羊やヤギを何頭受け取ったか。約4000年前の人は、その取引をくさび形文字で粘土板に残した。指先ほどの板が、あとから数を確かめるための帳簿だった。 表の数量は3・4・1・1。合わせて何頭？ 左側面にも、9が「10から1を引く」形で記されている。",
       "sources": [
@@ -839,7 +840,8 @@
       "era": "紀元前3100〜2900年ごろ",
       "place": "メソポタミア",
       "categories": [
-        "math"
+        "math",
+        "communication"
       ],
       "summary": "大麦やエンマー小麦をどれだけ配ったか。平らな粘土板に、穀物の種類と量を示す記号で記録した。時間がたっても、同じ帳簿を読み直せる。",
       "sources": [
@@ -1438,7 +1440,8 @@
       "place": "フランス",
       "summary": "9に1を足すと、となりのけたが1つ進む。これを人の代わりに機械にやらせたのが、パスカルの計算機「パスカリーヌ」。1642年、税の計算をする父を助けるために作り始めた。歯車や小さな部品が動いて、けたをまたぐ「くり上がり」を伝える仕組みだった。",
       "categories": [
-        "math"
+        "math",
+        "communication"
       ],
       "diagram": {
         "title": "09 ＋ 1 が 10 になる仕組み",
@@ -1495,7 +1498,8 @@
       "place": "イギリス",
       "categories": [
         "math",
-        "tools"
+        "tools",
+        "communication"
       ],
       "summary": "同じ機械で、足し算だけでなく、指示を入れ替えて別の計算もできないだろうか。チャールズ・バベッジは、数を置く場所と計算する場所を分け、穴のあいたカードで操作を指示する「解析機関」を設計した。生前に機械全体は完成しなかったが、試作の一部とカードが残っている。",
       "diagram": {
@@ -1528,7 +1532,8 @@
       "era": "1843年に刊行",
       "place": "イギリス",
       "categories": [
-        "math"
+        "math",
+        "communication"
       ],
       "summary": "答えだけでなく、機械がどんな順に計算すればいいかを書く。エイダ・ラブレスはバベッジの解析機関の記事を英訳し、長い注釈を添えた。注釈Gには、ベルヌーイ数を求める操作の表がある。実機で動いた記録ではないが、機械に与える計算の手順を説明した早い例だ。",
       "diagram": {
@@ -1751,6 +1756,200 @@
         {
           "label": "プルタルコス『マルケルス伝』第19章（英訳）",
           "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Marcellus%2A.html#19"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "文字のはじまり：粘土板に残したこと",
+      "sortYear": -3200,
+      "era": "紀元前3200〜3000年ごろ",
+      "place": "メソポタミア（現在のイラク）",
+      "categories": [
+        "communication"
+      ],
+      "summary": "「大麦をどれだけ配ったか」を、明日も同じように思い出せる？ メソポタミアでは、品物や量を表す印を粘土に残した。初期の粘土板には帳簿が多く、その後、楔形文字で物語や手紙も書かれた。これは文字が生まれた地域の一例で、世界の文字がここだけから広がったわけではない。",
+      "diagram": {
+        "title": "今日の出来事を、明日も読める",
+        "alt": "穀物を配る場面から、穀物と量を示す印のある粘土板へ。",
+        "caption": "穀物と量を印で残せば、その場にいなかった人もあとから確かめられる。この図の印は内容を伝えるための作例。",
+        "src": "assets/images/stories/communication/story-79.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "S0JoWIp_Y80",
+          "label": "なぜ人類：人類が文字を発明した理由"
+        }
+      ],
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：文字の起源",
+          "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+        },
+        {
+          "label": "メトロポリタン美術館：穀物配給の粘土板",
+          "url": "https://www.metmuseum.org/art/collection/search/327384"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "紙の誕生：うすい一枚に文字を書く",
+      "sortYear": -180,
+      "era": "紀元前2世紀ごろの出土例・105年の記録",
+      "place": "中国",
+      "categories": [
+        "communication"
+      ],
+      "summary": "木や竹に書いた長い手紙は、かさばる。植物などの細かい繊維を水に散らし、すくって乾かすと、うすい一枚の紙になる。中国には紀元前2世紀ごろの紙片が残る。105年に製紙法を朝廷に報告したと伝わる蔡倫（さいりん）より前から、紙はあった。",
+      "diagram": {
+        "title": "水の中の繊維が、一枚に",
+        "alt": "水と細い繊維、すき取った繊維、乾いた一枚の紙の3段階。",
+        "caption": "水を切って乾かすと、細かな繊維が重なって紙になる。製紙の考え方を示す模式図。",
+        "src": "assets/images/stories/communication/story-80.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "SscGUDwGV8k",
+          "label": "なぜ人類：紙の誕生"
+        }
+      ],
+      "sources": [
+        {
+          "label": "オックスフォード大学：紙の起源と前漢の出土例",
+          "url": "https://www.cabinet.ox.ac.uk/origins-paper"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "活版印刷：同じページを何枚も",
+      "sortYear": 1455,
+      "era": "1450年代（マインツ）",
+      "place": "マインツ（現在のドイツ）",
+      "categories": [
+        "communication"
+      ],
+      "summary": "手で本を1冊ずつ写す代わりに、文字の部品「活字」を並べ、インクをつけて紙に押す。並べ直せば別のページも作れる。グーテンベルクらが印刷した聖書はマインツで1455年ごろに完成。朝鮮半島ではそれより前の1377年、金属活字で刷った『直指』が残っている。",
+      "diagram": {
+        "title": "活字は組みかえて、また使える",
+        "alt": "活字の部品を並べた版と、そこから刷った同じページ2枚。",
+        "caption": "活字を組んだ版はそのままで、紙だけ取り替えて刷る。図の活字と文字は仕組みを示す簡略表現。",
+        "src": "assets/images/stories/communication/story-81.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "6SbAxQd-8d8",
+          "label": "なぜ人類：活版印刷"
+        }
+      ],
+      "sources": [
+        {
+          "label": "米国議会図書館：グーテンベルク聖書",
+          "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html"
+        },
+        {
+          "label": "UNESCO：1377年に金属活字で印刷された『直指』",
+          "url": "https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "電信：文字を電気の合図に",
+      "sortYear": 1844,
+      "era": "1844年の公開実演",
+      "place": "アメリカ",
+      "categories": [
+        "communication"
+      ],
+      "summary": "手紙そのものを運ばなくても、文字を短い合図と長い合図の組み合わせにすれば、電線で送れる。1844年、モールスと協力者たちの電信システムで、ワシントンとボルティモアの間にメッセージが送られた。届いた合図を読み解くと、また文字になる。",
+      "diagram": {
+        "title": "文字を合図にして送る",
+        "alt": "左の「A」が点と線になって電線を通り、右で「A」に戻る。",
+        "caption": "図は、仕組みを説明するために現代の国際モールス符号の「A（・－）」を使用。1844年の文面を再現したものではありません。",
+        "src": "assets/images/stories/communication/story-82.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "w2uS4I0QCcE",
+          "label": "なぜ人類：遠くへ言葉を送る電信"
+        }
+      ],
+      "sources": [
+        {
+          "label": "米国議会図書館：モールスの電信",
+          "url": "https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/invention-of-the-telegraph/"
+        },
+        {
+          "label": "米国議会図書館：1844年の最初のメッセージ",
+          "url": "https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/collection-highlights/invention-of-the-telegraph/"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "海底ケーブル：大西洋をこえた電信",
+      "sortYear": 1866,
+      "era": "1858年の通信・1866年の長期運用",
+      "place": "大西洋",
+      "categories": [
+        "communication"
+      ],
+      "summary": "船で手紙が届くのを待たずに、海の反対側に知らせを送れる？ 1858年、大西洋の海底に敷いたケーブルで電信が届いたが、ほどなく使えなくなった。1866年に長く使える接続が実現して、電気の合図で大西洋の両岸がつながった。",
+      "diagram": {
+        "title": "海の底に、合図の通り道",
+        "alt": "北米と欧州の陸地を、大西洋の海底に沿う1本の線でつないだ断面図。",
+        "caption": "海の断面を横から見た模式図。ケーブルの長さや海の深さは縮尺どおりではありません。",
+        "src": "assets/images/stories/communication/story-83.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "P11saLag7dE",
+          "label": "なぜ人類：大西洋をこえた海底電信ケーブル"
+        }
+      ],
+      "sources": [
+        {
+          "label": "スミソニアン協会：1866年の大西洋横断ケーブル",
+          "url": "https://www.si.edu/newsdesk/releases/smithsonian-commemorates-150th-anniversary-transatlantic-cable"
+        },
+        {
+          "label": "スミソニアン図書館：1858年に届いた電信",
+          "url": "https://www.sil.si.edu/exhibitions/underwater-web/uw-peace-01.htm"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "電話：遠くの人の声が聞こえた",
+      "sortYear": 1876,
+      "era": "1876年3月10日の実験",
+      "place": "ボストン（アメリカ）",
+      "categories": [
+        "communication"
+      ],
+      "summary": "電信が送るのは、文字に読み替える合図。電話は声のふるえを電気の変化にし、受け取った側でもう一度、音にする。1876年3月10日、ベルが実験装置に話しかけると、別の部屋にいたワトソンに声が届いた。電話の開発には、ベル以外にもいろいろな人が関わった。",
+      "diagram": {
+        "title": "声 → 電気 → 声",
+        "alt": "話す人の音の波が電線の信号になり、聞く人の前で再び音の波になる。",
+        "caption": "声のふるえに合わせて電気の信号が変わる。受け取った側でその変化を音に戻す。歴史上の機械ではなく、仕組みを描いた図。",
+        "src": "assets/images/stories/communication/story-84.svg"
+      },
+      "videos": [
+        {
+          "youtubeId": "V4D1LDxvs2I",
+          "label": "なぜ人類：離れたところへ声が届いた日"
+        }
+      ],
+      "sources": [
+        {
+          "label": "米国議会図書館：ベルとワトソンの実験",
+          "url": "https://www.loc.gov/classroom-materials/inventions-and-innovations/"
+        },
+        {
+          "label": "米国議会図書館：電話の発明に関わった人々",
+          "url": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone"
         }
       ]
     }
@@ -2539,6 +2738,78 @@
       "kind": "theme",
       "short": "同じ数学者の別の話",
       "label": "円周率を調べた仕事と、アルキメデスが暮らした町の歴史。"
+    },
+    {
+      "id": 99,
+      "sourceId": 79,
+      "targetId": 42,
+      "label": "初期の文字が使われた例として、穀物の配給を記した粘土板が残っています。",
+      "kind": "theme",
+      "short": "文字で物を記録"
+    },
+    {
+      "id": 100,
+      "sourceId": 79,
+      "targetId": 28,
+      "label": "羊の取引を記した板は、文字や数がその後も帳簿に使われた具体例です。",
+      "kind": "theme",
+      "short": "帳簿に残った数"
+    },
+    {
+      "id": 101,
+      "sourceId": 79,
+      "targetId": 80,
+      "label": "粘土板と紙は違う地域・時代の記録材料。板からそのまま紙が発明されたという意味ではありません。",
+      "kind": "theme",
+      "short": "文字を残す材料"
+    },
+    {
+      "id": 102,
+      "sourceId": 80,
+      "targetId": 81,
+      "label": "紙は本を刷る材料の一つ。グーテンベルク聖書にも紙の版と羊皮紙の版があります。",
+      "kind": "theme",
+      "short": "紙に同じページを刷る"
+    },
+    {
+      "id": 103,
+      "sourceId": 81,
+      "targetId": 82,
+      "label": "印刷は同じ文章を何枚も作る技術。電信は文字を合図に変えて遠くへ送る技術です。",
+      "kind": "theme",
+      "short": "広げる・遠くへ送る"
+    },
+    {
+      "id": 104,
+      "sourceId": 82,
+      "targetId": 83,
+      "label": "陸上の電信に使われた電気の合図を、大西洋を横切る海底ケーブルでも送りました。",
+      "kind": "influence",
+      "short": "電信が海をこえる"
+    },
+    {
+      "id": 105,
+      "sourceId": 82,
+      "targetId": 84,
+      "label": "どちらも電線で情報を運びます。電信は符号を送り、電話は声のふるえを伝えます。",
+      "kind": "theme",
+      "short": "文字の合図と声"
+    },
+    {
+      "id": 106,
+      "sourceId": 83,
+      "targetId": 84,
+      "label": "19世紀の海底電信は文字の合図を送りました。電話は電気の変化から声を再現します。",
+      "kind": "theme",
+      "short": "電線が運んだもの"
+    },
+    {
+      "id": 108,
+      "sourceId": 70,
+      "targetId": 82,
+      "label": "解析機関はカードの穴で機械に指示し、電信は電気の合図で人に文字を伝えました。",
+      "kind": "theme",
+      "short": "指示を別の形にする"
     }
   ],
   "categories": [
@@ -2571,6 +2842,12 @@
       "label": "家の歴史",
       "color": "#ff9ea6",
       "icon": "⌂"
+    },
+    {
+      "id": "communication",
+      "label": "文字・情報・通信の歴史",
+      "color": "#69558e",
+      "icon": "✉"
     }
   ],
   "featured": [
@@ -2603,6 +2880,18 @@
         1,
         2,
         3
+      ]
+    },
+    {
+      "id": 79,
+      "label": "文字から電話まで",
+      "route": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
       ]
     }
   ]
