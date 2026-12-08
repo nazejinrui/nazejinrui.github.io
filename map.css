@@ -13,3 +13,7 @@
 .story-picture svg{display:block;width:100%;height:auto}
 .story-picture figcaption,.picture-answer p{margin:5px 3px 1px;color:#424d51;font-size:13px;line-height:1.55}
 .picture-answer{margin:5px 3px 1px}.picture-answer summary{cursor:pointer;color:#155e55;font-weight:750;min-height:40px;align-content:center}
+
+.mast .social-profile{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:5px 12px;border:1px solid #c4d7cd;border-radius:22px;background:#fff;color:#185b50;text-decoration:none;white-space:nowrap;font-weight:760;font-size:13px}
+.mast .social-profile:hover{background:#e6f3ed;border-color:#89aba1}
+@media(max-width:520px){.mast{display:grid;grid-template-columns:auto minmax(0,1fr)}.mast .social-profile{grid-column:2;justify-self:start;margin-left:0}}
