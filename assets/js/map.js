@@ -58,7 +58,7 @@ const hash=id=>"#story-"+id;
 let model, byId, byCat, edgesById, bands=[], points=[], art=[], relationships=[], w=1, h=1, frame=0, drag=null, suppressClick=false;
 function url(push=true){
   const filter=new URLSearchParams;
-  if(hasSearch()||state.timeline!=="standard"){
+  if(hasSearch()||state.timeline!=="standard"||(state.id&&state.category!=="all")){
     if(state.timeline!=="standard")filter.set("view",state.timeline);
     if(hasSearch())filter.set("q",state.q.trim());
     if(state.category!=="all")filter.set("category",state.category);
@@ -74,13 +74,14 @@ function readURL(){
   const c=model.categories.find(c=>"#category-"+encodeURIComponent(c.id)===location.hash);
   state.category=c?.id??"all";
   state.timeline="standard";state.q="";
-  if(/^#(?:view|q|era)=/.test(location.hash)){
+  if(/^#(?:view|q|era|category)=/.test(location.hash)){
     const p=new URLSearchParams(location.hash.slice(1));
     const category=p.get("category"), id=Number(p.get("story"));
     if(Object.hasOwn(TIMELINES,p.get("view")))state.timeline=p.get("view");
     state.q=(p.get("q")??"").slice(0,100);
     if(model.categories.some(c=>c.id===category))state.category=category;
-    if(byId.has(id)&&matches(byId.get(id)))state.id=id;
+    // A category highlights nodes without hiding them unless there is also a search.
+    if(byId.has(id)&&(!hasFilter()||matches(byId.get(id))))state.id=id;
   }
 }
 function makeLayout(){
