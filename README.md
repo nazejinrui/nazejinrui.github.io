@@ -24,7 +24,7 @@
 - categories: 追加したカテゴリはマップのフィルターに表示できます。
 - nodes: id は公開済みの値を変更しません。categories は複数可。sortYear は並べ順、era は表示用の年代表記、sources は出典、videos は関連動画です。
 - edges: 共通点は theme（点線）、資料で確認できる影響・伝播は influence（矢印）。short は短い見出し、label は詳しい説明です。
-- #story-20 のように URL の末尾に話の ID を付けると、その話を直接開けます。
+- #story-20 のように URL の末尾に話の ID を付けると、その話の説明まで直接移動できます。
 
 ## ページ共通の案内部品
 

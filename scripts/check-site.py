@@ -1,5 +1,6 @@
 """Check the sitemap, local HTML resources, and literal JS/CSS asset paths."""
 from html.parser import HTMLParser
+import json
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
@@ -9,6 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 HOST = "nazejinrui.github.io"
 ASSET = re.compile(r"""["'(](?P<url>(?:assets/|data/|\.\./)[^\s#?)"'<>]+?\.(?:css|svg|jpg|js|json))(?=[?#)"'])""")
 errors = []
+story_links = set()
+map_data = json.loads((ROOT / "data/data.json").read_text(encoding="utf-8"))
+public_stories = {n["id"] for n in map_data["nodes"] if set(n["categories"]) - {"evolution", "homes"}}
 
 
 def check(source, value):
@@ -18,6 +22,11 @@ def check(source, value):
     file = (ROOT / url.path.lstrip("/")) if (url.netloc or url.path.startswith("/")) else (source.parent / url.path)
     if not file.exists():
         errors.append(f"{source.relative_to(ROOT)}: {value}")
+    if file.resolve() in {ROOT, ROOT / "index.html"} and url.fragment.startswith("story-"):
+        story_links.add((source, value))
+        match = re.fullmatch(r"story-(\d+)", url.fragment)
+        if not match or int(match[1]) not in public_stories:
+            errors.append(f"{source.relative_to(ROOT)}: invalid story link {value}")
 
 
 class HTMLLinks(HTMLParser):
@@ -50,4 +59,4 @@ for src in (ROOT / "assets").rglob("*"):
         check(base, match["url"])
 if errors:
     raise SystemExit("\n".join(errors))
-print(f"Checked {len(pages)} HTML files and {len(urls)} sitemap URLs.")
+print(f"Checked {len(pages)} HTML files, {len(urls)} sitemap URLs, and {len(story_links)} map story links.")

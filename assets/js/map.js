@@ -257,6 +257,10 @@ function scrollToSection(section,target=section){
   target.focus({preventScroll:true});
   section.scrollIntoView({block:"start",behavior:reduced.matches?"instant":"smooth"});
 }
+function scrollToStory(){
+  const title=$("story-title");
+  if(title)scrollToSection($("details"),title);
+}
 function returnToMap(){
   scrollToSection(d,art.find(p=>p.n.id===state.id&&p.node.getAttribute("tabindex")==="0")?.node??d);
 }
@@ -269,14 +273,14 @@ function openStory(id){
   }
   state.id=id;url();drawControls();drawDetails(current());go();
   $("selection-status").textContent=current().title+"を選択しました。";
-  scrollToSection($("details"),$("story-title"));
+  scrollToStory();
 }
 function back(){
   const prev=state.trail.pop();if(!prev)return;
   Object.assign(state,prev);url();drawControls();
   if(current())drawDetails(current());else drawIntro();
   go();
-  if(current())scrollToSection($("details"),$("story-title"));
+  if(current())scrollToStory();
   else returnToMap();
 }
 function drawControls(){
@@ -670,7 +674,22 @@ function setInput(){
   function finish(e){if(drag&&drag.id===e.pointerId){drag=null;d.classList.remove("dragging");setTimeout(()=>{suppressClick=false},0)}}
   d.addEventListener("pointerup",finish);d.addEventListener("pointercancel",finish);
   d.addEventListener("pointerleave",e=>{if(drag&&!drag.started)finish(e)});
-  addEventListener("popstate",()=>{const before=state.timeline;state.trail=[];readURL();if(before!==state.timeline){makeLayout();buildGraph();}drawControls();if(current())drawDetails(current());else drawIntro();go()});
+  let urlFrame=0;
+  const syncURL=()=>{
+    cancelAnimationFrame(urlFrame);
+    // Run after the browser's history scroll restoration; both events can fire for one move.
+    urlFrame=requestAnimationFrame(()=>{
+      const before=state.timeline;
+      state.trail=[];readURL();
+      if(before!==state.timeline){makeLayout();buildGraph();}
+      drawControls();
+      if(current())drawDetails(current());else drawIntro();
+      go();
+      if(current())scrollToStory();
+    });
+  };
+  addEventListener("popstate",syncURL);
+  addEventListener("hashchange",syncURL);
 }
 async function init(){
   try{
@@ -702,6 +721,7 @@ async function init(){
     measure();new ResizeObserver(measure).observe(d);
     if(current())drawDetails(current());else drawIntro();
     go(false);
+    if(current())requestAnimationFrame(scrollToStory);
   }catch(err){console.error(err);$("load-status").textContent="話を読み込めませんでした。ページを再読み込みしてください。"}
 }
 init();
