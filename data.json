@@ -1031,6 +1031,27 @@
           "url": "https://www.france-memoire.fr/quand-sophie-germain-posait-les-bases-de-la-theorie-des-surfaces-elastiques/"
         }
       ]
+    },
+    {
+      "id": 60,
+      "title": "分数を足したら、円周率が出た",
+      "sortYear": 1735,
+      "era": "1735年執筆・1740年刊行",
+      "place": "サンクトペテルブルクの学術誌",
+      "categories": [
+        "math"
+      ],
+      "summary": "1、1/4、1/9、1/16……。1、2、3、4……をそれぞれ2回かけた数で、1を割る。その分数をずっと足していくと、どこに近づく？ オイラーが見つけた答えは、円周率πを2回かけて6で割った数、約1.645。円が出てこない足し算から、円周率が現れた。",
+      "sources": [
+        {
+          "label": "オイラー・アーカイブ：逆数の和の原論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/41/"
+        },
+        {
+          "label": "オイラー・アーカイブ：別の方法で求めた論文",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/63/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1609,6 +1630,22 @@
       "kind": "theme",
       "short": "同じ数学者の別の研究",
       "label": "ソフィー・ジェルマンは、フェルマーの問題だけでなく、板の振動を数式で表す研究にも取り組んだ。"
+    },
+    {
+      "id": 74,
+      "sourceId": 60,
+      "targetId": 58,
+      "kind": "theme",
+      "short": "円周率と素数をつなぐ式",
+      "label": "1/1²＋1/2²＋1/3²＋……という和は、指数を2にしたオイラーの積の公式でも表せる。"
+    },
+    {
+      "id": 75,
+      "sourceId": 60,
+      "targetId": 36,
+      "kind": "theme",
+      "short": "ゼータ関数の値の一つ",
+      "label": "この分数の和は、リーマンが扱うゼータ関数に2を入れたときの値。"
     }
   ],
   "categories": [
