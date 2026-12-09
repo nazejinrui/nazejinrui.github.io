@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+  <rect width="480" height="220" rx="14" fill="#f7ead7"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M93 74q22-23 21-52m-11 43-27-18m28 10 27-13M93 108v25l-25 23-12 21m37-44 10 28-7 20m7-20 20 19m-30-39 35 6 16 26" stroke="#8e6042" stroke-width="7"/>
+    <path d="M196 106h72m-16-13 16 13-16 13" stroke="#a48163" stroke-width="3"/>
+    <path d="M357 133q-1-35 10-59 14-30 14-51m-19 68-33-24m43-10 27-13m-42 89-25 23-12 21m37-44 10 28-7 20m7-20 20 19m-30-39 35 6 16 26" stroke="#8e6042" stroke-width="7"/>
+    <path d="m89 108 15-13m-15-21 15 13m246 20 15 5m-14-12 16 5" stroke="#ecbd78" stroke-width="4"/>
+  </g>
+  <g fill="#7e9d70">
+    <path d="M77 47q-27 2-36-16 23-10 36 16m52-3q10-19 32-16-4 21-32 16M330 67q-25 9-39-12 25-13 39 12m68-23q10-19 32-16-4 21-32 16"/>
+  </g>
+  <g fill="#895371"><circle cx="397" cy="61" r="7"/><circle cx="411" cy="63" r="7"/><circle cx="404" cy="72" r="7"/><circle cx="407" cy="82" r="6"/></g>
+  <g fill="#503829" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <text x="103" y="207">枝と根を選ぶ</text><text x="364" y="207">接ぎ木したブドウ</text>
+  </g>
+</svg>

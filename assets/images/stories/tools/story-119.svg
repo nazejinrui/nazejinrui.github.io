@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+  <rect width="480" height="220" rx="14" fill="#f7ead7"/>
+  <path d="M68 45q54 22 120 0l-9 22q39 28 41 66 0 50-92 54-92-4-92-54 2-38 41-66z" fill="#c48867" stroke="#865637" stroke-width="4"/>
+  <ellipse cx="128" cy="46" rx="59" ry="13" fill="#aa7052" stroke="#865637" stroke-width="4"/>
+  <path d="m153 105 29-14 26 14-5 21-20 6-24-7z" fill="#efb980" stroke="#855434" stroke-width="3"/>
+  <path d="m205 101 79-41m-81 71 81 21" fill="none" stroke="#a47f64" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="355" cy="107" r="77" fill="#fff8e8" stroke="#9e755a" stroke-width="4"/>
+  <path d="m303 82 27-19 41 10 35-2-15 65-37 17-45-15z" fill="#d5a07b" stroke="#855434" stroke-width="3"/>
+  <g fill="#713d5a"><circle cx="326" cy="92" r="4"/><circle cx="347" cy="111" r="5"/><circle cx="374" cy="95" r="4"/><circle cx="377" cy="127" r="4"/><circle cx="329" cy="125" r="3"/></g>
+  <g fill="#503829" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <text x="128" y="209">土器</text><text x="355" y="209">しみこんだ成分</text>
+  </g>
+</svg>
