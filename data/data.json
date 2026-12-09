@@ -1875,7 +1875,7 @@
       "categories": [
         "communication"
       ],
-      "summary": "手紙そのものを運ばなくても、文字を短い合図と長い合図の組み合わせにすれば、電線で送れる。1844年、モールスやヴェイルたちの電信システムで、ワシントンとボルティモアの間にメッセージが送られた。届いた合図を読み解くと、また文字になる。",
+      "summary": "手紙そのものを運ばなくても、文字を短い合図と長い合図の組み合わせにすれば、電線で送れる。1844年、モールスやヴェイルたちの電信システムで、ワシントンとボルティモアの間にメッセージが送られた。届いた合図を読み解くと、また文字になる。 1844年の公開実演で送る言葉を選んだのは、アニー・エルズワース。残された紙テープには、モールスが書いた彼女の名前も見える。",
       "diagram": {
         "title": "文字を合図にして送る",
         "alt": "左の「A」が点と線になって電線を通り、右で「A」に戻る。",
@@ -1896,6 +1896,10 @@
         {
           "label": "米国議会図書館：1844年の最初のメッセージ",
           "url": "https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/collection-highlights/invention-of-the-telegraph/"
+        },
+        {
+          "label": "実物を見る：アニーの名前が残る電信の紙テープ（米国上院）",
+          "url": "https://www.senate.gov/about/resources/pdf/telegraph-message-1844-loc.pdf#page=1"
         }
       ]
     },
@@ -1963,6 +1967,390 @@
         {
           "label": "米国議会図書館：電話の発明に関わった人々",
           "url": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone"
+        },
+        {
+          "label": "実物を見る：ベルが声の実験を書き留めたノート（米国議会図書館）",
+          "url": "https://www.loc.gov/item/magbell.25300201/"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "ファラデー：磁石を動かすと電気の合図が出た",
+      "sortYear": 1831,
+      "era": "1831年",
+      "place": "ロンドン",
+      "categories": [
+        "communication"
+      ],
+      "summary": "コイルに磁石を出し入れしてみる。磁石を止めている間は針が動かないのに、出し入れすると針が振れる。ファラデーは、コイルを通る磁気の状態が変わると電気が生まれることを実験で示した。",
+      "diagram": {
+        "title": "磁石を止める／動かす",
+        "alt": "磁石、コイル、針の動きの順に並べた図。",
+        "caption": "磁石を出し入れすると、針が振れる。",
+        "src": "assets/images/stories/communication/story-89.svg"
+      },
+      "sources": [
+        {
+          "label": "Royal Institution：ファラデーの装置",
+          "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "fJv832w6lpU",
+          "label": "なぜ人類：ファラデーと電磁誘導"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "マクスウェル：光も電気と磁気の波？",
+      "sortYear": 1865,
+      "era": "1865年（論文）",
+      "place": "イギリス",
+      "categories": [
+        "communication"
+      ],
+      "summary": "電気と磁気の変化は、空間を波として伝わるはずだ。マクスウェルは、その速さが光の速さとほぼ一致することから、光も同じ種類の波ではないかと考えた。まだ見つかっていない波の存在を、式が先に指し示した。",
+      "diagram": {
+        "title": "電気・磁気の変化から光を考える",
+        "alt": "電気と磁気、伝わる波、光の順に並べた図。",
+        "caption": "波の速さを計算すると、光の速さとほぼ同じ。",
+        "src": "assets/images/stories/communication/story-87.svg"
+      },
+      "sources": [
+        {
+          "label": "王立協会：マクスウェルの1865年論文",
+          "url": "https://doi.org/10.1098/rstl.1865.0008"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "rJebxGz8iIk",
+          "label": "なぜ人類：マクスウェルと電磁波"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "ヘルツ：離れた輪にも火花が飛んだ",
+      "sortYear": 1887,
+      "era": "1886〜1888年ごろ",
+      "place": "カールスルーエ",
+      "categories": [
+        "communication"
+      ],
+      "summary": "送る側で火花を出すと、電線でつないでいない離れた金属の輪のすきまにも、小さな火花が現れた。ヘルツはこの波が反射することなどを調べ、マクスウェルが予測した電磁波を実験で確かめた。これは放送ではなく、波を確かめる実験だった。",
+      "diagram": {
+        "title": "小さな火花が、見えない波を知らせる",
+        "alt": "送る側の火花、見えない波、受け取る輪の順に並べた図。",
+        "caption": "つないでいない輪のすきまにも、小さな火花が見えた。",
+        "src": "assets/images/stories/communication/story-90.svg"
+      },
+      "sources": [
+        {
+          "label": "カールスルーエ工科大学：ヘルツの実験装置",
+          "url": "https://www.100objekte.kit.edu/en/object/022/"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "無線電信：船に電線をつながずに知らせる",
+      "sortYear": 1901,
+      "era": "1890年代〜1901年",
+      "place": "イギリス・大西洋",
+      "categories": [
+        "communication"
+      ],
+      "summary": "電信の短い合図を、電線ではなく電波に乗せて送る。マルコーニらはこの方法を改良し、陸と船など離れた場所で文字の合図をやりとりできるようにした。1901年には大西洋を越えて短い信号を受け取ったと報告した。",
+      "diagram": {
+        "title": "電線のかわりに、電波に合図を乗せる",
+        "alt": "陸の送信所、電波、船の受信機の順に並べた図。",
+        "caption": "届けるのは声ではなく、文字に直せる短い合図。",
+        "src": "assets/images/stories/communication/story-91.svg"
+      },
+      "sources": [
+        {
+          "label": "オックスフォード科学史博物館：マルコーニ資料",
+          "url": "https://www.mhs.ox.ac.uk/marconi/collection/history.html"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "ラジオ放送：ひとつの声が、たくさんの家へ",
+      "sortYear": 1922,
+      "era": "1922年（BBCの放送開始）",
+      "place": "イギリス",
+      "categories": [
+        "communication"
+      ],
+      "summary": "無線で送るものが、短い文字の合図から、声や音楽にも広がった。ラジオ放送では、ひとつの放送局が送る番組を、同じ周波数に合わせた多くの家庭が聞ける。BBCは1922年に放送を始めたが、世界最初のラジオ放送という意味ではない。",
+      "diagram": {
+        "title": "ひとつの放送局から、いくつもの家へ",
+        "alt": "声や音楽、放送局、家庭のラジオの順に並べた図。",
+        "caption": "電話とちがい、ひとつの番組を大勢が聞ける。",
+        "src": "assets/images/stories/communication/story-92.svg"
+      },
+      "sources": [
+        {
+          "label": "BBC：1920年代の放送史",
+          "url": "https://downloads.bbc.co.uk/historyofthebbc/1920s.pdf"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "シャノン：情報は、どれくらい送れる？",
+      "sortYear": 1948,
+      "era": "1948年",
+      "place": "アメリカ",
+      "categories": [
+        "communication"
+      ],
+      "summary": "合図が途中でまぎれたり、聞き取りにくくなったりしたら、どれだけ正しく届けられる？ シャノンは、伝える内容の意味とは分けて、合図にどれだけ情報があるか、雑音のある道でどこまで届けられるかを数学で考えた。",
+      "diagram": {
+        "title": "合図が途中で乱れても、届く？",
+        "alt": "送る合図、途中の雑音、受け取る合図の順に並べた図。",
+        "caption": "意味の面白さではなく、合図で伝わる情報の量を考える。",
+        "src": "assets/images/stories/communication/story-93.svg"
+      },
+      "sources": [
+        {
+          "label": "シャノンの原論文（IEEE Reach）",
+          "url": "https://reach.ieee.org/primary-sources/a-mathematical-theory-of-communication/"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "チューリング：文字だけで、人と機械を見分けられる？",
+      "sortYear": 1950,
+      "era": "1950年",
+      "place": "イギリス",
+      "categories": [
+        "communication"
+      ],
+      "summary": "相手の顔も声も分からない。文字で質問して、答えから相手を見分けられるだろうか。チューリングは「機械は考えられるか」という問いを、答えのやりとりとして考え直した。見分けにくいことと、答えが正しいことは別だ。",
+      "diagram": {
+        "title": "文字で質問して、相手を考える",
+        "alt": "質問する人、文字のやりとり、見えない相手の順に並べた図。",
+        "caption": "顔や声を見ず、文字のやりとりだけで考える。",
+        "src": "assets/images/stories/communication/story-94.svg"
+      },
+      "sources": [
+        {
+          "label": "チューリングの1950年の論文（Mind）",
+          "url": "https://academic.oup.com/mind/article/LIX/236/433/986238"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "「人工知能」を、研究する名前に",
+      "sortYear": 1956,
+      "era": "1955年（提案）・1956年（研究会）",
+      "place": "アメリカ",
+      "categories": [
+        "communication"
+      ],
+      "summary": "機械に言葉を使わせたり、問題を解かせたりできるだろうか。マッカーシーらは1955年の提案で「人工知能」という名を使い、翌年ダートマス大学で研究会を開いた。いまの生成AIがこの年に作られたわけではない。",
+      "diagram": {
+        "title": "人の知的な働きを、研究の問いにする",
+        "alt": "研究者たち、言葉・推論・学習、機械で試すの順に並べた図。",
+        "caption": "この会で決まった万能の答えがあったわけではない。",
+        "src": "assets/images/stories/communication/story-95.svg"
+      },
+      "sources": [
+        {
+          "label": "1955年の研究計画（マッカーシーのアーカイブ）",
+          "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "title": "光ファイバー：細いガラスが光の通り道に",
+      "sortYear": 1966,
+      "era": "1966年（研究）",
+      "place": "イギリス",
+      "categories": [
+        "communication"
+      ],
+      "summary": "光を細いガラスの中に閉じ込めるようにして、点滅に情報をのせて送る。1966年、チャールズ・カオとジョージ・ホッカムは、ガラスをきれいにすれば、途中で光が弱まりにくい通信路を作れると示した。光の線は、後にネットを支える道のひとつになった。",
+      "diagram": {
+        "title": "細いガラスの中を、光の合図が進む",
+        "alt": "光の合図、光ファイバー、受信機の順に並べた図。",
+        "caption": "信号を光にのせ、ガラスの中を通して届ける。",
+        "src": "assets/images/stories/communication/story-103.svg"
+      },
+      "sources": [
+        {
+          "label": "ノーベル賞：光通信技術とカオの研究",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2009.pdf"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "ARPANET：最初に届いたのは「LO」",
+      "sortYear": 1969,
+      "era": "1969年",
+      "place": "アメリカ",
+      "categories": [
+        "communication"
+      ],
+      "summary": "UCLAから離れた研究所へ、コンピューターでLOGINと送ろうとした。送信を担当したチャーリー・クラインがL、Oと打つところまでは届いたが、そこで接続が止まった。違う場所にあるコンピューターが話せることを示した、ARPANETの初期の実験だった。",
+      "diagram": {
+        "title": "LOGINを送ろうとして、届いたのはLO",
+        "alt": "送る大学、届いた「LO」、受け取る研究所の順に並べた図。",
+        "caption": "これはARPANETの最初の通信。いまのWebはまだなかった。",
+        "src": "assets/images/stories/communication/story-96.svg"
+      },
+      "sources": [
+        {
+          "label": "UCLA：最初の通信を記録した資料",
+          "url": "https://www.lk.cs.ucla.edu/internet_first_words.html"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "携帯電話：道を歩きながら電話する",
+      "sortYear": 1973,
+      "era": "1973年（公開実演）",
+      "place": "ニューヨーク",
+      "categories": [
+        "communication"
+      ],
+      "summary": "家や会社の電話は、ふつう線につながっていた。1973年、マーティン・クーパーらのチームは手に持てる電話で屋外から通話を実演した。近くの基地局が電波を受け、別の電話へつなぐ。すぐに小さく安い携帯電話が普及したわけではない。",
+      "diagram": {
+        "title": "手に持つ電話と、町の基地局",
+        "alt": "手に持つ電話、近くの基地局、相手の電話の順に並べた図。",
+        "caption": "手元の電話は、近くの基地局と電波でつながる。",
+        "src": "assets/images/stories/communication/story-99.svg"
+      },
+      "sources": [
+        {
+          "label": "スミソニアン：マーティン・クーパーと携帯電話",
+          "url": "https://americanhistory.si.edu/explore/stories/true-magic-dialing-cell-phone-history-marty-cooper"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "インターネット：別々の網が、同じ約束でつながる",
+      "sortYear": 1983,
+      "era": "1970年代の開発・1983年の切り替え",
+      "place": "アメリカなど",
+      "categories": [
+        "communication"
+      ],
+      "summary": "違う種類のネットワークでも、宛先の書き方とデータの運び方がそろえば通信できる。サーフとカーンらが基礎を築いたTCP/IPが、1983年にARPANETの標準へ。データを小さな荷物のように送るネットが、別々の網をつなげる。",
+      "diagram": {
+        "title": "別々の網に、共通の送り方を使う",
+        "alt": "ひとつの網、宛先つきのデータ、別の網の順に並べた図。",
+        "caption": "インターネットは網と網のつながり。Webはその上で使う仕組み。",
+        "src": "assets/images/stories/communication/story-97.svg"
+      },
+      "sources": [
+        {
+          "label": "Internet Society：開発関係者によるインターネット史",
+          "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Web：リンクを押すと、別のページへ",
+      "sortYear": 1989,
+      "era": "1989年（提案）・1990年（実装）",
+      "place": "スイス・CERN",
+      "categories": [
+        "communication"
+      ],
+      "summary": "別々のコンピューターにある文書を、クリックで行き来できたら調べやすい。ティム・バーナーズ＝リーは1989年にCERNでWebを提案し、1990年に最初のブラウザーやサーバーを作った。Webはインターネットそのものではなく、その上でページを読む仕組みだ。",
+      "diagram": {
+        "title": "別々の場所のページをリンクでつなぐ",
+        "alt": "一つのページ、クリック、別のページの順に並べた図。",
+        "caption": "本の「○ページを見て」のように、リンクが行き先を示す。",
+        "src": "assets/images/stories/communication/story-98.svg"
+      },
+      "sources": [
+        {
+          "label": "CERN：Webの誕生",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Transformer：文の中で、どの言葉に注目する？",
+      "sortYear": 2017,
+      "era": "2017年",
+      "place": "国際共同研究",
+      "categories": [
+        "communication"
+      ],
+      "summary": "「りんごをかじった。甘かった。」の「甘かった」は、何のこと？ 人は前の言葉とつなげて読む。2017年に発表されたTransformerは、文の中の言葉どうしの関わりを、どこにどれだけ注目するかで扱う仕組みを中心にした。もとの論文は翻訳などで試した。",
+      "diagram": {
+        "title": "「甘かった」は、どの言葉とつながる？",
+        "alt": "りんご、結びつき、甘かったの順に並べた図。",
+        "caption": "言葉どうしの関わりに重みをつける考え方。",
+        "src": "assets/images/stories/communication/story-100.svg"
+      },
+      "sources": [
+        {
+          "label": "原論文『Attention Is All You Need』著者チーム",
+          "url": "https://research.google/pubs/attention-is-all-you-need/"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "title": "生成AI：検索するだけでなく、答えを作る",
+      "sortYear": 2022,
+      "era": "2022年11月",
+      "place": "オンライン",
+      "categories": [
+        "communication"
+      ],
+      "summary": "2022年、OpenAIは文章で会話できるChatGPTを公開した。文章を学習したモデルが、それまでの文に合う続きの小さな単位を選び、繰り返して答えを組み立てる。検索結果をそのまま返すのとは違い、もっともらしくても間違うことがある。",
+      "diagram": {
+        "title": "答えを、文の小さな単位から組み立てる",
+        "alt": "質問を書く、文の続きを選ぶ、答えを作るの順に並べた図。",
+        "caption": "もっともらしい答えでも、大事なことは別の資料で確かめよう。",
+        "src": "assets/images/stories/communication/story-101.svg"
+      },
+      "sources": [
+        {
+          "label": "OpenAI：ChatGPT公開時の説明",
+          "url": "https://openai.com/index/chatgpt/"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "title": "現代の生成AI：文字だけでなく、画像や声も",
+      "sortYear": 2024,
+      "era": "2024年（発表の一例）",
+      "place": "オンライン",
+      "categories": [
+        "communication"
+      ],
+      "summary": "「これ、何の形？」と写真を見せて聞いたり、答えを声で聞いたりする。近年の生成AIには、文字・画像・音声など複数の種類の情報を扱うものがある。2024年発表のGPT-4oはその一例。画像に写っているものや話の意味を、いつも正確にとらえるわけではない。",
+      "diagram": {
+        "title": "見せる・話す・答えを聞く",
+        "alt": "写真を見せる、AIが読み取る、声で答えるの順に並べた図。",
+        "caption": "文字に加えて、画像や音声でもやりとりできる例。",
+        "src": "assets/images/stories/communication/story-102.svg"
+      },
+      "sources": [
+        {
+          "label": "OpenAI：GPT-4oの発表",
+          "url": "https://openai.com/index/hello-gpt-4o/"
         }
       ]
     }
@@ -2585,7 +2973,7 @@
       "label": "ガウスは正多角形の作図のほか、観測値から天体の軌道を推定することにも取り組んだ。"
     },
     {
-      "id": 78,
+      "id": 109,
       "sourceId": 63,
       "targetId": 30,
       "kind": "theme",
@@ -2823,6 +3211,182 @@
       "label": "解析機関はカードの穴で機械に指示し、電信は電気の合図で人に文字を伝えました。",
       "kind": "theme",
       "short": "指示を別の形にする"
+    },
+    {
+      "id": 110,
+      "sourceId": 89,
+      "targetId": 87,
+      "label": "ファラデーの電気と磁気の実験は、マクスウェルが理論を組み立てる土台の一つでした。",
+      "kind": "influence",
+      "short": "実験から数式へ"
+    },
+    {
+      "id": 111,
+      "sourceId": 89,
+      "targetId": 84,
+      "label": "コイルの電気の変化を調べる実験と、声のふるえを電気として伝える電話を見比べます。",
+      "kind": "theme",
+      "short": "電気の変化を取り出す"
+    },
+    {
+      "id": 112,
+      "sourceId": 87,
+      "targetId": 90,
+      "label": "ヘルツは、マクスウェルが予測した電磁波の存在を火花の実験で確かめました。",
+      "kind": "influence",
+      "short": "予測した波を実験で"
+    },
+    {
+      "id": 113,
+      "sourceId": 90,
+      "targetId": 91,
+      "label": "電磁波の先行研究をもとに、電波で文字の合図を送る装置が発達しました。",
+      "kind": "influence",
+      "short": "波を調べるから、合図を送るへ"
+    },
+    {
+      "id": 114,
+      "sourceId": 82,
+      "targetId": 91,
+      "label": "電信は電線を、無線電信は電波を使って文字の合図を送りました。",
+      "kind": "theme",
+      "short": "同じ合図、違う通り道"
+    },
+    {
+      "id": 115,
+      "sourceId": 91,
+      "targetId": 92,
+      "label": "文字を伝えた無線と、多くの家庭に声や音を届けた放送を見比べます。",
+      "kind": "theme",
+      "short": "文字の合図から声や音楽へ"
+    },
+    {
+      "id": 116,
+      "sourceId": 84,
+      "targetId": 92,
+      "label": "電話では相手と会話します。ラジオ放送は一つの放送局から大勢へ届けます。",
+      "kind": "theme",
+      "short": "一対一と、一対多"
+    },
+    {
+      "id": 117,
+      "sourceId": 84,
+      "targetId": 99,
+      "label": "声を遠くへ届けるという電話の役割は同じ。携帯電話は近くの基地局までを電波でつなぎます。",
+      "kind": "theme",
+      "short": "電話を持ち歩く"
+    },
+    {
+      "id": 118,
+      "sourceId": 91,
+      "targetId": 99,
+      "label": "船の無線と携帯電話は、どちらも機器の一部を線なしでつないでいます。",
+      "kind": "theme",
+      "short": "電波を通り道にする"
+    },
+    {
+      "id": 119,
+      "sourceId": 82,
+      "targetId": 93,
+      "label": "電信では文字を合図に変えました。シャノンは合図で伝わる情報の量を数学で調べました。",
+      "kind": "theme",
+      "short": "合図の量を考える"
+    },
+    {
+      "id": 120,
+      "sourceId": 93,
+      "targetId": 96,
+      "label": "通信の数学と、コンピューター同士でデータをやりとりする試みを見比べます。",
+      "kind": "theme",
+      "short": "情報を機械で送り合う"
+    },
+    {
+      "id": 121,
+      "sourceId": 96,
+      "targetId": 97,
+      "label": "ARPANETは1983年にTCP/IPへ切り替わりました。共通の約束が、異なる網をつなぎます。",
+      "kind": "influence",
+      "short": "一つの網から、網の網へ"
+    },
+    {
+      "id": 122,
+      "sourceId": 83,
+      "targetId": 103,
+      "label": "19世紀の海底ケーブルで送ったのは電気の合図。現代の海底通信では光ファイバーが使われます。",
+      "kind": "theme",
+      "short": "海の下の通信を運ぶ"
+    },
+    {
+      "id": 123,
+      "sourceId": 103,
+      "targetId": 97,
+      "label": "光ファイバーは通り道、TCP/IPは送り方の約束です。役割が違います。",
+      "kind": "theme",
+      "short": "光の通り道と送り方"
+    },
+    {
+      "id": 124,
+      "sourceId": 97,
+      "targetId": 98,
+      "label": "Webはインターネットの上で、文書を公開し、リンクで行き来できるようにしました。",
+      "kind": "influence",
+      "short": "網の上にページを載せる"
+    },
+    {
+      "id": 125,
+      "sourceId": 98,
+      "targetId": 101,
+      "label": "Webのページは誰かが公開した文書です。生成AIは入力に応じて、出力を組み立てます。",
+      "kind": "theme",
+      "short": "読む場所と、答えを作る仕組み"
+    },
+    {
+      "id": 126,
+      "sourceId": 94,
+      "targetId": 95,
+      "label": "文字のやりとりで考えたチューリングと、言葉や推論を研究しようとした研究会の問いです。",
+      "kind": "theme",
+      "short": "機械の知能をどう考える？"
+    },
+    {
+      "id": 127,
+      "sourceId": 95,
+      "targetId": 100,
+      "label": "人工知能の研究は多くの方向へ発展しました。Transformerは何十年も後の技術の一例です。",
+      "kind": "theme",
+      "short": "研究の問いから学習モデルの例へ"
+    },
+    {
+      "id": 128,
+      "sourceId": 94,
+      "targetId": 101,
+      "label": "文字で質問できる点は似ています。会話が自然でも、答えが正しいかは別のことです。",
+      "kind": "theme",
+      "short": "文字だけで会話する"
+    },
+    {
+      "id": 129,
+      "sourceId": 100,
+      "targetId": 101,
+      "label": "Transformer系のモデルは、文脈を使って文章を生成する仕組みの基盤の一つです。",
+      "kind": "influence",
+      "short": "文脈を使う技術と会話モデル"
+    },
+    {
+      "id": 130,
+      "sourceId": 101,
+      "targetId": 102,
+      "label": "会話の入力や出力が、文字に加えて画像や音声へと広がった例を比べます。",
+      "kind": "theme",
+      "short": "文字だけから画像・声へ"
+    },
+    {
+      "id": 131,
+      "sourceId": 93,
+      "targetId": 100,
+      "label": "シャノンは伝送を、Transformerは入力内の要素どうしの関係を扱います。目的が異なります。",
+      "kind": "theme",
+      "short": "送る情報と、文の関係"
     }
   ],
   "categories": [
@@ -2905,6 +3469,29 @@
         82,
         83,
         84
+      ]
+    },
+    {
+      "id": 84,
+      "label": "電話からWebまで",
+      "route": [
+        84,
+        90,
+        91,
+        96,
+        97,
+        98
+      ]
+    },
+    {
+      "id": 94,
+      "label": "「機械は考える？」から生成AIへ",
+      "route": [
+        94,
+        95,
+        100,
+        101,
+        102
       ]
     }
   ]
