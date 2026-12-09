@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="paper"><stop stop-color="#f7f1db"/><stop offset="1" stop-color="#aebfbc"/></radialGradient>
+    <radialGradient id="skin"><stop stop-color="#ffe3bf"/><stop offset="1" stop-color="#d6a47a"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="16" fill="url(#paper)"/>
+  <circle cx="256" cy="224" r="178" fill="#fff8e7" opacity=".45"/>
+  <g stroke="#58483f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 512q10-95 150-140h124q135 46 150 140" fill="#e6ded0"/>
+    <path d="M201 325h109v62q-53 46-109 0z" fill="url(#skin)"/>
+    <path d="M145 213q-33-12-33 26 4 31 34 37 20 83 110 91 91-8 111-91 32-7 34-37 1-37-33-26l-6-69q-17-66-106-67-94 2-106 72z" fill="url(#skin)"/>
+    <path d="M141 211q-17-27-13-68 6-51 53-67 38-21 96-12 62 3 92 54 16 32 3 93l-15-9-11-58q-20-26-49-25-20 7-43-2-48 12-79 37l-19 57z" fill="#8d7058"/>
+    <path d="M151 134q20-31 77-43m-34 27q39-11 62-31" fill="none" stroke="#c2a17a" stroke-width="5"/>
+    <path d="M175 211q21-11 43-5m77 0q24-6 43 5m-86 26-6 29q0 7 13 9M229 299q26 17 53 0" fill="none" stroke-width="5"/>
+    <g fill="#4b3a32" stroke="none"><ellipse cx="197" cy="238" rx="9" ry="12"/><ellipse cx="316" cy="238" rx="9" ry="12"/></g>
+    <path d="M170 381q76 35 171 0l13 16q-88 50-195 0z" fill="#a5aeb0"/>
+    <path d="M148 441v71m219-71v71m-108-84v84" fill="none" stroke="#aaa095" stroke-width="4"/>
+    <circle cx="309" cy="472" r="19" fill="#627f8a"/>
+    <path d="M299 478q9-19 21-11" fill="none" stroke="#ecdfb2" stroke-width="3"/>
+  </g>
+</svg>
