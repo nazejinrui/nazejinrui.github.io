@@ -233,6 +233,12 @@
           "label": "パストゥール研究所：発酵と保存",
           "url": "https://www.pasteur.fr/en/whats-new/latest-news/features/louis-pasteur-universal-legacy"
         }
+      ],
+      "videos": [
+        {
+          "youtubeId": "sLChbwreqTw",
+          "label": "なぜ人類の補足動画"
+        }
       ]
     },
     {
@@ -416,7 +422,13 @@
         }
       ],
       "art": "stone",
-      "stonePeriod": "paleolithic"
+      "stonePeriod": "paleolithic",
+      "videos": [
+        {
+          "youtubeId": "-TjNPzRDj_E",
+          "label": "なぜ人類の補足動画"
+        }
+      ]
     },
     {
       "id": 24,
@@ -2516,6 +2528,10 @@
         {
           "youtubeId": "-MnGFn8Wk70",
           "label": "なぜ人類：イーロン・マスクはなぜ火星を目指す？"
+        },
+        {
+          "youtubeId": "rxhT3N790Ps",
+          "label": "なぜ人類の補足動画"
         }
       ]
     },
@@ -3040,6 +3056,10 @@
         {
           "youtubeId": "9xR6pyy_jDg",
           "label": "なぜ人類：服の誕生"
+        },
+        {
+          "youtubeId": "SupO3TA_t68",
+          "label": "なぜ人類の補足動画"
         }
       ]
     },
@@ -4836,6 +4856,189 @@
           "label": "なぜ人類の公式ショート"
         }
       ]
+    },
+    {
+      "id": 181,
+      "title": "夜明けに戻るシリウスと、古代エジプトの暦",
+      "sortYear": -2450,
+      "era": "古代エジプト・紀元前3千年紀ごろ",
+      "place": "ナイル川流域",
+      "categories": [
+        "space",
+        "culture"
+      ],
+      "summary": "古代エジプトでは、しばらく見えなかったシリウスが、日の出の少し前に東の空に姿を現すことが、一年の巡りを知る目印になった。その時期は、ナイル川の水が増える季節と重なった。エジプトでは一年を、30日ずつの12か月と、年末に足す5日で数えた。この暦にはうるう日がなかったので、暦の日付と星が見える時期は長い年月のうちにずれていった。",
+      "diagram": {
+        "title": "シリウスが見える夜明け",
+        "alt": "左は日の出の少し前、右はナイル川の増水期。",
+        "caption": "シリウスが見える時期と川の水が増える季節は、毎年の変化を知る手がかりだった。",
+        "src": "assets/images/stories/tools/story-181.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ユニバーシティ・カレッジ・ロンドン：古代エジプトの暦",
+          "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/calendar.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "FUfuOIs5MkA",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "title": "二つの冠をかぶった王、ナルメル",
+      "sortYear": -3100,
+      "era": "紀元前3100年ごろ",
+      "place": "古代エジプト",
+      "categories": [
+        "society"
+      ],
+      "summary": "古代エジプトの王ナルメルの名が刻まれた、平たい石の板が残っている。表と裏では、王が上エジプトの白い冠と、下エジプトの赤い冠をそれぞれかぶっている。この板は、二つの地域を一人の王が治めるようになったころを考える手がかりだ。絵に描かれた場面が、実際に起きた一つの出来事を示しているかはわからない。",
+      "diagram": {
+        "title": "石の板に刻まれた二つの冠",
+        "alt": "左は上エジプトの白い冠、右は下エジプトの赤い冠。",
+        "caption": "一枚の板の両面で、ナルメルが異なる地域の冠をかぶっている。",
+        "src": "assets/images/stories/tools/story-182.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "エジプト観光考古省：ナルメルのパレット",
+          "url": "https://egymonuments.gov.eg/en/collections/narmer-palette-1/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "JDERarqBcXo",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "title": "土地をだれに渡したか、石に刻む",
+      "sortYear": -1100,
+      "era": "紀元前1100年ごろ",
+      "place": "バビロニア",
+      "categories": [
+        "society",
+        "communication"
+      ],
+      "summary": "バビロニアでは、王がだれに土地を与えたかを石に刻んで残すことがあった。このような石碑は「クドゥル」と呼ばれる。土地の広さや場所を書き残せば、年がたっても約束を確かめられる。石には文字のほか、神々を表す印が刻まれることもあった。",
+      "diagram": {
+        "title": "土地の約束を石に残す",
+        "alt": "左は区切られた土地、右は約束を刻んだ石碑。",
+        "caption": "地面の区切りだけでは、だれにどんな土地を渡したかまでは記録できない。",
+        "src": "assets/images/stories/tools/story-183.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ウォルターズ美術館：バビロニアの土地授与の石碑",
+          "url": "https://art.thewalters.org/object/21.10/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "wLOvqN7PJCo",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "title": "約7万8000年前、子どもを埋葬した跡",
+      "sortYear": -76000,
+      "era": "約7万8000年前",
+      "place": "ケニア・パンガ・ヤ・サイディ",
+      "categories": [
+        "culture"
+      ],
+      "summary": "ケニアの洞窟で、小さな子どもの骨が、体を丸めた姿勢で見つかった。研究者は、骨の並び方や周りの土を調べ、人が掘った穴に子どもを埋葬したと判断した。大切に葬った跡は残っていても、その人びとが死後の世界をどう考えていたかは、骨と土だけからはわからない。",
+      "diagram": {
+        "title": "骨の並びと、周りの土",
+        "alt": "左は洞窟の地面、右は穴の中に残った姿勢。",
+        "caption": "発掘されたときの骨の位置と、穴の中と外の土の違いが手がかりになった。",
+        "src": "assets/images/stories/tools/story-184.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "Nature：アフリカで見つかった約7万8000年前の人の埋葬",
+          "url": "https://doi.org/10.1038/s41586-021-03457-8"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "5zP9d9WTzY4",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "title": "ヤギの骨に残った、群れを飼い始めたしるし",
+      "sortYear": -8000,
+      "era": "約1万年前",
+      "place": "イラン・ザグロス山地",
+      "categories": [
+        "culture"
+      ],
+      "summary": "イランの山あいにあるガンジ・ダレの集落から、約1万年前のヤギの骨が見つかった。骨の大きさだけでなく、ヤギの年齢や性別の組み合わせを調べると、人びとが野生のヤギを狩るだけでなく、群れを飼っていたことがうかがえる。人とヤギの関わりが変わり始めたころの手がかりだ。",
+      "diagram": {
+        "title": "集落のヤギと、見つかった骨",
+        "alt": "左は集落のそばのヤギ、右は発掘された骨。",
+        "caption": "骨を一つずつ調べて群れ全体の特徴を比べると、人と動物の関わりが見えてくる。",
+        "src": "assets/images/stories/tools/story-185.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "コペンハーゲン大学：ガンジ・ダレのヤギの骨と初期の飼育",
+          "url": "https://humanities.ku.dk/news/2021/10000-year-old-bones-reveal-earliest-goat-herders-practices"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "u_35HGUmTJs",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "title": "60で次の位へ、バビロニアの数",
+      "sortYear": -1800,
+      "era": "紀元前1800年ごろ",
+      "place": "メソポタミア・バビロニア",
+      "categories": [
+        "math",
+        "communication"
+      ],
+      "summary": "今の十進法では、1が10個集まると、左の位に1を書ける。古代バビロニアの書記たちは、60で位が一つ上がる数の書き方を計算に使った。たとえば61なら、60の位に1、1の位にも1を置ける。粘土板の印は、その形と置かれた場所の両方で数を表した。",
+      "diagram": {
+        "title": "61を、60と1に分ける",
+        "alt": "左は60の位、右は1の位。",
+        "caption": "大きい位と小さい位に同じ印を書いても、表す数はそれぞれ60と1になる。",
+        "src": "assets/images/stories/math/story-186.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "オープン大学：バビロニアの数学",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1976&printable=1"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "Ck7OPJyx-CI",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
     }
   ],
   "edges": [
@@ -6566,6 +6769,54 @@
       "label": "人の暮らしと動物の関わりをたどる。",
       "kind": "theme",
       "short": "人の暮らしと動物の関わり"
+    },
+    {
+      "id": 219,
+      "sourceId": 138,
+      "targetId": 181,
+      "kind": "theme",
+      "short": "空の観測を記録する",
+      "label": "空の観測を記録する。"
+    },
+    {
+      "id": 220,
+      "sourceId": 148,
+      "targetId": 182,
+      "kind": "theme",
+      "short": "古代エジプトの王と記録",
+      "label": "古代エジプトの王と記録。"
+    },
+    {
+      "id": 221,
+      "sourceId": 176,
+      "targetId": 183,
+      "kind": "theme",
+      "short": "粘土板や石に残す記録",
+      "label": "粘土板や石に残す記録。"
+    },
+    {
+      "id": 222,
+      "sourceId": 179,
+      "targetId": 184,
+      "kind": "theme",
+      "short": "埋葬の跡を読む",
+      "label": "埋葬の跡を読む。"
+    },
+    {
+      "id": 223,
+      "sourceId": 155,
+      "targetId": 185,
+      "kind": "theme",
+      "short": "農耕と家畜のある暮らし",
+      "label": "農耕と家畜のある暮らし。"
+    },
+    {
+      "id": 224,
+      "sourceId": 42,
+      "targetId": 186,
+      "kind": "theme",
+      "short": "粘土板の数字を読む",
+      "label": "粘土板の数字を読む。"
     }
   ],
   "categories": [

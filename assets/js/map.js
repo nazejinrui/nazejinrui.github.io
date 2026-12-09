@@ -678,15 +678,28 @@ function drawDetails(n){
   story.append(copy);view.append(story);
   const rs=el("section",undefined,"routes");
   rs.append(el("h3","なぜつながる？"),el("p","関連する話を選んで、つながりをたどる。","why"));
-  const rows=el("div",undefined,"connection-list");
-  const ordered=[...links(n.id)].sort((a,b)=>a.id-b.id);
-  if(!ordered.length)rows.append(el("p","この話のつながりは、これから追加します。","why"));
-  for(const e of ordered){
-    const other=byId.get(neighbor(e,n.id));
-    const b=bt(undefined,()=>openStory(other.id),"linkcard");b.dataset.target=other.id;
-    b.append(el("span",linkKind(e)+" · "+e.short,"relation-name "+e.kind),el("b",other.title),el("small",e.label));rows.append(b);
+  const groups=[
+    {label:"この話より前",items:[]},
+    {label:"同じ年ごろ",items:[]},
+    {label:"この話より後",items:[]}
+  ];
+  const related=links(n.id).map(edge=>({edge,other:byId.get(neighbor(edge,n.id))}));
+  related.sort((a,b)=>sort(a.other,b.other));
+  for(const item of related)groups[1+Math.sign(item.other.sortYear-n.sortYear)].items.push(item);
+  if(!related.length)rs.append(el("p","この話のつながりは、これから追加します。","why"));
+  for(const {label,items} of groups){
+    if(!items.length)continue;
+    const section=el("section");
+    const heading=el("h4",label);
+    const rows=el("div",undefined,"connection-list");
+    for(const {edge,other} of items){
+      const b=bt(undefined,()=>openStory(other.id),"linkcard");b.dataset.target=other.id;
+      b.append(el("span",linkKind(edge)+" · "+edge.short,"relation-name "+edge.kind),el("b",other.title),el("small",other.era),el("small",edge.label));
+      rows.append(b);
+    }
+    section.append(heading,rows);rs.append(section);
   }
-  rs.append(rows);view.append(rs);
+  view.append(rs);
   const bottom=el("nav",undefined,"bottom");bottom.setAttribute("aria-label","閲覧履歴と共有");
   const previous=bt("‹ ひとつ前へ",back);previous.id="previous";previous.disabled=!state.trail.length;
   const share=bt("この話のリンクをコピー",async()=>{
@@ -839,7 +852,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=5.42",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.43",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
