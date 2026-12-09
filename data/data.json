@@ -2640,6 +2640,73 @@
           "label": "なぜ人類：ワットの蒸気機関"
         }
       ]
+    },
+    {
+      "id": 113,
+      "title": "小さな字が読めた、はじめの眼鏡",
+      "sortYear": 1285,
+      "era": "13世紀末ごろ",
+      "place": "イタリア北部",
+      "categories": [
+        "tools"
+      ],
+      "summary": "13世紀末ごろのイタリアで、中央がふくらんだ凸レンズを二つの枠に入れ、つないだ眼鏡が作られた。耳にかけるつるはなく、手で支えるなどして、本の小さな文字を読むのに使った。最初に作った人の名前は分かっていない。1352年の壁画には、当時の眼鏡の形が描かれている。",
+      "diagram": {
+        "title": "本を読むための眼鏡",
+        "alt": "開いた本の上に、丸い枠が留め具でつながった、耳にかけるつるのない眼鏡。",
+        "caption": "丸い枠に凸レンズが一枚ずつ入っている。",
+        "src": "assets/images/stories/tools/story-113.svg"
+      },
+      "sources": [
+        {
+          "label": "英国検眼医協会博物館：眼鏡の歴史",
+          "url": "https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles"
+        },
+        {
+          "label": "1352年の壁画（米国議会図書館所蔵の研究書）",
+          "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/83/92/2020718392/2020718392.pdf#page=155"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "iJ_1Vu8utuQ",
+          "label": "なぜ人類：はじめの眼鏡"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "title": "水の一滴に、動く小さな生き物",
+      "sortYear": 1676,
+      "era": "1676年（観察を報告した手紙）",
+      "place": "デルフト",
+      "categories": [
+        "tools"
+      ],
+      "summary": "レーウェンフックは、一枚のレンズの顕微鏡で、肉眼では見えない小さな生き物が水の中で動くのを見つけた。こうした小さな生き物を微生物という。1676年の手紙で、その観察をイギリスの王立協会に報告した。フックがコルクに見たのは、小さな部屋のように並んだ細胞の壁。レーウェンフックが水の中で見たのは、動き回る生き物だった。",
+      "diagram": {
+        "title": "水の一滴をのぞくと",
+        "alt": "水のしずくの横に、小さな板に一枚のレンズが付いた顕微鏡と、拡大して見えた生き物のイメージ。",
+        "caption": "ただの水に見える一滴にも、動く生き物がいた。",
+        "src": "assets/images/stories/tools/story-114.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "王立協会所蔵：レーウェンフックの1676年の手紙",
+          "url": "https://makingscience.royalsociety.org/items/el_l1_22"
+        },
+        {
+          "label": "王立協会：レーウェンフックの顕微鏡（複製）",
+          "url": "https://pictures.royalsociety.org/image-rs-8491"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "m7HmRmCfgJ0",
+          "label": "なぜ人類：レーウェンフックと微生物"
+        }
+      ]
     }
   ],
   "edges": [
@@ -3754,6 +3821,22 @@
       "label": "アインシュタインが受けた物理学賞は、相対性理論ではなく、特に光電効果の法則が評価された。",
       "kind": "theme",
       "short": "後にノーベル賞を受けた"
+    },
+    {
+      "id": 142,
+      "sourceId": 113,
+      "targetId": 109,
+      "label": "眼鏡では本の文字を、望遠鏡では遠くの天体を、レンズを使って見やすくした。",
+      "kind": "theme",
+      "short": "レンズで見る"
+    },
+    {
+      "id": 143,
+      "sourceId": 110,
+      "targetId": 114,
+      "label": "フックがコルクの細胞の壁を見たように、レーウェンフックもレンズで肉眼では見えないものを観察した。",
+      "kind": "theme",
+      "short": "レンズで見る"
     }
   ],
   "categories": [
@@ -3795,6 +3878,17 @@
     }
   ],
   "featured": [
+    {
+      "id": 113,
+      "label": "レンズで見える世界が広がった",
+      "route": [
+        113,
+        109,
+        110,
+        114
+      ],
+      "showRoute": true
+    },
     {
       "id": 52,
       "label": "マンモスは何頭？"

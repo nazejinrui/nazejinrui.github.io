@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240">
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#f0fbf5"/><stop offset="1" stop-color="#aad4ce"/>
+    </linearGradient>
+  </defs>
+  <rect width="540" height="240" rx="16" fill="#f8eacf"/>
+  <ellipse cx="270" cy="208" rx="209" ry="16" fill="#bd8b5f" opacity=".23"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M79 68q104-29 191 20 87-49 191-20l23 128q-115-23-214 17-99-40-214-17z" fill="#965d49" stroke="#6e4836" stroke-width="4"/>
+    <path d="M84 61q104-25 186 23 82-48 186-23l15 120q-106-19-201 20-95-39-201-20z" fill="#fff6df" stroke="#aa815d" stroke-width="3"/>
+    <path d="M270 87v112m-160-97q52-7 104 6m-107 13q64-8 128 14m-131 6q64-6 130 15m-133 4q53-5 108 10m122-60q49-15 100-8m-128 34q63-24 130-15m-128 35q67-21 131-15m-105 29q56-15 108-10" fill="none" stroke="#ad8665" stroke-width="3"/>
+    <g transform="translate(270 70) rotate(-10)">
+      <path d="M-37 29l37-34 38 34-10 14L0 15l-28 28z" fill="#956547" stroke="#603f32" stroke-width="4"/>
+      <circle cx="-68" cy="39" r="40" fill="url(#glass)" fill-opacity=".87" stroke="#603f32" stroke-width="9"/>
+      <circle cx="68" cy="39" r="40" fill="url(#glass)" fill-opacity=".87" stroke="#603f32" stroke-width="9"/>
+      <path d="M-90 29q6-12 20-15m116 15q6-12 20-15" fill="none" stroke="#fff" stroke-width="4" opacity=".85"/>
+      <circle cx="0" cy="5" r="6" fill="#e7b97b" stroke="#603f32" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

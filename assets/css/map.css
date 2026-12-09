@@ -126,3 +126,8 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 @media(max-width:680px){.story-navigation{margin-bottom:10px}}
 
 .story-picture .story-diagram{display:block;width:100%;height:auto;border-radius:10px}
+.story-route{margin:12px 0}
+.story-route h3{margin:0 0 5px;font-size:14px}
+.route-steps{display:flex;flex-wrap:wrap;gap:5px;margin:0;padding:0;list-style:none}
+.route-steps .pill{white-space:normal;text-align:left}
+.route-steps [aria-current=step]{border-color:var(--accent);color:#15564d;background:var(--accent-bg)}
