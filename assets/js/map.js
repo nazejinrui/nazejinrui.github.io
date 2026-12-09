@@ -655,6 +655,7 @@ function drawDetails(n){
   const picture=storyDiagram(n.diagram)||pictureFor(n.id)||walkthrough(n.id);if(picture)copy.append(picture);
   if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
   copy.append(storySummary(n));
+  if(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(n.page??""))copy.append(HistoryGuide.link({href:"stories/"+n.page+"/",kind:"book",title:"個別ページで読む",description:n.title}));
   if(n.videos?.length){
     const section=el("section",undefined,"story-video"),h=el("h3","動画で見る");
     h.id="story-video-heading";section.setAttribute("aria-labelledby",h.id);
@@ -861,7 +862,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=5.46",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.48",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));

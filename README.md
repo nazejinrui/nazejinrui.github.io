@@ -11,6 +11,7 @@
 | マップの入口 | index.html |
 | 話・年代・関連線・動画リンク | data/data.json |
 | マップの操作・表示 | assets/js/map.js、assets/css/map.css |
+| 検索向けの個別記事 | stories/（生成済みHTML）、scripts/render-stories.mjs（共通テンプレート） |
 | 人物図鑑の一覧と各人物ページ | people.html、person-*.html |
 | 絵本・図解 | book-*.html、galois-root-symmetry.html、pythagorean-theorem.html、ancient-gum.html |
 | 全ページ共通の案内カード・開閉欄 | assets/css/guide-ui.css、assets/js/guide-ui.js、assets/icons/guide-icons.svg |
@@ -27,6 +28,12 @@
 - videos: YouTube ショートは youtubeId、Instagram リールは instagramUrl に `https://www.instagram.com/reel/…/` の形式で指定します。同じ動画が両方にある場合は、同じ項目に両方を指定できます。
 - featured では、入口の id と label を指定します。showRoute が true の場合は、route に並べた話へのナビを各話に表示します。
 - #story-20 のように URL の末尾に話の ID を付けると、その話の説明まで直接移動できます。
+
+## 個別記事を更新する
+
+個別記事を作る話には、data/data.json の node に `page` を追加します。たとえば `"page": "laetoli-footprints"` は `/stories/laetoli-footprints/` になります。公開済みの値は URL として使うので維持してください。
+
+本文・図解・出典・動画・関連記事はマップと同じデータを使います。内容やレイアウトを変更したら `node scripts/render-stories.mjs` で HTML と sitemap.xml の個別記事欄を再生成し、生成された変更もコミットします。差分の確認には `node scripts/render-stories.mjs --check` を使えます。GitHub Pages は生成済み HTML をそのまま配信します。
 
 ## 人物紹介を書く
 

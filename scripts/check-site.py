@@ -20,7 +20,7 @@ def check(source, value):
     if (url.netloc and url.hostname != HOST) or (url.scheme and url.scheme not in {"http", "https"}) or not url.path:
         return
     file = (ROOT / url.path.lstrip("/")) if (url.netloc or url.path.startswith("/")) else (source.parent / url.path)
-    if not file.exists():
+    if not file.exists() or (file.is_dir() and not (file / "index.html").is_file()):
         errors.append(f"{source.relative_to(ROOT)}: {value}")
     if file.resolve() in {ROOT, ROOT / "index.html"} and url.fragment.startswith("story-"):
         story_links.add((source, value))
@@ -47,7 +47,7 @@ sitemap = ROOT / "sitemap.xml"
 urls = [loc.text for loc in ET.parse(sitemap).findall(".//{*}loc")]
 for url in urls:
     check(sitemap, url)
-pages = sorted(ROOT.glob("*.html"))
+pages = sorted([*ROOT.glob("*.html"), *(ROOT / "stories").glob("*/*.html")])
 for page in pages:
     HTMLLinks(page).feed(page.read_text(encoding="utf-8-sig"))
 for node in map_data["nodes"]:

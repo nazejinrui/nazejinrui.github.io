@@ -4898,7 +4898,8 @@
           "youtubeId": "FUfuOIs5MkA",
           "label": "なぜ人類の公式ショート"
         }
-      ]
+      ],
+      "page": "sirius-egyptian-calendar"
     },
     {
       "id": 182,
@@ -5317,6 +5318,76 @@
         {
           "youtubeId": "pmZIpA3wgS8",
           "label": "なぜ人類：ラエトリから月面へ（動画内では約330万年前と紹介）"
+        }
+      ],
+      "page": "laetoli-footprints"
+    },
+    {
+      "id": 195,
+      "title": "石臼で、コムギの粒を粉にする",
+      "sortYear": -3500,
+      "era": "紀元前4000〜2400年ごろ（ブリテン島の新石器時代の例）",
+      "place": "ブリテン島",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "コムギの粒を粉にするために、人びとは石臼を使った。古い形の石臼には、下に置く大きな石と、手で動かす小さな石がある。間に穀物を置き、小さな石を前後に動かすと、粒が細かくくだけて粉になる。この粉は、水と混ぜてパンなどを作る材料になった。",
+      "diagram": {
+        "title": "二つの石の間で、粒が粉になる",
+        "alt": "左は台の石に穀物を広げ、小さな石を前後に動かす様子。右は細かくなった穀物の粉。",
+        "caption": "粒は石の間ですりつぶされる。図は、手で押して動かす古い形の石臼。",
+        "src": "assets/images/stories/tools/story-195.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "大英博物館：新石器時代の石臼",
+          "url": "https://www.britishmuseum.org/sites/default/files/2024-03/Museum_explorers_Ancient_Britain.pdf#page=5"
+        },
+        {
+          "label": "ヒストリック・イングランド：穀物の収穫から製粉まで",
+          "url": "https://historicengland.org.uk/education/schools-resources/educational-images/neolithic-stone-age-grain-production-ic046-004"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "k1mJLMwg2mE",
+          "label": "なぜ人類：石臼と新石器時代の道具"
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "title": "トゥルカナの少年、骨に残った長い脚",
+      "sortYear": -1598000,
+      "era": "約160万年前",
+      "place": "ケニア・トゥルカナ湖の西側",
+      "categories": [
+        "culture"
+      ],
+      "summary": "ケニアのトゥルカナ湖の西側で、約160万年前の少年の骨格が見つかった。頭や胴だけでなく、脚の骨も多く残っていた。骨を並べると、腕に比べて脚が長く、体のつり合いが今の人に近かったことがわかる。ラエトリでは地面に残った足跡から、トゥルカナでは体に残った骨から、昔の人類の仲間がどう動いたかを考えられる。",
+      "diagram": {
+        "title": "腕と脚の骨の長さを比べる",
+        "alt": "トゥルカナの少年の骨格を正面から表した模式図。左右の腕と、ももから足首までの長い脚を示している。",
+        "caption": "骨を並べて比べると、腕に対して脚が長かったことがわかる。",
+        "src": "assets/images/stories/tools/story-196.svg",
+        "note": "骨格の模式図・欠けた部分も簡略化"
+      },
+      "sources": [
+        {
+          "label": "スミソニアン協会：トゥルカナの少年の骨格",
+          "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-wt-15000"
+        },
+        {
+          "label": "ロンドン自然史博物館：ホモ・エレクトスの体つき",
+          "url": "https://www.nhm.ac.uk/discover/homo-erectus-our-ancient-ancestor.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "LFaG4elqfOM",
+          "label": "なぜ人類：トゥルカナ湖周辺のホモ・エレクトス"
         }
       ]
     }
@@ -7169,6 +7240,38 @@
       "kind": "theme",
       "short": "地球と月に残った足跡",
       "label": "火山灰に残った裸足の跡と、月面の細かな土に残った宇宙靴の跡を見比べよう。"
+    },
+    {
+      "id": 234,
+      "sourceId": 155,
+      "targetId": 195,
+      "kind": "theme",
+      "short": "育てたコムギを粉にする",
+      "label": "畑で育てたコムギは、石臼ですると粉になる。"
+    },
+    {
+      "id": 235,
+      "sourceId": 159,
+      "targetId": 195,
+      "kind": "theme",
+      "short": "穂を刈ったあと、粒をすりつぶす",
+      "label": "鎌で刈った穀物から取り出した粒を、石臼で粉にする。"
+    },
+    {
+      "id": 236,
+      "sourceId": 195,
+      "targetId": 19,
+      "kind": "theme",
+      "short": "粉からパンへ",
+      "label": "穀物を粉にするとパンの材料になる。古いパンの跡からも、穀物を加工したことがわかる。"
+    },
+    {
+      "id": 237,
+      "sourceId": 194,
+      "targetId": 196,
+      "kind": "theme",
+      "short": "足跡と骨から、昔の歩き方を考える",
+      "label": "ラエトリでは足跡、トゥルカナでは骨格が、昔の人類の体の動きを知る手がかりになった。"
     }
   ],
   "categories": [
