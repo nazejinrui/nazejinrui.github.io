@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
+  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+  <rect x="16" y="16" width="175" height="168" rx="12" fill="#e9d0ad"/>
+  <rect x="269" y="16" width="175" height="168" rx="12" fill="#e9d0ad"/>
+  <g fill="none" stroke="#795542" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m74 51 61 33-61 34m28-72-4 74"/>
+    <path d="m329 119 30-69 31 69m-52-25h42"/>
+    <path d="M209 93h42m-11-9 11 9-11 9" stroke-width="3"/>
+  </g>
+  <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <text x="104" y="155">アレフ</text><text x="357" y="155">アルファ</text>
+  </g>
+</svg>

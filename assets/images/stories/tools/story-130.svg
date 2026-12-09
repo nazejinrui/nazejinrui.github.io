@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
+  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+  <rect x="12" y="12" width="210" height="180" rx="10" fill="#fff8e9"/>
+  <rect x="238" y="12" width="210" height="180" rx="10" fill="#edf2e8"/>
+  <g fill="none" stroke="#8c9f90" stroke-width="2.5">
+    <circle cx="117" cy="89" r="46"/><circle cx="343" cy="89" r="46"/>
+  </g>
+  <g fill="#78a4a4" stroke="#456f76" stroke-width="2.5">
+    <circle cx="117" cy="89" r="15"/><circle cx="389" cy="89" r="15"/>
+  </g>
+  <g fill="#e6ad59" stroke="#9c6a36" stroke-width="2.5">
+    <circle cx="163" cy="89" r="16"/><circle cx="343" cy="89" r="16"/>
+  </g>
+  <g fill="#4d392f" font-family="sans-serif" font-weight="700" text-anchor="middle">
+    <text x="117" y="72" font-size="14">地球</text><text x="172" y="125" font-size="14">太陽</text>
+    <text x="343" y="72" font-size="14">太陽</text><text x="398" y="125" font-size="14">地球</text>
+    <text x="117" y="173" font-size="20">地球を中心に</text><text x="343" y="173" font-size="20">太陽を中心に</text>
+  </g>
+</svg>

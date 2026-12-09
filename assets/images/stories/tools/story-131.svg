@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200">
+  <rect width="460" height="200" rx="14" fill="#f7ead7"/>
+  <path d="M51 41v103h134V41M275 41v103h134V41" fill="#edf1e8" stroke="#6e786e" stroke-width="4"/>
+  <path d="M53 69h130M277 107h130" stroke="#976b52" stroke-width="9"/>
+  <path d="M118 31v27m-7-8 7 8 7-8m209-26v61m-8-9 8 9 8-9" fill="none" stroke="#735145" stroke-width="3"/>
+  <g fill="#638981">
+    <circle cx="72" cy="91" r="4"/><circle cx="100" cy="116" r="4"/><circle cx="133" cy="96" r="4"/><circle cx="159" cy="128" r="4"/><circle cx="76" cy="132" r="4"/><circle cx="163" cy="87" r="4"/>
+    <circle cx="295" cy="120" r="4"/><circle cx="320" cy="133" r="4"/><circle cx="347" cy="120" r="4"/><circle cx="373" cy="133" r="4"/><circle cx="390" cy="119" r="4"/><circle cx="398" cy="135" r="4"/>
+  </g>
+  <g fill="#4d392f" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    <text x="118" y="174">弱く押す</text><text x="342" y="174">強く押す</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
+  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+  <path d="M19 132q99-35 205-4 96 25 217-9" fill="none" stroke="#c49d70" stroke-width="15" stroke-linecap="round"/>
+  <defs>
+    <g id="station" stroke="#795643" stroke-width="3" stroke-linejoin="round">
+      <path d="M-24 0h48v35h-48z" fill="#e4be89"/><path d="M-32 2 0-23 32 2z" fill="#a97054"/><path d="M-5 35V17h10v18" fill="#8e644c"/>
+    </g>
+  </defs>
+  <use href="#station" x="69" y="64"/><use href="#station" x="230" y="69"/><use href="#station" x="390" y="63"/>
+  <path d="M112 123h47m-11-8 11 8-11 8m151 4h43m-11-8 11 8-11 8" fill="none" stroke="#547d76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="69" y="179">出発</text><text x="230" y="179">駅で馬を替える</text><text x="390" y="179">次の駅へ</text>
+  </g>
+</svg>

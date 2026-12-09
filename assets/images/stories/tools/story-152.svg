@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200">
+  <rect width="460" height="200" rx="14" fill="#f7ead7"/>
+  <rect x="12" y="12" width="210" height="176" rx="10" fill="#fff8e9"/>
+  <rect x="238" y="12" width="210" height="176" rx="10" fill="#efe6d2"/>
+  <path d="m35 103 17-31 30-11 31 19-5 30-29 16-31-10z" fill="#b7664e" stroke="#8b523f" stroke-width="3"/>
+  <path d="M123 108q3-27 37-28 37-3 40 27 0 24-32 25-35 3-45-24z" fill="#9e9584" stroke="#776d62" stroke-width="3"/>
+  <path d="M269 115q15-44 59-56 59-19 96 29-12 49-62 51-46 4-93-24z" fill="#e5ca99" stroke="#9d7858" stroke-width="3"/>
+  <path d="M285 112q12-31 46-40 45-14 77 21-22 32-63 31-34-1-60-12z" fill="#b9614c"/>
+  <path d="M289 111q35 10 75 4 27-4 39-18" fill="none" stroke="#d69368" stroke-width="2"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle"><text x="117" y="168">オーカーと石</text><text x="343" y="168">貝がらの赤い跡</text></g>
+</svg>

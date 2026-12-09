@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
+  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+  <rect x="12" y="12" width="210" height="180" rx="10" fill="#edf0e5"/>
+  <rect x="238" y="12" width="210" height="180" rx="10" fill="#fff8e9"/>
+  <path d="M112 99 87 81 40 68q15 28 40 42l28 3 9 14 9-14 29-3q27-14 40-42l-47 13-25 18-5-7z" fill="#96a591" stroke="#536d60" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M340 97q-23-26-82-39 12 32 72 54l13 6 14-6q59-22 72-54-60 13-83 39z" fill="#e0bd88" stroke="#875f42" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m270 63 43 39m-25-33 43 43m86-49-43 39m25-33-43 43m-23 3 10 16 11-16" fill="none" stroke="#875f42" stroke-width="2.5"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="117" y="172">鳥の翼</text><text x="343" y="172">はばたく機械の案</text>
+  </g>
+</svg>

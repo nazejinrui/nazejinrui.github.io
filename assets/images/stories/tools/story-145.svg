@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200">
+  <rect width="460" height="200" rx="14" fill="#f7ead7"/>
+  <path d="m21 30 59-13 67 9 39-9 113 14 18 113-54 29-68-8-61 10-51-12-62 5z" fill="#d5b28c" stroke="#aa866f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M48 87q26-19 54-15l55 2q18 2 31-12 21-17 57 3l18 20 20-7-10 20-19 5-22-10-18 11-2 32m-15-39-13 32m-29-34-20 34m-22-34-13 31M50 87l-3 29 11 11m154-54 9 6m13 3 5 1" fill="none" stroke="#574338" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m352 113 16-30 36 17-17 37-19 1z" fill="#594b42" stroke="#453b34" stroke-width="3"/>
+  <path d="m366 101 19 9m-26 4 17 9" fill="none" stroke="#817167" stroke-width="2"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle"><text x="170" y="189">岩に残った線</text><text x="378" y="166">木炭</text></g>
+</svg>

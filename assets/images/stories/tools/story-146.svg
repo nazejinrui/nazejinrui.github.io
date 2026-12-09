@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 205">
+  <rect width="460" height="205" rx="14" fill="#f7ead7"/>
+  <g stroke="#896a56" stroke-width="3" stroke-linejoin="round">
+    <path d="M125 91V42h280v49" fill="#fff6df"/>
+    <path d="M122 91h286v14H122zM118 149h292v13H118z" fill="#cfad89"/>
+    <path d="M145 106h17v42h-17zm72 0h17v42h-17zm72 0h17v42h-17zm73 0h17v42h-17z" fill="#d9b992"/>
+    <path d="M42 148v-36q0-24 34-24 32 0 32 24v36z" fill="#ab7a63"/>
+  </g>
+  <path d="M66 143q-14-13 6-30l1 10 10-13q16 19 1 33z" fill="#eab461"/>
+  <path d="M105 127h92m-13-8 13 8-13 8m59-8h34m-11-8 11 8-11 8m48-8h34m-11-8 11 8-11 8" fill="none" stroke="#b56c51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="75" y="186">かまど</text><text x="266" y="74">柱で持ち上げた床</text><text x="265" y="186">熱い空気の通り道</text></g>
+</svg>

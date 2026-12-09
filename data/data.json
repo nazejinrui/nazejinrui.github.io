@@ -2656,6 +2656,10 @@
         {
           "youtubeId": "Xm0Lkt7-JGo",
           "label": "なぜ人類：ワットの蒸気機関"
+        },
+        {
+          "youtubeId": "zWA95KwgctQ",
+          "label": "なぜ人類：産業革命の背景"
         }
       ]
     },
@@ -3040,6 +3044,1364 @@
         {
           "youtubeId": "fWRqAOZlH7g",
           "label": "なぜ人類：車輪の誕生"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "title": "木の繊維をより合わせて、ひもにする",
+      "sortYear": -45000,
+      "era": "約5万2000〜4万1000年前の地層",
+      "place": "アブリ・デュ・マラ（現在のフランス）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "フランスの遺跡で、石器に付いた小さなひものかけらが見つかった。顕微鏡で見ると、木の皮の内側にある細い繊維をより、三つの束をさらにより合わせた跡があった。研究者は、この遺跡を使ったネアンデルタール人が作ったと考えている。ひもは物を結んだり、網や袋を作ったりするのに役立つ。この小さなかけらが何に使われたかは分かっていない。",
+      "diagram": {
+        "title": "細い繊維から、三つよりのひもへ",
+        "alt": "細い繊維が三つの束になり、束をより合わせてひもになる模式図。",
+        "caption": "石器に付いたかけらから、三つの束がより合わさった形が見えた。",
+        "src": "assets/images/stories/tools/story-126.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "Scientific Reports：石器に残った三つよりのひも",
+          "url": "https://www.nature.com/articles/s41598-020-61839-w"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "a9ZaM1qzjCQ",
+          "label": "なぜ人類：バラバラだった世界を繋いだ「紐」という革命"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "title": "丸太をくりぬくと、小さな舟になった",
+      "sortYear": -7900,
+      "era": "紀元前8250〜7550年ごろ（ペッセの出土品）",
+      "place": "ペッセ（現在のオランダ）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "オランダのペッセで、マツの丸太をくりぬいた舟が見つかった。長さは約3メートルで、幅は44センチほど。細い舟で本当に浮かべるのか疑問もあったが、博物館が紹介する実験では、同じ形の復元品を浮かべて進むことができた。この古い舟は、人が木を加工して水の上を移動した手がかりだ。",
+      "diagram": {
+        "title": "一本の丸太の中をくりぬく",
+        "alt": "左は丸太、右は中をくりぬいて水に浮かべた舟。",
+        "caption": "舟の底やふちは丸太の一部。中をくりぬくと、人が座れる場所ができる。",
+        "src": "assets/images/stories/tools/story-127.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ドレンツ博物館：ペッセの丸木舟と復元実験",
+          "url": "https://drentsmuseum.nl/collectie/boomstamkano-van-pesse"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "CrY4neBbB6s",
+          "label": "なぜ人類：ただの丸太が世界を変えた"
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "title": "時計の鐘で、町に時刻を知らせる",
+      "sortYear": 1390,
+      "era": "14世紀末（ウェルズ大聖堂の時計）",
+      "place": "ウェルズ（イングランド）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "いま何時かを、時計が見えない場所にも知らせるには？ イングランドのウェルズ大聖堂にあった中世の機械時計は、歯車を使い、鐘の音で時刻を知らせた。15分ごとの合図があり、毎時にはその時刻に合わせた音が鳴った。当時の歯車が残る機械は、今はロンドンの科学博物館で見ることができる。",
+      "diagram": {
+        "title": "歯車が動くと、鐘が鳴る",
+        "alt": "左に歯車、右に鐘。時計の中の機械の動きが、時刻を音で知らせることを示す。",
+        "caption": "鐘が鳴ると、時計のそばにいない人にも時刻の合図が届く。",
+        "src": "assets/images/stories/tools/story-128.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ロンドン科学博物館：ウェルズ大聖堂の機械時計",
+          "url": "https://blog.sciencemuseum.org.uk/step-back-time-two-historical-clocks-re-displayed/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "1lrUtgOM_xE",
+          "label": "なぜ人類：時計塔が変えた世界の形"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "title": "羅針盤：星が見えない夜も、方角が分かる",
+      "sortYear": 1115,
+      "era": "11世紀末〜12世紀初め（中国の記録）",
+      "place": "中国（宋）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "海で星が雲に隠れたら、どちらへ進めばいい？ 11世紀末、中国の沈括（しんかつ）は、磁石でこすった針を糸でつるすと、だいたい南北を向くと書いた。針が真南から少しずれることにも気づいていた。12世紀初めの中国の本には、船で空が曇ったときに磁針を使うことが記されている。空の目印が見えないときにも、方角を確かめられる道具だった。",
+      "diagram": {
+        "title": "磁針が向く方角をたよりにする",
+        "alt": "左に雲の下の帆船、右に糸でつるした針と南北の目印。",
+        "caption": "針が向く線で南北のおおよその方角を知ることができる。",
+        "src": "assets/images/stories/tools/story-129.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "バージニア美術館：沈括の磁針と中国の航海の記録",
+          "url": "https://vmfa.museum/pressroom/wp-content/uploads/sites/24/2015/01/VMFA-Magnetic-Compass-Lesson-Plan.pdf#page=7"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "dCfIl9JlUSA",
+          "label": "なぜ人類：羅針盤"
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "title": "コペルニクス：地球も太陽のまわりを回る",
+      "sortYear": 1543,
+      "era": "1543年（『天球の回転について』刊行）",
+      "place": "ヨーロッパ",
+      "categories": [
+        "tools",
+        "math"
+      ],
+      "summary": "空を見上げると、太陽が地球のまわりを動いているように見える。コペルニクスは、地球が自分で回りながら、ほかの惑星と同じように太陽のまわりを回ると考えた。1543年に刊行された本では、この考えで惑星の動きを説明した。コペルニクスが使った軌道は円を組み合わせた形で、のちにケプラーが観測記録を調べて、惑星の軌道をだ円で表した。",
+      "diagram": {
+        "title": "地球を中心に見る、太陽を中心に見る",
+        "alt": "左は地球を中心に太陽が回る見方。右は太陽を中心に地球が回る見方。二つの模型で位置を比べる。",
+        "caption": "コペルニクスの模型では、地球も動く惑星の一つになる。",
+        "src": "assets/images/stories/tools/story-130.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "米国議会図書館：1543年の『天球の回転について』",
+          "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/documenting-new-knowledge.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "DSz3uSFDgLQ",
+          "label": "なぜ人類：地動説"
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "title": "ボイルの法則：空気を押すと小さくなる",
+      "sortYear": 1662,
+      "era": "1662年（実験結果を刊行）",
+      "place": "イングランド",
+      "categories": [
+        "tools",
+        "math"
+      ],
+      "summary": "閉じこめた空気をぎゅっと押すと、どうなるだろう？ ロバート・ボイルとロバート・フックは、曲がったガラス管で閉じこめた空気の圧力と体積を測った。強く押すほど、同じ量の空気が占める場所は小さくなった。温度が同じなら、圧力を約2倍にすると体積は約半分になる。この関係は1662年に実験の数字とともに発表された。",
+      "diagram": {
+        "title": "同じ量の空気を、強く押す",
+        "alt": "左は広い空気の部屋、右は押し板が下がり高さが半分になった部屋。どちらにも同じ数の点がある。",
+        "caption": "同じ量の空気が、右では半分の空間に入っている。",
+        "src": "assets/images/stories/tools/story-131.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "科学史研究所：ボイルとフックの実験",
+          "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "v4AHvKYnd88",
+          "label": "なぜ人類：ボイルの法則"
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "title": "風車の力で、低い土地の水をくみ上げる",
+      "sortYear": 1738,
+      "era": "1738〜1740年（キンデルダイクの主な風車を建設）",
+      "place": "キンデルダイク（オランダ）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "低い土地の水を、高い水路へどうやって移す？ オランダのキンデルダイクでは、風で回る羽根の力を機械に伝えて水をくみ上げた。低い土地にたまった水は水路を通って風車に届き、くみ上げられたあと、高い水路を通って川へ流せるようになった。風車は羽根だけで働くのではなく、水路や水門と組み合わせて土地を守る仕組みの一部だった。",
+      "diagram": {
+        "title": "低い水路から、高い水路へ",
+        "alt": "風車の左に低い水路、右に高い水路があり、矢印が水の上がる向きを示す。",
+        "caption": "風で羽根を回し、水を高い水路へ移す。",
+        "src": "assets/images/stories/tools/story-132.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ユネスコ世界遺産センター：キンデルダイクの風車網",
+          "url": "https://whc.unesco.org/en/list/818/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "oYW5Wx_8JW4",
+          "label": "なぜ人類：オランダの風車"
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "title": "アイスマンの靴：草を入れて足を守る",
+      "sortYear": -3300,
+      "era": "約5300年前（アイスマンの装備）",
+      "place": "アルプス山中",
+      "categories": [
+        "tools"
+      ],
+      "summary": "アルプスの氷から見つかった約5300年前の人、アイスマン。足元には革と草で作った靴が残っていた。外側のシカ革の内側に、木の皮の繊維で編んだ網があり、その網が乾いた草を押さえていた。乾いた草が足を冷えから守る詰め物になった。博物館が紹介する復元実験では歩けることが確かめられた一方、ぬれた地面では水がしみこんだ。",
+      "diagram": {
+        "title": "革・網・草を重ねた靴",
+        "alt": "革の外側、草を押さえる網、乾いた草の三つの材料の比較。",
+        "caption": "革が外側をつつみ、内側では網が乾いた草を押さえていた。",
+        "src": "assets/images/stories/tools/story-133.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "南チロル考古学博物館：アイスマンの衣服と靴",
+          "url": "https://www.iceman.it/en/oetzi/clothing"
+        },
+        {
+          "label": "南チロル考古学博物館：アイスマンの常設展示",
+          "url": "https://www.iceman.it/en/the-museum/the-permanent-exhibition"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "Dgu2pbzaL-s",
+          "label": "なぜ人類：氷に残ったアイスマン"
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "title": "ローマの革サンダルは、靴底にびょうがあった",
+      "sortYear": 43,
+      "era": "1世紀（ローマ軍がブリテンに進出したころ）",
+      "place": "ローマ帝国・ブリテン",
+      "categories": [
+        "tools"
+      ],
+      "summary": "ローマ軍の兵士が使った履き物の一つに、カリガという革のサンダルがあった。足の甲は細く切った革が編み目のようにおおい、ひもで締める。裏返すと、厚い靴底にたくさんの金属のびょうが打たれていた。土に埋まると革が傷んで見つかりにくくても、びょうが残ることがある。靴の底に目を向けると、歩くための道具にどんな工夫があったか見えてくる。",
+      "diagram": {
+        "title": "同じサンダルを、上と裏から見る",
+        "alt": "上から見た革の帯と、裏から見た金属のびょうが並ぶ靴底。",
+        "caption": "上からは革の帯が見え、裏からは靴底の金属のびょうが見える。",
+        "src": "assets/images/stories/tools/story-134.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "イングリッシュ・ヘリテージ：ローマの軍用サンダル",
+          "url": "https://www.english-heritage.org.uk/visit/inspire-me/socks-and-sandals/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "C837C21Tl9I",
+          "label": "なぜ人類：ローマのサンダル"
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "title": "塩で魚を保存する、ローマの海辺の工場",
+      "sortYear": 50,
+      "era": "ローマ帝政初期（塩漬け施設の出土例）",
+      "place": "バエロ・クラウディア（現在のスペイン南部）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "たくさんとれた魚を、すぐ食べきれないときはどうする？ ローマ時代の海辺の町バエロ・クラウディアでは、魚を加工するための水槽のような設備がいくつも見つかっている。発掘調査では、塩漬けのマグロや魚醤の痕跡が確認された。魚に塩を使うと、微生物が増えにくくなり、長く保存できる。漁場から離れた場所へ魚を届ける工夫だった。",
+      "diagram": {
+        "title": "とれた魚を、塩漬けにする",
+        "alt": "左に漁でとれた魚と塩、右に魚を塩漬けにする四角い槽の模式図。",
+        "caption": "魚を加工する槽が、海辺の町でいくつも見つかっている。",
+        "src": "assets/images/stories/tools/story-135.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "バエロ・クラウディア考古学遺跡：塩漬け工場",
+          "url": "https://www.museosdeandalucia.es/web/conjuntoarqueologicobaeloclaudia/-/factorias-de-salazon"
+        },
+        {
+          "label": "発掘研究：塩漬けのマグロと魚醤の痕跡",
+          "url": "https://www.alqantir.es/index.php/alqantir/article/view/211"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "zKJXsxNwIKQ",
+          "label": "なぜ人類：塩と食べ物の保存"
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "title": "沈んだ船から見つかった、銅とすずの荷物",
+      "sortYear": -1320,
+      "era": "紀元前1320年ごろ（沈没船の年代）",
+      "place": "ウルブルン沖（現在のトルコ南部）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "地中海のウルブルン沖で見つかった沈没船には、銅とすずのかたまりが積まれていた。銅にすずを混ぜると青銅になるので、この船は青銅を作る材料を運んでいたと考えられる。船からは土器やガラスのかたまりなども見つかっている。積み荷を調べると、青銅器時代の人たちが海を越えてどんな品物を運んでいたかが分かる。",
+      "diagram": {
+        "title": "船が運んだ、青銅の材料",
+        "alt": "船の絵の下に、銅のかたまりとすずのかたまりが二つの積み荷として描かれる。",
+        "caption": "船からは、青銅を作るための銅とすずが別々のかたまりで見つかった。",
+        "src": "assets/images/stories/tools/story-136.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "海洋考古学研究所：ウルブルン沈没船の発掘",
+          "url": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "KXZEwInFF80",
+          "label": "なぜ人類：青銅器時代と海の底の積み荷"
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "title": "暗い部屋の小さな穴で、光の道を調べる",
+      "sortYear": 1020,
+      "era": "11世紀初めごろ（『光学の書』）",
+      "place": "カイロ",
+      "categories": [
+        "tools"
+      ],
+      "summary": "11世紀初めごろ、イブン・アル＝ハイサムは、物が見えるのは外から来る光が目に入るからだと考えた。暗い部屋に小さな穴を開け、外の光が反対側の壁のどこに届くかを観察した。光の通り道を調べるこの工夫は、小さな穴から光を入れて像を映すカメラと通じる。",
+      "diagram": {
+        "title": "外の光が穴を通って壁に届く",
+        "alt": "二つの光が小さな穴で交差し、向かいの壁の上下に届く。",
+        "caption": "上と下から来た光は、小さな穴で交差する。",
+        "src": "assets/images/stories/tools/story-137.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "イスラム博物館：暗い部屋の実験",
+          "url": "https://www.islam.museum/en/invention/camera-obscura/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "8PwcPSuU-bA",
+          "label": "なぜ人類：イブン・アル＝ハイサムと光学"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "title": "昼の空に星が現れた、1054年の記録",
+      "sortYear": 1054,
+      "era": "1054年（超新星が見えた年）",
+      "place": "中国など",
+      "categories": [
+        "tools"
+      ],
+      "summary": "1054年、中国の観測者は空に見慣れない星が現れたと書き残した。とても明るく、昼の空でも約3週間見えた。今、その方向を望遠鏡で見ると「かに星雲」がある。新しい星が生まれたように見えた光は、実は星が爆発したときのものだった。",
+      "diagram": {
+        "title": "1054年の明るい星と、今のかに星雲",
+        "alt": "左に昼でも見えた星、右に同じ方向で今見える星雲の模式図。",
+        "caption": "当時の光は消えたが、爆発で広がった物質を今も望遠鏡で見られる。",
+        "src": "assets/images/stories/tools/story-138.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "NASA：1054年の客星とかに星雲",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "OW-K31Ptb1o",
+          "label": "なぜ人類：1054年の超新星"
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "title": "駅伝のヤム：馬を替えて遠くへ知らせる",
+      "sortYear": 1234,
+      "era": "13世紀・オゴデイの時代",
+      "place": "モンゴル帝国",
+      "categories": [
+        "communication",
+        "tools"
+      ],
+      "summary": "遠くの町まで、知らせを早く届けるにはどうする？ 13世紀、オゴデイの時代のモンゴル帝国では、道に沿って馬を替えられる駅を整えた。使者が駅に着くと、休ませておいた馬に乗り替えて先へ進めた。駅をつなぐこの仕組みはヤムと呼ばれ、広い範囲で知らせを行き渡らせるのに使われた。",
+      "diagram": {
+        "title": "駅で元気な馬に乗り替える",
+        "alt": "三つの駅が道でつながり、使者が駅から駅へ進む様子。",
+        "caption": "駅ごとに馬を替えて、遠くまで知らせを運んだ。",
+        "src": "assets/images/stories/tools/story-139.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ユネスコ：モンゴル帝国の駅伝制度",
+          "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/the%20mongol%20empire%20in%20the%20thirteenth%20and%20fourteenth%20centuries.pdf#page=7"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "HSc1622j1-0",
+          "label": "なぜ人類：駅伝のジャムチ"
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "title": "レオナルドは、鳥の翼から飛ぶ機械を描いた",
+      "sortYear": 1505,
+      "era": "1480年代後半〜1506年ごろ（飛行のスケッチと手稿）",
+      "place": "イタリア",
+      "categories": [
+        "tools"
+      ],
+      "summary": "鳥のように翼を動かせば、人も空を飛べるだろうか？ レオナルド・ダ・ヴィンチは、人が手足を動かすと大きな翼がはばたく機械を描いた。1505年ごろに書き始めた手稿では、鳥が風を受けて進む様子や、飛びながら体の向きを変える様子を記録した。飛ぶ機械の絵と、実際の鳥の観察が残っている。",
+      "diagram": {
+        "title": "鳥のはばたきを、機械の形にする",
+        "alt": "左に翼を広げる鳥、右に人が乗って翼をはばたかせる機械の発想を示す模式図。",
+        "caption": "鳥の翼の動きを、機械の翼で再現しようとした。",
+        "src": "assets/images/stories/tools/story-140.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "スミソニアン国立航空宇宙博物館：レオナルドと飛行",
+          "url": "https://airandspace.si.edu/stories/editorial/leonardo-da-vinci-and-flight"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "dUiz8cowl50",
+          "label": "なぜ人類：レオナルドの飛行機械"
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "title": "フェニキア文字：音のしるしが海を渡る",
+      "sortYear": -950,
+      "era": "紀元前1千年紀のはじめごろ",
+      "place": "東地中海沿岸",
+      "categories": [
+        "communication",
+        "tools"
+      ],
+      "summary": "フェニキア人は、子音を表す22の文字を組み合わせて言葉を書いた。フェニキア文字は、地中海の港や各地に残る刻み文字からも見つかっている。ギリシャ語を書く人たちは、その文字を取り入れ、一部を母音のしるしに使った。たとえばアレフをもとにしたアルファは、後にラテン文字のAへと受け継がれた。",
+      "diagram": {
+        "title": "アレフからアルファへ",
+        "alt": "左に横向きのアレフ、右にギリシャ文字のアルファを並べた模式図。",
+        "caption": "形を受け継ぎながら、表す音も変わることがある。",
+        "src": "assets/images/stories/tools/story-141.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：アルファベットの起源",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "twAhZVQvrSg",
+          "label": "なぜ人類：フェニキア人"
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "title": "金属のかたまりに、しるしを打って硬貨にする",
+      "sortYear": -620,
+      "era": "紀元前7世紀末ごろ（初期の硬貨）",
+      "place": "リディア周辺（現在のトルコ西部）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "お金を受け取るとき、この金属にどれだけの価値があるかをどう見分ける？ 古代のリディア周辺では、金と銀が混じったエレクトラムを、小さな一定の重さのかたまりに整え、しるしを打った硬貨が使われた。しるしがあれば、ただの金属片と見分けやすい。早い時期の硬貨の大きさやしるしを比べると、取引のための工夫が分かる。",
+      "diagram": {
+        "title": "金属のかたまりに、しるしをつける",
+        "alt": "左に重さを量る金属、右に打ち印のある硬貨の模式図。",
+        "caption": "重さをそろえ、しるしを打った金属を取引に使った。",
+        "src": "assets/images/stories/tools/story-142.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：サルディスとリディアの硬貨",
+          "url": "https://www.metmuseum.org/ko/essays/sardis"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "Fn7IE1a8L6c",
+          "label": "なぜ人類：貨幣"
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "title": "川の水を、水路で畑まで届ける",
+      "sortYear": -5000,
+      "era": "紀元前6千年紀以降（エリドゥ周辺の水路網）",
+      "place": "メソポタミア南部（現在のイラク）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "川のそばに畑がなくても、水を届けられるだろうか？ メソポタミア南部のエリドゥ周辺では、川から枝分かれする水路の跡が見つかっている。研究者は衛星画像や地形を調べ、大きな水路から細い溝へ水を分けて畑に届けていた様子を復元した。水路は長い時代にわたって作り変えられたので、見つかった跡すべてが同じ時代に使われていたわけではない。",
+      "diagram": {
+        "title": "太い水路から、畑へ細い水路を伸ばす",
+        "alt": "左の川から太い水路が伸び、右の畑へ向かう三本の細い水路に分かれる図。",
+        "caption": "川の水を分けて、離れた畑へ届ける。",
+        "src": "assets/images/stories/tools/story-143.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "Antiquity：エリドゥ周辺に残る灌漑水路網",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/identifying-the-preserved-network-of-irrigation-canals-in-the-eridu-region-southern-mesopotamia/2B2BE82BACA8A2BEFCB4C43A140419C5"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "34Hyq0TkS3M",
+          "label": "なぜ人類：灌漑と石器時代の終わり"
+        },
+        {
+          "youtubeId": "Bx9WLv1kHNI",
+          "label": "なぜ人類：古代の水路"
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "title": "鳥の骨に穴を開けて、笛を作る",
+      "sortYear": -38000,
+      "era": "約4万年前（ホーレ・フェルス洞窟の出土例）",
+      "place": "ドイツ南西部",
+      "categories": [
+        "tools"
+      ],
+      "summary": "ドイツ南西部のホーレ・フェルス洞窟で、鳥の翼の骨を加工した笛が見つかった。細長い骨の管に指でふさげる穴があり、復元すると五つの指穴が並ぶ。穴を開けたりふさいだりすると、管の中で空気が振動する長さが変わり、音の高さが変わる。どんな曲を吹いたかは分からないが、昔の人が音を出す道具を作った証拠が残った。",
+      "diagram": {
+        "title": "骨の管に並んだ五つの穴",
+        "alt": "細長い骨の笛を真上から見た図。指でふさぐ五つの穴が並ぶ。",
+        "caption": "穴の開け閉めで、音の高さを変えられる。",
+        "src": "assets/images/stories/tools/story-144.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "Nature：ドイツ南西部の旧石器時代の笛",
+          "url": "https://doi.org/10.1038/nature08169"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "2N3gL8wsBAM",
+          "label": "なぜ人類：音楽のはじまり"
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "title": "炭で描いた動物が、洞窟の壁に残った",
+      "sortYear": -34000,
+      "era": "約3万6000年前ごろ（古い壁画の時期）",
+      "place": "ショーヴェ洞窟（フランス）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "フランスのショーヴェ洞窟には、マンモスやサイ、ネコ科の動物などが描かれている。黒い線には木炭を使ったものがあり、赤い顔料を使った絵や、岩を引っかいて線をつけた絵も残る。研究者は、絵に使われた炭などを調べて年代を推定した。描いた理由は分からないが、同じ洞窟でもいくつもの描き方が使われたことが分かる。",
+      "diagram": {
+        "title": "岩の壁に、炭で線を描く",
+        "alt": "岩の壁に炭の線で描いた動物と、小さな木炭のかけらを並べた模式図。",
+        "caption": "炭の線が、動物の形と同時に、描かれた年代を調べる手がかりにもなる。",
+        "src": "assets/images/stories/tools/story-145.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "フランス文化省：ショーヴェ洞窟の壁画",
+          "url": "https://archeologie.culture.gouv.fr/chauvet/en/aurignacian-cave-art"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "3Bsv1j2JIZ8",
+          "label": "なぜ人類：洞窟壁画"
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "title": "ローマの浴場：床の下を熱い空気が通った",
+      "sortYear": 150,
+      "era": "ローマ時代（2世紀ごろのブリテンを例に）",
+      "place": "ローマ帝国・ブリテン",
+      "categories": [
+        "tools"
+      ],
+      "summary": "石の床しかない浴場で、どうやって部屋を暖めたのだろう？ ローマ時代の浴場では、石や焼いたタイルを積んだ小さな柱で床を持ち上げ、下にすき間をつくった。かまどの熱い空気をそのすき間へ通すと、床から部屋が暖まる。この仕組みはヒュポカウストと呼ばれる。一部の浴場では、同じかまどで浴槽に送る水も暖めた。",
+      "diagram": {
+        "title": "床を持ち上げると、下に空気の通り道ができる",
+        "alt": "かまどから熱い空気が、小さな柱に支えられた床の下を通る断面図。",
+        "caption": "暖かい空気を床の下へ通して、浴場の部屋を暖めた。",
+        "src": "assets/images/stories/tools/story-146.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "イングリッシュ・ヘリテージ：ローマ時代の浴場",
+          "url": "https://www.english-heritage.org.uk/learn/story-of-england/romans/roman-bathing"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "HVfMk4tytWg",
+          "label": "なぜ人類：ローマの浴場"
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "title": "ウマが広がり、遠くへの移動が変わった",
+      "sortYear": -2200,
+      "era": "紀元前2200年ごろ（現代の家畜馬につながる系統の拡大）",
+      "place": "ユーラシアの草原",
+      "categories": [
+        "tools"
+      ],
+      "summary": "昔のウマの骨から取り出したDNAを比べると、同じ系統のウマがどこへ広がったかを調べられる。研究では、ドン川とボルガ川の下流付近にいた、今の家畜馬につながる系統が、紀元前2200年ごろからユーラシア各地に急速に広がったと分かった。ウマを使った移動が広く行われるようになった時期を知る手がかりだ。最初にだれかがウマに乗った時期は、これだけでは分からない。",
+      "diagram": {
+        "title": "同じ系統のウマが、草原から広がる",
+        "alt": "ドン川・ボルガ川下流付近を起点として、矢印が周囲へ伸びる模式図。",
+        "caption": "昔のウマのDNAから、同じ系統が遠くまで広がったことが分かった。",
+        "src": "assets/images/stories/tools/story-147.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "Nature：古代のウマのDNAと移動の広がり",
+          "url": "https://www.nature.com/articles/s41586-024-07597-5"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "BQ6KKM8XkxQ",
+          "label": "なぜ人類：ウマと長距離移動"
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "title": "ピラミッドの石を、船で運んだ記録",
+      "sortYear": -2560,
+      "era": "紀元前26世紀ごろ（クフ王の時代）",
+      "place": "ギザ（古代エジプト）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "重い石を遠くの工事現場へどう運んだのだろう？ 古代エジプトの作業班をまとめたメレルは、トゥラの採石場からクフ王のピラミッドの工事現場まで、船で石灰岩を運んだ日々を記録した。パピルスに残った記録から、重い石を川や水路で運ぶ仕事があったことが分かる。",
+      "diagram": {
+        "title": "石を積んだ船が、工事現場へ向かう",
+        "alt": "採石場で切り出した石を船に積み、川を通ってピラミッドのあるギザへ運ぶ図。",
+        "caption": "メレルの記録には、石を運ぶ航海が残っていた。",
+        "src": "assets/images/stories/tools/story-148.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "フランス東方考古学研究所：メレルの記録と石灰岩の輸送",
+          "url": "https://www.ifao.egnet.net/uploads/publications/annexes/MIFAO145-annexes.pdf#page=1"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "5ex5v9DCxi0",
+          "label": "なぜ人類：ピラミッドを造った人たち"
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "title": "ラクダの隊商が、塩や金を砂漠の向こうへ運ぶ",
+      "sortYear": 750,
+      "era": "8世紀ごろ以降（サハラ横断交易の一例）",
+      "place": "サハラ砂漠",
+      "categories": [
+        "tools"
+      ],
+      "summary": "サハラ砂漠を越えて、どうやって品物を運んだのだろう？ 8世紀ごろから、商人たちはラクダを連ねた隊商で定期的に砂漠を渡った。たとえばサハラで取れる塩は南へ、西アフリカの金は北へ運ばれた。何頭ものラクダに荷物を分けて積み、人とラクダが水を補える場所を結びながら進んだ。",
+      "diagram": {
+        "title": "塩と金が、砂漠を反対向きに渡る",
+        "alt": "中央に荷物を背負ったラクダ。左に塩、右に金を示し、反対向きの矢印がある。",
+        "caption": "砂漠は、塩と金などの品物が行き交う通り道だった。",
+        "src": "assets/images/stories/tools/story-149.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：サハラ横断の金交易",
+          "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "IKvCLB-1VCA",
+          "label": "なぜ人類：砂漠を渡るラクダ"
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "title": "石器に残った、木の皮の接着剤",
+      "sortYear": -48000,
+      "era": "約5万年前（北海沿岸の出土品）",
+      "place": "現在のオランダ沖",
+      "categories": [
+        "tools"
+      ],
+      "summary": "オランダの北海沿岸で、黒いかたまりに包まれた小さな石器が見つかった。分析すると、黒い部分はカバノキの皮から得られるタールだった。研究者は、ネアンデルタール人がこの粘りのある素材を使い、石のかけらを持ちやすくしたと考えている。石だけなら残りにくい、別の素材と組み合わせた工夫が見える。",
+      "diagram": {
+        "title": "石のかけらと、それを包むタール",
+        "alt": "茶色の石のかけらの片端を、黒っぽいタールのかたまりが包む。",
+        "caption": "石器の一部を別の材料で包んだ跡が残った。",
+        "src": "assets/images/stories/tools/story-150.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "米国科学アカデミー紀要：北海のタール付き石器",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6825292/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "XuhtCNeQqDQ",
+          "label": "なぜ人類：古い接着剤"
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "title": "帆を上げて、風で船を進める",
+      "sortYear": -1978,
+      "era": "紀元前1981〜1975年ごろ（船の模型）",
+      "place": "テーベ（古代エジプト）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "古代エジプトの墓から、ナイル川を行き来する船を表した二つの模型が見つかった。北へ行く船では何人もで舟をこぎ、帰りの船では人々が帆を上げようとしている。風を帆に受ければ、こぎ手の力だけに頼らず船を進められる。帆を使う船と、こいで進む船を並べた模型から、旅の向きや風に合わせた工夫が分かる。",
+      "diagram": {
+        "title": "こいで進む船、帆で進む船",
+        "alt": "左に何本もの櫂を付けた船。右に帆を上げて風を受ける船。",
+        "caption": "二つの模型は、こいで進む船と、帆を使う船を表している。",
+        "src": "assets/images/stories/tools/story-151.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：古代エジプトの帆船模型",
+          "url": "https://www.metmuseum.org/art/collection/search/577298"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "s_gLK0lBFSo",
+          "label": "なぜ人類：帆を使って海を渡る"
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "title": "貝がらに残った、赤い粉の混ぜもの",
+      "sortYear": -98000,
+      "era": "約10万年前（ブロンボス洞窟の出土品）",
+      "place": "南アフリカ",
+      "categories": [
+        "tools"
+      ],
+      "summary": "ブロンボス洞窟で、赤い混ぜものが残ったアワビの貝がらが見つかった。赤い色のもとは、鉄を含むオーカーという土の粉だ。そばには粉を作るために使ったとみられる石もあった。貝がらは、材料を混ぜたり入れておいたりする容器だったと考えられる。赤い混ぜものを体や道具に塗ったのか、ほかの用途だったのかは分かっていない。",
+      "diagram": {
+        "title": "貝がらに入った赤い混ぜもの",
+        "alt": "左にオーカーの赤いかたまりと石、右に赤い混ぜものが残った貝がら。",
+        "caption": "赤い色の材料と、混ぜものを入れた貝がらが一緒に見つかった。",
+        "src": "assets/images/stories/tools/story-152.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "Science：ブロンボス洞窟で見つかったオーカー加工の跡",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21998386/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "fSzNPVWartw",
+          "label": "なぜ人類：赤い土を使った人類"
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "title": "洞窟の奥に、約100万年前の火の痕跡",
+      "sortYear": -998000,
+      "era": "約100万年前（ワンダーワーク洞窟の地層）",
+      "place": "南アフリカ",
+      "categories": [
+        "tools"
+      ],
+      "summary": "火を使った昔の人の暮らしは、どうして分かるのだろう？ ワンダーワーク洞窟の奥の地層を調べた研究者は、熱で変化した骨や植物の灰を見つけた。約100万年前、この洞窟の奥で何かが燃えた証拠で、人と火の関わりを知る手がかりだ。人が自分で火を起こしたのか、外から持ち込んだのか、何をしたのかまでは、この痕跡から分からない。",
+      "diagram": {
+        "title": "地層の中の灰と、熱を受けた骨",
+        "alt": "洞窟の断面と、奥の地層から見つかった灰と小さな骨片。",
+        "caption": "炎は残らない。灰と骨の変化が、火の手がかりになる。",
+        "src": "assets/images/stories/tools/story-153.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "米国科学アカデミー紀要：ワンダーワーク洞窟の燃焼の痕跡",
+          "url": "https://doi.org/10.1073/pnas.1117620109"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "UMOaKr1G9Dk",
+          "label": "なぜ人類：人類と火のはじまり"
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "title": "青銅器時代の終わり、港町に何が起きた？",
+      "sortYear": -1200,
+      "era": "紀元前1200年ごろ",
+      "place": "東地中海",
+      "categories": [
+        "tools"
+      ],
+      "summary": "青銅器時代の終わりごろ、東地中海では船が港を行き来し、銅やスズなどを運んでいた。今のシリアにあった港町ウガリトはこのころ破壊され、その後、同じ都市としては再建されなかった。干ばつや争い、交易の混乱など、いくつもの変化が重なったと考えられている。地域によって、町がたどった道も違った。",
+      "diagram": {
+        "title": "船が結んだ港町",
+        "alt": "船の行き交う港と、建物が崩れ、往来が途切れたウガリトを並べた図。",
+        "caption": "港が一つ失われれば、そこで品物を受け取っていた別の町にも影響が及ぶ。",
+        "src": "assets/images/stories/tools/story-154.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "エリック・クライン講演（シカゴ大学古代文化研究所）",
+          "url": "https://www.youtube.com/watch?v=hyry8mgXiTk"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "3TUIwPT6grY",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "title": "穂に粒が残るコムギ",
+      "sortYear": -8500,
+      "era": "紀元前8500年ごろから",
+      "place": "西アジア",
+      "categories": [
+        "tools"
+      ],
+      "summary": "野生のコムギは、熟すと穂の軸が折れて、種が地面に散りやすい。人がコムギを育てるなかで、熟しても穂に粒が残る株が少しずつ増えた。粒が残る穂は、まとめて刈り取るときに集めやすい。遺跡から出た穂のかけらを調べると、この変化には長い時間がかかったことがわかる。",
+      "diagram": {
+        "title": "粒が散る穂と、粒が残る穂",
+        "alt": "左に軸が折れて粒が落ちる野生の穂、右に粒が穂に残るコムギ。",
+        "caption": "同じように熟した穂でも、軸の折れやすさで粒の残り方が違う。",
+        "src": "assets/images/stories/tools/story-155.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "Tanno・Willcox「野生のコムギはどれくらい速く栽培化したか」",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16574859/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "mmkRLeW4iHk",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "title": "北極星の高さで、船の位置を知る",
+      "sortYear": 1470,
+      "era": "15世紀後半ごろ（航海用アストロラーベ）",
+      "place": "北半球の海",
+      "categories": [
+        "tools"
+      ],
+      "summary": "夜の海では、船から陸が見えないことがある。北半球の船乗りは、北極星が海の水平線からどれだけ高く見えるかを測った。北へ進むと北極星は高く見え、南へ進むと低く見える。その角度から、赤道から北へどれくらい離れた場所にいるか、つまり緯度がわかる。15世紀後半ごろのヨーロッパでは、航海用のアストロラーベなどが空の高さを測るために使われた。",
+      "diagram": {
+        "title": "同じ星が、北へ行くほど高く見える",
+        "alt": "左の海では北極星が水平線に近く、右の海では高い。船から水平線と星へ伸びる線が、見上げる角度を示す。",
+        "caption": "水平線から星までの角度を比べると、右側の船がより北にいるとわかる。",
+        "src": "assets/images/stories/tools/story-156.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "スミソニアン協会：天体を使った航海",
+          "url": "https://timeandnavigation.si.edu/navigating-at-sea/navigating-without-a-clock/celestial-navigation"
+        },
+        {
+          "label": "グリニッジ王立博物館：船の位置を知る昔の方法",
+          "url": "https://www.rmg.co.uk/stories/maritime-history/traditional-ways-determine-ships-position"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "pRMEIaNF_l4",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "title": "紅茶に入れた砂糖は、どこから来た？",
+      "sortYear": 1750,
+      "era": "18世紀",
+      "place": "カリブ海の島々・イギリス",
+      "categories": [
+        "tools"
+      ],
+      "summary": "18世紀のイギリスでは、紅茶に砂糖を入れて飲む習慣が広がった。その砂糖の多くは、海の向こうのカリブ海から来た。現地の大きな農園では、奴隷にされたアフリカの人びとが、自由を奪われ、サトウキビを育てたり砂糖を作ったりする仕事を強いられた。イギリスの食卓で甘い紅茶が親しまれる一方、その砂糖を作る人びとは過酷な暮らしを強いられていた。",
+      "diagram": {
+        "title": "サトウキビ畑から、紅茶のカップへ",
+        "alt": "左にカリブ海のサトウキビ畑、中央に砂糖を運んだ帆船、右にイギリスの紅茶のカップ。",
+        "caption": "紅茶に溶かした一さじの砂糖にも、海を越えて届くまでの歴史がある。",
+        "src": "assets/images/stories/tools/story-157.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ロンドン博物館：イギリスで紅茶を飲む習慣の歴史",
+          "url": "https://www.londonmuseum.org.uk/blog/steeped-in-history-tea-drinking-in-britain/"
+        },
+        {
+          "label": "イギリス議会：奴隷貿易と商業",
+          "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/overview/parliament-and-commerce/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "uZSOR83nx0s",
+          "label": "なぜ人類：「白い黄金」と紅茶の歴史"
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "title": "銅とスズから生まれた青銅の器",
+      "sortYear": -2200,
+      "era": "紀元前3千年紀の終わりごろ",
+      "place": "西アジア",
+      "categories": [
+        "tools"
+      ],
+      "summary": "昔の西アジアでは、銅にスズを混ぜた青銅が広く使われるようになった。金属を混ぜてできる材料を、合金という。職人は青銅で器を作った。型を使って形を作る方法も、金属の板を打って形を整える方法もあった。鳥や木の模様が浮き出た器を見ると、材料の変化とともに、ものを作る工夫も広がったことがわかる。",
+      "diagram": {
+        "title": "二つの金属と、模様のある器",
+        "alt": "左に赤みのある銅と銀色のスズ。右に、鳥と木の模様がある青銅の器。",
+        "caption": "銅にスズを混ぜた青銅は、器や飾りなど、さまざまな形のものに使われた。",
+        "src": "assets/images/stories/tools/story-158.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：動物模様のある青銅器",
+          "url": "https://www.metmuseum.org/art/collection/search/325693"
+        },
+        {
+          "label": "メトロポリタン美術館：古代西アジアの美術と合金",
+          "url": "https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/art-of-the-ancient-near-east.pdf#page=49"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "yYd92qsMVgw",
+          "label": "なぜ人類：青銅器時代の幕開け"
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "title": "鉄の鎌で、実った穂を刈る",
+      "sortYear": -500,
+      "era": "鉄器時代（ブリテン島）",
+      "place": "ブリテン島",
+      "categories": [
+        "tools"
+      ],
+      "summary": "ブリテン島の鉄器時代の遺跡には、草や穀物を刈り取るための鉄の鎌が残っている。鎌の刃は弧を描いていて、茎をまとめて刈り取る仕事に使われた。遺跡から見つかる鎌には、柄を差し込む部分が残ったものもある。穀物を育てる歴史を、収穫に使われた道具から見てみよう。",
+      "diagram": {
+        "title": "鉄の鎌と、刈り取った穀物",
+        "alt": "木の柄が付いた曲がった鉄の鎌と、束ねた穀物の穂。",
+        "caption": "曲がった刃が、細い茎をまとめて刈る仕事に使われた。",
+        "src": "assets/images/stories/tools/story-159.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ロンドン博物館：鉄器時代の穀物を刈る鎌",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-4482/sickle/"
+        },
+        {
+          "label": "ウェールズ国立博物館：鉄器時代の鎌",
+          "url": "https://museum.wales/collections/online/object/85e07038-b077-38f4-a9a0-f78473d6c5df/Iron-Age-iron-sickle/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "CopXhbbc0p0",
+          "label": "なぜ人類：鉄の歴史"
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "title": "金の飾りに、白く光るプラチナ",
+      "sortYear": 100,
+      "era": "紀元前600年ごろ〜紀元後300年ごろ（ラ・トリタ文化）",
+      "place": "現在のエクアドルとコロンビアの太平洋沿岸",
+      "categories": [
+        "tools"
+      ],
+      "summary": "南アメリカの太平洋沿岸に暮らしたラ・トリタ＝トゥマコの職人は、金と、白っぽい光沢のあるプラチナを使って飾りを作った。プラチナは金より溶けにくい。そこで職人は、プラチナの小さな粒と金を組み合わせて加工した。今に残る小さな飾りにも、色の違う金属を使い分けた工夫が見える。",
+      "diagram": {
+        "title": "金とプラチナ、二つの色",
+        "alt": "金色の金属片と灰白色のプラチナの粒。その右に、二つの色を使った動物形の飾りの模式図。",
+        "caption": "プラチナは白っぽい光沢を持つ。金と組み合わせると、飾りに二つの色が現れる。",
+        "src": "assets/images/stories/tools/story-160.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "エクアドル中央銀行貨幣博物館：ラ・トリタの金とプラチナ",
+          "url": "https://museodelamoneda.bce.fin.ec/index.php/colecciones/informaci%C3%B3n-de-bienes-patrimoniales/item/225-la-tolita-pioneros-en-el-trabajo-del-oro-y-platino.html"
+        },
+        {
+          "label": "メトロポリタン美術館：アンデス北部の工芸",
+          "url": "https://www.metmuseum.org/es/toah/ht/05/san"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "8rnzUkyS8oI",
+          "label": "なぜ人類：プラチナの歴史"
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "title": "奥歯に残った、約8000年前の小さな穴",
+      "sortYear": -6250,
+      "era": "約9000〜7500年前",
+      "place": "メヘルガル（現在のパキスタン）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "メヘルガルの古い墓地を調べた研究者は、9人の大人の奥歯11本に、人が開けたとみられる小さな穴を見つけた。穴のふちのすり減り方から、穴を開けたあとも、その歯で食べ物をかんだと考えられる。なぜ穴を開けたのかは、歯だけでは確かめられない。小さな跡から、生きている人の歯に手を加える技術があったことがわかった。",
+      "diagram": {
+        "title": "発掘された奥歯と、小さな穴",
+        "alt": "土の中から見つかった奥歯と、かむ面を上から見た拡大図。表面に小さな丸い穴がある。",
+        "caption": "穴の形とふちのすり減り方が、いつ歯に手が加えられたかを考える手がかりになる。",
+        "src": "assets/images/stories/tools/story-161.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "Nature：メヘルガルの新石器時代の歯",
+          "url": "https://www.nature.com/articles/440755a"
+        },
+        {
+          "label": "British Dental Journal：発掘された奥歯の拡大図",
+          "url": "https://www.nature.com/articles/4813555"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "ECjd6gPjKEM",
+          "label": "なぜ人類：歯をめぐる歴史"
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "title": "約3000年前の町に並んだ、土の巣箱",
+      "sortYear": -950,
+      "era": "紀元前10世紀〜紀元前9世紀初め",
+      "place": "テル・レホヴ（ヨルダン川流域）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "テル・レホヴの町の跡から、土でできた筒が何本も見つかった。筒の中にミツバチの体の一部が残っていたため、研究者はこれが巣箱だったと確認できた。筒の端に小さな出入り口があり、巣箱はいくつもの列に並べられていた。約3000年前、町の人びとは巣箱でミツバチを飼い、はちみつや蜜ろうを得ていたと考えられている。",
+      "diagram": {
+        "title": "ミツバチが出入りする土の筒",
+        "alt": "台に並んだ土の筒と、丸い口から出入りするミツバチ。",
+        "caption": "並んで見つかった巣箱と、中に残ったミツバチが手がかりになった。",
+        "src": "assets/images/stories/tools/story-162.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "米国科学アカデミー紀要：ヨルダン川流域の古代の養蜂",
+          "url": "https://doi.org/10.1073/pnas.1003265107"
+        },
+        {
+          "label": "Antiquity：テル・レホヴの鉄器時代の巣箱",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/iron-age-beehives-at-tel-reov-in-the-jordan-valley/0063D5F7D82EF0F94D7701B304DA8C62"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "sn5r1HM7aAw",
+          "label": "なぜ人類：はちみつが長持ちする理由"
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "title": "書き写して伝わった『源氏物語』",
+      "sortYear": 1008,
+      "era": "11世紀初め",
+      "place": "日本・平安京",
+      "categories": [
+        "communication"
+      ],
+      "summary": "紫式部は、平安時代の宮廷を舞台にした長い物語『源氏物語』を書いた。1008年の日記からは、物語がすでに知られていたことがうかがえる。人びとは手で書き写して物語を伝え、12世紀前半には文章と絵を組み合わせた絵巻も作られた。江戸時代には印刷した本も出て、さらに多くの人が読めるようになった。",
+      "diagram": {
+        "title": "写本から、絵巻と印刷本へ",
+        "alt": "手書きした冊子、文章と絵を並べた巻物、同じ表紙の印刷本を並べた図。",
+        "caption": "同じ物語が、手書きの冊子、絵巻、印刷本と、さまざまな形で伝わった。",
+        "src": "assets/images/stories/communication/story-163.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "東京大学附属図書館：所蔵資料でたどる源氏物語の一千年",
+          "url": "https://www.lib.u-tokyo.ac.jp/html/tenjikai/josetsu/2008_06/page1.html"
+        },
+        {
+          "label": "文化遺産オンライン：源氏物語絵巻",
+          "url": "https://online.bunka.go.jp/heritages/detail/18947/1000"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "ocNaK_0rdhA",
+          "label": "なぜ人類：源氏物語"
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "title": "旅の話が本になった、マルコ・ポーロの記録",
+      "sortYear": 1298,
+      "era": "1298年ごろ",
+      "place": "ジェノヴァ（現在のイタリア）",
+      "categories": [
+        "communication"
+      ],
+      "summary": "ヴェネツィアの商人マルコ・ポーロがアジアで見聞きした話は、作家ルスティケッロとともに本にまとめられた。二人はジェノヴァで捕らわれていたときに出会ったと伝わる。本には、モンゴル帝国のもとにあった地域の暮らしや商いの話が、伝説や聞き伝えと一緒に収められていた。後の人びとは本を書き写し、いくつもの言葉に訳した。",
+      "diagram": {
+        "title": "旅先で聞いた話が、別の土地でも読まれる",
+        "alt": "旅の道を表す点線、話を聞いて書く場面、何冊もの写本が並ぶ。",
+        "caption": "旅の話は本になり、書き写された本を通して遠くまで伝わった。",
+        "src": "assets/images/stories/communication/story-164.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "米国議会図書館：マルコ・ポーロの旅行記の写本",
+          "url": "https://www.loc.gov/item/2021668052/"
+        },
+        {
+          "label": "Journal of the Text Encoding Initiative：旅行記の写本・初期版本",
+          "url": "https://journals.openedition.org/jtei/3715"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "V9omVRJyIuA",
+          "label": "なぜ人類：マルコ・ポーロ"
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "title": "浦賀に来た黒船、蒸気で回る水車",
+      "sortYear": 1853,
+      "era": "1853年",
+      "place": "日本・浦賀沖",
+      "categories": [
+        "tools"
+      ],
+      "summary": "1853年、アメリカのペリーが率いる4隻が浦賀沖に現れた。そのうちサスケハナ号とミシシッピー号は蒸気船で、船の横にある大きな外輪で水をかいて進んだ。あとの2隻は帆船だった。ペリーはアメリカ大統領の手紙を幕府に渡した。手紙では通商などを求め、蒸気船が太平洋を渡るための石炭の補給も、アメリカ側の関心事だった。",
+      "diagram": {
+        "title": "外輪で進む蒸気船と、帆で進む船",
+        "alt": "左に煙突と船体の横に外輪がある蒸気船。右に風を受ける帆船。",
+        "caption": "浦賀に来た4隻には、蒸気船と帆船の両方があった。",
+        "src": "assets/images/stories/tools/story-165.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "国立公文書館：黒船と開国",
+          "url": "https://www.archives.go.jp/exhibition/digital/bakumatsu/contents/category03.html"
+        },
+        {
+          "label": "横須賀市：ペリーの黒船",
+          "url": "https://www.city.yokosuka.kanagawa.jp/2752/uraga_walk/kurohune.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "rqmsePrOXP0",
+          "label": "なぜ人類：黒船来航"
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "title": "熱い石と湯気、フィンランドのサウナ",
+      "sortYear": 1650,
+      "era": "17世紀後半に煙突付きの型も登場",
+      "place": "フィンランド",
+      "categories": [
+        "tools"
+      ],
+      "summary": "フィンランドでは、サウナで体を洗ったり、家族や仲間と過ごしたりしてきた。古くから伝わる煙のサウナには煙突がなく、部屋を暖めた煙は、人が入る前に外へ出した。やがて煙突から煙を外へ逃がす型も使われるようになった。熱い石から立ちのぼる湯気は「ロウリュ」と呼ばれ、今もサウナの文化を伝えている。",
+      "diagram": {
+        "title": "煙突のないサウナと、煙突付きのサウナ",
+        "alt": "左は煙突のない部屋に暖めるときの煙がたまり、右は煙突を通って煙が屋外へ出る。",
+        "caption": "石で部屋を暖める工夫は同じでも、煙が外へ出る道は違う。",
+        "src": "assets/images/stories/tools/story-166.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ユネスコ：フィンランドのサウナ文化",
+          "url": "https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596"
+        },
+        {
+          "label": "ユネスコ登録申請の添付資料：サウナの種類と歴史",
+          "url": "https://ich.unesco.org/doc/src/43785.pdf#page=10"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "i7YpwsH_rXc",
+          "label": "なぜ人類：サウナの歴史"
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "title": "『モナ・リザ』を包む、やわらかな影",
+      "sortYear": 1503,
+      "era": "1503〜1519年ごろ",
+      "place": "イタリア",
+      "categories": [
+        "tools"
+      ],
+      "summary": "レオナルド・ダ・ヴィンチが描いた『モナ・リザ』では、明るいところから暗いところへ、色がゆっくり変わる。ごく薄い絵の具を重ね、輪郭を煙がかかったようにやわらげる技法は「スフマート」と呼ばれる。口もとやほおをよく見ると、くっきりした線を引かなくても、色の変化だけで顔の丸みを表せることがわかる。",
+      "diagram": {
+        "title": "輪郭がくっきりした絵と、影がなじむ絵",
+        "alt": "左は線で囲んだ丸い形。右は同じ丸い形を、明るい色から暗い色へのなめらかな変化で表したもの。",
+        "caption": "境目の線をやわらげると、明るいところと影が自然につながる。",
+        "src": "assets/images/stories/tools/story-167.svg",
+        "note": "技法の模式図"
+      },
+      "sources": [
+        {
+          "label": "ルーヴル美術館：『モナ・リザ』とスフマート",
+          "url": "https://musee.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+        },
+        {
+          "label": "ルーヴル美術館：肖像画の教材",
+          "url": "https://api-www.louvre.fr/sites/default/files/2022-10/Livret-Ressources_Portraits-BAT.pdf#page=5"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "_bG5gbOv95c",
+          "label": "なぜ人類：モナ・リザ"
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "title": "江戸時代の長崎、出島で続いた貿易",
+      "sortYear": 1641,
+      "era": "1641年から（オランダ商館の移転）",
+      "place": "日本・長崎",
+      "categories": [
+        "tools"
+      ],
+      "summary": "長崎の出島は、海に造られた扇形の小さな島だった。1641年、オランダ商館が平戸から出島に移された。江戸幕府は海外への往来を厳しく制限したが、出島ではオランダを通じて品物や知識のやり取りが続いた。中国の船も長崎に来ていた。港に残る記録を読むと、江戸時代にも海を越えてつながっていたことがわかる。",
+      "diagram": {
+        "title": "港に浮かぶ扇形の出島",
+        "alt": "海に扇形に張り出した出島を上から見た図。島には建物が並び、短い橋が長崎の町へ続く。",
+        "caption": "扇形の島は短い橋で町とつながり、海を渡ってきた品物を扱う場所になった。",
+        "src": "assets/images/stories/tools/story-168.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "長崎市：出島和蘭商館跡",
+          "url": "https://www.city.nagasaki.lg.jp/page/1071.html"
+        },
+        {
+          "label": "長崎税関：江戸時代の出島",
+          "url": "https://www.customs.go.jp/nagasaki/content/20210831nagasakizeikan.pdf#page=11"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "oTm1OhZ1qoc",
+          "label": "なぜ人類：江戸時代の対外関係"
         }
       ]
     }
@@ -4300,6 +5662,382 @@
       "label": "荷車は車輪の回転で進み、計算機のパスカリーヌでは歯車の回転で数字をくり上げた。",
       "kind": "theme",
       "short": "回転を使う道具"
+    },
+    {
+      "id": 160,
+      "sourceId": 126,
+      "targetId": 124,
+      "label": "ひもや糸は、物を結ぶのにも、針で皮をぬい合わせるのにも使えた。",
+      "kind": "theme",
+      "short": "繊維を使う道具"
+    },
+    {
+      "id": 161,
+      "sourceId": 23,
+      "targetId": 127,
+      "label": "石の刃で木を加工できる。ペッセの舟は、丸太の中をくりぬいた形が残っている。",
+      "kind": "theme",
+      "short": "道具で形を作る"
+    },
+    {
+      "id": 162,
+      "sourceId": 127,
+      "targetId": 125,
+      "label": "丸木舟は水の上を進み、車輪の付いた荷車は地面を転がって進む。",
+      "kind": "theme",
+      "short": "ものを運ぶ道具"
+    },
+    {
+      "id": 163,
+      "sourceId": 128,
+      "targetId": 68,
+      "label": "時計は歯車の回転を使って時を刻み、パスカリーヌは歯車の回転で数字をくり上げる。",
+      "kind": "theme",
+      "short": "歯車の働き"
+    },
+    {
+      "id": 164,
+      "sourceId": 127,
+      "targetId": 129,
+      "label": "丸木舟のような船で水上を渡るとき、道具で方角が分かれば、岸から離れても進む向きを確かめられる。",
+      "kind": "theme",
+      "short": "水上を移動する道具"
+    },
+    {
+      "id": 165,
+      "sourceId": 130,
+      "targetId": 122,
+      "label": "ケプラーは太陽のまわりを惑星が回る考えを受け継ぎ、火星の観測から軌道をだ円で表した。",
+      "kind": "influence",
+      "short": "太陽を中心とする模型"
+    },
+    {
+      "id": 166,
+      "sourceId": 130,
+      "targetId": 109,
+      "label": "コペルニクスは地球を動く惑星と考え、ガリレオは木星のまわりを回る月を観察した。",
+      "kind": "theme",
+      "short": "空の動きの見方"
+    },
+    {
+      "id": 167,
+      "sourceId": 110,
+      "targetId": 131,
+      "label": "フックは顕微鏡でコルクの形を観察し、ボイルとの実験では閉じこめた空気の体積と圧力を測った。",
+      "kind": "theme",
+      "short": "観察と測定"
+    },
+    {
+      "id": 168,
+      "sourceId": 111,
+      "targetId": 132,
+      "label": "ニューコメンの機関は蒸気の力で鉱山の水をくみ上げ、キンデルダイクの風車は風の力で低地の水を高い水路へ移した。",
+      "kind": "theme",
+      "short": "水をくみ上げる"
+    },
+    {
+      "id": 169,
+      "sourceId": 124,
+      "targetId": 133,
+      "label": "骨の針を使って皮をぬう工夫があり、アイスマンの靴にも革をぬい合わせた部分が残っている。",
+      "kind": "theme",
+      "short": "皮をぬう道具"
+    },
+    {
+      "id": 170,
+      "sourceId": 133,
+      "targetId": 134,
+      "label": "アイスマンの靴には冷えを防ぐ草が入り、ローマの軍用サンダルでは、革の靴底に金属のびょうが打たれていた。",
+      "kind": "theme",
+      "short": "靴の材料と作り方"
+    },
+    {
+      "id": 171,
+      "sourceId": 135,
+      "targetId": 21,
+      "label": "ローマの町では塩で魚を保存し、ずっと後のアペールは食べ物を容器に詰めて加熱する方法を広めた。",
+      "kind": "theme",
+      "short": "食べ物を保存する"
+    },
+    {
+      "id": 172,
+      "sourceId": 127,
+      "targetId": 136,
+      "label": "丸木舟も青銅器時代の船も、水の上を移動する道具。沈没船からは、海を渡った積み荷が見つかった。",
+      "kind": "theme",
+      "short": "水上で荷物を運ぶ"
+    },
+    {
+      "id": 173,
+      "sourceId": 137,
+      "targetId": 113,
+      "label": "暗い部屋の小さな穴は光の道を調べるために使い、眼鏡のレンズは光の進む向きを変えて文字を見やすくする。",
+      "kind": "theme",
+      "short": "光の通り道"
+    },
+    {
+      "id": 174,
+      "sourceId": 138,
+      "targetId": 109,
+      "label": "1054年の観測者は見慣れない星を記録し、ガリレオは望遠鏡で木星のそばの光の動きを夜ごとに記録した。",
+      "kind": "theme",
+      "short": "空の変化を記録する"
+    },
+    {
+      "id": 175,
+      "sourceId": 139,
+      "targetId": 82,
+      "label": "駅伝は馬を乗り替えて人が知らせを運び、電信では電線を通る合図に言葉を乗せた。",
+      "kind": "theme",
+      "short": "遠くへ知らせる"
+    },
+    {
+      "id": 176,
+      "sourceId": 140,
+      "targetId": 106,
+      "label": "レオナルドは鳥を手がかりに飛ぶ機械を描き、現代のロケットは鳥の翼とは異なる仕組みで宇宙へ向かう。",
+      "kind": "theme",
+      "short": "空を進む道具"
+    },
+    {
+      "id": 177,
+      "sourceId": 79,
+      "targetId": 141,
+      "label": "粘土板に品物や量を記した文字も、少ない文字を組み合わせて音を表すフェニキア文字も、言葉や情報を残す工夫だった。",
+      "kind": "theme",
+      "short": "文字で伝える"
+    },
+    {
+      "id": 178,
+      "sourceId": 136,
+      "targetId": 142,
+      "label": "ウルブルン沈没船では取引で運ばれた金属が見つかり、後のリディア周辺では金属にしるしをつけて硬貨にした。",
+      "kind": "theme",
+      "short": "金属と取引"
+    },
+    {
+      "id": 179,
+      "sourceId": 143,
+      "targetId": 132,
+      "label": "古代メソポタミアでは水路で畑に水を送り、キンデルダイクでは水路と風車で低地の水を外へ運んだ。",
+      "kind": "theme",
+      "short": "水を動かす仕組み"
+    },
+    {
+      "id": 180,
+      "sourceId": 124,
+      "targetId": 144,
+      "label": "骨を削り穴を開けると、糸を通す針や音を鳴らす笛がつくれた。",
+      "kind": "theme",
+      "short": "骨を加工する"
+    },
+    {
+      "id": 181,
+      "sourceId": 144,
+      "targetId": 145,
+      "label": "骨の笛と洞窟の動物画には、旧石器時代の人が音を鳴らし、絵を描いた痕跡が残っている。",
+      "kind": "theme",
+      "short": "音と絵の手がかり"
+    },
+    {
+      "id": 182,
+      "sourceId": 134,
+      "targetId": 146,
+      "label": "ブリテンに残る靴と浴場の跡から、ローマ時代の道具や建物の工夫を知ることができる。",
+      "kind": "theme",
+      "short": "ローマ時代の遺跡"
+    },
+    {
+      "id": 183,
+      "sourceId": 147,
+      "targetId": 139,
+      "label": "古代にはウマを使う移動がユーラシアに広がり、後のモンゴル帝国の駅伝では、途中で馬を替えて遠くへ知らせた。",
+      "kind": "theme",
+      "short": "ウマで遠くへ移動する"
+    },
+    {
+      "id": 184,
+      "sourceId": 63,
+      "targetId": 148,
+      "label": "影から高さを考える話ではピラミッドの大きさに注目し、メレルの記録では石を運ぶ仕事に注目した。",
+      "kind": "theme",
+      "short": "ピラミッドを調べる"
+    },
+    {
+      "id": 185,
+      "sourceId": 136,
+      "targetId": 149,
+      "label": "地中海では船で金属などを運び、サハラではラクダの隊商で塩や金などを運んだ。",
+      "kind": "theme",
+      "short": "遠くへ荷物を運ぶ"
+    },
+    {
+      "id": 186,
+      "sourceId": 23,
+      "targetId": 150,
+      "label": "打ち欠いた石のかけらは、それだけでも道具になる。北海の石器には、石をタールで包んだ工夫が残った。",
+      "kind": "theme",
+      "short": "石を別の材料と組み合わせる"
+    },
+    {
+      "id": 187,
+      "sourceId": 127,
+      "targetId": 151,
+      "label": "丸木舟は木をくりぬいた船の例。古代エジプトの模型には、こいで進む船と帆で風を受ける船が残っている。",
+      "kind": "theme",
+      "short": "船を進める工夫"
+    },
+    {
+      "id": 188,
+      "sourceId": 151,
+      "targetId": 136,
+      "label": "古代エジプトの帆船模型は風を使う船の形を伝え、ウルブルン沈没船は海を渡った積み荷を伝える。",
+      "kind": "theme",
+      "short": "船の技術と旅"
+    },
+    {
+      "id": 189,
+      "sourceId": 152,
+      "targetId": 145,
+      "label": "ブロンボス洞窟では赤い混ぜものが残り、ショーヴェ洞窟では赤い顔料を使った絵が残った。",
+      "kind": "theme",
+      "short": "赤い色の材料"
+    },
+    {
+      "id": 190,
+      "sourceId": 153,
+      "targetId": 19,
+      "label": "ワンダーワーク洞窟には火の痕跡が残り、それよりずっと後のヨルダンの遺跡では、火を使って作ったとみられるパンのかけらが見つかった。",
+      "kind": "theme",
+      "short": "火と食べ物"
+    },
+    {
+      "id": 191,
+      "sourceId": 23,
+      "targetId": 153,
+      "label": "地層に残った石器や、燃えたものの痕跡を調べると、昔の暮らしを知る手がかりが得られる。",
+      "kind": "theme",
+      "short": "地層が残す手がかり"
+    },
+    {
+      "id": 192,
+      "sourceId": 136,
+      "targetId": 154,
+      "label": "沈没船が残した交易の手がかりから、港町が迎えた変化へ。",
+      "kind": "theme",
+      "short": "交易の港町"
+    },
+    {
+      "id": 193,
+      "sourceId": 19,
+      "targetId": 155,
+      "label": "野生の穀物でパンを焼いた時代から、コムギの穂が変わった時代へ。",
+      "kind": "theme",
+      "short": "パンの材料になるコムギ"
+    },
+    {
+      "id": 194,
+      "sourceId": 129,
+      "targetId": 156,
+      "label": "磁針で方角を知る話から、星を見上げて船の緯度を知る話へ。",
+      "kind": "theme",
+      "short": "方角と船の位置"
+    },
+    {
+      "id": 195,
+      "sourceId": 12,
+      "targetId": 157,
+      "label": "ラム酒の原料になったサトウキビから、紅茶に入れた砂糖の歴史へ。",
+      "kind": "theme",
+      "short": "サトウキビと砂糖"
+    },
+    {
+      "id": 196,
+      "sourceId": 136,
+      "targetId": 158,
+      "label": "沈没船が運んでいた銅とスズが、どんな品物になったかを見てみよう。",
+      "kind": "theme",
+      "short": "銅とスズの使い道"
+    },
+    {
+      "id": 197,
+      "sourceId": 155,
+      "targetId": 159,
+      "label": "畑で育てたコムギなどの穀物を、どんな道具で刈り取ったのだろう。",
+      "kind": "theme",
+      "short": "穀物を刈る道具"
+    },
+    {
+      "id": 198,
+      "sourceId": 158,
+      "targetId": 160,
+      "label": "銅とスズの器から、別の地域で金とプラチナを組み合わせた工夫へ。",
+      "kind": "theme",
+      "short": "金属を組み合わせる工芸"
+    },
+    {
+      "id": 199,
+      "sourceId": 155,
+      "targetId": 161,
+      "label": "新石器時代の穂のかけらと同じように、奥歯にも当時の暮らしの跡が残る。",
+      "kind": "theme",
+      "short": "小さな発掘品が残す手がかり"
+    },
+    {
+      "id": 200,
+      "sourceId": 157,
+      "targetId": 162,
+      "label": "紅茶に入れる砂糖の話から、昔の人がはちみつを得た道具へ。",
+      "kind": "theme",
+      "short": "はちみつを得た道具"
+    },
+    {
+      "id": 201,
+      "sourceId": 81,
+      "targetId": 163,
+      "label": "手で書き写してきた物語が、印刷でも読まれるようになった例。",
+      "kind": "theme",
+      "short": "写本から印刷本へ"
+    },
+    {
+      "id": 202,
+      "sourceId": 139,
+      "targetId": 164,
+      "label": "モンゴル帝国の時代の道と通信から、その世界を伝えた旅行記へ。",
+      "kind": "theme",
+      "short": "旅のことばが伝わる"
+    },
+    {
+      "id": 203,
+      "sourceId": 112,
+      "targetId": 165,
+      "label": "鉱山や工場で使われた蒸気の力が、船の移動にも使われた例。",
+      "kind": "theme",
+      "short": "蒸気の力で船を動かす"
+    },
+    {
+      "id": 204,
+      "sourceId": 146,
+      "targetId": 166,
+      "label": "床の下を暖めたローマの浴場から、石で部屋を暖めたフィンランドのサウナへ。",
+      "kind": "theme",
+      "short": "入浴のために空間を暖める"
+    },
+    {
+      "id": 205,
+      "sourceId": 140,
+      "targetId": 167,
+      "label": "飛ぶ機械を描いたレオナルドが、絵の具の重なりで形を表した作品へ。",
+      "kind": "theme",
+      "short": "レオナルドの絵画技法"
+    },
+    {
+      "id": 206,
+      "sourceId": 165,
+      "targetId": 168,
+      "label": "黒船が来る前にも、長崎では海を越えた貿易が続いていた。",
+      "kind": "theme",
+      "short": "黒船が来る前の海外貿易"
     }
   ],
   "categories": [

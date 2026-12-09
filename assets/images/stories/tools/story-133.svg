@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 196">
+  <rect width="460" height="196" rx="14" fill="#f7ead7"/>
+  <path d="M36 95q24-8 45-35l45 2q-6 29 20 54-13 14-57 14H51q-21-4-15-35z" fill="#bc885e" stroke="#78563f" stroke-width="4"/>
+  <path d="M39 115q53 14 104-2m-83-12 9-9m5 11 10-10m5 9 11-9" fill="none" stroke="#78563f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M173 107Q206 43 286 76q-1 57-113 31z" fill="#e6c49a" stroke="#976b4d" stroke-width="3"/>
+  <path d="m183 96 25 20m-11-39 46 39m-20-50 52 40m-29-41 32 26m-90 22 49-47m-28 52 55-49m-26 47 45-38" fill="none" stroke="#976b4d" stroke-width="2"/>
+  <g fill="none" stroke="#a08c45" stroke-width="4" stroke-linecap="round">
+    <path d="M322 113q29-55 90-44m-93 35q30-40 91-50m-93 64q46-49 99-24m-91 27q46-29 77-14m-75 21q28-12 80-3m-75-6 47-58"/>
+  </g>
+  <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <text x="89" y="165">革の外側</text><text x="230" y="165">内側の網</text><text x="370" y="165">乾いた草</text>
+  </g>
+</svg>

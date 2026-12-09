@@ -80,14 +80,17 @@ function readURL(){
     if(Object.hasOwn(TIMELINES,p.get("view")))state.timeline=p.get("view");
     state.q=(p.get("q")??"").slice(0,100);
     if(model.categories.some(c=>c.id===category))state.category=category;
-    // A category highlights nodes without hiding them unless there is also a search.
     if(byId.has(id)&&(!hasFilter()||matches(byId.get(id))))state.id=id;
   }
 }
+let layoutCategory,layoutTimeline;
 function makeLayout(){
+  const focused=state.category!=="all";
+  const graphStories=model.nodes.filter(categoryMatches).sort(sort);
+  const spread=[.50,.29,.72,.18,.87];
   const periods=timeline(),grouped=periods.map(()=>[]);
-  for(const n of [...model.nodes].sort(sort)) grouped[periodIndex(n,periods)].push(n);
-  const weights=grouped.map(ns=>1+Math.sqrt(ns.length)*(state.timeline==="japan"?.25:.44)), total=weights.reduce((a,b)=>a+b,0);
+  for(const n of graphStories) grouped[periodIndex(n,periods)].push(n);
+  const weights=grouped.map(ns=>(focused&&!ns.length?.35:1)+Math.sqrt(ns.length)*(state.timeline==="japan"?.25:.44)), total=weights.reduce((a,b)=>a+b,0);
   let acc=.012;
   const lane=new Map(model.categories.map((c,i)=>[c.id,.255+i*.57/Math.max(1,model.categories.length-1)]));
   bands=periods.map((p,i)=>{
@@ -98,12 +101,13 @@ function makeLayout(){
       const row=n.categories[0],index=ys.get(row)??0;ys.set(row,index+1);
       // Alternate the subrows so neighbouring nodes in a lane never share a dense horizontal line.
       const variants=[0,-.050,.055,-.09,.090];
-      n.x=x;n.y=Math.max(.17,Math.min(.905,(lane.get(row)??.50)+variants[index%variants.length]));
+      n.x=x;n.y=focused?spread[(j+i)%spread.length]:Math.max(.17,Math.min(.905,(lane.get(row)??.50)+variants[index%variants.length]));
     }
     return {start,width,index:i,label:p[0],short:p[1],count:ns.length,range:periodRange(periods[i-1]?.[2]??-Infinity,p[2])};
   });
+  return graphStories;
 }
-function buildGraph(){
+function buildGraph(graphStories){
   g.replaceChildren();
   const axis=svg("g",{"aria-hidden":"true"}), edges=svg("g",{"aria-hidden":"true"}), nodes=svg("g");
   const headings=svg("g",{"aria-label":"年代を選んで拡大"});
@@ -124,12 +128,13 @@ function buildGraph(){
     b.button.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();if(!e.repeat)focusBand(b)}});
     headings.append(b.button);
   }
-  relationships=model.edges.map(e=>{
+  const graphIds=new Set(graphStories.map(n=>n.id));
+  relationships=model.edges.filter(e=>graphIds.has(e.sourceId)&&graphIds.has(e.targetId)).map(e=>{
     const line=svg("path",{class:"edge "+e.kind});edges.append(line);
     const a=e.kind==="influence"?svg("path",{class:"arrow"}):null;if(a)edges.append(a);
     return {e,line,a};
   });
-  points=[...model.nodes].sort(sort).map(n=>{
+  points=graphStories.map(n=>{
     const node=svg("g",{class:"node",role:"button",tabindex:0,"aria-pressed":"false","aria-label":n.title+"、"+n.era,"data-node":n.id});
     const title=svg("title");title.textContent=n.title+"｜"+n.era;
     const hit=svg("circle",{class:"hit",r:14}), halo=svg("circle",{class:"halo",r:11}), dot=svg("circle",{class:"point",r:6});
@@ -238,7 +243,7 @@ function go(motion=true,zoom=true){
   activeBand=null;
   $("timeline-jump").value="";
   const n=current();
-  if(n){
+  if(n&&categoryMatches(n)){
     const min=w<660?1.7:1.32;
     animate(n.x,n.y,zoom?Math.max(view.k,min):view.k,motion,zoom?Math.max(view.ky,min):view.ky);
   }
@@ -268,7 +273,7 @@ function returnToMap(){
 function openStory(id){
   if(!byId.has(id))return;
   if(state.id!==id)state.trail.push({id:state.id,category:state.category,q:state.q});
-  if(hasFilter()&&!matches(byId.get(id))){
+  if(!matches(byId.get(id))){
     state.q="";
     if(!categoryMatches(byId.get(id)))state.category="all";
   }
@@ -285,6 +290,10 @@ function back(){
   else returnToMap();
 }
 function drawControls(){
+  if(layoutCategory!==state.category||layoutTimeline!==state.timeline){
+    layoutCategory=state.category;layoutTimeline=state.timeline;activeBand=null;
+    buildGraph(makeLayout());
+  }
   const isStandard=state.timeline==="standard",isJapan=state.timeline==="japan";
   for(const b of document.querySelectorAll("[data-timeline]"))b.setAttribute("aria-pressed",String(b.dataset.timeline===state.timeline));
   $("timeline-note").hidden=isStandard;
@@ -301,10 +310,10 @@ function drawControls(){
   for(const c of [{id:"all",label:"すべて"},...model.categories]){
     const b=bt(c.label,()=>{
       state.category=c.id;
-      if(state.id&&!matches(current())){state.id=null;state.trail=[];drawIntro();go()}
-      else if(!state.id&&hasFilter()){drawIntro();go()}
-      else draw();
+      if(state.id&&!matches(current())){state.id=null;state.trail=[]}
       url();drawControls();
+      if(!state.id)drawIntro();
+      go(false);
       [...cs.children].find(node=>node.dataset.category===c.id)?.focus({preventScroll:true});
     },"pill");
     b.dataset.category=c.id;b.setAttribute("aria-pressed",String(state.category===c.id));
@@ -318,7 +327,7 @@ function drawIntro(){
     const stories=matchingStories(), heading="「"+state.q.trim()+"」の検索結果";
     p.replaceChildren(el("h2",heading),el("p",stories.length?"地図の点か、下の話を選べます。":"見つかりませんでした。検索する言葉か、カテゴリを変えてみてね。"));
     for(const item of stories)f.append(bt(item.title,()=>openStory(item.id),"pill"));
-  }else for(const item of model.featured)f.append(bt(item.label,()=>openStory(item.id),"pill"));
+  }else for(const item of model.featured.filter(item=>categoryMatches(byId.get(item.id))))f.append(bt(item.label,()=>openStory(item.id),"pill"));
   $("details").replaceChildren(p,f);
 }
 const artFor={gum:"assets/images/stories/art-gum.svg",bread:"assets/images/stories/art-bread.svg",jar:"assets/images/stories/art-jar.svg",stone:"assets/images/stories/art-stone.svg",home:"assets/images/stories/art-home.svg"};
@@ -695,7 +704,7 @@ function measure(){
 function setZoom(mult){
   const k=clamp(view.k*mult,.7,4.5),ky=clamp(view.ky*k/view.k,.7,4.5);
   activeBand=null;
-  if(current())animate(current().x,current().y,k);
+  if(current()&&categoryMatches(current()))animate(current().x,current().y,k);
   else animate(view.x,view.y,k,true,ky);
 }
 function bindPinch(surface, camera, redraw, halt){
@@ -780,7 +789,7 @@ function setInput(){
       const next=button.dataset.timeline;
       if(!Object.hasOwn(TIMELINES,next)||next===state.timeline)return;
       state.timeline=next;activeBand=null;
-      url();makeLayout();buildGraph();drawControls();go(false);
+      url();drawControls();go(false);
       $("selection-status").textContent=button.textContent+"の年表を表示しました。";
     };
   }
@@ -816,9 +825,7 @@ function setInput(){
     cancelAnimationFrame(urlFrame);
     // Run after the browser's history scroll restoration; both events can fire for one move.
     urlFrame=requestAnimationFrame(()=>{
-      const before=state.timeline;
       state.trail=[];readURL();
-      if(before!==state.timeline){makeLayout();buildGraph();}
       drawControls();
       if(current())drawDetails(current());else drawIntro();
       go();
@@ -832,7 +839,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=5.10",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.39",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
@@ -853,7 +860,7 @@ async function init(){
       if(!edgesById.has(id))edgesById.set(id,[]);
       edgesById.get(id).push(e);
     }
-    readURL();makeLayout();buildGraph();setInput();drawControls();
+    readURL();setInput();drawControls();
     $("load-status").hidden=true;d.hidden=false;
     measure();new ResizeObserver(measure).observe(d);
     if(current())drawDetails(current());else drawIntro();

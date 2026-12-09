@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
+  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+  <rect x="12" y="12" width="210" height="180" rx="10" fill="#e2ebe8"/>
+  <rect x="238" y="12" width="210" height="180" rx="10" fill="#fff8e9"/>
+  <path d="M49 57q6-16 23-10 9-21 31-9 19-1 22 14 16-1 19 12H45q-6-7 4-7z" fill="#8e9fa0"/>
+  <path d="M27 139q23-10 45 0t45 0 45 0 45 0" fill="none" stroke="#628f96" stroke-width="3"/>
+  <path d="M73 118h99l-24 22H92z" fill="#b47b52" stroke="#6e4935" stroke-width="3"/>
+  <path d="M119 72v46m1-40 35 32h-35z" fill="#faf1d7" stroke="#77543b" stroke-width="3"/>
+  <path d="M342 37v62" stroke="#78634e" stroke-width="3"/>
+  <path d="m298 107 44-10 44 10-44 10z" fill="#a46457" stroke="#745347" stroke-width="2"/>
+  <path d="m342 97 44 10-44 10z" fill="#698981"/>
+  <g fill="#4d392f" font-family="sans-serif" font-weight="700" text-anchor="middle">
+    <text x="284" y="114" font-size="17">北</text><text x="402" y="114" font-size="17">南</text>
+    <text x="117" y="175" font-size="20">星が見えない海</text><text x="343" y="175" font-size="20">糸でつるした磁針</text>
+  </g>
+</svg>

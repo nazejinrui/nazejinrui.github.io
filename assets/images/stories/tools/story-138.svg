@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 208">
+  <rect width="460" height="208" rx="14" fill="#f7ead7"/>
+  <rect x="12" y="12" width="210" height="144" rx="10" fill="#9fbecb"/>
+  <rect x="238" y="12" width="210" height="144" rx="10" fill="#45536b"/>
+  <path d="M22 131q35-20 66 2 24-15 44-3 40-22 80 4v12H22z" fill="#d9e7df"/>
+  <circle cx="59" cy="50" r="17" fill="#e9c577"/>
+  <path d="m156 54 4 13 13 4-13 4-4 13-4-13-13-4 13-4z" fill="#fff4cf"/>
+  <path d="M286 78q18-53 62-39 42-9 59 39 7 41-36 48-41 18-75-11-19-8-10-37z" fill="#7f839d" stroke="#a6a3b6" stroke-width="2"/>
+  <path d="M291 76q37 26 52 7t60 4m-88-34q19 30 14 67m49-63q-9 27 16 53m-80 2q29-13 54 10" fill="none" stroke="#d6a792" stroke-width="3"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="117" y="185">1054年の昼の空</text><text x="343" y="185">今のかに星雲</text>
+  </g>
+</svg>

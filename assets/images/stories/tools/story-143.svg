@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
+  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+  <g fill="#d8d8a4" stroke="#a1a46c" stroke-width="2">
+    <rect x="304" y="25" width="129" height="32" rx="5"/><rect x="304" y="75" width="129" height="32" rx="5"/><rect x="304" y="125" width="129" height="32" rx="5"/>
+  </g>
+  <g stroke="#a1a46c" stroke-width="2">
+    <path d="M328 26v30m24-30v30m24-30v30m24-30v30m-72 20v30m24-30v30m24-30v30m24-30v30m-72 20v30m24-30v30m24-30v30m24-30v30"/>
+  </g>
+  <g fill="none" stroke="#7aabae" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 25q34 35 13 67-27 38 7 65" stroke-width="21"/>
+    <path d="M61 92h153" stroke-width="12"/>
+    <path d="M214 92h88m-88 0 24-50h64m-88 50 24 50h64" stroke-width="7"/>
+  </g>
+  <path d="M124 92h39m-10-7 10 7-10 7" fill="none" stroke="#446b69" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <text x="60" y="182">川</text><text x="204" y="182">水路</text><text x="370" y="182">畑</text>
+  </g>
+</svg>

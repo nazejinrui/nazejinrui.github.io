@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 205">
+  <rect width="460" height="205" rx="14" fill="#f7ead7"/>
+  <path d="M13 142q79-57 185-20t249-11v72H13z" fill="#e9cea4"/>
+  <path d="M154 112q8-28 35-28 13-27 38-12l28 13 13-13 8-33 16-7 13 7-4 13-13 3-6 44-19 21-1 36m-24-39-14 36m-43-40-13 39m-13-40-13 39" fill="#ba855e" stroke="#795643" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="198" y="73" width="46" height="31" rx="5" fill="#a9765c" stroke="#795643" stroke-width="3"/>
+  <path d="M66 74h78m-11-8 11 8-11 8m259 16h-78m11-8-11 8 11 8" fill="none" stroke="#8a6754" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="98" y="62">サハラの塩</text><text x="373" y="83">西アフリカの金</text><text x="226" y="181">荷物を運ぶラクダ</text></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 205">
+  <rect width="460" height="205" rx="14" fill="#f7ead7"/>
+  <path d="M12 119q127-49 237-2 91 39 199-14v48q-99 51-200 10-113-47-236 5z" fill="#a4c4bf"/>
+  <path d="M103 113q57 3 146-7-7 17-43 26l-67 3q-23-5-36-22z" fill="#a96f52" stroke="#795643" stroke-width="3"/>
+  <path d="m149 97 29-4 7 4 2 16-38 1zm39-7 30-3 8 4 1 18-39 2z" fill="#dfc8a2" stroke="#93765c" stroke-width="2"/>
+  <path d="m334 92 43-61 44 61z" fill="#d7b17d" stroke="#9a7659" stroke-width="3"/>
+  <path d="m377 31 13 61" stroke="#b78f61" stroke-width="2"/>
+  <path d="M259 94q29-12 54-13m-11-7 11 7-10 9" fill="none" stroke="#648980" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="177" y="179">石を積んだ船</text><text x="376" y="117">ギザ</text></g>
+</svg>
