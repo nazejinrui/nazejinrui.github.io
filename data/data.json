@@ -2752,6 +2752,94 @@
           "url": "https://arxiv.org/abs/math/0303109"
         }
       ]
+    },
+    {
+      "id": 116,
+      "title": "ビール醸造所に冷却機が来た",
+      "sortYear": 1877,
+      "era": "1877年（トリエステの醸造所で稼働）",
+      "place": "トリエステ（現在のイタリア）",
+      "categories": [
+        "alcohol",
+        "tools"
+      ],
+      "summary": "暑い夏にも、冷たい場所でビールを仕込めるだろうか？ ラガーのように低い温度で発酵させるビールを造るため、醸造所では冷たい地下室や天然の氷を使っていた。1877年、トリエステの醸造所で、カール・フォン・リンデが設計した冷却機が動き始めた。機械で冷やし続けられるようになり、季節を問わず低い温度で仕込めるようになった。",
+      "diagram": {
+        "title": "氷で冷やす、機械で冷やす",
+        "alt": "左は氷で冷やす貯蔵室。右は機械と管で冷やす醸造所のタンク。",
+        "caption": "外が暑い日でも、機械で発酵に必要な冷たさを保てるようになった。",
+        "src": "assets/images/stories/tools/story-116.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "バイエルン歴史館：リンデの冷却機と醸造所",
+          "url": "https://www.hdbg.de/presse/pressemeldungen/ansicht.html?tx_news_pi1%5Bnews%5D=121&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Baction%5D=detail&cHash=ceef415ed11869353a2ed215f9521b2f434f7718e042f556cb3905520fe4f907"
+        },
+        {
+          "label": "シカゴ大学図書館：ビール醸造と冷却",
+          "url": "https://www.lib.uchicago.edu/collex/exhibits/somethings-brewing/brewing-technology/refrigeration/"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "title": "四色定理：地図は何色あれば塗れる？",
+      "sortYear": 1976,
+      "era": "1852年に問題提起・1976年に証明を発表",
+      "place": "イギリス・アメリカ",
+      "categories": [
+        "math"
+      ],
+      "summary": "地図を塗ってみよう。境目の線を分け合う場所には、ちがう色を使う。角の一点で会うだけなら、同じ色でもいい。1852年、フランシス・ガスリーは「どんな平面の地図でも、四つの色があれば塗り分けられるだろうか？」と考えた。1976年、ケネス・アッペルとヴォルフガング・ハーケンは、コンピューターで多くの形を調べる方法を使い、どんな地図でも四色で足りると証明した。",
+      "diagram": {
+        "title": "真ん中は何色にする？",
+        "alt": "真ん中の三角形が、赤・青・黄の三つの領域すべてと辺で接している。中央は四つ目の色の緑。",
+        "caption": "真ん中は赤・青・黄色すべてと線でとなり合う。この地図には四つ目の色がいる。",
+        "src": "assets/images/stories/math/story-117.svg"
+      },
+      "sources": [
+        {
+          "label": "イリノイ大学数学科：四色定理",
+          "url": "https://math.illinois.edu/four-color-fest"
+        },
+        {
+          "label": "米国数学会：コンピューターを使った四色定理の証明",
+          "url": "https://doi.org/10.1090/noti2781"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "title": "昔のビール缶、どうやって開けた？",
+      "sortYear": 1935,
+      "era": "1935年（米国で缶ビールを発売）",
+      "place": "リッチモンド（アメリカ）",
+      "categories": [
+        "alcohol",
+        "tools"
+      ],
+      "summary": "1935年、アメリカのリッチモンドで缶ビールが売り出された。初期の缶は鋼でできていて、ふたは平ら。専用の道具で飲み口と空気穴を開けた。1960年代には、指で引くとふたの一部が外れるタブが広がった。1970年代に登場した、今もよく見るタイプは、タブを起こすと反対側が飲み口を缶の内側へ押し込む。開けたあともタブはふたに残る。",
+      "diagram": {
+        "title": "道具で穴を開ける缶、指で開ける缶",
+        "alt": "左は昔の缶。先がとがった専用の道具で、平らなふたに飲み口と空気穴を開けてある。右は今の缶。飲み口が開き、プルタブはふたに付いたまま。",
+        "caption": "昔の平らなふたには専用の道具が必要だった。今よく見る缶は、ふたに付いたタブを起こして開ける。",
+        "src": "assets/images/stories/tools/story-118.svg"
+      },
+      "sources": [
+        {
+          "label": "バッファロー歴史博物館：1935年の缶ビール発売",
+          "url": "https://buffalohistorymuseum.com/2017/01/24/on-this-day-january-24-1935/"
+        },
+        {
+          "label": "Brewery Collectibles Club of America：ビール缶と開け具の歴史",
+          "url": "https://bcca.com/page/beer-can-history"
+        },
+        {
+          "label": "ニューヨーク近代美術館所蔵：ふたに残るプルタブ（1975年）",
+          "url": "https://www.moma.org/collection/works/90088"
+        }
+      ]
     }
   ],
   "edges": [
@@ -3882,6 +3970,46 @@
       "label": "フックがコルクの細胞の壁を見たように、レーウェンフックもレンズで肉眼では見えないものを観察した。",
       "kind": "theme",
       "short": "レンズで見る"
+    },
+    {
+      "id": 144,
+      "sourceId": 14,
+      "targetId": 116,
+      "label": "パストゥールは発酵に微生物が働くことを調べた。醸造所では、酵母が働く温度を冷却機で保てるようになった。",
+      "kind": "theme",
+      "short": "発酵と温度"
+    },
+    {
+      "id": 145,
+      "sourceId": 8,
+      "targetId": 116,
+      "label": "古代から造られていたビール。19世紀には、醸造所が冷却機で発酵の温度を管理できるようになった。",
+      "kind": "theme",
+      "short": "ビールの造り方"
+    },
+    {
+      "id": 146,
+      "sourceId": 34,
+      "targetId": 117,
+      "label": "橋の問題では、どの陸地が橋でつながるか。四色定理では、どの土地が境目の線を分け合うかに注目する。",
+      "kind": "theme",
+      "short": "つながりに注目"
+    },
+    {
+      "id": 147,
+      "sourceId": 116,
+      "targetId": 118,
+      "label": "冷却機は醸造所で発酵の温度を保つ道具。缶はできあがったビールを店や家庭へ届ける容器だった。",
+      "kind": "theme",
+      "short": "ビールの造り方と届け方"
+    },
+    {
+      "id": 148,
+      "sourceId": 18,
+      "targetId": 118,
+      "label": "缶切りは食品の缶のふたを切り開く。初期のビール缶では、専用の開け具でふたの一部に穴を開けた。",
+      "kind": "theme",
+      "short": "缶を開ける工夫"
     }
   ],
   "categories": [

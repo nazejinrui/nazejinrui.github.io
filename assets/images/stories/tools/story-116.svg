@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 224">
+  <rect width="480" height="224" rx="14" fill="#f7ead5"/>
+  <rect x="12" y="12" width="222" height="200" rx="11" fill="#fdf6e9"/>
+  <rect x="246" y="12" width="222" height="200" rx="11" fill="#eef3e9"/>
+  <g fill="#49382c" font-family="sans-serif" font-size="21" font-weight="700" text-anchor="middle">
+    <text x="123" y="194">天然の氷</text>
+    <text x="357" y="194">冷却機</text>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 160V95a59 59 0 0 1 118 0v65z" fill="#d1b092" stroke="#89674f" stroke-width="3"/>
+    <path d="M50 160V95a49 49 0 0 1 98 0v65z" fill="#745b57"/>
+    <path d="M74 108q-10 23 0 47 22 6 44 0 10-24 0-47z" fill="#b58051" stroke="#573d32" stroke-width="3"/>
+    <path d="M72 117q24 6 48 0m-50 27q26 5 52 0" fill="none" stroke="#573d32" stroke-width="3"/>
+    <path d="m119 153 12-28 23-4 11 15 17-17 19 11 8 29H119z" fill="#a8d8e1" stroke="#497682" stroke-width="3"/>
+    <path d="m134 130 6 8 12-3m26-10 6 10 12-2" fill="none" stroke="#eafcff" stroke-width="2"/>
+    <path d="M290 145v-32h48v39h-72v-19h24" fill="#c3875f" stroke="#654b3b" stroke-width="3"/>
+    <circle cx="307" cy="127" r="17" fill="#e8c48b" stroke="#654b3b" stroke-width="3"/>
+    <path d="M307 114v26m-13-13h26m14 20h106" fill="none" stroke="#654b3b" stroke-width="3"/>
+    <path d="M329 107V74h43m-35 55h37v-16" fill="none" stroke="#467982" stroke-width="6"/>
+    <path d="M374 65q0-8 10-8h37q10 0 10 8v77h-57z" fill="#b8cdc6" stroke="#547269" stroke-width="3"/>
+    <path d="M377 72h51m-51 53h51" fill="none" stroke="#547269" stroke-width="3"/>
+    <path d="M396 87v26m-11-19 22 12m0-12-22 12" fill="none" stroke="#326a77" stroke-width="3"/>
+  </g>
+</svg>

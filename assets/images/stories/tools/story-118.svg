@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 252">
+  <defs>
+    <linearGradient id="steel">
+      <stop stop-color="#9da7a8"/><stop offset=".4" stop-color="#f0efdf"/><stop offset="1" stop-color="#8b989e"/>
+    </linearGradient>
+    <g id="can" stroke="#4e5f64" stroke-width="3" stroke-linejoin="round">
+      <path d="M-59 0v84c0 16 118 16 118 0V0z" fill="url(#steel)"/>
+      <path d="M-59 39c0 16 118 16 118 0v31c0 16-118 16-118 0z" fill="currentColor" stroke="none"/>
+      <ellipse rx="59" ry="38" fill="#d9dfdc"/>
+      <ellipse rx="51" ry="30" fill="#c4ccc9" stroke="#849392" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <rect width="480" height="252" rx="14" fill="#f7ead6"/>
+  <rect x="12" y="12" width="221" height="228" rx="10" fill="#fff7e8"/>
+  <rect x="247" y="12" width="221" height="228" rx="10" fill="#eef3eb"/>
+  <g fill="#49372e" font-family="sans-serif" font-weight="700" text-anchor="middle">
+    <text x="122" y="41" font-size="20">昔のビール缶</text>
+    <text x="358" y="41" font-size="20">今よく見る缶</text>
+    <text x="122" y="220" font-size="17">道具で穴を開ける</text>
+    <text x="358" y="220" font-size="17">タブを指で起こす</text>
+  </g>
+  <use href="#can" x="122" y="99" color="#be8058"/>
+  <use href="#can" x="358" y="99" color="#709889"/>
+  <g fill="#384a4e" stroke="#526467" stroke-width="2" stroke-linejoin="round">
+    <path d="M104 110q13 14 31 9l-15-24z"/>
+    <path d="m133 83 12-7 6 10z"/>
+    <path d="M340 99q18-7 29 2 8 7 0 14-12 10-28 1-9-7-1-17z"/>
+  </g>
+  <g stroke="#53666a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m55 111 33-5 18 7-15-17-41 7-19 14 3 7z" fill="#9aa8a8"/>
+    <path d="m39 116 13-9 19-3" fill="none" stroke="#e0e9e6"/>
+    <path d="M350 93q-16-10-10-23 7-14 21-19 9 0 12 9 4 17-10 32l-5 5z" fill="url(#steel)"/>
+    <path d="M348 74q4-9 13-13 5 4-2 15-6 6-11-2z" fill="#c4ccc9"/>
+    <circle cx="357" cy="92" r="3" fill="#849392"/>
+  </g>
+</svg>

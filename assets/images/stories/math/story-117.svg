@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" rx="14" fill="#faf0df"/>
+  <g stroke="#4b4540" stroke-width="3" stroke-linejoin="round">
+    <path d="M200 19 42 211 135 160 200 84z" fill="#e7a191"/>
+    <path d="M200 19 358 211 265 160 200 84z" fill="#9bbfd9"/>
+    <path d="M42 211 135 160H265L358 211z" fill="#efd387"/>
+    <path d="M135 160 200 84l65 76z" fill="#a5c5a6"/>
+  </g>
+  <g fill="#362b25" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <text x="153" y="113">赤</text>
+    <text x="247" y="113">青</text>
+    <text x="200" y="199">黄</text>
+    <text x="200" y="139">緑</text>
+  </g>
+</svg>
