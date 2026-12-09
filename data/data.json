@@ -1435,6 +1435,12 @@
           "label": "ワイルズの1995年の証明論文",
           "url": "https://annals.math.princeton.edu/1995/141-3/p01"
         }
+      ],
+      "videos": [
+        {
+          "youtubeId": "ZJill9W76go",
+          "label": "なぜ人類：フェルマーの最終定理と谷山・志村予想"
+        }
       ]
     },
     {
@@ -2351,6 +2357,287 @@
         {
           "label": "OpenAI：GPT-4oの発表",
           "url": "https://openai.com/index/hello-gpt-4o/"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "title": "アインシュタイン：同じ「今」は、みんな同じ？",
+      "sortYear": 1905,
+      "era": "1905年（論文発表）",
+      "place": "ベルン",
+      "categories": [
+        "math"
+      ],
+      "summary": "長い列車の前と後ろで、二つの光が放たれる。線路の横で二つの光が同時に出たと測っても、走る列車の中で同じ結論になるとは限らない。1905年、アインシュタインは、光の速さを手がかりに、動き方が違えば「同時」の判断も変わることを示した。",
+      "diagram": {
+        "title": "線路の横から見る？ 列車の中から見る？",
+        "alt": "列車の前後の光と、線路の横から見る人・走る列車の中から見る人。",
+        "caption": "光の速さは同じでも、二つの出来事を同時と判断するかは、観測者の動き方によって変わる。",
+        "src": "assets/images/stories/math/story-104.svg"
+      },
+      "sources": [
+        {
+          "label": "アインシュタイン：1905年の論文（ピッツバーグ大学掲載の英訳）",
+          "url": "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf#page=2"
+        },
+        {
+          "label": "ノーベル賞：アインシュタインの略歴",
+          "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "m5oBsobwr2I",
+          "label": "なぜ人類：26歳のアインシュタインと相対性理論"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "title": "初代iPhone：電話も音楽もWebも、指で使う",
+      "sortYear": 2007,
+      "era": "2007年（初代iPhone発表）",
+      "place": "サンフランシスコ",
+      "categories": [
+        "communication"
+      ],
+      "summary": "ポケットの電話で通話する。音楽を聴く。Webで調べる。2007年、ジョブズはAppleのチームが開発した初代iPhoneを発表した。一つの画面を指でなぞり、やりたいことを切り替えられる。携帯電話とWebの歴史が、手のひらで重なった。",
+      "diagram": {
+        "title": "電話・音楽・Webが一台に",
+        "alt": "電話、音符、Webページをひとつの画面にまとめた模式図。",
+        "caption": "通話・音楽・Webを一つのタッチ画面から使えるようにした。",
+        "src": "assets/images/stories/communication/story-105.svg"
+      },
+      "sources": [
+        {
+          "label": "Apple：2007年の初代iPhone発表",
+          "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+        },
+        {
+          "label": "Apple：スティーブ・ジョブズをしのぶ",
+          "url": "https://www.apple.com/stevejobs/"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "title": "ファルコン9：打ち上げたロケットの一部が戻ってきた",
+      "sortYear": 2015,
+      "era": "2015年（第1段の着陸）",
+      "place": "フロリダ州",
+      "categories": [
+        "tools"
+      ],
+      "summary": "荷物を宇宙へ運んだあと、使ったロケットの一部を持ち帰れたら？ 2015年、イーロン・マスクが設立したSpaceXのチームは、ファルコン9の下の部分を地上へ着陸させた。2017年には一度飛んだ部分を再び打ち上げた。ロケット全体をそのまま使い直したわけではない。",
+      "diagram": {
+        "title": "一度飛んだ部分を、もう一度使う",
+        "alt": "打ち上げ、下の部分の帰還、再び使うという三つの段階を表す図。",
+        "caption": "地上に帰ったのはロケット全体ではなく、下の部分（第1段）。",
+        "src": "assets/images/stories/tools/story-106.svg"
+      },
+      "sources": [
+        {
+          "label": "SpaceX：2015年の着陸と2017年の再飛行",
+          "url": "https://www.spacex.com/mission/"
+        },
+        {
+          "label": "NASA：戻ってきたファルコン9第1段（別の飛行の写真）",
+          "url": "https://www.nasa.gov/blogs/spacestation/2023/11/09/spacex-falcon-9-first-stage-lands/"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "title": "人を火星へ：地球の外で暮らすには？",
+      "sortYear": 2016,
+      "era": "2016年（火星への構想発表）",
+      "place": "グアダラハラ",
+      "categories": [
+        "tools"
+      ],
+      "summary": "地球から火星へ、人や荷物を運べたら、その先で暮らせるだろうか。2016年、イーロン・マスクは人を火星に運ぶ構想を発表した。火星は寒く、空気がとてもうすい。着くだけでなく、息ができる場所や水、食料をどう確保するかも課題になる。",
+      "diagram": {
+        "title": "火星に着くことと、暮らすこと",
+        "alt": "地球から火星への移動と、火星の環境を示す図。",
+        "caption": "火星へ向かう構想。移動と、着いた後の暮らしには別の難しさがある。",
+        "src": "assets/images/stories/tools/story-107.svg"
+      },
+      "sources": [
+        {
+          "label": "マスク本人による発表内容（2017年刊行）",
+          "url": "https://doi.org/10.1089/space.2017.29009.emu"
+        },
+        {
+          "label": "NASA：火星の環境",
+          "url": "https://science.nasa.gov/mars/facts/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "-MnGFn8Wk70",
+          "label": "なぜ人類：イーロン・マスクはなぜ火星を目指す？"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "title": "ノーベルの遺言：財産を、未来の人への賞に",
+      "sortYear": 1895,
+      "era": "1895年（遺言に署名）",
+      "place": "パリ",
+      "categories": [
+        "tools"
+      ],
+      "summary": "働いて得たお金を、自分が死んだ後は何に使ってほしい？ 1895年、発明家で実業家のノーベルは、財産の大部分を、人類に役立つ仕事をした人に贈る賞に使うと遺言に書いた。本人の死後、その遺言をもとにしくみが作られ、1901年に最初の授賞が行われた。",
+      "diagram": {
+        "title": "遺言に書いた願いが、賞になるまで",
+        "alt": "ノーベルの遺言、賞のための基金、最初の授賞の流れ。",
+        "caption": "1895年の遺言をもとに、1901年に最初の授賞が行われた。",
+        "src": "assets/images/stories/tools/story-108.svg"
+      },
+      "sources": [
+        {
+          "label": "ノーベル賞公式：ノーベルの遺言",
+          "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-will/"
+        },
+        {
+          "label": "ノーベル賞公式：最初の物理学賞（1901年）",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/summary/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "ywz-qYp_yR8",
+          "label": "なぜ人類：ノーベルの遺言と賞の誕生"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "title": "ガリレオの望遠鏡：木星にも月があった",
+      "sortYear": 1610,
+      "era": "1610年（観察と発表）",
+      "place": "パドヴァ",
+      "categories": [
+        "tools"
+      ],
+      "summary": "望遠鏡で木星を見ると、小さな光がいくつか並んでいた。ガリレオは夜ごとに位置を記録して、そのうち四つが木星のまわりを回る月だと見抜いた。地球のまわりだけを天体が回っている、という考えを見直す材料になった。",
+      "diagram": {
+        "title": "木星のそばの光を、何夜も比べる",
+        "alt": "木星と、その周りに位置を変えて並ぶ小さな光の模式図。",
+        "caption": "小さな光の位置が夜ごとに変わり、木星のまわりを回っていると分かった。",
+        "src": "assets/images/stories/tools/story-109.svg"
+      },
+      "sources": [
+        {
+          "label": "ガリレオ『星界の報告』（スミソニアン所蔵）",
+          "url": "https://library.si.edu/digital-library/book/sidereusnuncius00gali"
+        },
+        {
+          "label": "ガリレオ博物館：望遠鏡のレンズ",
+          "url": "https://catalogue.museogalileo.it/object/GalileosObjectiveLens.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "nYPUgzUzHX0",
+          "label": "なぜ人類：ガリレオと望遠鏡"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "title": "フックの顕微鏡：コルクに小さな部屋が並んでいた",
+      "sortYear": 1665,
+      "era": "1665年（『ミクログラフィア』刊行）",
+      "place": "ロンドン",
+      "categories": [
+        "tools"
+      ],
+      "summary": "コルクのかけらをそのまま見ても、細かな形は分からない。うすく切って顕微鏡でのぞくと、小さな部屋のような区切りが見えた。1665年、フックはその形を絵に残し、「セル」と呼んだ。見えていたのは、生きた細胞そのものではなく、コルクに残る細胞の壁の形だった。",
+      "diagram": {
+        "title": "コルクをのぞくと、細かな区切りが見える",
+        "alt": "コルクの小片・顕微鏡・拡大した小さな部屋を示す図。",
+        "caption": "肉眼では見えない小さな区切りを、フックは絵にして記録した。",
+        "src": "assets/images/stories/tools/story-110.svg"
+      },
+      "sources": [
+        {
+          "label": "フック『ミクログラフィア』（米国議会図書館所蔵）",
+          "url": "https://www.loc.gov/item/11004270/"
+        },
+        {
+          "label": "王立協会所蔵：1665年版の表紙",
+          "url": "https://pictures.royalsociety.org/image-rs-6108"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "UeMDUGN58ks",
+          "label": "なぜ人類：フックとコルクの小さな部屋"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "title": "ニューコメンの蒸気機関：鉱山の水をくみ上げる",
+      "sortYear": 1712,
+      "era": "1712年（機関の実用化）",
+      "place": "イングランド",
+      "categories": [
+        "tools"
+      ],
+      "summary": "鉱山の深いところに、水がたまる。人や馬に頼ってくみ出すのはたいへんだった。1712年、ニューコメンの蒸気機関は、蒸気が冷えて水に戻るときに生まれる圧力の差を使い、ポンプを動かした。この機関は、のちに改良されていく。",
+      "diagram": {
+        "title": "地面の下にたまった水を外へ",
+        "alt": "鉱山の底の水と、地上の蒸気機関が動かすポンプを示す模式図。",
+        "caption": "機関がポンプを動かし、鉱山の底にたまった水をくみ上げた。",
+        "src": "assets/images/stories/tools/story-111.svg"
+      },
+      "sources": [
+        {
+          "label": "ダートマス博物館：ニューコメンの蒸気機関",
+          "url": "https://www.dartmouthmuseum.org/engines-that-changed-the-world/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "TexRshSxUhk",
+          "label": "なぜ人類：ニューコメンの蒸気機関"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "title": "ワットの蒸気機関：熱い部屋と冷たい部屋を分ける",
+      "sortYear": 1769,
+      "era": "1769年（特許）",
+      "place": "グレートブリテン",
+      "categories": [
+        "tools"
+      ],
+      "summary": "蒸気を冷やすたびに、機関の同じ部屋も冷えてしまう。次に動かすときは、また温め直さなければならない。ワットは蒸気を冷やす場所を別にして、主な部屋は温かいまま使えるようにした。おかげで、機関を動かすのに使う燃料を減らせた。",
+      "diagram": {
+        "title": "温める場所と、冷やす場所を分ける",
+        "alt": "以前は同じ部屋を温めたり冷やしたりしたが、ワットは二つの部屋に分けたことを示す図。",
+        "caption": "冷やす場所を分けると、動かす部屋を温め直すむだが減る。",
+        "src": "assets/images/stories/tools/story-112.svg"
+      },
+      "sources": [
+        {
+          "label": "科学博物館：ワットの分離凝縮器と1769年の特許",
+          "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+        },
+        {
+          "label": "科学博物館所蔵：ワットの試作機",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765-condensers"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "Xm0Lkt7-JGo",
+          "label": "なぜ人類：ワットの蒸気機関"
         }
       ]
     }
@@ -3387,6 +3674,86 @@
       "label": "シャノンは伝送を、Transformerは入力内の要素どうしの関係を扱います。目的が異なります。",
       "kind": "theme",
       "short": "送る情報と、文の関係"
+    },
+    {
+      "id": 132,
+      "sourceId": 109,
+      "targetId": 110,
+      "label": "望遠鏡は遠い天体へ、顕微鏡は身近なものの小さな形へ、目を向ける道具。",
+      "kind": "theme",
+      "short": "レンズで世界を広げる"
+    },
+    {
+      "id": 133,
+      "sourceId": 111,
+      "targetId": 112,
+      "label": "ニューコメン型の機関を調べたワットは、蒸気を冷やす場所を分ける方法を考えた。",
+      "kind": "theme",
+      "short": "蒸気機関を改良する"
+    },
+    {
+      "id": 134,
+      "sourceId": 109,
+      "targetId": 73,
+      "label": "ガリレオが望遠鏡を向けた天体を、ニュートンの時代には力と運動の法則から説明するようになった。",
+      "kind": "theme",
+      "short": "空を観察し、動きを考える"
+    },
+    {
+      "id": 135,
+      "sourceId": 73,
+      "targetId": 104,
+      "label": "ニュートンとアインシュタインの考え方を比べると、動く物を数式でとらえる視点が見える。",
+      "kind": "theme",
+      "short": "数学で動きを調べる"
+    },
+    {
+      "id": 136,
+      "sourceId": 87,
+      "targetId": 104,
+      "label": "光を電磁波と考える話から、動く人が光をどう測るかという問いへ。",
+      "kind": "theme",
+      "short": "光を手がかりにする"
+    },
+    {
+      "id": 137,
+      "sourceId": 99,
+      "targetId": 105,
+      "label": "持ち歩ける電話に、音楽やWebなどの役割が重なった例。",
+      "kind": "theme",
+      "short": "持ち歩く電話からタッチ画面へ"
+    },
+    {
+      "id": 138,
+      "sourceId": 98,
+      "targetId": 105,
+      "label": "研究者の文書をつないだWebは、後に携帯端末からも日常的に使われるようになった。",
+      "kind": "theme",
+      "short": "Webを手のひらで"
+    },
+    {
+      "id": 139,
+      "sourceId": 106,
+      "targetId": 107,
+      "label": "一部の再利用が実現したファルコン9と、火星への輸送構想は別の話。",
+      "kind": "theme",
+      "short": "地球へ帰る工夫と、火星へ行く構想"
+    },
+    {
+      "id": 140,
+      "sourceId": 103,
+      "targetId": 106,
+      "label": "光ファイバーは地上などで光を通す道。2015年の飛行は通信衛星を運んだ。",
+      "kind": "theme",
+      "short": "通信を届ける別の道具"
+    },
+    {
+      "id": 141,
+      "sourceId": 108,
+      "targetId": 104,
+      "label": "アインシュタインが受けた物理学賞は、相対性理論ではなく、特に光電効果の法則が評価された。",
+      "kind": "theme",
+      "short": "後にノーベル賞を受けた"
     }
   ],
   "categories": [
