@@ -602,6 +602,21 @@ function storyRoute(entry,id){
   nav.append(heading,list);
   return nav;
 }
+const summaryPersonLinks={
+  123:{"アームストロング":"neil-armstrong","オルドリン":"buzz-aldrin","コリンズ":"michael-collins"}
+};
+function storySummary(n){
+  const summary=el("p",n.summary,"summary"), people=summaryPersonLinks[n.id];
+  if(!people)return summary;
+  const names=new RegExp("("+Object.keys(people).join("|")+")","g");
+  summary.replaceChildren(...n.summary.split(names).map(part=>{
+    if(!Object.hasOwn(people,part))return part;
+    const link=el("a",part);
+    link.href="person-"+people[part]+".html";
+    return link;
+  }));
+  return summary;
+}
 function drawDetails(n){
   const view=$("details");view.replaceChildren();
   const actions=el("div",undefined,"story-navigation");
@@ -621,7 +636,7 @@ function drawDetails(n){
   }
   const picture=storyDiagram(n.diagram)||pictureFor(n.id)||walkthrough(n.id);if(picture)copy.append(picture);
   if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
-  copy.append(el("p",n.summary,"summary"));
+  copy.append(storySummary(n));
   if(n.videos?.length){
     const section=el("section",undefined,"story-video"),h=el("h3","動画で見る");
     h.id="story-video-heading";section.setAttribute("aria-labelledby",h.id);
