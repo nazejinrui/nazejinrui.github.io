@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220">
+  <rect width="460" height="220" rx="14" fill="#f7ead7"/>
+  <rect x="13" y="13" width="211" height="194" rx="10" fill="#fff7e8"/>
+  <rect x="236" y="13" width="211" height="194" rx="10" fill="#e2e9e8"/>
+  <rect x="69" y="48" width="101" height="105" rx="9" fill="#5a6870" stroke="#43515a" stroke-width="3"/>
+  <rect x="80" y="60" width="79" height="33" rx="4" fill="#243734"/>
+  <text x="119" y="84" fill="#e4ecab" font-family="monospace" font-size="24" text-anchor="middle">1202</text>
+  <path d="M90 107h8m10 0h8m10 0h8m10 0h8m-62 13h8m10 0h8m10 0h8m10 0h8m-62 13h8m10 0h8m10 0h8m10 0h8" stroke="#d5dfd9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M236 158q57-34 115-12 48 17 96 9v41H236z" fill="#ccc2af"/>
+  <g stroke="#655e56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m317 59 15-14h24l15 17-5 25h-46z" fill="#eee7d3"/>
+    <path d="m331 62 11-5 11 5-3 13h-16z" fill="#6a8a92"/>
+    <rect x="312" y="87" width="62" height="20" rx="2" fill="#d3a957"/>
+    <path d="m318 103-16 26m68-26 16 26m-92 0h17m68 0h16m-58-20h11l4 10h-19z" fill="none"/>
+  </g>
+  <path d="m342 120-7 17h15z" fill="#da8f56"/>
+  <g fill="#4d372c" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    <text x="119" y="187">コンピューターの警報</text><text x="342" y="187">着陸船イーグル</text>
+  </g>
+</svg>

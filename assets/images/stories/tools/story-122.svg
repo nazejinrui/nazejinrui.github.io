@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220">
+  <rect width="460" height="220" rx="14" fill="#f7ead7"/>
+  <rect x="15" y="15" width="430" height="190" rx="12" fill="#fff7e8"/>
+  <ellipse cx="230" cy="106" rx="151" ry="65" fill="#eef0e6" stroke="#647d72" stroke-width="4"/>
+  <circle cx="94" cy="106" r="13" fill="#e3a84d" stroke="#956839" stroke-width="3"/>
+  <circle cx="381" cy="106" r="11" fill="#b76851" stroke="#814a3f" stroke-width="3"/>
+  <path d="M224 100l12 12m0-12-12 12m-115-6h107" fill="none" stroke="#8d7765" stroke-width="2" stroke-dasharray="3 3"/>
+  <g font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#4d372c">
+    <text x="105" y="146">太陽</text><text x="230" y="143">中心</text><text x="381" y="146">火星</text>
+    <text x="230" y="192">だ円の軌道</text>
+  </g>
+</svg>

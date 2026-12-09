@@ -2909,6 +2909,75 @@
           "url": "https://doi.org/10.1017/S1062798722000370"
         }
       ]
+    },
+    {
+      "id": 122,
+      "title": "ケプラー：火星の道はまん丸じゃなかった",
+      "sortYear": 1609,
+      "era": "1609年（『新天文学』刊行）",
+      "place": "プラハ",
+      "categories": [
+        "math",
+        "tools"
+      ],
+      "summary": "火星は太陽のまわりを、どんな道で回るのだろう？ ケプラーはティコ・ブラーエが残した精密な観測記録を使い、火星の位置を計算した。円を使った計算では、観測と小さなずれが残る。ケプラーがたどり着いた道は、円を少し押しつぶしたような「だ円」だった。太陽は真ん中から少しずれた位置にあり、火星との距離は一周のあいだに変わる。",
+      "diagram": {
+        "title": "太陽は、だ円の真ん中からずれている",
+        "alt": "だ円の軌道。中心の印から左にずれた位置に太陽があり、火星は右端に描かれている。",
+        "caption": "火星が太陽に近づく場所と、遠ざかる場所がある。図ではだ円を細長く描いている。",
+        "src": "assets/images/stories/tools/story-122.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "NASA：軌道とケプラーの法則",
+          "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+        },
+        {
+          "label": "セント・アンドルーズ大学：ケプラーの法則",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Keplers_laws/"
+        }
+      ],
+      "videos": [
+        {
+          "instagramUrl": "https://www.instagram.com/reel/DfLTYocjrxO/",
+          "label": "なぜ人類：火星の軌道は、まん丸じゃなかった"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "title": "アポロ11号：月に降りる直前、警報が鳴った",
+      "sortYear": 1969,
+      "era": "1969年7月20日（月面着陸）",
+      "place": "月・静かの海",
+      "categories": [
+        "tools"
+      ],
+      "summary": "アポロ11号の着陸船が月に近づくと、コンピューターに「1202」や「1201」の警報が出た。処理が重なり、仕事を受けきれなくなった合図だ。コンピューターは着陸に必要な処理を立て直し、地上の管制チームは着陸を続けられると判断した。アームストロングとオルドリンは月面に着陸し、コリンズは月を回る司令船で待った。",
+      "diagram": {
+        "title": "警報が鳴っても、着陸に必要な処理を続ける",
+        "alt": "左に1202を表示した着陸船のコンピューター、右に月面に降りていく着陸船。",
+        "caption": "地上では警報の意味を確かめ、着陸船では進む向きや高さを計算した。",
+        "src": "assets/images/stories/tools/story-123.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "NASA：月面降下中の警報",
+          "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html"
+        },
+        {
+          "label": "NASA：アポロ11号の時系列記録",
+          "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11i_Timeline.htm"
+        }
+      ],
+      "videos": [
+        {
+          "instagramUrl": "https://www.instagram.com/reel/Df5FYERjDjY/",
+          "label": "なぜ人類：月面着陸の直前に、コンピューターが警報"
+        }
+      ]
     }
   ],
   "edges": [
@@ -4111,6 +4180,38 @@
       "label": "酵母が働くと気体が出る。シャンパーニュのびんでは、発酵で生まれた気体がワインにとけこんだ。",
       "kind": "theme",
       "short": "酵母と発酵"
+    },
+    {
+      "id": 153,
+      "sourceId": 122,
+      "targetId": 109,
+      "label": "ケプラーは火星の位置の記録を調べ、ガリレオは木星のそばで動く小さな光の位置を追った。",
+      "kind": "theme",
+      "short": "位置を記録する"
+    },
+    {
+      "id": 154,
+      "sourceId": 122,
+      "targetId": 73,
+      "label": "ケプラーが観測から見つけた惑星の軌道を、ニュートンは運動と万有引力の法則で説明した。",
+      "kind": "influence",
+      "short": "軌道を重力で説明"
+    },
+    {
+      "id": 155,
+      "sourceId": 73,
+      "targetId": 123,
+      "label": "探査船が月の近くでどんな道を進むかを考えるときにも、月の重力と船の運動が関わる。",
+      "kind": "theme",
+      "short": "月の近くを動く"
+    },
+    {
+      "id": 156,
+      "sourceId": 123,
+      "targetId": 106,
+      "label": "月に降りる着陸船も、地球へ戻るロケットの第1段も、向きや速さを調節しながら着地する。",
+      "kind": "theme",
+      "short": "降りるときの制御"
     }
   ],
   "categories": [
@@ -4241,6 +4342,18 @@
         9,
         120,
         121
+      ],
+      "showRoute": true
+    },
+    {
+      "id": 122,
+      "label": "惑星の観測から宇宙飛行へ",
+      "route": [
+        122,
+        109,
+        73,
+        123,
+        106
       ],
       "showRoute": true
     }

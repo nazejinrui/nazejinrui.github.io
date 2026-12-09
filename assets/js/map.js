@@ -412,12 +412,13 @@ function pictureFor(id){
 }
 
 // Each person has one profile, shared by all of their stories.
-const peopleByStory={"75":["pascal"],"76":["eratosthenes"],"77":["euclid","al-tusi"],"78":["archimedes"],"72":["euler","fermat"],"73":["newton"],"74":["pythagoras"],"69":["euler"],"70":["babbage"],"71":["lovelace","babbage"],"67":["taniyama","shimura","richard-taylor","wiles"],"68":["pascal"],"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann","euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat","taniyama","shimura","richard-taylor"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler","riemann"],"59":["germain","chladni"],"60":["euler"],"61":["wiles"],"62":["gauss","legendre"],"63":["thales"],"64":["archimedes"],"65":["seki","sawaguchi"],"39":["herodotus"],"80":["cai-lun"],"1":["brahmagupta"],"38":["bede"],"81":["gutenberg","johann-fust"],"66":["takebe"],"33":["hasegawa-rinkan"],"21":["appert"],"82":["morse","alfred-vail","annie-ellsworth"],"6":["quetelet"],"22":["durand"],"18":["durand","robert-yeates","ezra-warner"],"83":["cyrus-field"],"14":["pasteur"],"84":["alexander-bell","thomas-watson"],"17":["earle-dickson","josephine-dickson"],"16":["roger-boisjoly"],"37":["alpoge"],"89":["faraday"],"87":["maxwell"],"90":["hertz"],"91":["marconi"],"93":["shannon"],"94":["turing"],"95":["mccarthy","shannon"],"103":["kao"],"96":["kleinrock"],"99":["martin-cooper"],"97":["cerf","kahn"],"98":["tim-berners-lee"],"104":["einstein"],"105":["steve-jobs"],"106":["elon-musk"],"107":["elon-musk"],"108":["alfred-nobel"],"109":["galileo"],"110":["robert-hooke"],"111":["thomas-newcomen"],"112":["james-watt"],"114":["leeuwenhoek"],"115":["perelman"]};
+const peopleByStory={"75":["pascal"],"76":["eratosthenes"],"77":["euclid","al-tusi"],"78":["archimedes"],"72":["euler","fermat"],"73":["newton"],"74":["pythagoras"],"69":["euler"],"70":["babbage"],"71":["lovelace","babbage"],"67":["taniyama","shimura","richard-taylor","wiles"],"68":["pascal"],"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann","euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat","taniyama","shimura","richard-taylor"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler","riemann"],"59":["germain","chladni"],"60":["euler"],"61":["wiles"],"62":["gauss","legendre"],"63":["thales"],"64":["archimedes"],"65":["seki","sawaguchi"],"39":["herodotus"],"80":["cai-lun"],"1":["brahmagupta"],"38":["bede"],"81":["gutenberg","johann-fust"],"66":["takebe"],"33":["hasegawa-rinkan"],"21":["appert"],"82":["morse","alfred-vail","annie-ellsworth"],"6":["quetelet"],"22":["durand"],"18":["durand","robert-yeates","ezra-warner"],"83":["cyrus-field"],"14":["pasteur"],"84":["alexander-bell","thomas-watson"],"17":["earle-dickson","josephine-dickson"],"16":["roger-boisjoly"],"37":["alpoge"],"89":["faraday"],"87":["maxwell"],"90":["hertz"],"91":["marconi"],"93":["shannon"],"94":["turing"],"95":["mccarthy","shannon"],"103":["kao"],"96":["kleinrock"],"99":["martin-cooper"],"97":["cerf","kahn"],"98":["tim-berners-lee"],"104":["einstein"],"105":["steve-jobs"],"106":["elon-musk"],"107":["elon-musk"],"108":["alfred-nobel"],"109":["galileo"],"110":["robert-hooke"],"111":["thomas-newcomen"],"112":["james-watt"],"114":["leeuwenhoek"],"115":["perelman"],"122":["kepler"]};
 const peopleCards={
   "einstein":{"n":"アルベルト・アインシュタイン","date":"1879〜1955年 · ドイツ生まれ","desc":"光を手がかりに、動き方によって時間の測り方が変わると示した。","symbol":"✦","portrait":"assets/images/people/portrait-einstein.svg"},
   "steve-jobs":{"n":"スティーブ・ジョブズ","date":"1955〜2011年 · アメリカ","desc":"電話も音楽もWebも、指で使えるiPhoneを発表した。","symbol":"✦","portrait":"assets/images/people/portrait-steve-jobs.svg"},
   "elon-musk":{"n":"イーロン・マスク","date":"1971年生まれ · 南アフリカ出身","desc":"SpaceXを立ち上げ、ロケットの一部を回収して再利用する開発を進めた。","symbol":"✦","portrait":"assets/images/people/portrait-elon-musk.svg"},
   "alfred-nobel":{"n":"アルフレッド・ノーベル","date":"1833〜1896年 · スウェーデン生まれ","desc":"自分の財産を、人類に役立つ仕事をした人への賞に使うよう遺言に残した。","symbol":"✦","portrait":"assets/images/people/portrait-alfred-nobel.svg"},
+  "kepler":{"n":"ヨハネス・ケプラー","date":"1571〜1630年 · ドイツ","desc":"火星の観測記録を調べ、惑星は太陽のまわりをだ円の軌道で回ると突き止めた。","symbol":"✦","portrait":"assets/images/people/portrait-kepler.svg"},
   "galileo":{"n":"ガリレオ・ガリレイ","date":"1564〜1642年 · イタリア","desc":"自分で改良した望遠鏡を空へ向け、木星のまわりを回る月を見つけた。","symbol":"✦","portrait":"assets/images/people/portrait-galileo.svg"},
   "perelman":{"n":"グリゴリー・ペレルマン","date":"1966年生まれ · ロシア","desc":"どんな輪っかも一点に縮められる空間について、ポアンカレ予想を証明した。","symbol":"◯","portrait":"assets/images/people/portrait-perelman.svg"},
   "leeuwenhoek":{"n":"アントニ・ファン・レーウェンフック","date":"1632〜1723年 · オランダ","desc":"一枚のレンズの顕微鏡で、水の中に動く小さな生き物を見つけた。","symbol":"✦","portrait":"assets/images/people/portrait-leeuwenhoek.svg"},
@@ -581,11 +582,9 @@ function storyDiagram(spec){
   fig.append(diagramHeading(spec.title,spec.note),img,el("figcaption",spec.caption));
   return fig;
 }
-function storyRoute(id){
-  const entry=model.featured.find(item=>item.showRoute&&item.route?.includes(id));
-  if(!entry)return null;
+function storyRoute(entry,id){
   const heading=el("h3",entry.label);
-  heading.id="story-route-heading";
+  heading.id="story-route-heading-"+entry.id;
   const nav=el("nav",undefined,"story-route");
   nav.setAttribute("aria-labelledby",heading.id);
   const list=el("ol",undefined,"route-steps");
@@ -614,7 +613,9 @@ function drawDetails(n){
   if(n.post)tags.append(el("span","なぜ人類の投稿","tag post"));
   const title=el("h2",n.title);title.id="story-title";title.tabIndex=-1;
   copy.append(tags,title,el("p",[n.era,n.place].filter(Boolean).join(" ・ "),"meta"));
-  const route=storyRoute(n.id);if(route)copy.append(route);
+  for(const entry of model.featured){
+    if(entry.showRoute&&entry.route?.includes(n.id))copy.append(storyRoute(entry,n.id));
+  }
   const picture=storyDiagram(n.diagram)||pictureFor(n.id)||walkthrough(n.id);if(picture)copy.append(picture);
   if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
   copy.append(el("p",n.summary,"summary"));
@@ -813,7 +814,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=5.8",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.9",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
