@@ -619,14 +619,22 @@ function drawDetails(n){
   if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
   copy.append(el("p",n.summary,"summary"));
   if(n.videos?.length){
-    const section=el("section",undefined,"story-video"),h=el("h3","YouTubeで見る");
+    const section=el("section",undefined,"story-video"),h=el("h3","動画で見る");
     h.id="story-video-heading";section.setAttribute("aria-labelledby",h.id);
     const list=el("ul",undefined,"guide-list");
     for(const v of n.videos){
-      if(!/^[A-Za-z0-9_-]{11}$/.test(v.youtubeId))continue;
-      const li=el("li");
-      li.append(HistoryGuide.link({href:"https://www.youtube.com/shorts/"+v.youtubeId,kind:"video",title:v.label,description:"YouTubeで動画を見る",external:true}));
-      list.append(li);
+      const links=[];
+      if(/^[A-Za-z0-9_-]{11}$/.test(v.youtubeId)){
+        links.push(["https://www.youtube.com/shorts/"+v.youtubeId,"YouTubeで動画を見る","video"]);
+      }
+      if(/^https:\/\/www\.instagram\.com\/reel\/[A-Za-z0-9_-]+\/$/.test(v.instagramUrl)){
+        links.push([v.instagramUrl,"Instagramでリールを見る","instagram"]);
+      }
+      for(const [href,description,kind] of links){
+        const li=el("li");
+        li.append(HistoryGuide.link({href,kind,title:v.label,description,external:true}));
+        list.append(li);
+      }
     }
     if(list.childElementCount){section.append(h,list);copy.append(section);}
   }
@@ -805,7 +813,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=5.4",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.5",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));

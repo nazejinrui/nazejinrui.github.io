@@ -25,6 +25,7 @@
 .guide-grid:empty{display:none}.guide-row{min-width:0}.guide-label{overflow-wrap:anywhere}.guide-grid>.guide-row,.guide-grid>.guide-fold:not([open])>summary{min-height:72px}
 .guide-fold{scroll-margin-top:1rem;min-width:0}.guide-fold[open] .guide-body>a{overflow-wrap:anywhere}.guide-body ul{padding-inline-start:1.25rem}.guide-body code{white-space:normal}.guide-body .person-figure{margin-inline:auto}
 .guide-icon.video{background:#f6e0d9;color:#873d35}.guide-icon.try{background:#e6eddf;color:#34563d}.guide-icon.person{background:#e1e9ec;color:#315869}
+.guide-icon.instagram{background:#f2e1ed;color:#87386e}
 .guide-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}.guide-list li{min-width:0}.guide-list a{width:100%}
 .person-sections>.guide-grid{margin:0}.g-explanations{display:grid;gap:.75rem}.g-explanations>.guide-grid{margin:0}
 @media(max-width:560px){.guide-grid{grid-template-columns:minmax(0,1fr);gap:.55rem}.guide-row{padding:.75rem;gap:.6rem}}

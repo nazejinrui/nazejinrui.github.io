@@ -24,6 +24,7 @@
 - categories: 追加したカテゴリはマップのフィルターに表示できます。
 - nodes: id は公開済みの値を変更しません。categories は複数可。sortYear は並べ順、era は表示用の年代表記、sources は出典、videos は関連動画です。diagram を追加すると assets/images/stories/ の math・communication・tools にある図を、タイトル・代替テキスト・キャプション付きで表示できます。 図の下の caption は、図から分かることだけを短く。実物や実測値と誤解されそうな図にだけ、短い note（「模式図」「史料の人数ではない」など）を見出しに添えます。
 - edges: 共通点は theme（点線）、資料で確認できる影響・伝播は influence（矢印）。short は短い見出し、label は詳しい説明です。
+- videos: YouTube ショートは youtubeId、Instagram リールは instagramUrl に `https://www.instagram.com/reel/…/` の形式で指定します。同じ動画が両方にある場合は、同じ項目に両方を指定できます。
 - featured では、入口の id と label を指定します。showRoute が true の場合は、route に並べた話へのナビを各話に表示します。
 - #story-20 のように URL の末尾に話の ID を付けると、その話の説明まで直接移動できます。
 
