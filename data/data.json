@@ -3060,6 +3060,10 @@
         {
           "youtubeId": "SupO3TA_t68",
           "label": "なぜ人類の補足動画"
+        },
+        {
+          "youtubeId": "x61mlV0JtKI",
+          "label": "なぜ人類：動物の皮を使った服"
         }
       ]
     },
@@ -3621,6 +3625,10 @@
         {
           "youtubeId": "Fn7IE1a8L6c",
           "label": "なぜ人類：貨幣"
+        },
+        {
+          "youtubeId": "qmvbsaZooEs",
+          "label": "なぜ人類：お金と交換"
         }
       ]
     },
@@ -4438,6 +4446,10 @@
         {
           "youtubeId": "_bG5gbOv95c",
           "label": "なぜ人類：モナ・リザ"
+        },
+        {
+          "youtubeId": "xypjDua6xvs",
+          "label": "なぜ人類：レオナルドと未完の作品"
         }
       ]
     },
@@ -5036,6 +5048,168 @@
       "videos": [
         {
           "youtubeId": "Ck7OPJyx-CI",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "title": "ナポレオンの時代、民法を一冊にまとめる",
+      "sortYear": 1804,
+      "era": "1804年",
+      "place": "フランス",
+      "categories": [
+        "society"
+      ],
+      "summary": "フランス革命のあと、ナポレオンが政府を率いた時代に、結婚や相続、財産などについての決まりが民法典にまとめられた。1804年3月にこの法典が公布され、同じ年の12月にはナポレオンが皇帝として戴冠した。法典は人びとに共通のルールを示したが、当時は夫と妻に同じ権利を認めてはいなかった。",
+      "diagram": {
+        "title": "各地の決まりを、一冊の民法典へ",
+        "alt": "左は各地の決まり、右は1804年の民法典。",
+        "caption": "地方ごとに異なっていた民事の決まりを、全国に通じる法典にまとめた。",
+        "src": "assets/images/stories/tools/story-187.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "フランス国民議会：民法の法典化",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/consulat-et-premier-empire/la-codification-juridique"
+        },
+        {
+          "label": "ナポレオン財団：1804年の民法典公布",
+          "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-promulgation-du-code-civil-des-francais-21-mars-1804/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "YPXVOQ7a0d0",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "title": "草原の人びとが集まり、モンゴル帝国が始まる",
+      "sortYear": 1206,
+      "era": "1206年",
+      "place": "モンゴル高原",
+      "categories": [
+        "society"
+      ],
+      "summary": "1206年、モンゴル高原の有力者たちが集まり、テムジンをチンギス・カンとして認めた。この集会は、諸集団が一つの政権のもとにまとまる節目となった。帝国が広がると、遠くの土地と連絡する仕組みも整えられた。後継者の時代には、馬を乗り継いで知らせを運ぶ駅伝制度が広がった。",
+      "diagram": {
+        "title": "草原の集会から、遠くを結ぶ連絡網へ",
+        "alt": "左は1206年の集会、右は後の駅伝網。",
+        "caption": "集会で政権がまとまり、後の時代には各地を結ぶ駅伝網が整えられた。",
+        "src": "assets/images/stories/tools/story-188.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ユネスコ：チンギス・カンとモンゴル国家",
+          "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_IVa%20silk%20road_the%20mongols%20and%20their%20state%20in%20the%20twelfth%20to%20the%20thirteenth%20century.pdf#page=8"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "3N0rBG8-WJM",
+          "label": "なぜ人類の公式ショート"
+        },
+        {
+          "youtubeId": "BDRzMfAEUwI",
+          "label": "なぜ人類：チンギス・カン"
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "title": "小さな貝殻を、身につける飾りに",
+      "sortYear": -140000,
+      "era": "少なくとも約14万2000年前",
+      "place": "モロッコ・ビズムーン洞窟",
+      "categories": [
+        "culture"
+      ],
+      "summary": "モロッコのビズムーン洞窟で、穴のあいた小さな海の貝殻が見つかった。穴のふちなどにすり減った跡があり、研究者は、ひもなどに通して身につけた飾りだったと考えている。どう並べて着けたかや、飾りにどんな意味を込めたかはわからない。",
+      "diagram": {
+        "title": "貝殻の穴と、すり減ったふち",
+        "alt": "左は穴のあいた貝殻、右はひもに通した例。",
+        "caption": "穴のまわりの摩耗が、貝殻を飾りとして使ったと考える手がかりになった。",
+        "src": "assets/images/stories/tools/story-189.svg",
+        "note": "模式図・並べ方は一例"
+      },
+      "sources": [
+        {
+          "label": "Science Advances：ビズムーン洞窟の装身具",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8457661/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "U5v1h9fNEtM",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "title": "メンデル、エンドウの種を数えて遺伝を考える",
+      "sortYear": 1866,
+      "era": "1866年（論文刊行）",
+      "place": "ブルノ（現在のチェコ）",
+      "categories": [
+        "culture"
+      ],
+      "summary": "メンデルは、エンドウの種に丸いものとしわのあるものがあることに注目した。親と子、その次の世代で、どちらの形がどれだけ現れるかを数えた。子の世代に見えなかった特徴が、次の世代で再び現れることもあった。種の形を一つずつ数えた結果から、特徴が親から子へ伝わるしくみを考えた。",
+      "diagram": {
+        "title": "見えなかった特徴が、次の世代で現れる",
+        "alt": "左はある世代の種、右は次の世代の種。",
+        "caption": "メンデルが数えた組み合わせの一例では、丸い種としわのある種の割合がおよそ3対1だった。",
+        "src": "assets/images/stories/tools/story-190.svg",
+        "note": "比のイメージ"
+      },
+      "sources": [
+        {
+          "label": "メンデル博物館：研究と遺伝",
+          "url": "https://mendel-museum.com/eng/room4/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "cPXorRBXeU8",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "title": "ダーウィン、世代を重ねて変わる生き物を説明する",
+      "sortYear": 1859,
+      "era": "1859年（『種の起源』刊行）",
+      "place": "イギリス",
+      "categories": [
+        "culture"
+      ],
+      "summary": "同じ種類の生き物にも少しずつ違いがある。ある環境で生き残り、子を残しやすくする特徴が親から子に伝わるなら、世代が進むにつれて、その特徴を持つ個体の割合が増えることがある。これが自然選択だ。ダーウィンとウォレスの考えは1858年に同じ会で発表され、ダーウィンは翌年に『種の起源』を出版した。",
+      "diagram": {
+        "title": "世代を重ねると、特徴の割合が変わる",
+        "alt": "左ははじめの世代、右は世代を重ねたあと。",
+        "caption": "図では、暗い場所で目立ちにくい色が、後の世代で増える例を表した。",
+        "src": "assets/images/stories/tools/story-191.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "リンネ協会：チャールズ・ダーウィンと自然選択",
+          "url": "https://www.linnean.org/the-society/history-of-science/charles-darwin"
+        },
+        {
+          "label": "ロンドン自然史博物館：自然選択とは",
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "gUIiavNL-JQ",
           "label": "なぜ人類の公式ショート"
         }
       ]
@@ -6817,6 +6991,46 @@
       "kind": "theme",
       "short": "粘土板の数字を読む",
       "label": "粘土板の数字を読む。"
+    },
+    {
+      "id": 225,
+      "sourceId": 172,
+      "targetId": 187,
+      "kind": "theme",
+      "short": "法律が社会を変える",
+      "label": "法律が社会を変える。"
+    },
+    {
+      "id": 226,
+      "sourceId": 139,
+      "targetId": 188,
+      "kind": "theme",
+      "short": "帝国の成立と、遠くへ知らせる仕組み",
+      "label": "帝国の成立と、遠くへ知らせる仕組み。"
+    },
+    {
+      "id": 227,
+      "sourceId": 152,
+      "targetId": 189,
+      "kind": "theme",
+      "short": "身のまわりに残る色と飾りの跡",
+      "label": "身のまわりに残る色と飾りの跡。"
+    },
+    {
+      "id": 228,
+      "sourceId": 191,
+      "targetId": 190,
+      "kind": "theme",
+      "short": "生き物の特徴が世代を越えて伝わる",
+      "label": "生き物の特徴が世代を越えて伝わる。"
+    },
+    {
+      "id": 229,
+      "sourceId": 185,
+      "targetId": 191,
+      "kind": "theme",
+      "short": "生き物の特徴が世代を越えて変わる",
+      "label": "生き物の特徴が世代を越えて変わる。"
     }
   ],
   "categories": [
