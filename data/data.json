@@ -5213,6 +5213,74 @@
           "label": "なぜ人類の公式ショート"
         }
       ]
+    },
+    {
+      "id": 192,
+      "title": "ナポレオンが暮らした、二つの島",
+      "sortYear": 1814,
+      "era": "1814〜1821年",
+      "place": "エルバ島・セントヘレナ島",
+      "categories": [
+        "society"
+      ],
+      "summary": "皇帝の座を退いたナポレオンは、1814年にイタリア半島に近いエルバ島へ渡った。島を治めることを認められていたが、翌年にフランスへ戻り、短い間だけ再び政権を握った。ワーテルローで敗れたあと、今度は南大西洋のセントヘレナ島へ送られた。イギリスの監視下で暮らし、1821年にその島で亡くなった。",
+      "diagram": {
+        "title": "地中海のエルバ島と、南大西洋のセントヘレナ島",
+        "alt": "左はイタリア半島の西にあるエルバ島。右はアフリカ西岸から遠く離れた、南大西洋のセントヘレナ島。",
+        "caption": "最初の島はヨーロッパの陸地に近く、二度目の島は大西洋の沖合にあった。",
+        "src": "assets/images/stories/tools/story-192.svg",
+        "note": "位置関係の模式図・左右で縮尺は異なる"
+      },
+      "sources": [
+        {
+          "label": "ナポレオン財団：エルバ島",
+          "url": "https://www.napoleon.org/en/magazine/places/elba/"
+        },
+        {
+          "label": "ナポレオン財団：セントヘレナ島が選ばれた理由",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/why-st-helena/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "2djHRHsQzHs",
+          "label": "なぜ人類：ナポレオンの二度の退位"
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "title": "春秋・戦国時代、いくつもの国が並んでいた中国",
+      "sortYear": -770,
+      "era": "紀元前770年ごろ〜紀元前221年",
+      "place": "古代中国",
+      "categories": [
+        "society"
+      ],
+      "summary": "周の王が都を東へ移したころから、各地の国がしだいに力を持つようになった。春秋時代には、孔子が生きた魯など、多くの国があった。続く戦国時代には、秦・楚・斉・燕・韓・魏・趙の七つが主な国となった。紀元前221年、秦がほかの国々を従え、広い地域を一つの王朝のもとにまとめた。",
+      "diagram": {
+        "title": "多くの国が並ぶ時代から、秦の統一へ",
+        "alt": "春秋時代には魯など多くの国があり、戦国時代には秦・楚・斉・燕・韓・魏・趙が主な七国になり、最後に秦が統一した。",
+        "caption": "春秋・戦国は、周の王の力が弱まったあとに続いた二つの時代。七国は戦国時代の主な国を表す。",
+        "src": "assets/images/stories/tools/story-193.svg",
+        "note": "時代の流れを示す模式図"
+      },
+      "sources": [
+        {
+          "label": "メトロポリタン美術館：周の時代と春秋・戦国",
+          "url": "https://www.metmuseum.org/it/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+        },
+        {
+          "label": "メトロポリタン美術館：中国の年表（紀元前1000年〜紀元1年）",
+          "url": "https://www.metmuseum.org/it/toah/ht/04/eac"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "6c84bOYHS3s",
+          "label": "なぜ人類：春秋・戦国時代を家族の視点で描く"
+        }
+      ]
     }
   ],
   "edges": [
@@ -7031,6 +7099,30 @@
       "kind": "theme",
       "short": "生き物の特徴が世代を越えて変わる",
       "label": "生き物の特徴が世代を越えて変わる。"
+    },
+    {
+      "id": 230,
+      "sourceId": 187,
+      "targetId": 192,
+      "kind": "theme",
+      "short": "皇帝になった後のナポレオン",
+      "label": "民法典を公布したナポレオンが、退位した後に暮らした島をたどる。"
+    },
+    {
+      "id": 231,
+      "sourceId": 193,
+      "targetId": 175,
+      "kind": "theme",
+      "short": "春秋時代の孔子",
+      "label": "いくつもの国が並ぶ時代に、魯の孔子は人の生き方を考えた。"
+    },
+    {
+      "id": 232,
+      "sourceId": 193,
+      "targetId": 174,
+      "kind": "theme",
+      "short": "秦の統一と共通の基準",
+      "label": "諸国をまとめた秦は、長さや量、重さの基準もそろえた。"
     }
   ],
   "categories": [
