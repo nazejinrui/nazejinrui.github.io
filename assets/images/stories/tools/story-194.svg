@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <title>ラエトリの裸足の足跡とアポロ11号の靴跡</title>
+  <rect width="720" height="330" rx="24" fill="#f8edda"/>
+  <rect x="22" y="25" width="326" height="280" rx="20" fill="#ead1ac"/>
+  <rect x="372" y="25" width="326" height="280" rx="20" fill="#d5d1ca"/>
+  <g font-family="sans-serif" text-anchor="middle" fill="#49392c">
+    <g font-size="23" font-weight="bold"><text x="185" y="62">ラエトリの火山灰</text><text x="535" y="62">アポロ11号の月面</text></g>
+    <g font-size="16"><text x="185" y="89">約366万年前</text><text x="535" y="89">1969年</text></g>
+  </g>
+  <g fill="#9d775a" stroke="#7c5d47" stroke-width="2">
+    <g transform="translate(99 231) rotate(46) scale(.68)"><path d="M-11 28q-13-10-8-25 6-15 1-29-4-16 5-23 11-8 26 2 14 10 12 26-2 13-13 23-5 7-4 18-2 18-19 8Z"/><ellipse cx="-11" cy="-58" rx="8" ry="9"/><ellipse cx="2" cy="-57" rx="5" ry="6"/><ellipse cx="11" cy="-53" rx="4" ry="5"/><ellipse cx="18" cy="-48" rx="3.5" ry="4"/><ellipse cx="23" cy="-42" rx="3" ry="3.5"/></g>
+    <g transform="translate(166 229) rotate(57) scale(-.68 .68)"><path d="M-11 28q-13-10-8-25 6-15 1-29-4-16 5-23 11-8 26 2 14 10 12 26-2 13-13 23-5 7-4 18-2 18-19 8Z"/><ellipse cx="-11" cy="-58" rx="8" ry="9"/><ellipse cx="2" cy="-57" rx="5" ry="6"/><ellipse cx="11" cy="-53" rx="4" ry="5"/><ellipse cx="18" cy="-48" rx="3.5" ry="4"/><ellipse cx="23" cy="-42" rx="3" ry="3.5"/></g>
+    <g transform="translate(199 168) rotate(46) scale(.68)"><path d="M-11 28q-13-10-8-25 6-15 1-29-4-16 5-23 11-8 26 2 14 10 12 26-2 13-13 23-5 7-4 18-2 18-19 8Z"/><ellipse cx="-11" cy="-58" rx="8" ry="9"/><ellipse cx="2" cy="-57" rx="5" ry="6"/><ellipse cx="11" cy="-53" rx="4" ry="5"/><ellipse cx="18" cy="-48" rx="3.5" ry="4"/><ellipse cx="23" cy="-42" rx="3" ry="3.5"/></g>
+    <g transform="translate(266 167) rotate(57) scale(-.68 .68)"><path d="M-11 28q-13-10-8-25 6-15 1-29-4-16 5-23 11-8 26 2 14 10 12 26-2 13-13 23-5 7-4 18-2 18-19 8Z"/><ellipse cx="-11" cy="-58" rx="8" ry="9"/><ellipse cx="2" cy="-57" rx="5" ry="6"/><ellipse cx="11" cy="-53" rx="4" ry="5"/><ellipse cx="18" cy="-48" rx="3.5" ry="4"/><ellipse cx="23" cy="-42" rx="3" ry="3.5"/></g>
+  </g>
+  <path d="M75 265 296 134m-16-2 16 2-7 15" fill="none" stroke="#805e47" stroke-width="3" stroke-dasharray="6 5"/>
+  <g transform="rotate(18 535 198)">
+    <path d="M487 251q-7-48-5-88 0-45 54-45t55 45q3 46-7 90-5 27-48 27t-49-29Z" fill="#88827b" stroke="#6f6962" stroke-width="5"/>
+    <path d="M503 147q30-8 65 0m-73 18q38-8 80 0m-80 19q39-7 81 0m-80 19q40-5 79 0m-77 19q37-4 75 0m-72 18q34-4 68 0m-63 18q25-4 58 0" fill="none" stroke="#cdc7bc" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

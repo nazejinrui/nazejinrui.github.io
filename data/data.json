@@ -5281,6 +5281,44 @@
           "label": "なぜ人類：春秋・戦国時代を家族の視点で描く"
         }
       ]
+    },
+    {
+      "id": 194,
+      "title": "火山灰に残った、ラエトリの足跡",
+      "sortYear": -3660000,
+      "era": "約366万年前",
+      "place": "ラエトリ（現在のタンザニア）",
+      "categories": [
+        "culture"
+      ],
+      "summary": "約366万年前、今のタンザニアにあるラエトリで、人類の仲間が湿った火山灰の上を歩いた。灰の上に残った足跡が、やがて固まった層に保存された。左足と右足の跡が交互に並んでいることから、二本足で歩いていたとわかる。1969年のアポロ11号では、宇宙飛行士の靴の跡が月面の細かな土に残った。どちらの足跡も、歩いたときに地面に残った手がかりだ。",
+      "diagram": {
+        "title": "火山灰の足跡と、月面の靴跡",
+        "alt": "左は湿った火山灰に残った、左足と右足が交互に並ぶ裸足の足跡。右は月面の土に付いた、横じまのある宇宙靴の跡。",
+        "caption": "ラエトリでは足跡の並びが二本足で歩いた手がかりに。月面には宇宙靴の底の形が残った。",
+        "src": "assets/images/stories/tools/story-194.svg",
+        "note": "足跡の模式図"
+      },
+      "sources": [
+        {
+          "label": "スミソニアン協会：ラエトリの足跡",
+          "url": "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails"
+        },
+        {
+          "label": "Nature：ラエトリの足跡の年代と研究",
+          "url": "https://www.nature.com/articles/s41586-021-04187-7"
+        },
+        {
+          "label": "NASA：アポロ11号の月面の靴跡",
+          "url": "https://science.nasa.gov/resource/apollo-11-bootprint/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "pmZIpA3wgS8",
+          "label": "なぜ人類：ラエトリから月面へ（動画内では約330万年前と紹介）"
+        }
+      ]
     }
   ],
   "edges": [
@@ -7123,6 +7161,14 @@
       "kind": "theme",
       "short": "秦の統一と共通の基準",
       "label": "諸国をまとめた秦は、長さや量、重さの基準もそろえた。"
+    },
+    {
+      "id": 233,
+      "sourceId": 194,
+      "targetId": 123,
+      "kind": "theme",
+      "short": "地球と月に残った足跡",
+      "label": "火山灰に残った裸足の跡と、月面の細かな土に残った宇宙靴の跡を見比べよう。"
     }
   ],
   "categories": [
