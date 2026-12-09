@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>棺と、死者に添えられた文書</title>
+  <rect width="720" height="320" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec"><rect x="22" y="22" width="320" height="276" rx="20"/><rect x="378" y="22" width="320" height="276" rx="20"/></g>
+  <g fill="#563a2b" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="182" y="65">絵や文字のある棺</text><text x="538" y="65">死者に添えた文書</text>
+  </g>
+  <g transform="translate(52 98)"><path d="M102 132 81 61q-2-27 22-34 10-13 28-13 17 0 28 13 23 7 21 34l-19 71q-4 17-28 18-26-1-31-18Z" fill="#dbac6c" stroke="#8f633f" stroke-width="4"/><ellipse cx="131" cy="44" rx="18" ry="19" fill="#e9be89"/><path d="M96 71h70m-63 16h56m-53 17h49m-45 17h42" stroke="#688880" stroke-width="5"/></g>
+  <g transform="translate(408 98)"><path d="M55 25h151v110H55Z" fill="#e9ce9f" stroke="#a98053" stroke-width="4"/><path d="M55 19v124m151-124v124" stroke="#976847" stroke-width="9" stroke-linecap="round"/><path d="M75 52h108M75 70h84M75 88h108m-108 18h65" stroke="#a77950" stroke-width="4" stroke-linecap="round"/></g>
+</svg>

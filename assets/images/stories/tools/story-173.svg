@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>海辺の町から、港と学問の都へ</title>
+  <rect width="720" height="320" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec"><rect x="22" y="22" width="320" height="276" rx="20"/><rect x="378" y="22" width="320" height="276" rx="20"/></g>
+  <g fill="#563a2b" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="182" y="65">地中海の港</text><text x="538" y="65">学問の都</text>
+  </g>
+  <g transform="translate(52 98)"><path d="M14 122q30-11 59 0t59 0 59 0 59 0v31H14Z" fill="#92bdc1"/><path d="M31 119h201l-31 27H62Z" fill="#a77551"/><path d="M124 22v98" stroke="#6f503a" stroke-width="5"/><path d="m127 29 60 77h-60Zm-7 18-49 59h49Z" fill="#e1b16e"/></g>
+  <g transform="translate(408 98)"><path d="M55 25h151v110H55Z" fill="#e9ce9f" stroke="#a98053" stroke-width="4"/><path d="M55 19v124m151-124v124" stroke="#976847" stroke-width="9" stroke-linecap="round"/><path d="M75 52h108M75 70h84M75 88h108m-108 18h65" stroke="#a77950" stroke-width="4" stroke-linecap="round"/></g>
+</svg>

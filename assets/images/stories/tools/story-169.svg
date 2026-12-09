@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>船と陸路を乗り継いだ旅</title>
+  <rect width="720" height="320" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec"><rect x="22" y="22" width="320" height="276" rx="20"/><rect x="378" y="22" width="320" height="276" rx="20"/></g>
+  <g fill="#563a2b" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="182" y="65">海を渡る船</text><text x="538" y="65">山を越える象</text>
+  </g>
+  <g transform="translate(52 98)"><path d="M14 122q30-11 59 0t59 0 59 0 59 0v31H14Z" fill="#92bdc1"/><path d="M31 119h201l-31 27H62Z" fill="#a77551"/><path d="M124 22v98" stroke="#6f503a" stroke-width="5"/><path d="m127 29 60 77h-60Zm-7 18-49 59h49Z" fill="#e1b16e"/></g>
+  <g transform="translate(408 98)"><path d="m4 140 55-79 33 38 39-72 72 113Z" fill="#a6afaa"/><path d="m131 27 21 33-23-6-14 7Z" fill="#fff5de"/><path d="M50 135q65-24 179 0" fill="none" stroke="#d8af79" stroke-width="12"/><path d="M82 106q2-38 58-37 25 0 31 13 31-6 34 20l3 27q5 11 14 1 5 10-7 17-21 10-25-17l-4-12h-13l-3 26h-14l-3-28h-33l-3 28h-14v-27l-13 0-7 13" fill="#929798" stroke="#5e6969" stroke-width="4"/><circle cx="190" cy="98" r="3" fill="#3e423e"/></g>
+</svg>

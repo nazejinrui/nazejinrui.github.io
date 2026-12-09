@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>都市を越えて使われた文字</title>
+  <rect width="720" height="320" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec"><rect x="22" y="22" width="320" height="276" rx="20"/><rect x="378" y="22" width="320" height="276" rx="20"/></g>
+  <g fill="#563a2b" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="182" y="65">メソポタミアの都市</text><text x="538" y="65">文字のある粘土板</text>
+  </g>
+  <g transform="translate(52 98)"><g fill="#e3c699" stroke="#9b7958" stroke-width="4"><path d="m22 63 47-27 41 37-25 51-51-7Z"/><path d="m104 31 69-5 36 51-53 31-46-35Z"/><path d="m156 108 52-31 37 29-14 42-66 2Z"/></g><g fill="#8e6144"><circle cx="62" cy="82" r="7"/><circle cx="155" cy="65" r="7"/><circle cx="203" cy="116" r="7"/></g></g>
+  <g transform="translate(408 98)"><path d="M50 47q0-24 24-24h111q23 0 25 24v75q-7 23-28 25H78q-27-4-28-24Z" fill="#c98b68" stroke="#986649" stroke-width="4"/><g fill="#81563d"><path d="M78 49l13 -7-4 12Z"/><path d="M107 49l9 -7-4 12Z"/><path d="M136 49l13 -7-4 12Z"/><path d="M165 49l9 -7-4 12Z"/><path d="M181 49l13 -7-4 12Z"/><path d="M78 74l13 -7-4 12Z"/><path d="M107 74l9 -7-4 12Z"/><path d="M136 74l13 -7-4 12Z"/><path d="M165 74l9 -7-4 12Z"/><path d="M181 74l13 -7-4 12Z"/><path d="M78 99l13 -7-4 12Z"/><path d="M107 99l9 -7-4 12Z"/><path d="M136 99l13 -7-4 12Z"/><path d="M165 99l9 -7-4 12Z"/><path d="M181 99l13 -7-4 12Z"/><path d="M78 124l13 -7-4 12Z"/><path d="M107 124l9 -7-4 12Z"/><path d="M136 124l13 -7-4 12Z"/><path d="M165 124l9 -7-4 12Z"/><path d="M181 124l13 -7-4 12Z"/></g></g>
+</svg>

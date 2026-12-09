@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>人とネコ、近くに残った二つの埋葬</title>
+  <rect width="720" height="320" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec"><rect x="22" y="22" width="320" height="276" rx="20"/><rect x="378" y="22" width="320" height="276" rx="20"/></g>
+  <g fill="#563a2b" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="182" y="65">人の埋葬</text><text x="538" y="65">ネコの埋葬</text>
+  </g>
+  <g transform="translate(52 98)"><ellipse cx="130" cy="86" rx="103" ry="57" fill="#d7ad86"/><circle cx="88" cy="81" r="14" fill="#f0ddbc" stroke="#a78361" stroke-width="3"/><path d="m105 82 42 11 18-15m-47 7 9 24 20 2m-42-28 31-9 22 4" fill="none" stroke="#f0ddbc" stroke-width="7" stroke-linecap="round"/></g>
+  <g transform="translate(408 98)"><ellipse cx="130" cy="86" rx="103" ry="57" fill="#d7ad86"/><path d="M76 87 74 63l18 10 15-7-2 20q17 9 29 1 31-11 38 12 30 13 36-12" fill="none" stroke="#8e674b" stroke-width="6" stroke-linecap="round"/><path d="M83 94q14 10 28 0l20 7 29 7" fill="none" stroke="#f0ddbc" stroke-width="6" stroke-linecap="round"/></g>
+</svg>

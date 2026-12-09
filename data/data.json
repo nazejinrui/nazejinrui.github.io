@@ -4404,6 +4404,378 @@
           "label": "なぜ人類：江戸時代の対外関係"
         }
       ]
+    },
+    {
+      "id": 169,
+      "title": "象のスレイマン、海と山を越えて",
+      "sortYear": 1552,
+      "era": "1551〜1552年",
+      "place": "イベリア半島・アルプス・ウィーン",
+      "categories": [
+        "tools"
+      ],
+      "summary": "16世紀、象のスレイマンは王家の贈り物として、スペインからウィーンへ運ばれた。一行はバルセロナから船でジェノヴァに渡り、陸路でアルプスを越えた。ウィーンに着いた象の姿は、後に記念のメダルにも残った。",
+      "diagram": {
+        "title": "船と陸路を乗り継いだ旅",
+        "alt": "左に海を渡る船、右に山を越える象。",
+        "caption": "バルセロナからジェノヴァは船で、アルプスを越えてウィーンまでは陸路で移動した。",
+        "src": "assets/images/stories/tools/story-169.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ウィーン博物館",
+          "url": "https://magazin.wienmuseum.at/beruehmte-wiener-elefanten"
+        },
+        {
+          "label": "ウィーン博物館：スレイマンの到着を記念するメダル",
+          "url": "https://sammlung.wienmuseum.at/en/object/458592-auf-den-beim-einzug-von-erzherzog-maximilian-nach-wien-gebrachten-elefanten-soliman/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "g87H-cbtkNI",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "title": "徳川家康、江戸に幕府を開く",
+      "sortYear": 1603,
+      "era": "1603年",
+      "place": "日本・江戸",
+      "categories": [
+        "communication"
+      ],
+      "summary": "徳川家康は1603年に征夷大将軍となり、江戸に幕府を開いた。幕府のもとで、各地を治める大名は領地を持ち続けた。幕府は大名が守る決まりを定め、のちに参勤交代で大名が江戸と領地を行き来する仕組みも整えた。",
+      "diagram": {
+        "title": "江戸と各地の領地",
+        "alt": "左に江戸の幕府、右に各地の大名。",
+        "caption": "全国の大名がそれぞれの領地を治め、幕府が共通の決まりを定めた。",
+        "src": "assets/images/stories/communication/story-170.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "徳川美術館：徳川家康",
+          "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/03/Tokugawa-Ieyasu_handout.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "wDsyuUCy_yY",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "title": "コロンブスが着いた海に、すでに人がいた",
+      "sortYear": 1492,
+      "era": "1492年",
+      "place": "大西洋・カリブ海",
+      "categories": [
+        "tools"
+      ],
+      "summary": "1492年、コロンブスの船はアジアに向かうつもりで大西洋を西へ渡り、カリブ海の島々に着いた。そこにはタイノの人びとが暮らしていた。この航海のあと、ヨーロッパから人や船が次々に渡り、植民地化や病気の流行によって先住民の暮らしは大きく変わった。",
+      "diagram": {
+        "title": "大西洋を西へ渡る",
+        "alt": "左に大西洋を渡る船、右にカリブ海の島々。",
+        "caption": "船がたどり着いたカリブ海の島々には、タイノの人びとの暮らしがあった。",
+        "src": "assets/images/stories/tools/story-171.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "米国議会図書館：コロンブスとタイノ",
+          "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "Yk7N6ktQAok",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "title": "一枚の布告で広がった、ローマの市民権",
+      "sortYear": 212,
+      "era": "212年",
+      "place": "ローマ帝国",
+      "categories": [
+        "communication"
+      ],
+      "summary": "212年、皇帝カラカラの布告によって、ローマ帝国に暮らす自由身分の人びとの大半がローマ市民になった。市民権は、ローマの法律のもとで認められる権利や身分に関わる。布告をギリシャ語で記したパピルスの一部が残っている。",
+      "diagram": {
+        "title": "皇帝の布告と、広がる市民権",
+        "alt": "左にパピルスの布告、右に各地の人びと。",
+        "caption": "帝国の各地に、市民権を持つ人が増えた。",
+        "src": "assets/images/stories/communication/story-172.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ギーセン大学：アントニヌス勅令",
+          "url": "https://www.constitutio.de/en"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "0FkLx_8mzXo",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "title": "アレクサンドロスが築いた、海辺の都市",
+      "sortYear": -331,
+      "era": "紀元前331年",
+      "place": "エジプト・アレクサンドリア",
+      "categories": [
+        "tools"
+      ],
+      "summary": "アレクサンドロスはエジプトの地中海沿岸に、自分の名をつけた都市アレクサンドリアを築いた。彼の死後、プトレマイオス朝の都となり、船が行き交う港や学問の中心地として発展した。町が発展した時期には、建設を始めたときとは違う王たちが治めていた。",
+      "diagram": {
+        "title": "海辺の町から、港と学問の都へ",
+        "alt": "左に地中海の港、右に学問の都。",
+        "caption": "地中海に面した町は、後の時代に品物と知識が集まる場所になった。",
+        "src": "assets/images/stories/tools/story-173.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "エジプト観光考古省：アレクサンドリア",
+          "url": "https://egymonuments.gov.eg/en/archaeological-sites/alexandria"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "dpo2lV34cew",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "title": "始皇帝の時代、量をはかる基準をそろえる",
+      "sortYear": -221,
+      "era": "紀元前221年",
+      "place": "中国・秦",
+      "categories": [
+        "tools"
+      ],
+      "summary": "中国を統一した秦の始皇帝は、地域ごとに違っていた長さ、量、重さの基準をそろえるよう命じた。今に残る青銅のますには、その命令が刻まれている。同じ大きさのますを使えば、離れた土地どうしでも穀物の量を同じ単位で伝えられる。",
+      "diagram": {
+        "title": "別の土地でも、同じ一ます",
+        "alt": "左に大きさが違うます、右に大きさをそろえたます。",
+        "caption": "容器の大きさがそろうと、「一ます」の中身を同じ量として扱える。",
+        "src": "assets/images/stories/tools/story-174.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "国立故宮博物院：秦の青銅のます",
+          "url": "https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04001146"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "EZpo2Mzhwfc",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "title": "孔子のことばを伝えた『論語』",
+      "sortYear": -500,
+      "era": "紀元前6〜5世紀ごろ（孔子の活動期）",
+      "place": "中国・魯",
+      "categories": [
+        "communication"
+      ],
+      "summary": "孔子は、人をどう思いやり、どう学ぶかを弟子たちと話し合った。そうしたことばや会話は、後の人びとによって『論語』にまとめられた。短い会話が多く、同じ問いでも相手によって答えが違うことがある。ことばが本に残ったことで、時代や土地を越えて読まれるようになった。",
+      "diagram": {
+        "title": "ことばが、本になって残る",
+        "alt": "左に先生と弟子、右に書き伝えたことば。",
+        "caption": "先生と弟子のやり取りは、後の世代が読める形で残った。",
+        "src": "assets/images/stories/communication/story-175.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "スタンフォード哲学百科事典：孔子",
+          "url": "https://plato.stanford.edu/archives/spr2024/entries/confucius/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "E_9sYkwbCuw",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "title": "アッカドのサルゴンと、粘土板に残った記録",
+      "sortYear": -2334,
+      "era": "紀元前24世紀ごろ",
+      "place": "メソポタミア",
+      "categories": [
+        "communication"
+      ],
+      "summary": "アッカドの王サルゴンは、シュメールの都市を含む広い地域を治めた。メソポタミアでは、湿った粘土に押したくさび形の文字が、シュメール語にもアッカド語にも使われた。ルーヴルに残る粘土板には、後の時代の人が書き伝えたサルゴンの話が残っている。",
+      "diagram": {
+        "title": "都市を越えて使われた文字",
+        "alt": "左にメソポタミアの都市、右に文字のある粘土板。",
+        "caption": "同じ形の文字を使って、異なる言語のことばも記録できた。",
+        "src": "assets/images/stories/communication/story-176.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ルーヴル美術館：サルゴンの物語を記した粘土板",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010168472"
+        },
+        {
+          "label": "メトロポリタン美術館：メソポタミアの初期都市",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2003/art-of-the-first-cities"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "_RYasQ2bozc",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "title": "古代エジプトのミイラと、死後の世界",
+      "sortYear": -1500,
+      "era": "紀元前1500年ごろ（新王国時代の目安）",
+      "place": "古代エジプト",
+      "categories": [
+        "tools"
+      ],
+      "summary": "古代エジプトでは、死後にも生が続くと考えられ、体を守るためにミイラが作られた。墓に納められた棺や文書にも、死者が死後の世界へ旅立つための願いが込められている。棺に描かれた絵や文字は、その時代の人が何を信じていたかを知る手がかりになる。",
+      "diagram": {
+        "title": "棺と、死者に添えられた文書",
+        "alt": "左に絵や文字のある棺、右に死者に添えた文書。",
+        "caption": "残された棺や文書から、死後についての考えを読み取れる。",
+        "src": "assets/images/stories/tools/story-177.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "大英博物館：古代エジプトのミイラ",
+          "url": "https://www.britishmuseum.org/sites/default/files/2025-08/Ancient_Egyptian_mummification_Visit_Resource.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "P3yA8llUGN0",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "title": "ギョベクリ・テペ、動物を刻んだ大きな石柱",
+      "sortYear": -9400,
+      "era": "紀元前9600〜8200年ごろ",
+      "place": "現在のトルコ南東部",
+      "categories": [
+        "tools"
+      ],
+      "summary": "ギョベクリ・テペでは、T字形の石柱が円形の囲いに並んでいる。柱にはキツネなどの動物の彫刻が残る。農耕が広がり始めるころ、人びとはこれほど大きな石を扱った。柱や囲いの用途、作った人びとと農耕の関係については、今も発掘と研究が続いている。",
+      "diagram": {
+        "title": "石の囲いと、動物を刻んだ柱",
+        "alt": "左に石柱が並ぶ囲い、右にT字形の石柱。",
+        "caption": "高い石柱の形と模様が、当時の人びとの仕事を伝えている。",
+        "src": "assets/images/stories/tools/story-178.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "ユネスコ世界遺産センター：ギョベクリ・テペ",
+          "url": "https://whc.unesco.org/en/list/1572/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "ALnkTz2qLZk",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "title": "人のそばに埋葬された、約9500年前のネコ",
+      "sortYear": -7500,
+      "era": "約9500年前",
+      "place": "キプロス島・シルロカンボス",
+      "categories": [
+        "tools"
+      ],
+      "summary": "キプロス島の新石器時代の遺跡で、人の墓のすぐそばからネコの骨が見つかった。島にもともと野生のネコがいなかったことから、人が海を越えて連れてきたと考えられている。埋葬の跡は、人とネコに特別な関わりがあったことをうかがわせる。",
+      "diagram": {
+        "title": "人とネコ、近くに残った二つの埋葬",
+        "alt": "左に人の埋葬、右にネコの埋葬。",
+        "caption": "墓が近くにあったことと、ネコが島に渡ったことが手がかりになった。",
+        "src": "assets/images/stories/tools/story-179.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "キプロス政府：キプロスで見つかった古いネコの埋葬",
+          "url": "https://publications.gov.cy/en/assets/user/publications/2024/2024_202/DID%20YOU%20KNOW_ENG%20web.pdf#page=12"
+        },
+        {
+          "label": "Science：キプロスの人とネコの埋葬",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15073370/"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "JaSZwDL8Mck",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "title": "人が長く住む場所に、ネズミが集まる",
+      "sortYear": -13000,
+      "era": "約1万5000年前",
+      "place": "レバント（東地中海沿岸）",
+      "categories": [
+        "tools"
+      ],
+      "summary": "人が同じ場所に長く住むと、食べ物のかけらや身を隠せる場所を利用する動物もいる。東地中海沿岸の遺跡では、研究者がネズミの小さな歯を調べ、狩猟採集民が定住した場所で、人のそばに暮らす種類が増えたと考えた。農耕が広がる前から、人の暮らし方は周りの動物にも影響していた。",
+      "diagram": {
+        "title": "長く住む集落と、遺跡に残った歯",
+        "alt": "左に食べ物のある集落、右に遺跡に残った歯。",
+        "caption": "小さな歯の形を比べると、どんなネズミが集落のそばにいたかを調べられる。",
+        "src": "assets/images/stories/tools/story-180.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "米国科学アカデミー紀要：定住とハツカネズミ",
+          "url": "https://www.pnas.org/content/pnas/114/16/4099.full.pdf#page=1"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "neLO01g8Is0",
+          "label": "なぜ人類の公式ショート"
+        }
+      ]
     }
   ],
   "edges": [
@@ -6038,6 +6410,102 @@
       "label": "黒船が来る前にも、長崎では海を越えた貿易が続いていた。",
       "kind": "theme",
       "short": "黒船が来る前の海外貿易"
+    },
+    {
+      "id": 207,
+      "sourceId": 151,
+      "targetId": 169,
+      "label": "海と陸をつなぐ移動をたどる。",
+      "kind": "theme",
+      "short": "海と陸をつなぐ移動"
+    },
+    {
+      "id": 208,
+      "sourceId": 168,
+      "targetId": 170,
+      "label": "幕府と海外交易をたどる。",
+      "kind": "theme",
+      "short": "幕府と海外交易"
+    },
+    {
+      "id": 209,
+      "sourceId": 156,
+      "targetId": 171,
+      "label": "大西洋を航海するをたどる。",
+      "kind": "theme",
+      "short": "大西洋を航海する"
+    },
+    {
+      "id": 210,
+      "sourceId": 146,
+      "targetId": 172,
+      "label": "ローマ帝国の制度と暮らしをたどる。",
+      "kind": "theme",
+      "short": "ローマ帝国の制度と暮らし"
+    },
+    {
+      "id": 211,
+      "sourceId": 154,
+      "targetId": 173,
+      "label": "地中海に面した都市をたどる。",
+      "kind": "theme",
+      "short": "地中海に面した都市"
+    },
+    {
+      "id": 212,
+      "sourceId": 142,
+      "targetId": 174,
+      "label": "量と価値の基準をそろえるをたどる。",
+      "kind": "theme",
+      "short": "量と価値の基準をそろえる"
+    },
+    {
+      "id": 213,
+      "sourceId": 163,
+      "targetId": 175,
+      "label": "ことばを本で伝えるをたどる。",
+      "kind": "theme",
+      "short": "ことばを本で伝える"
+    },
+    {
+      "id": 214,
+      "sourceId": 141,
+      "targetId": 176,
+      "label": "異なる言語を記す文字をたどる。",
+      "kind": "theme",
+      "short": "異なる言語を記す文字"
+    },
+    {
+      "id": 215,
+      "sourceId": 148,
+      "targetId": 177,
+      "label": "古代エジプトの埋葬文化をたどる。",
+      "kind": "theme",
+      "short": "古代エジプトの埋葬文化"
+    },
+    {
+      "id": 216,
+      "sourceId": 155,
+      "targetId": 178,
+      "label": "農耕が広がり始めたころをたどる。",
+      "kind": "theme",
+      "short": "農耕が広がり始めたころ"
+    },
+    {
+      "id": 217,
+      "sourceId": 178,
+      "targetId": 179,
+      "label": "新石器時代の人の暮らしをたどる。",
+      "kind": "theme",
+      "short": "新石器時代の人の暮らし"
+    },
+    {
+      "id": 218,
+      "sourceId": 179,
+      "targetId": 180,
+      "label": "人の暮らしと動物の関わりをたどる。",
+      "kind": "theme",
+      "short": "人の暮らしと動物の関わり"
     }
   ],
   "categories": [

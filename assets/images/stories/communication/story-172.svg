@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>皇帝の布告と、広がる市民権</title>
+  <rect width="720" height="320" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec"><rect x="22" y="22" width="320" height="276" rx="20"/><rect x="378" y="22" width="320" height="276" rx="20"/></g>
+  <g fill="#563a2b" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="182" y="65">パピルスの布告</text><text x="538" y="65">各地の人びと</text>
+  </g>
+  <g transform="translate(52 98)"><path d="M55 25h151v110H55Z" fill="#e9ce9f" stroke="#a98053" stroke-width="4"/><path d="M55 19v124m151-124v124" stroke="#976847" stroke-width="9" stroke-linecap="round"/><path d="M75 52h108M75 70h84M75 88h108m-108 18h65" stroke="#a77950" stroke-width="4" stroke-linecap="round"/></g>
+  <g transform="translate(408 98)"><g stroke="#845d4b" stroke-width="3"><g fill="#deb286"><circle cx="65" cy="58" r="17"/><circle cx="130" cy="45" r="19"/><circle cx="196" cy="61" r="17"/></g><path d="M38 130v-20q0-30 27-30t27 30v20Z" fill="#b18c74"/><path d="M101 130v-23q0-34 29-34t29 34v23Z" fill="#7e9b89"/><path d="M169 130v-18q0-30 27-30t27 30v18Z" fill="#be9866"/></g></g>
+</svg>
