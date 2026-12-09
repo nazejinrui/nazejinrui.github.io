@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 218">
+  <rect width="460" height="218" rx="14" fill="#f7ead7"/>
+  <rect x="12" y="12" width="210" height="194" rx="10" fill="#fff7e7"/>
+  <rect x="238" y="12" width="210" height="194" rx="10" fill="#eef2e8"/>
+  <g stroke="#7f563b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="81" cy="99" r="48" fill="#d5a16c"/>
+    <path d="M38 77h86m-90 25h95m-86 25h77" fill="none"/>
+    <rect x="71" y="89" width="20" height="20" fill="#fff7e7"/>
+    <path d="m126 135 65-42 12 11-65 42-12-3z" fill="#ac7b50"/>
+    <path d="m126 135 12 1v10l-12-3z" fill="#e7bc86"/>
+    <path d="m258 105 30-21h133l-29 22z" fill="#d7ac76"/>
+    <path d="M258 105h134v22H258zm134 1 29-22v23l-29 20z" fill="#b28253"/>
+    <path d="m288 83 8-28 24 3 9 25m12 0 4-32 34 2 7 30" fill="#dcbf86"/>
+    <path d="m293 142 31-22m64 22 29-21" fill="none" stroke-width="6"/>
+    <circle cx="293" cy="142" r="23" fill="#ba8758"/>
+    <circle cx="388" cy="142" r="23" fill="#ba8758"/>
+    <path d="M285 142h16m79 0h16" fill="none"/>
+  </g>
+  <g fill="#4d372c" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    <text x="117" y="192">車輪と車軸</text><text x="343" y="192">荷車に付けると</text>
+  </g>
+</svg>
