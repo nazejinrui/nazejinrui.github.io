@@ -26,6 +26,11 @@
 - edges: 共通点は theme（点線）、資料で確認できる影響・伝播は influence（矢印）。short は短い見出し、label は詳しい説明です。
 - #story-20 のように URL の末尾に話の ID を付けると、その話の説明まで直接移動できます。
 
+## 人物紹介を書く
+
+- 紹介の一文目は、その人が何をしたかを具体的に。肩書き、用語の説明、別の人との比較は、行動を説明したあとに置きます。
+- 史料や伝承に基づく話は、行動と同じ文で「〜と伝わる」「〜と記録にある」と示します。誤解を防ぐために必要な補足だけを、本文の後ろに残します。
+
 ## ページ共通の案内部品
 
 別ページへの移動は a.guide-row、同じページで詳細や出典を開く場合は details.guide-fold と summary.guide-row を使います。どちらも guide-icon、guide-label、guide-end を共用し、並べるときは guide-grid を使います。例は person-archimedes.html と book-galois.html#afterword を参照。内容が静的なら JavaScript なしでも使えます。
