@@ -306,6 +306,9 @@ function drawControls(){
   const search=$("story-search");if(search.value!==state.q)search.value=state.q;
   $("search-clear").hidden=!state.q;
   $("search-count").textContent=hasSearch()?matchingStories().length+"話":"";
+  const category=model.categories.find(c=>c.id===state.category);
+  $("article-directory-link").href=category?"stories/#"+encodeURIComponent(category.id):"stories/";
+  $("article-directory-label").textContent=category?category.label+"の記事一覧":"カテゴリ別の記事一覧";
   const cs=$("categories");cs.replaceChildren();
   for(const c of [{id:"all",label:"すべて"},...model.categories]){
     const b=bt(c.label,()=>{
