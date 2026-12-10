@@ -8,6 +8,7 @@ const categories = data.categories.filter(({ id }) => id !== "evolution" && id !
 const visibleCategories = new Map(categories.map(({ id, label }) => [id, label]));
 const published = data.nodes.filter(story => story.categories.some(id => visibleCategories.has(id)));
 const stories = new Map(published.map(story => [story.id, story]));
+const readingRoutes = data.featured.filter(entry => entry.showRoute && stories.has(entry.route?.[0]));
 const checking = process.argv.includes("--check");
 const escape = value => String(value).replace(/[&<>"']/g, c => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -34,7 +35,7 @@ function render(story) {
   const canonical = site + pageURL(story);
   const categoryLinks = story.categories.filter(id => visibleCategories.has(id)).map(id =>
     `<a href="/stories/#${escape(id)}">${escape(visibleCategories.get(id))}</a>`);
-  const routes = data.featured.filter(entry => entry.showRoute && entry.route?.includes(story.id))
+  const routes = readingRoutes.filter(entry => entry.route.includes(story.id))
     .map(entry => {
       const steps = entry.route.map(id => stories.get(id)).filter(Boolean).map(step => {
         const title = escape(step.title.split("：")[0]);
@@ -155,8 +156,18 @@ function renderDirectory() {
     const entries = ordered.filter(story => story.categories.includes(id));
     return { id, label, entries };
   }).filter(({ entries }) => entries.length);
+  const routeLinks = readingRoutes.map(entry => card({
+    kind: "book", href: pageURL(stories.get(entry.route[0])), title: entry.label,
+    description: `${entry.route.filter(id => stories.has(id)).length}話`
+  }));
   return documentHTML("カテゴリ別の記事一覧 | なぜ人類", "人類の歴史マップの記事をカテゴリ別に年代順で読めます。", site + "/stories/", `
   <header class="person-hero"><h1>カテゴリ別の記事一覧</h1><p>${published.length}話</p></header>
+  <nav class="person-section" aria-labelledby="reading-routes">
+    <h2 id="reading-routes">テーマを順に読む</h2>
+    <div class="guide-grid">
+      ${routeLinks.join("\n      ")}
+    </div>
+  </nav>
   <div id="article-search" hidden>
     <div class="search-toolbar" role="search" aria-label="記事一覧を検索">
       <label for="article-query">記事を探す</label>
