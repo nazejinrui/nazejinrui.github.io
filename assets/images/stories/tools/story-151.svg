@@ -2,12 +2,22 @@
   <rect width="460" height="200" rx="14" fill="#f7ead7"/>
   <rect x="12" y="12" width="210" height="176" rx="10" fill="#eaf0e7"/>
   <rect x="238" y="12" width="210" height="176" rx="10" fill="#eaf0e7"/>
+  <defs>
+    <g id="rower" stroke="#684e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-8 16q5-9 13-6l5 17H-8Z" fill="#ded2ad"/>
+      <path d="M3 15l5 5 8 1" fill="none" stroke="#a67957" stroke-width="4"/>
+      <circle cx="1" cy="4" r="6" fill="#b78360"/>
+      <path d="M-5 3q1-8 7-7 5 1 5 6Z" fill="#654939"/>
+    </g>
+  </defs>
+  <use href="#rower" x="58" y="64"/><use href="#rower" x="81" y="64"/><use href="#rower" x="106" y="64"/><use href="#rower" x="130" y="62"/><use href="#rower" x="153" y="61"/>
+  <use href="#rower" x="377" y="61"/>
   <g fill="#ae8058" stroke="#785843" stroke-width="3" stroke-linejoin="round">
     <path d="M38 92q62 7 157-5l-21 29-98 7z"/>
     <path d="M263 92q62 7 157-5l-21 29-98 7z"/>
   </g>
-  <path d="m73 96-17 44m40-43-10 47m36-48-4 48m29-51 3 47m19-49 12 43" stroke="#785843" stroke-width="3" stroke-linecap="round"/>
+  <path d="m74 85-18 55m41-55-11 59m36-59-4 59m28-61 4 57m19-58 12 52" stroke="#785843" stroke-width="3" stroke-linecap="round"/>
   <path d="M340 32v65m-29-58 70 2q-11 24-6 42l-63-1q4-20-1-43z" fill="#e6c58b" stroke="#785843" stroke-width="3"/>
   <path d="M250 54h40m-8-7 8 7-8 7m-32 9h35" stroke="#73998f" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle"><text x="117" y="168">櫂でこぐ船</text><text x="343" y="168">帆で進む船</text></g>
+  <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle"><text x="117" y="168">みんなでこぐ船</text><text x="343" y="168">帆で風を受ける船</text></g>
 </svg>
