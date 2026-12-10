@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <title>食品の入ったガラス容器と、保存法を伝えた本</title>
+  <rect width="720" height="330" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec"><rect x="22" y="22" width="326" height="286" rx="20"/><rect x="372" y="22" width="326" height="286" rx="20"/></g>
+  <g fill="#56392a" font-family="sans-serif" font-weight="bold" font-size="23" text-anchor="middle">
+    <text x="185" y="65">食べ物をガラス容器に</text>
+    <text x="535" y="65">やり方を本で伝える</text>
+  </g>
+  <ellipse cx="186" cy="270" rx="98" ry="10" fill="#e1c7a2"/>
+  <path d="M158 128v29q-32 12-32 36v54q1 21 23 21h75q22 0 23-21v-54q0-24-31-36v-29Z" fill="#dce9d7" stroke="#738e84" stroke-width="4"/>
+  <path d="M137 192h99v52q0 13-13 13h-72q-14 0-14-13Z" fill="#edca84" fill-opacity=".7"/>
+  <g fill="#c98759" stroke="#a76947" stroke-width="2">
+    <ellipse cx="162" cy="217" rx="13" ry="10"/><ellipse cx="196" cy="226" rx="14" ry="11"/><ellipse cx="217" cy="207" rx="12" ry="9"/><ellipse cx="167" cy="242" rx="13" ry="9"/>
+  </g>
+  <path d="M158 120h58v24h-58Z" fill="#b68d63" stroke="#795642" stroke-width="4"/>
+  <path d="M150 166q-12 12-12 34" fill="none" stroke="#fffaf0" stroke-width="4" stroke-linecap="round"/>
+  <path transform="translate(-9)" d="M330 111l-36-1-39 13-24 17q-8 5-12 0-4-5 3-11l15-13-15 4q-8 1-9-6-1-5 7-9l32-14q16-5 39-5l39-4Z" fill="#d4a17d" stroke="#865e49" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M454 143q46-16 81 0 37-16 83 0v103q-50-7-83 11-35-18-81-11Z" fill="#987054" stroke="#73503e" stroke-width="4"/>
+  <path d="M457 135q47-14 78 4 36-18 80-4v100q-46-5-80 12-30-17-78-12Z" fill="#f7e4b8" stroke="#a77a53" stroke-width="3"/>
+  <path d="M535 143v102m-62-82q29-5 46 3m-46 15q29-5 46 4m-46 15q29-5 46 4m34-38q21-7 44-5m-44 22q21-7 44-5m-44 22q21-7 44-5" fill="none" stroke="#a77a53" stroke-width="3"/>
+  <text x="535" y="291" fill="#56392a" font-family="sans-serif" font-weight="bold" font-size="20" text-anchor="middle">1810年</text>
+</svg>
