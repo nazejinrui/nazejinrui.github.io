@@ -2,11 +2,19 @@
   <rect width="460" height="208" rx="14" fill="#f7ead7"/>
   <path d="M175 95V30h238v132H175v-55" fill="#4d5663" stroke="#766c60" stroke-width="6"/>
   <path d="M392 39v114" stroke="#e4ddc7" stroke-width="8"/>
-  <circle cx="67" cy="79" r="9" fill="#b96a54"/><circle cx="67" cy="123" r="9" fill="#75a491"/>
-  <path d="m77 79 98 22 213 48" fill="none" stroke="#e4a081" stroke-width="3"/>
-  <path d="m77 123 98-22 213-48" fill="none" stroke="#9ed6ba" stroke-width="3"/>
+  <defs>
+    <g id="lamp">
+      <path d="M-20 19q14-12 33-7l10-6-2 10q-9 11-25 11-14 0-16-8Z" fill="#b78759" stroke="#765740" stroke-width="2.5"/>
+      <path d="M0 9q1-8 4-8" fill="none" stroke="#685241" stroke-width="2"/>
+      <path d="M3 4Q-5-1 4-15q9 10 3 17Z" fill="currentColor" stroke="#74553f" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <use href="#lamp" x="63" y="81" color="#d98c6a"/>
+  <use href="#lamp" x="63" y="125" color="#8bb9a1"/>
+  <path d="M67 77 175 101 388 149" fill="none" stroke="#e4a081" stroke-width="3"/>
+  <path d="M67 125 175 101 388 53" fill="none" stroke="#9ed6ba" stroke-width="3"/>
   <circle cx="390" cy="149" r="5" fill="#b96a54"/><circle cx="390" cy="53" r="5" fill="#75a491"/>
   <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">
-    <text x="70" y="185">外の光</text><text x="175" y="185">小さな穴</text><text x="390" y="185">向かいの壁</text>
+    <text x="70" y="185">外の灯り</text><text x="175" y="185">小さな穴</text><text x="390" y="185">向かいの壁</text>
   </g>
 </svg>
