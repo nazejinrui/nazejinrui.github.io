@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <title>炉に残った焦げかすと、平たいパンの想像図</title>
+  <rect width="720" height="330" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec">
+    <rect x="22" y="22" width="326" height="286" rx="20"/>
+    <rect x="372" y="22" width="326" height="286" rx="20"/>
+  </g>
+  <g font-family="sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#523928">
+    <text x="185" y="65">炉に残った焦げかす</text>
+    <text x="535" y="65">平たいパンの想像図</text>
+  </g>
+  <ellipse cx="185" cy="227" rx="121" ry="44" fill="#ccb08c"/>
+  <ellipse cx="180" cy="199" rx="104" ry="52" fill="#a68f7b" stroke="#7e6553" stroke-width="4" stroke-dasharray="15 6"/>
+  <ellipse cx="180" cy="199" rx="84" ry="38" fill="#77665a"/>
+  <path d="M137 199l11-15 13-2 9 9-5 15-20 4Zm37 11 13-16 10 3 9 11-4 11-23 3Zm37-24 11-10 17 6-4 14-17 4Z" fill="#483a34" stroke="#352a25" stroke-width="3"/>
+  <path d="M176 150l12 33m-20-7 20 7 7-20" fill="none" stroke="#f7dfae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M439 236q91 25 205-2" fill="none" stroke="#c9ab7f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M430 202q15-31 60-41 50-17 104-4 41 9 47 29 9 20-22 33-51 20-138 18-52-2-51-35Z" fill="#bf8250" stroke="#855637" stroke-width="4"/>
+  <path d="M431 198q15-28 61-39 53-17 102-3 45 10 46 30 1 13-24 23-53 17-129 14-47-1-56-25Z" fill="#e0ae6b" stroke="#9c663e" stroke-width="3"/>
+  <g fill="#ab743e">
+    <ellipse cx="481" cy="190" rx="5" ry="3"/><ellipse cx="504" cy="173" rx="7" ry="3"/><ellipse cx="521" cy="200" rx="5" ry="3"/><ellipse cx="563" cy="173" rx="7" ry="4"/><ellipse cx="598" cy="195" rx="6" ry="3"/><ellipse cx="554" cy="198" rx="3" ry="2"/>
+  </g>
+  <path d="M691 112l-42 18-30 22-19 13q-7 5-4 10 4 4 12 0l14-7-4 11q-3 6 3 8 6 2 8-4l11-16 20-9 31-10Z" fill="#cf9770" stroke="#875a43" stroke-width="3" stroke-linejoin="round"/>
+</svg>
