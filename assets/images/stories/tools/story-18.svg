@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320">
+  <title>金属缶と缶切り、二つの特許</title>
+  <defs>
+    <g id="can" stroke="#545c51" stroke-width="4">
+      <path d="M-50 0v85c0 29 100 29 100 0V0" fill="#acb6a5"/>
+      <path d="M-43 28v49m86-49v49" stroke="#d9ded0"/>
+      <ellipse rx="50" ry="17" fill="#d7dcd0"/>
+      <ellipse rx="41" ry="11" fill="none" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="680" height="320" rx="23" fill="#f8ecda"/>
+  <g fill="#fff9ed">
+    <rect x="20" y="20" width="250" height="280" rx="19"/>
+    <rect x="410" y="20" width="250" height="280" rx="19"/>
+  </g>
+  <use href="#can" x="145" y="142"/>
+  <use href="#can" x="521" y="142"/>
+  <g stroke="#574031" stroke-width="4" stroke-linejoin="round">
+    <path d="M503 125q15 3 29-9l16-12 15 14-23 16q-14 12-37 0Z" fill="#69766f"/>
+    <path d="M534 124q14-24 30-34l15-27 12 6-14 40-25 18-16 24q-4-17-2-27Z" fill="#aab5ab"/>
+    <path d="M574 69q4-18 12-26 6-6 14 0l5 6q4 5-2 12l-15 21Z" fill="#9d644a"/>
+    <path d="M514 144q10 4 22 1" fill="none"/>
+  </g>
+  <path d="M289 174h101m-13-12 13 12-13 12" fill="none" stroke="#4c7666" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="sans-serif" font-weight="700" text-anchor="middle" fill="#543d2f">
+    <g font-size="28"><text x="145" y="64">1810年</text><text x="535" y="64">1858年</text></g>
+    <g font-size="21"><text x="145" y="269">金属缶で食品を保存</text><text x="535" y="269">缶を開ける道具</text><text x="340" y="151">48年</text></g>
+  </g>
+</svg>

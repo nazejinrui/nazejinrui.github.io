@@ -314,6 +314,13 @@
       "era": "1855・1858年",
       "sortYear": 1855,
       "summary": "金属缶を含む保存容器のイギリスでの特許（1810年）と、アメリカの缶切り特許（1858年）を比べると48年。イギリスでは1855年に缶切りの特許があるため、どの特許を比べるかで年数は変わる。",
+      "diagram": {
+        "title": "缶が先、缶切りはあと",
+        "alt": "1810年の金属缶と1858年の缶切りを並べ、間を「48年」の矢印でつないだ図。",
+        "caption": "イギリスの食品保存の特許と、アメリカの缶切りの特許を比べると48年の差がある。",
+        "src": "assets/images/stories/tools/story-18.svg",
+        "note": "模式図"
+      },
       "categories": [
         "tools",
         "culture"
@@ -321,6 +328,10 @@
       "post": true,
       "place": "イギリス・アメリカ",
       "sources": [
+        {
+          "label": "1858年の米国特許：ウォーナーの缶切り",
+          "url": "https://patents.google.com/patent/US19063A/en"
+        },
         {
           "label": "米国国立公文書館：缶詰と特許",
           "url": "https://www.archives.gov/publications/prologue/2013/fall-winter/tin-cans-and-patents"
