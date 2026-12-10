@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>密封した金属缶と、それを運ぶ人</title>
+  <defs>
+    <g id="can" stroke="#59675e" stroke-width="4">
+      <path d="M-37 0v62q0 21 37 21t37-21V0" fill="#adb5a8"/>
+      <ellipse rx="37" ry="12" fill="#dce2d6"/>
+      <ellipse rx="27" ry="7" fill="none" stroke-width="2"/>
+      <path d="M26 17v40" stroke="#e2e7da" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="720" height="320" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec"><rect x="22" y="22" width="326" height="276" rx="20"/><rect x="372" y="22" width="326" height="276" rx="20"/></g>
+  <g fill="#56392a" font-family="sans-serif" font-weight="bold" font-size="23" text-anchor="middle">
+    <text x="185" y="65">金属缶も使える</text>
+    <text x="535" y="65">保存した食べ物を運ぶ</text>
+  </g>
+  <ellipse cx="165" cy="247" rx="95" ry="12" fill="#e3c9a2"/>
+  <use href="#can" transform="translate(165 114) scale(1.55)"/>
+  <path d="M303 129l-45-2-25 11-17 10q-8 4-11-2-2-5 4-9l19-15-12 3q-6 1-8-4-2-4 4-8l26-12 65 3Z" fill="#ca9875" stroke="#815c46" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M425 256h229" stroke="#bd9a72" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#735841" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M478 200l-9 55m29-55 12 55m-40 0h-13m53 0h16" fill="none" stroke-width="8"/>
+    <path d="M460 206l5-54q9-23 26-21 19 2 25 22l-5 53Z" fill="#769085"/>
+    <circle cx="486" cy="111" r="16" fill="#ca9875"/>
+    <path d="M469 111q-4-19 16-21 18 0 20 14-12 2-20-6-7 11-16 13Z" fill="#745646"/>
+    <path d="M540 168h85v50h-85Z" fill="#bb8d5d"/>
+    <path d="M545 180h75m-75 13h75m-75 13h75" stroke="#8e6949" stroke-width="2.5"/>
+    <path d="M501 150l19 31 25 8m-28-26 14 12 13 3" fill="none" stroke="#ca9875" stroke-width="8"/>
+  </g>
+  <use href="#can" transform="translate(563 152) scale(.33)"/>
+  <use href="#can" transform="translate(598 150) scale(.37)"/>
+</svg>
