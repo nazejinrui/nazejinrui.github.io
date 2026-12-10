@@ -1,10 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
-  <title>人とネコ、近くに残った二つの埋葬</title>
-  <rect width="720" height="320" rx="24" fill="#f8edda"/>
-  <g fill="#fff9ec"><rect x="22" y="22" width="320" height="276" rx="20"/><rect x="378" y="22" width="320" height="276" rx="20"/></g>
-  <g fill="#563a2b" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
-    <text x="182" y="65">人の埋葬</text><text x="538" y="65">ネコの埋葬</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <title>すぐそばで見つかった人の墓とネコの骨</title>
+  <rect width="720" height="330" rx="24" fill="#f8edda"/>
+  <rect x="22" y="22" width="676" height="286" rx="20" fill="#fff9ec"/>
+  <path d="M59 125q16-24 39-24h520q25 0 43 25v112q-17 27-43 27H100q-24 0-41-24Z" fill="#edd4ab"/>
+  <ellipse cx="246" cy="182" rx="149" ry="65" fill="#b98b67" stroke="#a47756" stroke-width="3"/>
+  <ellipse cx="527" cy="192" rx="77" ry="42" fill="#b98b67" stroke="#a47756" stroke-width="3"/>
+  <g stroke="#fff0ce" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="149" cy="174" r="17" fill="#f6e7c8" stroke="#8b6348" stroke-width="3"/>
+    <path d="M169 178q36 6 77 12l30-4m-92-15 28-16 36 11m-63 15 32 19 32-5m23-8 43-24 39 14m-80 15 44 20 33-12"/>
+    <path d="M193 170l-2 16m14-14-2 17m14-16-2 19m14-17-2 18" stroke-width="3"/>
   </g>
-  <g transform="translate(52 98)"><ellipse cx="130" cy="86" rx="103" ry="57" fill="#d7ad86"/><circle cx="88" cy="81" r="14" fill="#f0ddbc" stroke="#a78361" stroke-width="3"/><path d="m105 82 42 11 18-15m-47 7 9 24 20 2m-42-28 31-9 22 4" fill="none" stroke="#f0ddbc" stroke-width="7" stroke-linecap="round"/></g>
-  <g transform="translate(408 98)"><ellipse cx="130" cy="86" rx="103" ry="57" fill="#d7ad86"/><path d="M76 87 74 63l18 10 15-7-2 20q17 9 29 1 31-11 38 12 30 13 36-12" fill="none" stroke="#8e674b" stroke-width="6" stroke-linecap="round"/><path d="M83 94q14 10 28 0l20 7 29 7" fill="none" stroke="#f0ddbc" stroke-width="6" stroke-linecap="round"/></g>
+  <g stroke="#fff0ce" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M480 185l-5-13 11 6 11-6-3 13q-7 11-14 0Z" fill="#fff0ce"/>
+    <path d="M497 188q27-12 46 1 9 5 18 2 13-5 15-14m-71 10-2 13-14 6m39-17 7 14-11 5m12-21 12 9-5 13"/>
+    <path d="M507 187l7 10m1-14 8 11" stroke-width="2"/>
+  </g>
+  <path d="M400 183h38m-31-7-7 7 7 7m24-14 7 7-7 7" fill="none" stroke="#72533b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#563a2b" font-family="sans-serif" font-weight="700" text-anchor="middle">
+    <text x="247" y="70" font-size="26">人の墓</text>
+    <text x="530" y="70" font-size="26">ネコの墓</text>
+    <text x="419" y="294" font-size="21">すぐそばで見つかった</text>
+  </g>
 </svg>
