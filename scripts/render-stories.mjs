@@ -121,7 +121,7 @@ function renderDirectory() {
   <div id="article-search" hidden>
     <div class="search-toolbar" role="search" aria-label="記事一覧を検索">
       <label for="article-query">記事を探す</label>
-      <input id="article-query" type="search" maxlength="100">
+      <input id="article-query" type="search" maxlength="100" placeholder="話の題名・場所・人物">
       <span id="article-count" role="status"></span>
     </div>
   </div>
@@ -131,10 +131,16 @@ function renderDirectory() {
   ${sections.map(({ id, label, entries }) => `<section id="${id}" class="person-sections">
     <h2>${escape(label)}（<span data-category-count>${entries.length}</span>話）</h2>
     <ul class="guide-list">
-      ${entries.map(story => `<li>${card({ kind: "book", href: pageURL(story), title: story.title, description: [story.era, story.place].filter(Boolean).join(" ・ ") })}</li>`).join("\n      ")}
+      ${entries.map(story => {
+        const names = (data.peopleByStory[story.id] ?? []).map(slug => data.peopleCards[slug].n).join(" ");
+        return `<li${names ? ` data-people="${escape(names)}"` : ""}>${card({
+          kind: "book", href: pageURL(story), title: story.title,
+          description: [story.era, story.place].filter(Boolean).join(" ・ ")
+        })}</li>`;
+      }).join("\n      ")}
     </ul>
   </section>`).join("\n  ")}
-  <script src="/assets/js/story-directory.js?v=2" defer></script>`);
+  <script src="/assets/js/story-directory.js?v=3" defer></script>`);
 }
 
 function output(file, content) {

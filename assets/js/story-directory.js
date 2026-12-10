@@ -12,7 +12,7 @@ const sections = Array.from(document.querySelectorAll("main section[id]"), secti
   entries: Array.from(section.querySelectorAll("li"), row => ({
     row,
     path: row.querySelector("a").pathname,
-    text: normalize(row.textContent)
+    text: normalize(row.textContent + " " + (row.dataset.people ?? ""))
   }))
 }));
 
