@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
-  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 316">
+  <rect width="460" height="316" rx="14" fill="#f7ead7"/>
   <rect x="16" y="16" width="175" height="168" rx="12" fill="#e9d0ad"/>
   <rect x="269" y="16" width="175" height="168" rx="12" fill="#e9d0ad"/>
   <g fill="none" stroke="#795542" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
@@ -10,4 +10,11 @@
   <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
     <text x="104" y="155">アレフ</text><text x="357" y="155">アルファ</text>
   </g>
+  <rect x="16" y="196" width="428" height="104" rx="12" fill="#c7deda"/>
+  <path d="M17 222h63l26 18-18 21H17Zm426 4h-69l-19 17 16 21h72Z" fill="#d9bc8e"/>
+  <path d="M42 234v-14h20v14h12v14H37v-14Zm347 5v-18h18v13h17v14h-46v-9Z" fill="#ae815d" stroke="#8c624a" stroke-width="2"/>
+  <path d="M114 263h42m-11-7 11 7-11 7m154-7h42m-11-7 11 7-11 7" fill="none" stroke="#5b8981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 253q54 5 106-4l-14 22h-68Z" fill="#ac7c58" stroke="#795542" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M225 210v44m-2-39-39 30h39Z" fill="#f2dfac" stroke="#795542" stroke-width="3"/>
+  <text x="230" y="291" text-anchor="middle" fill="#405f58" font-family="sans-serif" font-size="17" font-weight="bold">地中海の港を通じて伝わる</text>
 </svg>
