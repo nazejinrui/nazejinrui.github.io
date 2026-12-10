@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 457">
   <title>ラエトリの裸足の足跡とアポロ11号の靴跡</title>
-  <rect width="720" height="330" rx="24" fill="#f8edda"/>
+  <rect width="720" height="457" rx="24" fill="#f8edda"/>
   <rect x="22" y="25" width="326" height="280" rx="20" fill="#ead1ac"/>
   <rect x="372" y="25" width="326" height="280" rx="20" fill="#d5d1ca"/>
   <g font-family="sans-serif" text-anchor="middle" fill="#49392c">
@@ -18,4 +18,4 @@
     <path d="M487 251q-7-48-5-88 0-45 54-45t55 45q3 46-7 90-5 27-48 27t-49-29Z" fill="#88827b" stroke="#6f6962" stroke-width="5"/>
     <path d="M503 147q30-8 65 0m-73 18q38-8 80 0m-80 19q39-7 81 0m-80 19q40-5 79 0m-77 19q37-4 75 0m-72 18q34-4 68 0m-63 18q25-4 58 0" fill="none" stroke="#cdc7bc" stroke-width="6" stroke-linecap="round"/>
   </g>
-</svg>
+<g font-family="sans-serif" font-size="20" font-weight="bold" fill="#49392c"><rect x="22" y="320" width="326" height="115" rx="16" fill="#ead1ac"/><rect x="372" y="320" width="326" height="115" rx="16" fill="#d5d1ca"/><path d="M48 408h92" stroke="#9d775a" stroke-width="4" stroke-linecap="round"/><path d="M69 342h26l1 27q5 8 22 11 13 2 13 9-1 8-20 8H72q-9-1-9-10l7-21Z" fill="#b98a68" stroke="#7c5d47" stroke-width="3" stroke-linejoin="round"/><path d="M397 408h92" stroke="#88827b" stroke-width="4" stroke-linecap="round"/><path d="M419 340h29v29l23 10q9 4 9 13v7h-65v-16Z" fill="#eee9dd" stroke="#6f6962" stroke-width="3" stroke-linejoin="round"/><path d="M415 391h65m-57 2v6m10-6v6m10-6v6m10-6v6m10-6v6m10-6v6" stroke="#6f6962" stroke-width="3"/><text x="155" y="375">裸足で歩いた跡</text><text x="504" y="375">宇宙靴で歩いた跡</text><text x="155" y="407" font-size="16">湿った火山灰に</text><text x="504" y="407" font-size="16">月面の細かい土に</text></g></svg>
