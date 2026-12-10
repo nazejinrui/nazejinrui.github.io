@@ -140,7 +140,7 @@ function renderDirectory() {
       }).join("\n      ")}
     </ul>
   </section>`).join("\n  ")}
-  <script src="/assets/js/story-directory.js?v=3" defer></script>`);
+  <script src="/assets/js/story-directory.js?v=4" defer></script>`);
 }
 
 function output(file, content) {

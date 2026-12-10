@@ -37,5 +37,19 @@ function filterArticles() {
 }
 
 search.hidden = false;
-query.addEventListener("input", filterArticles);
-window.addEventListener("pageshow", filterArticles);
+function restoreQuery() {
+  query.value = (new URLSearchParams(location.search).get("q") ?? "").slice(0, query.maxLength);
+  filterArticles();
+}
+
+query.addEventListener("input", () => {
+  const url = new URL(location.href);
+  const value = query.value.trim();
+  if (value) url.searchParams.set("q", value);
+  else url.searchParams.delete("q");
+  history.replaceState(history.state, "", url);
+  filterArticles();
+});
+window.addEventListener("pageshow", restoreQuery);
+window.addEventListener("popstate", restoreQuery);
+restoreQuery();
