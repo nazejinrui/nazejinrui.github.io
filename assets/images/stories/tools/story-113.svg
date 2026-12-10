@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 385">
   <defs>
     <linearGradient id="glass" x2="0" y2="1">
       <stop stop-color="#f0fbf5"/><stop offset="1" stop-color="#aad4ce"/>
     </linearGradient>
   </defs>
-  <rect width="540" height="240" rx="16" fill="#f8eacf"/>
+  <rect width="540" height="385" rx="16" fill="#f8eacf"/>
   <ellipse cx="270" cy="208" rx="209" ry="16" fill="#bd8b5f" opacity=".23"/>
   <g stroke-linecap="round" stroke-linejoin="round">
     <path d="M79 68q104-29 191 20 87-49 191-20l23 128q-115-23-214 17-99-40-214-17z" fill="#965d49" stroke="#6e4836" stroke-width="4"/>
@@ -17,5 +17,20 @@
       <path d="M-90 29q6-12 20-15m116 15q6-12 20-15" fill="none" stroke="#fff" stroke-width="4" opacity=".85"/>
       <circle cx="0" cy="5" r="6" fill="#e7b97b" stroke="#603f32" stroke-width="2"/>
     </g>
+  </g>
+  <rect x="18" y="245" width="504" height="122" rx="14" fill="#fff6df"/>
+  <g transform="translate(36 249)" stroke="#71503c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 108v-9q2-27 34-37l30 5 22 18v23Z" fill="#788d7b"/>
+    <path d="M37 49q-1-28 27-30 25 1 31 20l1 13 11 10-13 4-6 14-22-3-17-13Z" fill="#d0a07a"/>
+    <path d="M35 45q-2-20 15-28 30-16 45 14l-25-4q-12 15-35 18Z" fill="#7c5a45"/>
+    <path d="M83 49h4" fill="none"/>
+    <ellipse cx="97" cy="55" rx="9" ry="11" fill="#b7d9d0" fill-opacity=".65"/>
+    <path d="m97 44 12-3 5 7" fill="none"/>
+    <path d="M82 99l18-16 4-19q3-6 7-3l-1 12 8-22q3-5 7-3l-3 19-6 15-18 22Z" fill="#d0a07a"/>
+    <path d="M126 95q22-7 39 1 15-14 37-11l-13 24q-21-2-37 4-16-5-33-3Z" fill="#fff9e9"/>
+  </g>
+  <g fill="#563a2b" font-family="sans-serif" font-weight="bold">
+    <text x="263" y="290" font-size="23">手で眼鏡を支える</text>
+    <text x="263" y="325" font-size="20">本の小さな字を読む</text>
   </g>
 </svg>
