@@ -124,12 +124,12 @@ function renderDirectory() {
     ${sections.map(({ id, label }) => `<a href="#${id}">${escape(label)}</a>`).join("\n    ")}
   </nav>
   ${sections.map(({ id, label, entries }) => `<section id="${id}" class="person-sections">
-    <h2>${escape(label)}（${entries.length}話）</h2>
+    <h2>${escape(label)}（<span data-category-count>${entries.length}</span>話）</h2>
     <ul class="guide-list">
-      ${entries.map(story => `<li>${card({ kind: "book", href: pageURL(story), title: story.title, description: story.era })}</li>`).join("\n      ")}
+      ${entries.map(story => `<li>${card({ kind: "book", href: pageURL(story), title: story.title, description: [story.era, story.place].filter(Boolean).join(" ・ ") })}</li>`).join("\n      ")}
     </ul>
   </section>`).join("\n  ")}
-  <script src="/assets/js/story-directory.js" defer></script>`);
+  <script src="/assets/js/story-directory.js?v=2" defer></script>`);
 }
 
 function output(file, content) {

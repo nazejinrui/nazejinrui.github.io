@@ -8,6 +8,7 @@ const normalize = value => value.normalize("NFKC").toLowerCase()
 const sections = Array.from(document.querySelectorAll("main section[id]"), section => ({
   section,
   tab: document.querySelector(`nav[aria-label="カテゴリ"] a[href="#${section.id}"]`),
+  total: section.querySelector("[data-category-count]"),
   entries: Array.from(section.querySelectorAll("li"), row => ({
     row,
     path: row.querySelector("a").pathname,
@@ -18,18 +19,19 @@ const sections = Array.from(document.querySelectorAll("main section[id]"), secti
 function filterArticles() {
   const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
   const matches = new Set();
-  for (const { section, tab, entries } of sections) {
-    let any = false;
+  for (const { section, tab, total, entries } of sections) {
+    let visibleCount = 0;
     for (const { row, path, text } of entries) {
       const visible = words.every(word => text.includes(word));
       row.hidden = !visible;
       if (visible) {
-        any = true;
+        visibleCount++;
         matches.add(path);
       }
     }
-    section.hidden = !any;
-    tab.hidden = !any;
+    total.textContent = visibleCount;
+    section.hidden = visibleCount === 0;
+    tab.hidden = visibleCount === 0;
   }
   count.textContent = words.length ? (matches.size ? `${matches.size}話が見つかりました` : "記事が見つかりませんでした") : "";
 }
