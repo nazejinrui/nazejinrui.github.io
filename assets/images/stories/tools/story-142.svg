@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
-  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 304">
+  <rect width="460" height="304" rx="14" fill="#f7ead7"/>
   <rect x="12" y="12" width="210" height="180" rx="10" fill="#fff8e9"/>
   <rect x="238" y="12" width="210" height="180" rx="10" fill="#efe6d2"/>
   <g stroke="#816048" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
@@ -13,4 +13,12 @@
   <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
     <text x="117" y="173">重さを量る</text><text x="343" y="173">しるしを打った硬貨</text>
   </g>
+  <rect x="12" y="204" width="436" height="88" rx="10" fill="#fff8e9"/>
+  <g stroke="#876047" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M30 267l39-15 44 7 34-8q10-2 11 5 0 4-8 8l-40 13-38-6-42 12Z" fill="#cb9874"/>
+    <path d="M207 219l-47 7-26 9-16 11q-5 4-1 8 3 3 9 1l13-6-4 8q-1 5 4 6 4 0 7-5l11-12 50-8Z" fill="#d8ae8b"/>
+    <ellipse cx="115" cy="252" rx="11" ry="6" fill="#d7b276"/>
+    <path d="m111 251 6-2 3 4-6 2Z" fill="none" stroke-width="1.4"/>
+  </g>
+  <text x="245" y="255" fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700">取引で硬貨を渡す</text>
 </svg>
