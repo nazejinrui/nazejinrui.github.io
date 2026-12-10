@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" role="img" aria-label="高さ3、底辺4、斜辺5の直角三角形。3かける3と4かける4を足すと5かける5になる。">
+<rect width="380" height="170" rx="14" fill="#faf0e2"/>
+<path d="M79 38v96h128Z" fill="#edd7a8" stroke="#9b5d45" stroke-width="3" stroke-linejoin="round"/>
+<path d="M79 121h13v13" fill="none" stroke="#76503e" stroke-width="2"/>
+<text x="59" y="86" text-anchor="middle" fill="#52372c" font-size="22" font-family="system-ui,sans-serif">3</text>
+<text x="141" y="159" text-anchor="middle" fill="#52372c" font-size="22" font-family="system-ui,sans-serif">4</text>
+<text x="155" y="77" text-anchor="middle" fill="#52372c" font-size="22" font-family="system-ui,sans-serif">5</text>
+<text x="278" y="70" text-anchor="middle" fill="#52372c" font-size="15" font-family="system-ui,sans-serif">3×3 ＋ 4×4</text>
+<text x="278" y="107" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">＝ 5×5</text>
+</svg>

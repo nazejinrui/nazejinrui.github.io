@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="線の両端を中心に同じ半径の円を描き、交点を結ぶと正三角形になる">
+<rect width="380" height="160" rx="16" fill="#fbf2e4"/>
+<g font-family="system-ui, sans-serif" fill="#463528" text-anchor="middle">
+<circle cx='154' cy='96' r='60' fill='none' stroke='#c57751' stroke-width='2' stroke-dasharray='4 4'/>
+<circle cx='214' cy='96' r='60' fill='none' stroke='#64968d' stroke-width='2' stroke-dasharray='4 4'/>
+<path d='M154 96L184 44.04L214 96Z' fill='#ffe1a290' stroke='#695243' stroke-width='3'/>
+<path d='M164 67l8 5m23 0 8-5m-19 25v8' stroke='#695243' stroke-width='2'/>
+<g fill='#695243'>
+<circle cx='154' cy='96' r='4'/>
+<circle cx='214' cy='96' r='4'/>
+<circle cx='184' cy='44.04' r='4'/>
+</g>
+<text x='303' y='69' font-size='13'>3つの辺が</text>
+<text x='303' y='89' font-size='13'>同じ長さ！</text>
+</g>
+</svg>

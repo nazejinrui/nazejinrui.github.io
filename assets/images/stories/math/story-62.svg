@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="測った値が4・6の例。予想4の面積は0と4、予想5の面積は1と1">
+<rect width="380" height="160" rx="16" fill="#fbf2e4"/>
+<g font-family="system-ui, sans-serif" fill="#463528" text-anchor="middle">
+<text x='190' y='23' font-size='14'>測った値：4 と 6</text>
+<rect x='23' y='36' width='158' height='111' rx='9' fill='#f8e0c9'/>
+<rect x='199' y='36' width='158' height='111' rx='9' fill='#dceade'/>
+<text x='102' y='56' font-size='14'>予想が 4 なら</text>
+<text x='278' y='56' font-size='14'>予想が 5 なら</text>
+<text x='69' y='92' font-size='13'>0</text>
+<rect x='102' y='68' width='42' height='42' fill='#efb07b' stroke='#8e6040'/>
+<path d='M123 68v42m-21-21h42' stroke='#8e6040'/>
+<rect x='242' y='79' width='21' height='21' fill='#a9cdb6' stroke='#517960'/>
+<rect x='293' y='79' width='21' height='21' fill='#a9cdb6' stroke='#517960'/>
+<text x='102' y='134' font-size='14'>0＋4＝4</text>
+<text x='278' y='134' font-size='14'>1＋1＝2</text>
+</g>
+</svg>

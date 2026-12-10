@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 164" role="img" aria-label="1、1、2、3、5、8、13。5と8を足すと13。">
+<rect width="380" height="164" rx="12" fill="#faf0e2"/>
+<g fill="#eed5af">
+<rect x="12" y="45" width="43" height="44" rx="8"/>
+<rect x="63" y="45" width="43" height="44" rx="8"/>
+<rect x="114" y="45" width="43" height="44" rx="8"/>
+<rect x="165" y="45" width="43" height="44" rx="8"/>
+</g>
+<g fill="#d9e1cb">
+<rect x="216" y="45" width="43" height="44" rx="8"/>
+<rect x="267" y="45" width="43" height="44" rx="8"/>
+</g>
+<rect x="318" y="45" width="49" height="44" rx="8" fill="#ba7354"/>
+<g text-anchor="middle" font-size="19" fill="#51372c">
+<text x="33" y="73">1</text>
+<text x="84" y="73">1</text>
+<text x="135" y="73">2</text>
+<text x="186" y="73">3</text>
+<text x="237" y="73">5</text>
+<text x="288" y="73">8</text>
+<text x="342" y="73" fill="#fff9ed">13</text>
+<text x="290" y="124">5 ＋ 8 ＝ 13</text>
+</g>
+</svg>

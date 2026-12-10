@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="407は百が4、十が0、一が7。0は十の位に何もないことを示す。">
+<rect x="0" y="0" width="380" height="160" rx="8" fill="#faf0e2"/>
+<rect x="30" y="38" width="88" height="66" rx="8" fill="#eed6ae"/>
+<text x="74" y="29" text-anchor="middle" fill="#54372b" font-size="15" font-family="system-ui,sans-serif">百のくらい</text>
+<text x="74" y="80" text-anchor="middle" fill="#54372b" font-size="31" font-family="system-ui,sans-serif">4</text>
+<rect x="148" y="38" width="88" height="66" rx="8" fill="#d6e0cd"/>
+<text x="192" y="29" text-anchor="middle" fill="#54372b" font-size="15" font-family="system-ui,sans-serif">十のくらい</text>
+<text x="192" y="80" text-anchor="middle" fill="#54372b" font-size="31" font-family="system-ui,sans-serif">0</text>
+<rect x="266" y="38" width="88" height="66" rx="8" fill="#eed6ae"/>
+<text x="310" y="29" text-anchor="middle" fill="#54372b" font-size="15" font-family="system-ui,sans-serif">一のくらい</text>
+<text x="310" y="80" text-anchor="middle" fill="#54372b" font-size="31" font-family="system-ui,sans-serif">7</text>
+<text x="190" y="137" text-anchor="middle" fill="#54372b" font-size="15" font-family="system-ui,sans-serif">400 ＋ 0 ＋ 7</text>
+</svg>

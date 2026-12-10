@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="円を内接する六角形と外接する六角形ではさむ">
+<rect width="380" height="160" rx="16" fill="#fbf2e4"/>
+<g font-family="system-ui, sans-serif" fill="#463528" text-anchor="middle">
+<polygon points="176,20 228,50 228,110 176,140 124,110 124,50" fill="none" stroke="#ad7559" stroke-width="3"/>
+<circle cx="176" cy="80" r="52" fill="none" stroke="#51476f" stroke-width="3"/>
+<polygon points="176,28 221,54 221,106 176,132 131,106 131,54" fill="none" stroke="#388174" stroke-width="2"/>
+<path d="M102 48h25m130 61h-39" stroke="#97775e" stroke-width="2"/>
+<text x="77" y="45" font-size="14">外側</text>
+<text x="280" y="108" font-size="14">内側</text>
+<text x="65" y="142" font-size="12">図は六角形</text>
+</g>
+</svg>

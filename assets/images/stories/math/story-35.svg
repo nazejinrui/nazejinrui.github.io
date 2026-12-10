@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="同じ角度で大きさの違う3枚の扇形。資料の実測値ではない作例">
+<rect width="380" height="160" rx="16" fill="#fbf2e4"/>
+<g font-family="system-ui, sans-serif" fill="#463528" text-anchor="middle">
+<g transform='translate(103 103)' stroke='#775647' stroke-width='1.5'>
+<path d='M0 0L0 -34A34 34 0 0 1 29.445 17Z' fill='#799eaf'/>
+<path d='M0 0L46.765 27A54 54 0 0 1 -46.765 27Z' fill='#799eaf'/>
+<path d='M0 0L-62.354 36A72 72 0 0 1 0 -72Z' fill='#799eaf'/>
+</g>
+<text x='264' y='65' font-size='15'>ひと月に1枚</text>
+<text x='264' y='90' font-size='15'>面積が広いほど多い</text>
+</g>
+</svg>

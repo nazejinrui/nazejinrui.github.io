@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="座標の図。原点と右1上2、右2上4を結ぶ直線。現代の例は y=2x。">
+<rect x="0" y="0" width="380" height="160" rx="8" fill="#faf0e2"/>
+<g stroke="#ddc5a6" stroke-width="1">
+<path d="M50 27v105M50 27h126"/>
+<path d="M71 27v105M50 48h126"/>
+<path d="M92 27v105M50 69h126"/>
+<path d="M113 27v105M50 90h126"/>
+<path d="M134 27v105M50 111h126"/>
+</g>
+<path d="M176 132H50V19" fill="none" stroke="#795946" stroke-width="2"/>
+<path d="M50 132l56-112" stroke="#a75c46" stroke-width="3"/>
+<g fill="#5b7659">
+<circle cx="71" cy="90" r="4"/>
+<circle cx="92" cy="48" r="4"/>
+</g>
+<text x="236" y="60" text-anchor="middle" fill="#54372b" font-size="18" font-family="system-ui,sans-serif">右に1 → 上に2</text>
+<text x="236" y="94" text-anchor="middle" fill="#54372b" font-size="18" font-family="system-ui,sans-serif">右に2 → 上に4</text>
+<text x="236" y="132" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">式で書くと y＝2x</text>
+</svg>

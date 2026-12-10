@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" role="img" aria-label="外側に丸い印が3つと長い印が3つ。中には丸い駒3つと棒の形の駒3つ。">
+<rect width="380" height="170" rx="14" fill="#faf0e2"/>
+<circle cx="88" cy="77" r="50" fill="#d79b70" stroke="#a46e48" stroke-width="2"/>
+<path d="M242 78a50 50 0 1 1 100 0a50 50 0 1 1-100 0Z" fill="#f0c8a2" stroke="#a46e48" stroke-width="4" stroke-dasharray="5 3"/>
+<circle cx="66" cy="64" r="5" fill="none" stroke="#75492f" stroke-width="2"/>
+<path d="M66 83v14" stroke="#75492f" stroke-width="3" stroke-linecap="round"/>
+<circle cx="270" cy="64" r="7" fill="#a96248"/>
+<rect x="266" y="83" width="8" height="20" rx="3" fill="#ac7755"/>
+<circle cx="88" cy="64" r="5" fill="none" stroke="#75492f" stroke-width="2"/>
+<path d="M88 83v14" stroke="#75492f" stroke-width="3" stroke-linecap="round"/>
+<circle cx="292" cy="64" r="7" fill="#a96248"/>
+<rect x="288" y="83" width="8" height="20" rx="3" fill="#ac7755"/>
+<circle cx="110" cy="64" r="5" fill="none" stroke="#75492f" stroke-width="2"/>
+<path d="M110 83v14" stroke="#75492f" stroke-width="3" stroke-linecap="round"/>
+<circle cx="314" cy="64" r="7" fill="#a96248"/>
+<rect x="310" y="83" width="8" height="20" rx="3" fill="#ac7755"/>
+<text x="191" y="83" text-anchor="middle" fill="#52372c" font-size="26" font-family="system-ui,sans-serif">→</text>
+<text x="88" y="149" text-anchor="middle" fill="#52372c" font-size="15" font-family="system-ui,sans-serif">そとの しるし</text>
+<text x="292" y="149" text-anchor="middle" fill="#52372c" font-size="15" font-family="system-ui,sans-serif">なかの こま</text>
+</svg>

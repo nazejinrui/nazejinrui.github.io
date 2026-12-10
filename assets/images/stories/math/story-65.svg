@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="四角たす三角は10。三角は4。四角たす4は10になる。">
+<rect width="380" height="160" rx="16" fill="#fbf2e4"/>
+<g font-family="system-ui, sans-serif" fill="#463528" text-anchor="middle">
+<rect x="30" y="39" width="132" height="62" rx="10" fill="#f4d4a6"/>
+<rect x="221" y="39" width="131" height="62" rx="10" fill="#dbebdf"/>
+<text x="96" y="78" font-size="24">□＋△＝10</text>
+<text x="287" y="78" font-size="24">□＋4＝10</text>
+<path d="M173 69h36l-7-7m7 7-7 7" fill="none" stroke="#a37248" stroke-width="2"/>
+<text x="99" y="129" font-size="15">△＝4を使う</text>
+<text x="289" y="129" font-size="15">□はいくつ？</text>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="高さ1メートルの棒の影は2メートル。高さ不明の物の影は6メートル。">
+<rect width="380" height="160" rx="16" fill="#fbf2e4"/>
+<g font-family="system-ui, sans-serif" fill="#463528" text-anchor="middle">
+<path d="M33 111h67m-67 0V77.5m0 0 67 33.5M161 111h201m-201 0V10.5m0 0 201 100.5" fill="none" stroke="#8b5e48" stroke-width="3"/>
+<text x="62" y="77" font-size="14">1 m</text>
+<text x="71" y="138" font-size="14">影 2 m</text>
+<text x="182" y="52" font-size="15">？</text>
+<text x="257" y="138" font-size="14">影 6 m</text>
+</g>
+</svg>

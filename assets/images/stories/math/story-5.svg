@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="時間と移動距離のグラフで、広い区間から今の前後の短い区間に注目する">
+<rect width="380" height="160" rx="16" fill="#fbf2e4"/>
+<g font-family="system-ui, sans-serif" fill="#463528" text-anchor="middle">
+<path d="M60 24v105h258" fill="none" stroke="#7a6554" stroke-width="2"/>
+<path d="M63 124Q150 122 208 84Q267 46 300 24" fill="none" stroke="#4b8e80" stroke-width="4"/>
+<path d="M119 113l153-68" fill="none" stroke="#b47251" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M189 96l37-24M208 84v44" fill="none" stroke="#51476f" stroke-width="3"/>
+<circle cx="208" cy="84" r="5" fill="#51476f"/>
+<text x="209" y="149" font-size="13">今</text>
+<text x="320" y="148" font-size="13">時間</text>
+<text x="29" y="53" font-size="12">距離</text>
+</g>
+</svg>

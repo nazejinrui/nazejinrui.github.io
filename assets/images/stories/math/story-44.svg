@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="3の2乗と4の2乗を足すと5の2乗。3乗では3の3乗と4の3乗を足しても5の3乗にはならない。">
+<rect x="0" y="0" width="380" height="160" rx="8" fill="#faf0e2"/>
+<rect x="22" y="18" width="336" height="53" rx="8" fill="#dee4cf"/>
+<rect x="22" y="87" width="336" height="54" rx="8" fill="#f1d5b9"/>
+<text x="190" y="50" text-anchor="middle" fill="#54372b" font-size="22" font-family="system-ui,sans-serif">3² ＋ 4² ＝ 5²</text>
+<text x="190" y="118" text-anchor="middle" fill="#54372b" font-size="22" font-family="system-ui,sans-serif">3³ ＋ 4³ ≠ 5³</text>
+</svg>

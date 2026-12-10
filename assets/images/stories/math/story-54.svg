@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 164" role="img" aria-label="赤い棒が2本と黒い棒が3本。赤と黒を1本ずつ取り除くと、黒が1本残る。">
+<rect width="380" height="164" rx="12" fill="#faf0e2"/>
+<g stroke-linecap="round" stroke-width="9">
+<path d="M58 35v58m25-58v58" stroke="#a34031"/>
+<path d="M149 35v58m24-58v58m24-58v58m112-58v58" stroke="#493a36"/>
+</g>
+<g text-anchor="middle" fill="#56352c" font-size="15">
+<text x="70" y="126">＋2</text>
+<text x="174" y="126">−3</text>
+<text x="252" y="72" font-size="22">→</text>
+<text x="309" y="126">−1</text>
+</g>
+</svg>

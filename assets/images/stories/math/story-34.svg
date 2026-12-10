@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 166" role="img" aria-label="4つの陸地を点で表す。中心につながる橋は5本、ほかの3点につながる橋はそれぞれ3本。">
+<rect width="380" height="166" rx="14" fill="#faf0e2"/>
+<g fill="none" stroke="#a46a4d" stroke-width="3.3" stroke-linecap="round">
+<path d="M87 38Q114 38 167 81 M87 38Q147 29 167 81 M87 133Q115 130 167 81 M87 133Q146 142 167 81 M167 81H290 M87 38Q200 0 290 81 M87 133Q200 169 290 81"/>
+</g>
+<circle cx="87" cy="38" r="17" fill="#6d8066"/>
+<text x="87" y="43" text-anchor="middle" fill="#fffaf0" font-size="16" font-family="system-ui">3</text>
+<circle cx="87" cy="133" r="17" fill="#6d8066"/>
+<text x="87" y="138" text-anchor="middle" fill="#fffaf0" font-size="16" font-family="system-ui">3</text>
+<circle cx="167" cy="81" r="17" fill="#6d8066"/>
+<text x="167" y="86" text-anchor="middle" fill="#fffaf0" font-size="16" font-family="system-ui">5</text>
+<circle cx="290" cy="81" r="17" fill="#6d8066"/>
+<text x="290" y="86" text-anchor="middle" fill="#fffaf0" font-size="16" font-family="system-ui">3</text>
+</svg>

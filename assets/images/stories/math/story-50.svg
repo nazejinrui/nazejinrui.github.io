@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="楕円曲線とモジュラー形式をつないで、フェルマーの最終定理の証明へ">
+<rect width="380" height="160" rx="16" fill="#fbf2e4"/>
+<g font-family="system-ui, sans-serif" fill="#463528" text-anchor="middle">
+<rect x='22' y='23' width='134' height='48' rx='11' fill='#e0ede1'/>
+<rect x='224' y='23' width='134' height='48' rx='11' fill='#f7dfaa'/>
+<text x='89' y='52' font-size='15'>楕円曲線</text>
+<text x='291' y='52' font-size='15'>モジュラー形式</text>
+<path d='M160 47h60m-13-6 13 6-13 6m-34-12-13 6 13 6M190 64v30m-5-6 5 6 5-6' stroke='#8d6040' stroke-width='2.5' fill='none'/>
+<rect x='76' y='103' width='228' height='44' rx='11' fill='#f3d8cd'/>
+<text x='190' y='130' font-size='15'>フェルマーの最終定理を証明</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" role="img" aria-label="1、4分の1、9分の1、16分の1を足しつづけると、およそ1.645に近づく。">
+<rect x="0" y="0" width="380" height="160" rx="8" fill="#faf0e2"/>
+<rect x="20" y="27" width="55" height="39" rx="8" fill="#edcda0"/>
+<text x="47" y="53" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">1</text>
+<text x="86" y="52" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">＋</text>
+<rect x="100" y="27" width="55" height="39" rx="8" fill="#d2dec8"/>
+<text x="127" y="53" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">1/4</text>
+<text x="166" y="52" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">＋</text>
+<rect x="180" y="27" width="55" height="39" rx="8" fill="#efdabb"/>
+<text x="207" y="53" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">1/9</text>
+<text x="246" y="52" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">＋</text>
+<rect x="260" y="27" width="55" height="39" rx="8" fill="#eadcce"/>
+<text x="287" y="53" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">1/16</text>
+<text x="326" y="52" text-anchor="middle" fill="#54372b" font-size="17" font-family="system-ui,sans-serif">＋</text>
+<text x="360" y="52" text-anchor="middle" fill="#54372b" font-size="15" font-family="system-ui,sans-serif">…</text>
+<text x="190" y="109" text-anchor="middle" fill="#54372b" font-size="21" font-family="system-ui,sans-serif">近づく数 ＝ π² ÷ 6</text>
+<text x="190" y="136" text-anchor="middle" fill="#54372b" font-size="15" font-family="system-ui,sans-serif">約 1.645</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" role="img" aria-label="2と2と3をかけると12。2と3と3をかけると18。">
+<rect width="380" height="170" rx="14" fill="#faf0e2"/>
+<rect x="25" y="32" width="43" height="38" rx="7" fill="#d8e1c9"/>
+<text x="46" y="57" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">2</text>
+<text x="78" y="57" text-anchor="middle" fill="#52372c" font-size="16" font-family="system-ui,sans-serif">×</text>
+<rect x="90" y="32" width="43" height="38" rx="7" fill="#d8e1c9"/>
+<text x="111" y="57" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">2</text>
+<text x="143" y="57" text-anchor="middle" fill="#52372c" font-size="16" font-family="system-ui,sans-serif">×</text>
+<rect x="155" y="32" width="43" height="38" rx="7" fill="#efd1aa"/>
+<text x="176" y="57" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">3</text>
+<text x="226" y="57" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">＝</text>
+<text x="292" y="57" text-anchor="middle" fill="#52372c" font-size="24" font-family="system-ui,sans-serif">12</text>
+<rect x="25" y="98" width="43" height="38" rx="7" fill="#d8e1c9"/>
+<text x="46" y="123" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">2</text>
+<text x="78" y="123" text-anchor="middle" fill="#52372c" font-size="16" font-family="system-ui,sans-serif">×</text>
+<rect x="90" y="98" width="43" height="38" rx="7" fill="#efd1aa"/>
+<text x="111" y="123" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">3</text>
+<text x="143" y="123" text-anchor="middle" fill="#52372c" font-size="16" font-family="system-ui,sans-serif">×</text>
+<rect x="155" y="98" width="43" height="38" rx="7" fill="#efd1aa"/>
+<text x="176" y="123" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">3</text>
+<text x="226" y="123" text-anchor="middle" fill="#52372c" font-size="20" font-family="system-ui,sans-serif">＝</text>
+<text x="292" y="123" text-anchor="middle" fill="#52372c" font-size="24" font-family="system-ui,sans-serif">18</text>
+</svg>

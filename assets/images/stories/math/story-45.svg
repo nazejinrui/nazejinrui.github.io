@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" role="img" aria-label="円の上の17個の点を同じ間隔に並べ、順番につないだ正17角形。">
+<rect width="380" height="170" rx="14" fill="#faf0e2"/>
+<circle cx="117" cy="81" r="63" fill="none" stroke="#ab8c6b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon points="117.00,18.00 139.76,22.25 159.44,34.44 173.40,52.92 179.73,75.19 177.60,98.24 167.28,118.97 150.17,134.56 128.58,142.93 105.42,142.93 83.83,134.56 66.72,118.97 56.40,98.24 54.27,75.19 60.60,52.92 74.56,34.44 94.24,22.25" fill="#ead7ab" fill-opacity=".48" stroke="#9b5d45" stroke-width="2"/>
+<circle cx="117.00" cy="18.00" r="3" fill="#4c644f"/>
+<circle cx="139.76" cy="22.25" r="3" fill="#4c644f"/>
+<circle cx="159.44" cy="34.44" r="3" fill="#4c644f"/>
+<circle cx="173.40" cy="52.92" r="3" fill="#4c644f"/>
+<circle cx="179.73" cy="75.19" r="3" fill="#4c644f"/>
+<circle cx="177.60" cy="98.24" r="3" fill="#4c644f"/>
+<circle cx="167.28" cy="118.97" r="3" fill="#4c644f"/>
+<circle cx="150.17" cy="134.56" r="3" fill="#4c644f"/>
+<circle cx="128.58" cy="142.93" r="3" fill="#4c644f"/>
+<circle cx="105.42" cy="142.93" r="3" fill="#4c644f"/>
+<circle cx="83.83" cy="134.56" r="3" fill="#4c644f"/>
+<circle cx="66.72" cy="118.97" r="3" fill="#4c644f"/>
+<circle cx="56.40" cy="98.24" r="3" fill="#4c644f"/>
+<circle cx="54.27" cy="75.19" r="3" fill="#4c644f"/>
+<circle cx="60.60" cy="52.92" r="3" fill="#4c644f"/>
+<circle cx="74.56" cy="34.44" r="3" fill="#4c644f"/>
+<circle cx="94.24" cy="22.25" r="3" fill="#4c644f"/>
+<text x="274" y="69" text-anchor="middle" fill="#52372c" font-size="17" font-family="system-ui,sans-serif">円の上に 17の点</text>
+<text x="274" y="102" text-anchor="middle" fill="#52372c" font-size="15" font-family="system-ui,sans-serif">順番に線で つなぐ</text>
+</svg>
