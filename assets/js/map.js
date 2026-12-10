@@ -424,132 +424,6 @@ function pictureFor(id){
 }
 
 // Each person has one profile, shared by all of their stories.
-const peopleByStory={"75":["pascal"],"76":["eratosthenes"],"77":["euclid","al-tusi"],"78":["archimedes"],"72":["euler","fermat"],"73":["newton"],"74":["pythagoras"],"69":["euler"],"70":["babbage"],"71":["lovelace","babbage"],"67":["taniyama","shimura","richard-taylor","wiles"],"68":["pascal"],"4":["pascal","fermat"],"2":["al-khwarizmi"],"3":["fibonacci"],"5":["newton","leibniz"],"35":["nightingale"],"30":["euclid"],"31":["liu-hui"],"32":["descartes"],"34":["euler"],"36":["riemann","euler"],"43":["pythagoras"],"44":["fermat","germain","wiles"],"45":["gauss"],"46":["gauss"],"47":["germain","fermat"],"48":["abel"],"49":["galois"],"50":["wiles","fermat","taniyama","shimura","richard-taylor"],"54":["liu-hui"],"55":["al-khwarizmi"],"56":["fibonacci"],"57":["euler"],"58":["euler","riemann"],"59":["germain","chladni"],"60":["euler"],"61":["wiles"],"62":["gauss","legendre"],"63":["thales"],"64":["archimedes"],"65":["seki","sawaguchi"],"39":["herodotus"],"80":["cai-lun"],"1":["brahmagupta"],"38":["bede"],"81":["gutenberg","johann-fust"],"66":["takebe"],"33":["hasegawa-rinkan"],"21":["appert"],"82":["morse","alfred-vail","annie-ellsworth"],"6":["quetelet"],"22":["durand"],"18":["durand","robert-yeates","ezra-warner"],"83":["cyrus-field"],"14":["pasteur"],"84":["alexander-bell","thomas-watson"],"17":["earle-dickson","josephine-dickson"],"16":["roger-boisjoly"],"37":["alpoge"],"89":["faraday"],"87":["maxwell"],"90":["hertz"],"91":["marconi"],"93":["shannon"],"94":["turing"],"95":["mccarthy","shannon"],"103":["kao"],"96":["kleinrock"],"99":["martin-cooper"],"97":["cerf","kahn"],"98":["tim-berners-lee"],"104":["einstein"],"105":["steve-jobs"],"106":["elon-musk"],"107":["elon-musk"],"108":["alfred-nobel"],"109":["galileo"],"110":["robert-hooke"],"111":["thomas-newcomen"],"112":["james-watt"],"114":["leeuwenhoek"],"115":["perelman"],"122":["kepler"],"123":["neil-armstrong","buzz-aldrin","michael-collins"],"187":["napoleon"],"188":["chinggis-khan"],"190":["mendel"],"191":["darwin"],"192":["napoleon"]};
-const peopleCards={
-  "napoleon":{"n":"ナポレオン・ボナパルト","date":"1769〜1821年 · フランス","desc":"フランスの政府を率い、民法を一冊の法典にまとめる事業を進めた。","portrait":"assets/images/people/portrait-napoleon.svg"},
-  "chinggis-khan":{"n":"チンギス・カン","date":"1162年ごろ〜1227年 · モンゴル高原","desc":"モンゴル高原の諸集団をまとめ、モンゴル帝国の土台をつくった。","portrait":"assets/images/people/portrait-chinggis-khan.svg"},
-  "mendel":{"n":"グレゴール・メンデル","date":"1822〜1884年 · ブルノで研究","desc":"エンドウの種の形などを世代ごとに数え、特徴が親から子に伝わる規則を見つけた。","portrait":"assets/images/people/portrait-mendel.svg"},
-  "darwin":{"n":"チャールズ・ダーウィン","date":"1809〜1882年 · イギリス","desc":"生き物の特徴が世代を重ねて変わるしくみの一つを、自然選択で説明した。","portrait":"assets/images/people/portrait-darwin.svg"},
-  "einstein":{"n":"アルベルト・アインシュタイン","date":"1879〜1955年 · ドイツ生まれ","desc":"光を手がかりに、動き方によって時間の測り方が変わると示した。","symbol":"✦","portrait":"assets/images/people/portrait-einstein.svg"},
-  "steve-jobs":{"n":"スティーブ・ジョブズ","date":"1955〜2011年 · アメリカ","desc":"電話も音楽もWebも、指で使えるiPhoneを発表した。","symbol":"✦","portrait":"assets/images/people/portrait-steve-jobs.svg"},
-  "elon-musk":{"n":"イーロン・マスク","date":"1971年生まれ · 南アフリカ出身","desc":"SpaceXを立ち上げ、ロケットの一部を回収して再利用する開発を進めた。","symbol":"✦","portrait":"assets/images/people/portrait-elon-musk.svg"},
-  "alfred-nobel":{"n":"アルフレッド・ノーベル","date":"1833〜1896年 · スウェーデン生まれ","desc":"自分の財産を、人類に役立つ仕事をした人への賞に使うよう遺言に残した。","symbol":"✦","portrait":"assets/images/people/portrait-alfred-nobel.svg"},
-  "neil-armstrong":{"n":"ニール・アームストロング","date":"1930〜2012年 · アメリカ","desc":"船長。着陸船イーグルを月面に降ろし、人類で初めて月に足を踏み出した。","symbol":"✦","portrait":"assets/images/people/portrait-neil-armstrong.svg"},
-  "buzz-aldrin":{"n":"バズ・オルドリン","date":"1930年生まれ · アメリカ","desc":"月着陸船操縦士。アームストロングと一緒に月面へ降り、観測装置を置いて月の岩や砂を集めた。","symbol":"✦","portrait":"assets/images/people/portrait-buzz-aldrin.svg"},
-  "michael-collins":{"n":"マイケル・コリンズ","date":"1930〜2021年 · アメリカ","desc":"司令船操縦士。司令船コロンビアで月を回り、月面から戻った仲間2人を迎えた。","symbol":"✦","portrait":"assets/images/people/portrait-michael-collins.svg"},
-  "kepler":{"n":"ヨハネス・ケプラー","date":"1571〜1630年 · ドイツ","desc":"火星の観測記録を調べ、惑星は太陽のまわりをだ円の軌道で回ると突き止めた。","symbol":"✦","portrait":"assets/images/people/portrait-kepler.svg"},
-  "galileo":{"n":"ガリレオ・ガリレイ","date":"1564〜1642年 · イタリア","desc":"自分で改良した望遠鏡を空へ向け、木星のまわりを回る月を見つけた。","symbol":"✦","portrait":"assets/images/people/portrait-galileo.svg"},
-  "perelman":{"n":"グリゴリー・ペレルマン","date":"1966年生まれ · ロシア","desc":"どんな輪っかも一点に縮められる空間について、ポアンカレ予想を証明した。","symbol":"◯","portrait":"assets/images/people/portrait-perelman.svg"},
-  "leeuwenhoek":{"n":"アントニ・ファン・レーウェンフック","date":"1632〜1723年 · オランダ","desc":"一枚のレンズの顕微鏡で、水の中に動く小さな生き物を見つけた。","symbol":"✦","portrait":"assets/images/people/portrait-leeuwenhoek.svg"},
-  "robert-hooke":{"n":"ロバート・フック","date":"1635〜1703年 · イングランド","desc":"顕微鏡でコルクを見て、小さな部屋のような形を「セル」と呼んだ。","symbol":"✦","portrait":"assets/images/people/portrait-robert-hooke.svg"},
-  "thomas-newcomen":{"n":"トーマス・ニューコメン","date":"1664〜1729年 · イングランド","desc":"蒸気を使い、鉱山にたまった水をくみ上げる機械を実用化した。","symbol":"✦","portrait":"assets/images/people/portrait-thomas-newcomen.svg"},
-  "james-watt":{"n":"ジェームズ・ワット","date":"1736〜1819年 · スコットランド","desc":"蒸気を冷やす部屋を分け、蒸気機関の燃料のむだを減らした。","symbol":"✦","portrait":"assets/images/people/portrait-james-watt.svg"},
-  "faraday":{"n":"マイケル・ファラデー","date":"1791〜1867年 · イギリス","desc":"磁石の動きを、電気の変化にして取り出す方法を調べた。","symbol":"✦","portrait":"assets/images/people/portrait-faraday.webp"},
-  "maxwell":{"n":"ジェームズ・クラーク・マクスウェル","date":"1831〜1879年 · スコットランド出身","desc":"電気と磁気の変化が波になり、光もその仲間だと考えた。","symbol":"✦","portrait":"assets/images/people/portrait-maxwell.webp"},
-  "annie-ellsworth":{"n":"アニー・エルズワース","date":"1844年の実演 · アメリカ","desc":"モールスの公開電信で送る言葉を選んだ。","symbol":"✦","portrait":"assets/images/people/portrait-annie-ellsworth.webp"},
-  "hertz":{"n":"ハインリヒ・ヘルツ","date":"1857〜1894年 · ドイツ","desc":"電磁波が実際に伝わることを、火花の実験で確かめた。","symbol":"✦","portrait":"assets/images/people/portrait-hertz.webp"},
-  "marconi":{"n":"グリエルモ・マルコーニ","date":"1874〜1937年 · イタリア出身","desc":"電波で送る電信を改良し、離れた場所の通信に使った。","symbol":"✦","portrait":"assets/images/people/portrait-marconi.webp"},
-  "turing":{"n":"アラン・チューリング","date":"1912〜1954年 · イギリス","desc":"文字で会話する相手が機械かどうか、見分けられるかを考えた。","symbol":"✦","portrait":"assets/images/people/portrait-turing.webp"},
-  "shannon":{"n":"クロード・シャノン","date":"1916〜2001年 · アメリカ","desc":"情報の量と、雑音のある道で伝えられる量を数学で考えた。","symbol":"✦","portrait":"assets/images/people/portrait-shannon.webp"},
-  "mccarthy":{"n":"ジョン・マッカーシー","date":"1927〜2011年 · アメリカ","desc":"仲間と人工知能を研究する会を提案した。","symbol":"✦","portrait":"assets/images/people/portrait-mccarthy.webp"},
-  "martin-cooper":{"n":"マーティン・クーパー","date":"1928年生まれ · アメリカ","desc":"1973年、手に持てる携帯電話で屋外から通話を実演した。","symbol":"✦","portrait":"assets/images/people/portrait-martin-cooper.webp"},
-  "kao":{"n":"チャールズ・カオ","date":"1933〜2018年 · 中国出身","desc":"細いガラスを、光で情報を送る道にできると示した。","symbol":"✦","portrait":"assets/images/people/portrait-kao.webp"},
-  "kleinrock":{"n":"レナード・クラインロック","date":"1934年生まれ · アメリカ","desc":"ARPANETの最初の通信が行われたUCLAの研究を率いた。","symbol":"✦","portrait":"assets/images/people/portrait-kleinrock.webp"},
-  "kahn":{"n":"ロバート・カーン","date":"1938年生まれ · アメリカ","desc":"サーフらと、異なる通信網がつながる方式を作った。","symbol":"✦","portrait":"assets/images/people/portrait-kahn.webp"},
-  "cerf":{"n":"ヴィントン・サーフ","date":"1943年生まれ · アメリカ","desc":"カーンと、別々のネットワークをつなぐ約束を設計した。","symbol":"✦","portrait":"assets/images/people/portrait-cerf.webp"},
-  "tim-berners-lee":{"n":"ティム・バーナーズ＝リー","date":"1955年生まれ · イギリス出身","desc":"リンクで文書を行き来できるWebをCERNで作った。","symbol":"✦","portrait":"assets/images/people/portrait-tim-berners-lee.webp"},
-
-  "herodotus":{"n":"ヘロドトス","date":"紀元前5世紀 · 古代ギリシャ","desc":"小石を使った計算の習慣を『歴史』に記した。","symbol":"✦","portrait":"assets/images/people/portrait-herodotus.webp"},
-  "cai-lun":{"n":"蔡倫（さいりん）","date":"105年に活動 · 後漢","desc":"木の皮や古い布などから紙を作り、皇帝に差し出したと伝わる。","symbol":"✦","portrait":"assets/images/people/portrait-cai-lun.webp"},
-  "brahmagupta":{"n":"ブラフマグプタ","date":"598年ごろ〜670年ごろ · インド","desc":"0を使う計算の規則を、628年の著書に記した。","symbol":"✦","portrait":"assets/images/people/portrait-brahmagupta.webp"},
-  "bede":{"n":"ベーダ","date":"7世紀後半〜735年 · イングランド","desc":"指の曲げ方で、十や百も表す方法を本に記した。","symbol":"✦","portrait":"assets/images/people/portrait-bede.webp"},
-  "al-tusi":{"n":"ナスィールッディーン・トゥースィー","date":"1201〜1274年 · ペルシア","desc":"ユークリッドの『原論』をアラビア語で編み直した。","symbol":"✦","portrait":"assets/images/people/portrait-al-tusi.webp"},
-  "gutenberg":{"n":"ヨハネス・グーテンベルク","date":"1400年ごろ〜1468年 · マインツなど","desc":"金属活字で同じページを繰り返し刷り、1455年ごろに聖書を印刷した。","symbol":"✦","portrait":"assets/images/people/portrait-gutenberg.webp"},
-  "johann-fust":{"n":"ヨハン・フスト","date":"1400年ごろ〜1466年 · マインツ","desc":"グーテンベルクの印刷事業に資金を出した協力者。","symbol":"✦","portrait":"assets/images/people/portrait-johann-fust.webp"},
-  "takebe":{"n":"建部賢弘（たけべ かたひろ）","date":"1664〜1739年 · 日本","desc":"幕府の地図や暦の仕事にたずさわった和算家。","symbol":"✦","portrait":"assets/images/people/portrait-takebe.webp"},
-  "sawaguchi":{"n":"沢口一之","date":"17世紀後半に活動 · 日本","desc":"本の巻末に、後に関孝和が答えた15問を載せた。","symbol":"✦","portrait":"assets/images/people/portrait-sawaguchi.webp"},
-  "hasegawa-rinkan":{"n":"長谷川鄰完","date":"1691年に活動 · 京都","desc":"神社に奉納されていた問題を解き、八坂神社に算額を奉納した。","symbol":"✦","portrait":"assets/images/people/portrait-hasegawa-rinkan.webp"},
-  "appert":{"n":"ニコラ・アペール","date":"1749〜1841年 · フランス","desc":"食品を瓶に密封し、加熱して保存する方法を広めた。","symbol":"✦","portrait":"assets/images/people/portrait-appert.webp"},
-  "legendre":{"n":"アドリアン＝マリ・ルジャンドル","date":"1752〜1833年 · フランス","desc":"観測のずれを二乗して比べる最小二乗法を、1805年に公表した。","symbol":"✦","portrait":"assets/images/people/portrait-legendre.webp"},
-  "chladni":{"n":"エルンスト・クラドニ","date":"1756〜1827年 · ドイツ","desc":"板を振動させ、砂が模様を作る実験を見せた。","symbol":"✦","portrait":"assets/images/people/portrait-chladni.webp"},
-  "morse":{"n":"サミュエル・モールス","date":"1791〜1872年 · アメリカ","desc":"仲間と電信を開発し、1844年に都市間で送信した。","symbol":"✦","portrait":"assets/images/people/portrait-morse.webp"},
-  "quetelet":{"n":"アドルフ・ケトレー","date":"1796〜1874年 · ベルギー","desc":"社会の出来事を統計で見て、「平均人」の考えを示した。","symbol":"✦","portrait":"assets/images/people/portrait-quetelet.webp"},
-  "alfred-vail":{"n":"アルフレッド・ヴェイル","date":"1807〜1859年 · アメリカ","desc":"モールスらと電信を実用化し、1844年の送受信に関わった。","symbol":"✦","portrait":"assets/images/people/portrait-alfred-vail.webp"},
-  "durand":{"n":"ピーター・デュランド","date":"1810年に活動 · イギリス","desc":"金属缶も使える食品保存法の特許を取得した。","symbol":"✦","portrait":"assets/images/people/portrait-durand.webp"},
-  "cyrus-field":{"n":"サイラス・ウェスト・フィールド","date":"1819〜1892年 · アメリカ","desc":"大西洋を横断する海底ケーブルの計画を推進した。","symbol":"✦","portrait":"assets/images/people/portrait-cyrus-field.webp"},
-  "pasteur":{"n":"ルイ・パストゥール","date":"1822〜1895年 · フランス","desc":"発酵に酵母が働くことを研究し、低温殺菌法につなげた。","symbol":"✦","portrait":"assets/images/people/portrait-pasteur.webp"},
-  "alexander-bell":{"n":"アレクサンダー・グラハム・ベル","date":"1847〜1922年 · イギリス・北米","desc":"ワトソンと行った実験で、別室へ声を伝えた。","symbol":"✦","portrait":"assets/images/people/portrait-alexander-bell.webp"},
-  "thomas-watson":{"n":"トーマス・ワトソン","date":"1854〜1934年 · アメリカ","desc":"装置づくりを支え、1876年の実験で別室からベルの声を聞いた。","symbol":"✦","portrait":"assets/images/people/portrait-thomas-watson.webp"},
-  "robert-yeates":{"n":"ロバート・イェイツ","date":"1855年に活動 · イギリス","desc":"1855年、イギリスで缶切りの特許を取った。","symbol":"✦","portrait":"assets/images/people/portrait-robert-yeates.webp"},
-  "ezra-warner":{"n":"エズラ・ワーナー","date":"1858年に活動 · アメリカ","desc":"1858年にアメリカで缶を開ける器具の特許を取った。","symbol":"✦","portrait":"assets/images/people/portrait-ezra-warner.webp"},
-  "earle-dickson":{"n":"アール・ディクソン","date":"1892〜1961年 · アメリカ","desc":"妻のけがを手当てしやすいよう、ガーゼを先に貼った絆創膏を考案した。","symbol":"✦","portrait":"assets/images/people/portrait-earle-dickson.webp"},
-  "josephine-dickson":{"n":"ジョセフィン・ディクソン","date":"1920年ごろの逸話 · アメリカ","desc":"手当ての困りごとが、絆創膏の工夫のきっかけになった。","symbol":"✦","portrait":"assets/images/people/portrait-josephine-dickson.webp"},
-  "roger-boisjoly":{"n":"ロジャー・ボイスジョリー","date":"1938〜2012年 · アメリカ","desc":"低温でゴム製シールが十分に働かない危険を懸念した技術者。","symbol":"✦","portrait":"assets/images/people/portrait-roger-boisjoly.webp"},
-  "richard-taylor":{"n":"リチャード・テイラー","date":"1962年〜 · イギリス出身","desc":"ワイルズと一緒に、フェルマーの最終定理の証明を仕上げた。","symbol":"✦","portrait":"assets/images/people/portrait-richard-taylor.webp"},
-  "alpoge":{"n":"レヴェント・アルポゲ","date":"2026年に証明を発表","desc":"生成AIと取り組み、リーマン予想を証明したと発表した。","symbol":"✦","portrait":"assets/images/people/portrait-alpoge.webp"},
-  "eratosthenes":{"n":"エラトステネス","date":"紀元前3世紀ごろ · アレクサンドリアなど","desc":"2つの町の影を比べて、地球一周を見積もったと伝わる。","portrait":"assets/images/people/portrait-eratosthenes.svg"},
-  "babbage":{"n":"チャールズ・バベッジ","date":"1791〜1871年 · イギリス","desc":"指示を変えれば別の計算ができる、歯車式の機械を設計した。","portrait":"assets/images/people/portrait-babbage.svg"},
-  "lovelace":{"n":"エイダ・ラブレス","date":"1815〜1852年 · イギリス","desc":"未完成の解析機関に、どう計算させるかを注釈に書き残した。","portrait":"assets/images/people/portrait-lovelace.svg"},
-  "taniyama":{"n":"谷山豊","date":"1927〜1958年 · 日本","desc":"別々に見える楕円曲線とモジュラー形式が、つながるのではないかと考えた。","portrait":"assets/images/people/portrait-taniyama.svg"},
-  "shimura":{"n":"志村五郎","date":"1930〜2019年 · 日本","desc":"谷山豊と研究し、楕円曲線とモジュラー形式を結ぶ予想を発展させた。","portrait":"assets/images/people/portrait-shimura.svg"},
-  "pascal":{"n":"ブレーズ・パスカル","date":"1623〜1662年 · フランス","desc":"勝負を途中でやめたら、賞金をどう分ける？ フェルマーと手紙で考えた。","portrait":"assets/images/people/portrait-pascal.svg"},
-  "leibniz":{"n":"ゴットフリート・ライプニッツ","date":"1646〜1716年 · ドイツ","desc":"小さな変化から曲がった線の傾きを調べ、微分の方法を1684年に発表した。","portrait":"assets/images/people/portrait-leibniz.jpg"},
-  "nightingale":{"n":"フローレンス・ナイチンゲール","date":"1820〜1910年 · イギリス","desc":"病気の被害を数字と花びらのような図で伝えた。","portrait":"assets/images/people/portrait-nightingale.jpg"},
-"thales":{"n":"タレス","date":"紀元前6世紀ごろ · ミレトス","desc":"影の長さを比べてピラミッドを測った、と伝わる。","portrait":"assets/images/people/portrait-thales.jpg"},
-"euclid":{"n":"ユークリッド","date":"紀元前300年ごろ · アレクサンドリア","desc":"図形のルールがなぜ正しいかを『原論』にまとめた。","portrait":"assets/images/people/portrait-euclid.jpg"},
-"archimedes":{"n":"アルキメデス","date":"紀元前3世紀 · シラクサ","desc":"円を多角形ではさんで、円周率の範囲をしぼった。","portrait":"assets/images/people/portrait-archimedes.jpg"},
-"descartes":{"n":"ルネ・デカルト","date":"1596〜1650年 · フランス出身","desc":"線の長さを文字で表して、図形を式で考えた。","portrait":"assets/images/people/portrait-descartes.jpg"},
-"newton":{"n":"アイザック・ニュートン","date":"1643〜1727年（現行暦） · イングランド","desc":"「今この瞬間」の変化を測る方法を考えた。","portrait":"assets/images/people/portrait-newton.jpg"},
-"seki":{"n":"関孝和（せき たかかず）","date":"江戸時代（生年不明〜1708年） · 日本","desc":"まだ分からない数を表し、むずかしい問題を順に解いた。","portrait":"assets/images/people/portrait-seki.jpg"},
-  "liu-hui":{"n":"劉徽（りゅうき）","date":"3世紀 · 中国","desc":"『九章算術』の解き方に「どうして？」の答えを添えた。","portrait":"assets/images/people/portrait-liu-hui.jpg"},
-  "al-khwarizmi":{"n":"フワーリズミー","date":"9世紀 · バグダード","desc":"わからない長さを、正方形を組み立てて求めた。","portrait":"assets/images/people/portrait-al-khwarizmi.jpg"},
-  "fibonacci":{"n":"フィボナッチ（ピサのレオナルド）","date":"12〜13世紀 · イタリア","desc":"新しい数字の使い方を本にまとめ、うさぎが増える問題も載せた。","portrait":"assets/images/people/portrait-fibonacci.jpg"},
-  "euler":{"n":"レオンハルト・オイラー","date":"1707〜1783年 · スイス出身","desc":"橋を点と線に、立体を角・辺・面の数に置き換えた。","portrait":"assets/images/people/portrait-euler.jpg"},
-
-  "pythagoras": {
-    "n": "ピタゴラス",
-    "date": "紀元前6世紀ごろ · 古代ギリシャ世界",
-    "desc": "直角三角形の定理に名前が残る、古代ギリシャの思想家。",
-    "symbol": "△"
-  },
-  "abel":{"n":"ニールス・ヘンリック・アーベル","date":"1802〜1829年 · ノルウェー","desc":"5次方程式には、すべてに使える解の公式がないと示した。","symbol":"∿","portrait":"assets/images/people/portrait-abel.jpg"},
-  "riemann":{"n":"ベルンハルト・リーマン","date":"1826〜1866年 · ドイツ","desc":"素数がどんな間隔で現れるかを調べる手がかりをつくった。","symbol":"✦","portrait":"assets/images/people/portrait-riemann.jpg"},
-  "fermat": {
-    "portrait": "assets/images/people/portrait-fermat.jpg",
-    "n": "ピエール・ド・フェルマー",
-    "date": "17世紀 · フランス",
-    "desc": "本の余白に、後の数学者を悩ませる問題を書いた。",
-    "symbol": "✎"
-  },
-  "gauss": {
-    "portrait": "assets/images/people/portrait-gauss.jpg",
-    "n": "カール・フリードリヒ・ガウス",
-    "date": "1777〜1855年 · ドイツ",
-    "desc": "図形と数を結びつけ、正17角形を描けることを示した。",
-    "symbol": "◷"
-  },
-  "galois": {
-    "portrait": "assets/images/people/portrait-galois.jpg",
-    "n": "エヴァリスト・ガロア",
-    "date": "1811〜1832年 · フランス",
-    "desc": "方程式の答えどうしを入れ替えて、かくれたルールを見つけた。",
-    "symbol": "⇄"
-  },
-  "germain": {
-    "portrait": "assets/images/people/portrait-germain.jpg",
-    "n": "ソフィー・ジェルマン",
-    "date": "1776〜1831年 · フランス",
-    "desc": "素数に目をつけ、フェルマーの問題をまとめて調べた。",
-    "symbol": "✦"
-  },
-  "wiles": {
-    "portrait": "assets/images/people/portrait-wiles.jpg",
-    "n": "アンドリュー・ワイルズ",
-    "date": "1953年生まれ · イギリス",
-    "desc": "別々に見えた数学の分野をつなぎ、フェルマーの問題に決着をつけた。",
-    "symbol": "∿"
-  }
-};
 // A card can explain a different role in each story.
 const personRoleByStory={
   4:{fermat:"残りの試合の勝ち負けを数え、賞金の分け方を考えた。"},
@@ -565,13 +439,13 @@ const personRoleByStory={
   58:{euler:"素数から作ったかけ算と、整数から作った足し算がつながることを示した。",riemann:"オイラーの式を出発点に、素数がどう現れるかを調べた。"}
 };
 function peopleForStory(id){
-  const ids=peopleByStory[id];if(!ids?.length)return null;
+  const ids=model.peopleByStory[id];if(!ids?.length)return null;
   const section=el("section",undefined,"story-people");
   const heading=el("h3","登場人物");heading.id="story-people-heading";
   section.setAttribute("aria-labelledby",heading.id);
   const cards=el("ul",undefined,"person-cards");
   for(const slug of ids){
-    const {n,date,desc,symbol,portrait}=peopleCards[slug];
+    const {n,date,desc,symbol,portrait}=model.peopleCards[slug];
     const item=el("li"),link=el("a",undefined,"person-card guide-row"),icon=el("span",symbol,"person-symbol"),copy=el("span",undefined,"person-card-copy guide-label");
     link.href="person-"+slug+".html";icon.setAttribute("aria-hidden","true");
     let badge=icon;
@@ -865,7 +739,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=5.50",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.51",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
@@ -877,7 +751,7 @@ async function init(){
     byId=new Map(model.nodes.map(n=>[n.id,n]));
     byCat=new Map(model.categories.map(c=>[c.id,c]));
     for(const n of model.nodes){
-      const person=(peopleByStory[n.id]??[]).map(slug=>peopleCards[slug]?.n);
+      const person=(model.peopleByStory[n.id]??[]).map(slug=>model.peopleCards[slug]?.n);
       const categories=n.categories.map(id=>byCat.get(id)?.label);
       searchIndex.set(n.id,normalizeSearch([n.title,n.summary,n.place,n.era,...person,...categories].filter(Boolean).join(" ")));
     }

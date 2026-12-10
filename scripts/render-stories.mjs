@@ -42,6 +42,10 @@ function render(story) {
     kind: "book", href: pageURL(other),
     title: other.title, description: edge.label
   }));
+  const people = (data.peopleByStory[story.id] ?? []).map(slug => {
+    const person = data.peopleCards[slug];
+    return card({ kind: "person", href: `/person-${slug}.html`, title: person.n, description: person.date });
+  });
   const videos = (story.videos ?? []).flatMap(video => {
     const links = [];
     if (/^[A-Za-z0-9_-]{11}$/.test(video.youtubeId ?? "")) {
@@ -74,6 +78,7 @@ function render(story) {
       <nav class="guide-grid" aria-label="地図と動画">
         ${[card({ kind: "map", href: mapURL(story), title: "歴史マップでこの話を開く" }), ...videos].join("\n        ")}
       </nav>
+      ${people.length ? `<nav class="guide-grid" aria-label="登場人物">\n        ${people.join("\n        ")}\n      </nav>` : ""}
       ${links.length ? `<nav class="guide-grid" aria-label="関連する話">\n        ${links.join("\n        ")}\n      </nav>` : ""}
       ${sources}
     </div>

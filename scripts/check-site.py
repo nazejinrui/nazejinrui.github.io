@@ -50,6 +50,9 @@ for url in urls:
 pages = sorted([*ROOT.glob("*.html"), *(ROOT / "stories").rglob("*.html")])
 for page in pages:
     HTMLLinks(page).feed(page.read_text(encoding="utf-8-sig"))
+for person in map_data["peopleCards"].values():
+    if person.get("portrait"):
+        check(ROOT / "index.html", person["portrait"])
 for node in map_data["nodes"]:
     if "diagram" in node:
         diagram = node["diagram"]

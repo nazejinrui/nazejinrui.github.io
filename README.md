@@ -28,6 +28,7 @@
 - videos: YouTube ショートは youtubeId、Instagram リールは instagramUrl に `https://www.instagram.com/reel/…/` の形式で指定します。同じ動画が両方にある場合は、同じ項目に両方を指定できます。
 - featured では、入口の id と label を指定します。showRoute が true の場合は、route に並べた話へのナビを各話に表示します。
 - #story-20 のように URL の末尾に話の ID を付けると、その話の説明まで直接移動できます。
+- `peopleByStory` には話IDごとの人物ページの識別子、`peopleCards` には人物カードの内容を置きます。歴史マップと個別記事が同じ関連づけを使います。
 
 ## 個別記事を更新する
 
