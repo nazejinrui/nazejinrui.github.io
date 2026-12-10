@@ -17,4 +17,12 @@
 <path d="M543 202q12-27 39-26 26 0 28 24-5 25-34 27-26 1-33-25Z" fill="#d9bb93"/>
 <path d="M572 194h1m24-1h1" stroke="#49382f" stroke-width="7"/>
 </g><g fill="#8b9f6d"><ellipse cx="430" cy="96" rx="26" ry="10" transform="rotate(-24 430 96)"/><ellipse cx="639" cy="80" rx="25" ry="10" transform="rotate(-22 639 80)"/></g>
+<g transform="translate(65 249)" stroke="#514b3d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-5-24-8-1h5l4-20 4 20h6L8-24Z" fill="#6a6250"/>
+  <path d="M-7-48q8-6 16 0l3 26H-9Z" fill="#5b7970"/>
+  <path d="M-6-45l-8 19m22-19 9 18" fill="none" stroke="#5b7970" stroke-width="5"/>
+  <circle cx="1" cy="-57" r="7" fill="#c5926e"/>
+  <path d="M-7-58q2-11 9-9 6 1 7 9Z" fill="#644734"/>
+</g>
+<text x="65" y="279" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#513a2d">人</text>
 </svg>
