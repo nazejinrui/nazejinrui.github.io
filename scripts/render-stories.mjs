@@ -111,6 +111,14 @@ function documentHTML(name, description, canonical, body) {
 <title>${escape(name)}</title>
 <meta name="description" content="${escape(description)}">
 <link rel="canonical" href="${canonical}">
+<meta property="og:type" content="${canonical === site + "/stories/" ? "website" : "article"}">
+<meta property="og:site_name" content="なぜ人類">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="${escape(name)}">
+<meta property="og:description" content="${escape(description)}">
+<meta property="og:url" content="${canonical}">
+<meta property="og:image" content="${site}/assets/images/brand/nazejinrui-avatar.jpg">
+<meta property="og:image:alt" content="なぜ人類のアイコン">
 <link rel="icon" href="/assets/images/brand/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/map.css?v=4.15">
 <link rel="stylesheet" href="/assets/css/guide-ui.css?v=1">
