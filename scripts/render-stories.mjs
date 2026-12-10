@@ -5,7 +5,7 @@ const site = "https://nazejinrui.github.io";
 const root = new URL("../", import.meta.url);
 const data = JSON.parse(readFileSync(new URL("data/data.json", root), "utf8"));
 const categories = data.categories.filter(({ id }) => id !== "evolution" && id !== "homes");
-const visibleCategories = new Set(categories.map(({ id }) => id));
+const visibleCategories = new Map(categories.map(({ id, label }) => [id, label]));
 const published = data.nodes.filter(story => story.categories.some(id => visibleCategories.has(id)));
 const stories = new Map(published.map(story => [story.id, story]));
 const checking = process.argv.includes("--check");
@@ -21,6 +21,8 @@ function render(story) {
   const { title, summary, diagram, era, place } = story;
   const name = `${title} | なぜ人類`;
   const canonical = site + pageURL(story);
+  const categoryLinks = story.categories.filter(id => visibleCategories.has(id)).map(id =>
+    `<a href="/stories/#${escape(id)}">${escape(visibleCategories.get(id))}</a>`);
   const related = data.edges
     .filter(edge => edge.sourceId === story.id || edge.targetId === story.id)
     .map(edge => ({ edge, other: stories.get(edge.sourceId === story.id ? edge.targetId : edge.sourceId) }))
@@ -56,6 +58,7 @@ function render(story) {
       <p>${escape(summary)}</p>
     </header>
     <div class="person-sections">
+      <nav class="person-nav" aria-label="この記事のカテゴリ">${categoryLinks.join("")}</nav>
       ${figure}
       <nav class="guide-grid" aria-label="地図と動画">
         ${[card({ kind: "map", href: mapURL(story), title: "歴史マップでこの話を開く" }), ...videos].join("\n        ")}
