@@ -10,9 +10,16 @@
     <path d="M255 99q89 5 174-11-14 26-38 36l-98 6q-31-4-38-31z" fill="#b98458"/>
     <path d="M255 99q29-27 89-29 44-2 85 18-25 26-77 31-56 7-97-20z" fill="#dcb37a"/>
     <path d="M274 98q66-27 135-9-37 20-81 20-33 0-54-11z" fill="#8c5d41"/>
+    <path d="M327 92q10-20 25-13l14 10 16-3-11 13-26 2Z" fill="#68736c"/>
+    <path d="M327 83q-6-11 3-24l11-5 16 15-9 17Z" fill="#648377"/>
+    <circle cx="341" cy="47" r="12" fill="#cd9b75"/>
+    <path d="M329 48q-2-12 8-16 12-4 18 10-9 0-15-5-1 8-11 11Z" fill="#73513d"/>
+    <path d="m350 45 2-1m-3 10 4-1" fill="none" stroke-width="2"/>
+    <path d="m329 69 54 68m-4-9 10 1 9 14q-2 7-8 7l-11-14Z" fill="#b28359" stroke-width="3"/>
+    <path d="M349 65l12 9-9 12m-18-22 7 12" fill="none" stroke="#cd9b75" stroke-width="6"/>
   </g>
   <path d="M247 134q12-6 24 0t24 0m73 5q13-6 26 0t26 0" fill="none" stroke="#6c9e9a" stroke-width="3" stroke-linecap="round"/>
   <g fill="#4d392f" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
-    <text x="117" y="173">丸太</text><text x="343" y="173">くりぬいた舟</text>
+    <text x="117" y="173">丸太</text><text x="343" y="173">くりぬいた舟をこぐ</text>
   </g>
 </svg>
