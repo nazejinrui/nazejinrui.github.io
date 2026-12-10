@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <title>かみ跡のあるタールと、そこに残った手がかり</title>
+  <rect width="720" height="330" rx="24" fill="#f8edda"/>
+  <g fill="#fff8ec">
+    <rect x="22" y="22" width="326" height="286" rx="20"/>
+    <rect x="372" y="22" width="326" height="286" rx="20"/>
+  </g>
+  <g font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle" fill="#523928">
+    <text x="185" y="65">かんだ跡が残る</text>
+    <text x="535" y="65">DNAから分かったこと</text>
+  </g>
+  <ellipse cx="185" cy="250" rx="106" ry="12" fill="#e4caa8"/>
+  <path d="M85 215q-10-29 14-55 20-22 47-16 8-16 27-12 15 3 22 17 10-13 23-9 17 4 23 21 35-3 44 19 12 27-13 52-30 28-93 25-73 4-94-42Z" fill="#675047" stroke="#49372e" stroke-width="5"/>
+  <path d="M142 171q15-12 28 5m13-11q15-10 24 5m13 5q16-8 25 4" stroke="#bda287" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M193 95l-13 57m-9-14 9 14 15-8" stroke="#986a46" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#705240" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M407 224v-24q5-29 25-29 24 0 28 29v24Z" fill="#769083"/>
+    <circle cx="433" cy="149" r="17" fill="#ca9873"/>
+    <path d="M415 149q-1-18 16-20 15-2 19 15-11 1-19-7-6 9-16 12Z" fill="#745342"/>
+    <path d="M486 198q23-21 46-10-2-8 0-19 4-16 19-11 8 2 9 11l-3 13q-8 25-31 30-28 5-40-14Z" fill="#8c8666"/>
+    <path d="M558 168l19 6-20 5Z" fill="#d6a55f"/>
+    <circle cx="552" cy="166" r="2" fill="#4d3930"/>
+    <path d="M604 198q1-19 21-31 20 12 21 30 0 16-20 17-22 0-22-16Zm36-16q2-15 18-24 16 10 15 27-1 12-16 13" fill="#a8774d"/>
+  </g>
+  <g font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#523928">
+    <text x="433" y="262">人</text><text x="533" y="262">カモ</text><text x="635" y="262">ヘーゼルナッツ</text>
+  </g>
+</svg>
