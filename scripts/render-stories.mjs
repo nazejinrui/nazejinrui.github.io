@@ -37,11 +37,24 @@ function render(story) {
   const related = data.edges
     .filter(edge => edge.sourceId === story.id || edge.targetId === story.id)
     .map(edge => ({ edge, other: stories.get(edge.sourceId === story.id ? edge.targetId : edge.sourceId) }))
-    .filter(({ other }) => other);
-  const links = related.map(({ edge, other }) => card({
-    kind: "book", href: pageURL(other),
-    title: other.title, description: edge.label
-  }));
+    .filter(({ other }) => other)
+    .sort((a, b) => a.other.sortYear - b.other.sortYear || a.other.id - b.other.id);
+  const relatedGroups = [
+    { label: "この話より前", links: [] },
+    { label: "同じ年ごろ", links: [] },
+    { label: "この話より後", links: [] }
+  ];
+  for (const { edge, other } of related) {
+    const group = relatedGroups[1 + Math.sign(other.sortYear - story.sortYear)];
+    group.links.push(card({
+      kind: "book", href: pageURL(other), title: other.title,
+      description: [other.era, edge.label].filter(Boolean).join(" ・ ")
+    }));
+  }
+  const relatedSections = relatedGroups.filter(({ links }) => links.length).map(({ label, links }) => `<section>
+          <h3>${label}</h3>
+          <div class="guide-grid">${links.join("\n          ")}</div>
+        </section>`).join("\n        ");
   const people = (data.peopleByStory[story.id] ?? []).map(slug => {
     const person = data.peopleCards[slug];
     return card({ kind: "person", href: `/person-${slug}.html`, title: person.n, description: person.date });
@@ -79,7 +92,10 @@ function render(story) {
         ${[card({ kind: "map", href: mapURL(story), title: "歴史マップでこの話を開く" }), ...videos].join("\n        ")}
       </nav>
       ${people.length ? `<nav class="guide-grid" aria-label="登場人物">\n        ${people.join("\n        ")}\n      </nav>` : ""}
-      ${links.length ? `<nav class="guide-grid" aria-label="関連する話">\n        ${links.join("\n        ")}\n      </nav>` : ""}
+      ${related.length ? `<nav class="person-section" aria-labelledby="related-stories">
+        <h2 id="related-stories">なぜつながる？</h2>
+        ${relatedSections}
+      </nav>` : ""}
       ${sources}
     </div>
   </article>`);
