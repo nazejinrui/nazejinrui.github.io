@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220">
-  <rect width="460" height="220" rx="14" fill="#f7ead7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 325">
+  <rect width="460" height="325" rx="14" fill="#f7ead7"/>
   <rect x="13" y="13" width="211" height="194" rx="10" fill="#fff7e8"/>
   <rect x="236" y="13" width="211" height="194" rx="10" fill="#e2e9e8"/>
   <rect x="69" y="48" width="101" height="105" rx="9" fill="#5a6870" stroke="#43515a" stroke-width="3"/>
@@ -16,5 +16,19 @@
   <path d="m342 120-7 17h15z" fill="#da8f56"/>
   <g fill="#4d372c" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
     <text x="119" y="187">コンピューターの警報</text><text x="342" y="187">着陸船イーグル</text>
+  </g>
+  <rect x="13" y="219" width="434" height="93" rx="10" fill="#fff7e8"/>
+  <g transform="translate(28 230)" stroke="#54636a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 68v-8q3-22 27-22l19 7 16 23Z" fill="#839b91"/>
+    <path d="M20 28q-2-17 15-17 16 0 17 14l5 8-7 3-3 9-22-3Z" fill="#cb9470"/>
+    <path d="M17 28q-3-17 12-20 14-3 23 10l-15-4q-4 9-20 14Z" fill="#75634f"/>
+    <path d="M21 27q1-13 11-15m-9 13v10m2-1 11 7h8" fill="none"/>
+    <path d="M68 40h58l-10 22H59Z" fill="#718087"/>
+    <path d="M56 65h74v5H56Z" fill="#b48d65"/>
+    <path d="M80 47h20m-22 5h16" stroke="#dce6cb" stroke-width="2"/>
+  </g>
+  <g fill="#4d372c" font-family="sans-serif" font-weight="700">
+    <text x="177" y="258" font-size="18">地上の管制チーム</text>
+    <text x="177" y="285" font-size="15">警報を確認し、着陸を続けると判断</text>
   </g>
 </svg>
