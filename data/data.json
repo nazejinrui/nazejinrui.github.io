@@ -5390,6 +5390,40 @@
           "label": "なぜ人類：トゥルカナ湖周辺のホモ・エレクトス"
         }
       ]
+    },
+    {
+      "id": 197,
+      "title": "地上を歩いた巨大なナマケモノ、メガテリウム",
+      "sortYear": 1787,
+      "era": "1787年（最初の化石の発見）",
+      "place": "アルゼンチン",
+      "categories": [
+        "culture"
+      ],
+      "summary": "今のナマケモノの仲間には、かつて地上を歩く大きな種類がいた。1787年、アルゼンチンでメガテリウムの化石が見つかった。骨格には太い脚や大きな爪が残り、体重は最大で約4トンに達したと考えられている。のちにダーウィンも南アメリカで頭の骨の化石を集めた。化石を今の動物と比べると、姿の違う生き物どうしにもつながりが見つかる。",
+      "diagram": {
+        "title": "地上のメガテリウムと、木にいるナマケモノ",
+        "alt": "左に太い脚と長い尾を持ち地上に立つメガテリウム。右に木の枝にぶら下がる現生のナマケモノ。",
+        "caption": "昔の仲間には、今のナマケモノよりずっと大きく、地上で暮らす種類がいた。",
+        "src": "assets/images/stories/tools/story-197.svg",
+        "note": "姿の模式図・左右で縮尺は異なる"
+      },
+      "sources": [
+        {
+          "label": "ロンドン自然史博物館：メガテリウムとは",
+          "url": "https://www.nhm.ac.uk/discover/what-was-megatherium.html"
+        },
+        {
+          "label": "ロンドン自然史博物館：ダーウィンが集めた地上性ナマケモノの化石",
+          "url": "https://www.nhm.ac.uk/our-science/services/collections/digital/programme/darwins-ground-sloths.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "--cUKAiqtFs",
+          "label": "なぜ人類：巨大なナマケモノ、メガテリウム"
+        }
+      ]
     }
   ],
   "edges": [
@@ -7272,6 +7306,14 @@
       "kind": "theme",
       "short": "足跡と骨から、昔の歩き方を考える",
       "label": "ラエトリでは足跡、トゥルカナでは骨格が、昔の人類の体の動きを知る手がかりになった。"
+    },
+    {
+      "id": 238,
+      "sourceId": 197,
+      "targetId": 191,
+      "kind": "theme",
+      "short": "ダーウィンが集めた化石",
+      "label": "ダーウィンが旅で出会った化石から、生き物の変化についての研究へ。"
     }
   ],
   "categories": [

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+<title>メガテリウムと今のナマケモノ</title>
+<rect width="720" height="320" rx="24" fill="#f8edda"/>
+<rect x="22" y="22" width="326" height="276" rx="20" fill="#f4e0bb"/>
+<rect x="372" y="22" width="326" height="276" rx="20" fill="#e7ead3"/>
+<g font-family="sans-serif" font-weight="bold" font-size="22" text-anchor="middle" fill="#513a2d">
+<text x="185" y="62">地上のメガテリウム</text><text x="535" y="62">木にいるナマケモノ</text></g>
+<path d="M48 254q97-18 275 0" fill="none" stroke="#b2a473" stroke-width="10" stroke-linecap="round"/>
+<g stroke="#765845" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M228 175q39 59 86 69-54 12-92-18l-21-26Z" fill="#b58a60"/>
+<path d="M102 156q24-35 80-32 54 4 68 56l-11 44-17 25h-33l11-19-5-23h-50l-9 40h-32l11-20-4-45q-32 2-39-12-8-17 8-26 12-6 22 12Z" fill="#b58a60"/>
+<path d="M118 181q13 22 8 39l-10 25m104-54q-11 24 0 36" fill="none"/>
+<path d="m108 245-9 4m17-4-7 6m84-4-7 5m15-4-6 5" stroke="#f0d5a6"/>
+<circle cx="94" cy="158" r="3" fill="#49382f" stroke="none"/>
+<path d="M405 113q94 17 260-17" fill="none" stroke="#8f7657" stroke-width="15"/>
+<path d="M477 135q21-24 36 3l-10 36q15 4 41 0l16-48q10-12 23 0l-3 51q-9 45-52 45-49 0-54-41l3-46Z" fill="#a98666"/>
+<path d="M543 202q12-27 39-26 26 0 28 24-5 25-34 27-26 1-33-25Z" fill="#d9bb93"/>
+<path d="M572 194h1m24-1h1" stroke="#49382f" stroke-width="7"/>
+</g><g fill="#8b9f6d"><ellipse cx="430" cy="96" rx="26" ry="10" transform="rotate(-24 430 96)"/><ellipse cx="639" cy="80" rx="25" ry="10" transform="rotate(-22 639 80)"/></g>
+</svg>
