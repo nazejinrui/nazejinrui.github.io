@@ -5,6 +5,12 @@
   <path d="M22 131q35-20 66 2 24-15 44-3 40-22 80 4v12H22z" fill="#d9e7df"/>
   <circle cx="59" cy="50" r="17" fill="#e9c577"/>
   <path d="m156 54 4 13 13 4-13 4-4 13-4-13-13-4 13-4z" fill="#fff4cf"/>
+  <g transform="translate(105 141)" stroke="#60584c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-12 12v-13q2-16 17-16 14 3 16 29Z" fill="#788e82"/>
+    <path d="M7-12l15-6 17-23m-3 1 5-5" fill="none" stroke="#9a6c57" stroke-width="4"/>
+    <circle cx="3" cy="-25" r="8" fill="#c69777"/>
+    <path d="M-5-26q0-10 8-10 8 1 9 9Z" fill="#695344"/>
+  </g>
   <path d="M286 78q18-53 62-39 42-9 59 39 7 41-36 48-41 18-75-11-19-8-10-37z" fill="#7f839d" stroke="#a6a3b6" stroke-width="2"/>
   <path d="M291 76q37 26 52 7t60 4m-88-34q19 30 14 67m49-63q-9 27 16 53m-80 2q29-13 54 10" fill="none" stroke="#d6a792" stroke-width="3"/>
   <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">
