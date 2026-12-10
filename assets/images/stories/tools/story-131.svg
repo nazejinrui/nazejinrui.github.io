@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200">
-  <rect width="460" height="200" rx="14" fill="#f7ead7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 237">
+  <rect width="460" height="237" rx="14" fill="#f7ead7"/>
+  <g transform="translate(0 37)">
   <path d="M51 41v103h134V41M275 41v103h134V41" fill="#edf1e8" stroke="#6e786e" stroke-width="4"/>
   <path d="M53 69h130M277 107h130" stroke="#976b52" stroke-width="9"/>
   <path d="M118 31v27m-7-8 7 8 7-8m209-26v61m-8-9 8 9 8-9" fill="none" stroke="#735145" stroke-width="3"/>
@@ -9,5 +10,13 @@
   </g>
   <g fill="#4d392f" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
     <text x="118" y="174">弱く押す</text><text x="342" y="174">強く押す</text>
+  </g>
+  </g>
+  <defs>
+    <path id="pressing-hand" d="M-65 13h34l13 10 24 4q6 1 6 6t-6 5l-16-2v6q0 5-5 5-4 0-6-4l-4-7-12-5h-28Z"/>
+  </defs>
+  <g fill="#cc9772" stroke="#875e45" stroke-width="2.5" stroke-linejoin="round">
+    <use href="#pressing-hand" x="127" y="15"/>
+    <use href="#pressing-hand" x="350" y="15"/>
   </g>
 </svg>
