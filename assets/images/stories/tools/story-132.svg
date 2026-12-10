@@ -6,6 +6,9 @@
   <path d="m192 56 33-31 32 31z" fill="#8d6260" stroke="#684847" stroke-width="3"/>
   <path d="M193 34l64 60m-60-1 60-62" stroke="#825d46" stroke-width="8" stroke-linecap="round"/>
   <circle cx="226" cy="64" r="7" fill="#bf995c" stroke="#634b3c" stroke-width="2"/>
+  <path d="M118 38h58m-10-7 10 7-10 7m-36 8h34" fill="none" stroke="#6d8273" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="139" y="28" fill="#4d392f" font-family="sans-serif" font-size="15" font-weight="700">風</text>
+  <path d="M264 46q20 24 2 47m0-10v10l11-4" fill="none" stroke="#8d6752" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M131 142q62 0 88-20t90-46m-16-3 16 3-6 14" fill="none" stroke="#377b82" stroke-width="4" stroke-linecap="round"/>
   <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
     <text x="79" y="180">低い水路</text><text x="225" y="180">風車</text><text x="374" y="117">高い水路</text>

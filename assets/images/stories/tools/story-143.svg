@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
-  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 298">
+  <rect width="460" height="298" rx="14" fill="#f7ead7"/>
   <g fill="#d8d8a4" stroke="#a1a46c" stroke-width="2">
     <rect x="304" y="25" width="129" height="32" rx="5"/><rect x="304" y="75" width="129" height="32" rx="5"/><rect x="304" y="125" width="129" height="32" rx="5"/>
   </g>
@@ -15,4 +15,11 @@
   <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
     <text x="60" y="182">川</text><text x="204" y="182">水路</text><text x="370" y="182">畑</text>
   </g>
+  <rect x="12" y="204" width="436" height="81" rx="10" fill="#fff8e9"/>
+  <path d="M34 254h73l16 11 17-11h66v24H34Z" fill="#b99268"/>
+  <path d="M107 254h33l-17 11Z" fill="#7aabae"/>
+  <g fill="#77925e" stroke="#627d52" stroke-width="2" stroke-linejoin="round">
+    <path d="M80 256v-24m0 11q-12 0-16-12 14 1 16 12Zm0-5q4-10 15-9-4 11-15 9Zm99 18v-25m0 12q-12 0-16-12 14 1 16 12Zm0-5q4-10 15-9-4 11-15 9Z"/>
+  </g>
+  <text x="228" y="248" fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700">作物のそばまで水が届く</text>
 </svg>
