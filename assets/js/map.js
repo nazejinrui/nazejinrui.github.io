@@ -655,7 +655,7 @@ function drawDetails(n){
   const picture=storyDiagram(n.diagram)||pictureFor(n.id)||walkthrough(n.id);if(picture)copy.append(picture);
   if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
   copy.append(storySummary(n));
-  if(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(n.page??""))copy.append(HistoryGuide.link({href:"stories/"+n.page+"/",kind:"book",title:"個別ページで読む",description:n.title}));
+  copy.append(HistoryGuide.link({href:"stories/"+(n.page??"story-"+n.id)+"/",kind:"book",title:"個別ページで読む",description:n.title}));
   if(n.videos?.length){
     const section=el("section",undefined,"story-video"),h=el("h3","動画で見る");
     h.id="story-video-heading";section.setAttribute("aria-labelledby",h.id);

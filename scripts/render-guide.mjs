@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
-const kinds = new Set(["book", "math", "life", "map", "source", "video", "try", "person"]);
+const kinds = new Set(["book", "math", "life", "map", "source", "video", "instagram", "try", "person"]);
 const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function contents({ kind, title, description, assetRoot = "" }, arrow) {
   if (!kinds.has(kind) || !title) throw new TypeError("Provide a valid icon and title");

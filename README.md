@@ -31,9 +31,9 @@
 
 ## 個別記事を更新する
 
-個別記事を作る話には、data/data.json の node に `page` を追加します。たとえば `"page": "laetoli-footprints"` は `/stories/laetoli-footprints/` になります。公開済みの値は URL として使うので維持してください。
+公開カテゴリに属する全話に個別ページを生成します。標準URLは `/stories/story-194/` のように話のIDから作ります。`page` を持つ話ではその値が優先されます。ラエトリなら `/stories/laetoli-footprints/` です。公開済みのIDと `page` は共有URLとして使うので維持してください。
 
-本文・図解・出典・動画・関連記事はマップと同じデータを使います。内容やレイアウトを変更したら `node scripts/render-stories.mjs` で HTML と sitemap.xml の個別記事欄を再生成し、生成された変更もコミットします。差分の確認には `node scripts/render-stories.mjs --check` を使えます。GitHub Pages は生成済み HTML をそのまま配信します。
+本文・図解・出典・動画・関連記事はマップと同じデータを使います。個別ページの図解は node の `diagram` がある場合に表示します。マップ専用の図解は記事の「歴史マップでこの話を開く」から見られます。内容やレイアウトを変更したら `node scripts/render-stories.mjs` で個別HTML・カテゴリ別一覧・sitemap.xml の個別記事欄を再生成し、生成された変更もコミットします。差分の確認には `node scripts/render-stories.mjs --check` を使えます。GitHub Pages は生成済み HTML をそのまま配信します。
 
 ## 人物紹介を書く
 

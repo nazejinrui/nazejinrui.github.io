@@ -47,7 +47,7 @@ sitemap = ROOT / "sitemap.xml"
 urls = [loc.text for loc in ET.parse(sitemap).findall(".//{*}loc")]
 for url in urls:
     check(sitemap, url)
-pages = sorted([*ROOT.glob("*.html"), *(ROOT / "stories").glob("*/*.html")])
+pages = sorted([*ROOT.glob("*.html"), *(ROOT / "stories").rglob("*.html")])
 for page in pages:
     HTMLLinks(page).feed(page.read_text(encoding="utf-8-sig"))
 for node in map_data["nodes"]:
