@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 208">
-  <rect width="460" height="208" rx="14" fill="#f7ead7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 327">
+  <rect width="460" height="327" rx="14" fill="#f7ead7"/>
   <rect x="12" y="12" width="436" height="184" rx="10" fill="#fff8e9"/>
   <path d="M126 95q25-8 50 0t50 0 50 0 50 0" fill="none" stroke="#7baba9" stroke-width="3" stroke-linecap="round"/>
   <path d="M145 72q64 10 169-4-13 28-72 30-68 3-97-26z" fill="#ab7853" stroke="#795643" stroke-width="3"/>
@@ -9,4 +9,20 @@
   <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
     <text x="121" y="175">銅のかたまり</text><text x="336" y="175">すずのかたまり</text>
   </g>
+  <rect x="12" y="207" width="436" height="108" rx="10" fill="#c4dfde"/>
+  <path d="M23 293q97-20 177 2t238-3v12H23Z" fill="#b6aa8d"/>
+  <g stroke="#4d6667" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M73 272l-16-2-21 9 8-16 16-7 23 4Z" fill="#5c7777"/>
+    <path d="M72 268l12-22 47 2 14 11-11 16-37 1Z" fill="#6e8f89"/>
+    <rect x="92" y="238" width="40" height="12" rx="6" fill="#c3a570"/>
+    <circle cx="150" cy="255" r="12" fill="#ad8a71"/>
+    <path d="M152 249h10l-1 8h-10Zm-20 18 17 8 17-5" fill="#d7e6df"/>
+    <path d="M171 255v-9m-5 8 5-8 5 5" fill="none" stroke="#779d99" stroke-width="2"/>
+  </g>
+  <g stroke="#80624b" stroke-width="2" fill="#a98c69">
+    <path d="m178 286 67-7 11 8-72 9Z"/><path d="m190 275 13-6 24 4-9 14-25 1Z" fill="#bf845e"/>
+    <path d="m228 285 12-13 19 3 8 13Z" fill="#a7b3ae"/>
+  </g>
+  <text x="350" y="255" text-anchor="middle" fill="#304849" font-family="sans-serif" font-size="17" font-weight="bold">海底の積み荷を</text>
+  <text x="350" y="280" text-anchor="middle" fill="#304849" font-family="sans-serif" font-size="17" font-weight="bold">調べる</text>
 </svg>
