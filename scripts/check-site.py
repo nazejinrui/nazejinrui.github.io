@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+from collections import Counter
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
@@ -44,8 +45,28 @@ class HTMLLinks(HTMLParser):
 
 
 sitemap = ROOT / "sitemap.xml"
-urls = [loc.text for loc in ET.parse(sitemap).findall(".//{*}loc")]
+sitemap_namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
+sitemap_root = ET.parse(sitemap).getroot()
+if sitemap_root.tag != f"{{{sitemap_namespace}}}urlset":
+    errors.append("sitemap.xml: expected a sitemap urlset")
+urls = [
+    (entry.findtext(f"{{{sitemap_namespace}}}loc") or "").strip()
+    for entry in sitemap_root.findall(f"{{{sitemap_namespace}}}url")
+]
+for url, count in Counter(urls).items():
+    if count > 1:
+        errors.append(f"sitemap.xml: duplicate URL {url}")
+expected_stories = {f"https://{HOST}/stories/"}
+for node in map_data["nodes"]:
+    if node["id"] in public_stories:
+        slug = node.get("page", f"story-{node['id']}")
+        expected_stories.add(f"https://{HOST}/stories/{slug}/")
+for url in sorted(expected_stories.difference(urls)):
+    errors.append(f"sitemap.xml: missing public article URL {url}")
 for url in urls:
+    parts = urlsplit(url)
+    if parts.scheme != "https" or parts.netloc != HOST or not parts.path or parts.query or parts.fragment:
+        errors.append(f"sitemap.xml: expected a canonical site URL, got {url!r}")
     check(sitemap, url)
 pages = sorted([*ROOT.glob("*.html"), *(ROOT / "stories").rglob("*.html")])
 for page in pages:
