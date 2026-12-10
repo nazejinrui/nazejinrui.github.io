@@ -1,14 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 204">
-  <rect width="460" height="204" rx="14" fill="#f7ead7"/>
-  <path d="M19 132q99-35 205-4 96 25 217-9" fill="none" stroke="#c49d70" stroke-width="15" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 342">
+  <title>駅で馬を乗り替える使者</title>
   <defs>
-    <g id="station" stroke="#795643" stroke-width="3" stroke-linejoin="round">
-      <path d="M-24 0h48v35h-48z" fill="#e4be89"/><path d="M-32 2 0-23 32 2z" fill="#a97054"/><path d="M-5 35V17h10v18" fill="#8e644c"/>
+    <g id="horse" stroke="#533d33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 59Q7 59 5 77" fill="none"/>
+      <path d="M17 62Q18 47 42 49L67 52 80 30 83 15 91 23 96 18 97 30 109 42 107 51 91 49 83 67 79 77 89 97H81L69 79 51 80 45 100H37L40 78 32 76 24 98H17L21 75Q15 69 17 62Z" fill="currentColor"/>
+      <path d="M79 34 68 52 72 59 88 35" fill="#533d33"/>
+      <path d="M104 46h-4m-6-9h1" fill="none"/>
+      <path d="M44 50h19l-2 10H43Z" fill="#cfab73"/>
+    </g>
+    <g id="rider" stroke="#533d33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M49 45q13 3 14 12l-6 19h-8l5-17-13-7Z" fill="#695643"/>
+      <path d="M40 28q3-7 12-5l8 6 11 12 17 1-1 5H68l-10-7-4 13-17-5Z" fill="#397771"/>
+      <circle cx="51" cy="17" r="9" fill="#ce996d"/>
+      <path d="M41 17q1-13 10-13t11 13Z" fill="#e5c182"/>
+      <path d="M41 39l12 2-2 12-12-2Z" fill="#e3ba7a"/>
     </g>
   </defs>
-  <use href="#station" x="69" y="64"/><use href="#station" x="230" y="69"/><use href="#station" x="390" y="63"/>
-  <path d="M112 123h47m-11-8 11 8-11 8m151 4h43m-11-8 11 8-11 8" fill="none" stroke="#547d76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">
-    <text x="69" y="179">出発</text><text x="230" y="179">駅で馬を替える</text><text x="390" y="179">次の駅へ</text>
+  <rect width="720" height="342" rx="22" fill="#f7ead7"/>
+  <g fill="#fff9ed">
+    <rect x="17" y="18" width="200" height="306" rx="18"/>
+    <rect x="240" y="18" width="240" height="306" rx="18"/>
+    <rect x="503" y="18" width="200" height="306" rx="18"/>
+  </g>
+  <g fill="#e9d7ae">
+    <ellipse cx="117" cy="249" rx="80" ry="8"/>
+    <ellipse cx="360" cy="249" rx="93" ry="8"/>
+    <ellipse cx="603" cy="249" rx="80" ry="8"/>
+  </g>
+  <g transform="translate(44 101) scale(1.38)">
+    <use href="#horse" y="9" color="#a57350"/>
+    <use href="#rider"/>
+  </g>
+  <g stroke="#805e47" stroke-width="3" stroke-linejoin="round">
+    <path d="M317 171v-42q0-25 43-36 43 11 43 36v42Z" fill="#e7cc9d"/>
+    <path d="M317 130h86m-55 41v-27h24v27" fill="#a47b56"/>
+  </g>
+  <g transform="translate(253 158) scale(.75)">
+    <use href="#horse" y="9" color="#a57350"/>
+  </g>
+  <g transform="translate(379 163) scale(.79)">
+    <use href="#horse" y="9" color="#dbc39e"/>
+  </g>
+  <g stroke="#533d33" stroke-width="3" stroke-linejoin="round" transform="translate(356 185)">
+    <path d="M-5 38l-3 18h8l4-15 7 15h8l-9-23Z" fill="#695643"/>
+    <path d="M-7 10 7 7l15 16 13-1v5l-15 3-10-9-2 18H-9Z" fill="#397771"/>
+    <circle cx="1" cy="3" r="8" fill="#ce996d"/>
+    <path d="M-8 2q1-11 9-11T10 2Z" fill="#e5c182"/>
+  </g>
+  <g transform="translate(530 101) scale(1.38)">
+    <use href="#horse" y="9" color="#dbc39e"/>
+    <use href="#rider"/>
+  </g>
+  <path d="M209 192h39m-11-9 11 9-11 9m235-9h39m-11-9 11 9-11 9" fill="none" stroke="#47766d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#4d392f" font-family="sans-serif" font-weight="700" text-anchor="middle">
+    <g font-size="23"><text x="117" y="61">馬に乗って出発</text><text x="360" y="61">駅で乗り替え</text><text x="603" y="61">次の駅へ</text></g>
+    <g font-size="19"><text x="117" y="294">知らせを運ぶ使者</text><text x="360" y="294">茶色の馬から白い馬へ</text><text x="603" y="294">元気な馬で進む</text></g>
   </g>
 </svg>

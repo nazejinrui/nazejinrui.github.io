@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><title>石の板に刻まれた二つの冠</title><rect width="720" height="320" rx="24" fill="#f8edda"/><g fill="#fff9ec"><rect x="22" y="22" width="326" height="276" rx="20"/><rect x="372" y="22" width="326" height="276" rx="20"/></g><g font-family="sans-serif" font-size="22" font-weight="bold" fill="#563a2b" text-anchor="middle"><text x="185" y="64">上エジプトの白い冠</text><text x="535" y="64">下エジプトの赤い冠</text></g><g transform="translate(48 93)"><path d="M68 146V71l15-31h111l16 31v75Z" fill="#829384"/><path d="M103 113v-19q4-26 18-56 9-16 22 0l22 57v18Z" fill="#f7e7c2" stroke="#765b46" stroke-width="4"/></g><g transform="translate(398 93)"><path d="M68 146V71l15-31h111l16 31v75Z" fill="#829384"/><path d="M107 113V46h15v40h46v27Z" fill="#b75c45" stroke="#733d31" stroke-width="4"/><path d="M165 86q27-9 18-29-11-11-15 3" fill="none" stroke="#733d31" stroke-width="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <title>白い冠と赤い冠をかぶったナルメル</title>
+  <defs>
+    <path id="stone" d="M81 124Q78 105 98 101H272Q292 105 289 124L271 209Q263 240 274 282L291 322Q295 341 273 344H97Q75 341 79 322L96 282Q107 240 99 209Z"/>
+    <g id="king" stroke="#3f3b31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M143 322v-36q0-19 17-25l21-7 20 2 24 13q14 7 14 23v30Z" fill="#f0dcb2"/>
+      <path d="M168 216q7-17 28-14l22 10 1 14 10 9-11 5-1 10q-2 10-17 10v11l-22 1v-18q-14-9-10-38Z" fill="#ba825e"/>
+      <path d="M152 275q37 47 75 1l-16-11q-24 28-45 2Z" fill="#d6a458"/>
+      <path d="M203 226h7m8 18h-7m9 6v17l-8 5v-16" fill="none"/>
+      <path d="M175 228q8-6 8 8" fill="none"/>
+    </g>
+  </defs>
+  <rect width="720" height="380" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec">
+    <rect x="22" y="20" width="326" height="340" rx="20"/>
+    <rect x="372" y="20" width="326" height="340" rx="20"/>
+  </g>
+  <g font-family="sans-serif" font-weight="700" text-anchor="middle" fill="#563a2b">
+    <text x="185" y="53" font-size="22">上エジプトの白い冠</text>
+    <text x="535" y="53" font-size="22">下エジプトの赤い冠</text>
+    <text x="185" y="80" font-size="17">石の板の片面</text>
+    <text x="535" y="80" font-size="17">もう片方の面</text>
+  </g>
+  <g fill="#8b9a88" stroke="#657665" stroke-width="4">
+    <use href="#stone"/>
+    <use href="#stone" x="350"/>
+  </g>
+  <use href="#king"/>
+  <use href="#king" x="350"/>
+  <path d="M162 221q4-29 14-49l7-26q6-17 19-12 9 4 7 17l-3 16 12 46q-30-3-49 12Z" fill="#fff4d8" stroke="#604e3b" stroke-width="4" stroke-linejoin="round"/>
+  <g transform="translate(350)" stroke="#70382d" stroke-width="4" stroke-linejoin="round">
+    <path d="M162 224l-4-67 16 3 8 41 37-4 2 18q-27-2-50 12Z" fill="#bd5944"/>
+    <path d="M208 199q25-19 17-36-7-10-15 0" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
