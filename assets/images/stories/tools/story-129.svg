@@ -6,11 +6,18 @@
   <path d="M27 139q23-10 45 0t45 0 45 0 45 0" fill="none" stroke="#628f96" stroke-width="3"/>
   <path d="M73 118h99l-24 22H92z" fill="#b47b52" stroke="#6e4935" stroke-width="3"/>
   <path d="M119 72v46m1-40 35 32h-35z" fill="#faf1d7" stroke="#77543b" stroke-width="3"/>
+  <g transform="translate(98 115)" stroke="#67503d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-11 2v-8q2-12 13-12 10 1 11 20Z" fill="#7d9184"/>
+    <circle cx="2" cy="-25" r="7" fill="#c6946c"/>
+    <path d="M-6-26q0-9 8-9 7 2 8 8Z" fill="#625446"/>
+    <path d="M4-14l10 6 8-2" fill="none"/>
+  </g>
+  <path d="m145 106 60-16 20 5" fill="none" stroke="#65908a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/>
   <path d="M342 37v62" stroke="#78634e" stroke-width="3"/>
   <path d="m298 107 44-10 44 10-44 10z" fill="#a46457" stroke="#745347" stroke-width="2"/>
   <path d="m342 97 44 10-44 10z" fill="#698981"/>
   <g fill="#4d392f" font-family="sans-serif" font-weight="700" text-anchor="middle">
     <text x="284" y="114" font-size="17">北</text><text x="402" y="114" font-size="17">南</text>
-    <text x="117" y="175" font-size="20">星が見えない海</text><text x="343" y="175" font-size="20">糸でつるした磁針</text>
+    <text x="117" y="175" font-size="18">船の上で方角を調べる</text><text x="343" y="175" font-size="19">糸でつるした磁針</text>
   </g>
 </svg>
