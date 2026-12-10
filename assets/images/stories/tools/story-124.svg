@@ -9,8 +9,11 @@
     <path d="m263 66 80 4-3 86-74-7 5-31-7-19z" fill="#c58c65" stroke="#83583f" stroke-width="3"/>
     <path d="m343 70 78-4-3 24 7 39-11 22-74 5z" fill="#d8a780" stroke="#83583f" stroke-width="3"/>
     <path d="m329 78 25 15-25 13 25 13-25 14 25 13" fill="none" stroke="#794354" stroke-width="4"/>
+    <path d="M347 114q22-13 16-43l-8-20" fill="none" stroke="#794354" stroke-width="3"/>
+    <path d="m354 49 3-5 11 37-4 10Z" fill="#f0d9aa" stroke="#8e6a4f" stroke-width="2"/>
+    <path d="M429 32l-34 1-18 8-9 14q-4 6-8 3-4-2-1-7l4-7-8 5q-6 4-9 0-3-4 3-8l18-13 17-9 45-4Z" fill="#d8a27e" stroke="#83583f" stroke-width="3"/>
   </g>
   <g fill="#4d372c" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
-    <text x="117" y="190">糸を通した骨の針</text><text x="343" y="190">皮のぬい目</text>
+    <text x="117" y="190">糸を通した骨の針</text><text x="343" y="190">針で皮をぬう</text>
   </g>
 </svg>
