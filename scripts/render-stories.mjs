@@ -102,6 +102,13 @@ function renderDirectory() {
   }).filter(({ entries }) => entries.length);
   return documentHTML("カテゴリ別の記事一覧 | なぜ人類", "人類の歴史マップの記事をカテゴリ別に年代順で読めます。", site + "/stories/", `
   <header class="person-hero"><h1>カテゴリ別の記事一覧</h1><p>${published.length}話</p></header>
+  <div id="article-search" hidden>
+    <div class="search-toolbar" role="search" aria-label="記事一覧を検索">
+      <label for="article-query">記事を探す</label>
+      <input id="article-query" type="search" maxlength="100">
+      <span id="article-count" role="status"></span>
+    </div>
+  </div>
   <nav class="person-nav person-sections" aria-label="カテゴリ">
     ${sections.map(({ id, label }) => `<a href="#${id}">${escape(label)}</a>`).join("\n    ")}
   </nav>
@@ -110,7 +117,8 @@ function renderDirectory() {
     <ul class="guide-list">
       ${entries.map(story => `<li>${card({ kind: "book", href: pageURL(story), title: story.title, description: story.era })}</li>`).join("\n      ")}
     </ul>
-  </section>`).join("\n  ")}`);
+  </section>`).join("\n  ")}
+  <script src="/assets/js/story-directory.js" defer></script>`);
 }
 
 function output(file, content) {
