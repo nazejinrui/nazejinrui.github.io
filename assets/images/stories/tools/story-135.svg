@@ -9,7 +9,12 @@
   <circle cx="62" cy="90" r="3" fill="#3c605f"/>
   <path d="m144 126 20-34 17-11 22 45z" fill="#ede3cc" stroke="#a99476" stroke-width="3" stroke-linejoin="round"/>
   <path d="M259 67h155l15 61H244zM244 128h185v20H244Z" fill="none" stroke="#8d7460" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M419 24l-31 2-20 8-15 13q-4 5 1 8 4 2 9-1l8-6-2 8q-1 5 4 6 4 0 6-4l7-10 15-1 18-6Z" fill="#c99571" stroke="#875f49" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#fff9e9" stroke="#a99476" stroke-width="1.1">
+    <circle cx="363" cy="62" r="2.2"/><circle cx="372" cy="70" r="2"/><circle cx="356" cy="75" r="2.5"/>
+    <circle cx="366" cy="84" r="2.2"/><circle cx="375" cy="87" r="2"/><circle cx="351" cy="94" r="2"/>
+  </g>
   <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
-    <text x="118" y="172">魚と塩</text><text x="342" y="172">塩漬けの槽</text>
+    <text x="118" y="172">魚と塩</text><text x="342" y="172">槽の魚に塩をかける</text>
   </g>
 </svg>
