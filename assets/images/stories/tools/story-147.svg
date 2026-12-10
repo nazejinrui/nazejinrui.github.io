@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 205">
+  <defs>
+    <g id="horse" stroke="#644b38" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 28Q2 29 2 40" fill="none"/>
+      <path d="M9 29q4-10 18-9l14 2 10-14 1-6 5 4 4-4 2 9 9 7-4 7-13-2-6 12 4 15h-5l-7-13H27l-5 13h-6l4-14-5-2-5 15H5Z" fill="#b9825b"/>
+      <path d="M46 24 53 9l4 3-7 16Z" fill="#644b38"/>
+      <circle cx="62" cy="15" r="1.2" fill="#493829" stroke="none"/>
+    </g>
+  </defs>
   <rect width="460" height="205" rx="14" fill="#f7ead7"/>
   <rect x="12" y="12" width="436" height="181" rx="10" fill="#e8ebd5"/>
   <path d="M62 93q53-27 103-28l55 8q60-18 98-14l83 15-32 28-71 12-41 29-57-16-51 5-56-21z" fill="#c4cc99" stroke="#a1ae80" stroke-width="2"/>
@@ -6,5 +14,9 @@
     <path d="M195 96q-50-22-88 0m11-15-11 15 16 1m73-2q69-36 155-10m-16-12 16 12-19 3m-138 9q54 6 114 40m-18-2 18 2-9-13"/>
   </g>
   <circle cx="195" cy="96" r="10" fill="#ba815c" stroke="#6d5040" stroke-width="2"/>
+  <use href="#horse" transform="translate(173 45) scale(.62)"/>
+  <use href="#horse" transform="translate(102 55) scale(-.54 .54)"/>
+  <use href="#horse" transform="translate(365 61) scale(.56)"/>
+  <use href="#horse" transform="translate(332 126) scale(.53)"/>
   <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="194" y="162">ドン川・ボルガ川下流付近</text><text x="330" y="42">ユーラシア各地へ</text></g>
 </svg>
