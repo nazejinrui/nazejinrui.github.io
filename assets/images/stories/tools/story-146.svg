@@ -8,5 +8,11 @@
   </g>
   <path d="M66 143q-14-13 6-30l1 10 10-13q16 19 1 33z" fill="#eab461"/>
   <path d="M105 127h92m-13-8 13 8-13 8m59-8h34m-11-8 11 8-11 8m48-8h34m-11-8 11 8-11 8" fill="none" stroke="#b56c51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="75" y="186">かまど</text><text x="266" y="74">柱で持ち上げた床</text><text x="265" y="186">熱い空気の通り道</text></g>
+  <path d="M162 86q-6-6 0-12t0-12m20 24q-6-6 0-12t0-12m118 24q-6-6 0-12t0-12m20 24q-6-6 0-12t0-12" fill="none" stroke="#b56c51" stroke-width="2.5" stroke-linecap="round"/>
+  <g transform="translate(364 90)" stroke="#665446" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-4-13-6 0m11-13L7 0m-12-27-8 10m18-10 9 9" fill="none"/>
+    <path d="M-6-28q6-4 12 0l3 15H-9Z" fill="#789184"/>
+    <circle cy="-35" r="5" fill="#c99773"/>
+  </g>
+  <g fill="#4d392f" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="75" y="186">かまど</text><text x="241" y="70">床が暖まる</text><text x="265" y="186">熱い空気の通り道</text></g>
 </svg>
