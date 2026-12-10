@@ -1,10 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
-  <title>別の土地でも、同じ一ます</title>
-  <rect width="720" height="320" rx="24" fill="#f8edda"/>
-  <g fill="#fff9ec"><rect x="22" y="22" width="320" height="276" rx="20"/><rect x="378" y="22" width="320" height="276" rx="20"/></g>
-  <g fill="#563a2b" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
-    <text x="182" y="65">大きさが違うます</text><text x="538" y="65">大きさをそろえたます</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <title>同じ一杯でも、入る穀物の量がちがう</title>
+  <defs>
+    <g id="measure" stroke="#785d45" stroke-width="3" stroke-linejoin="round">
+      <path d="M-48 0h96l-9 52q-39 12-78 0Z" fill="#b48c60"/>
+      <ellipse rx="48" ry="13" fill="#dfb864"/>
+      <path d="M-29-3l7-3m8 9 8-4m12 5 7-5m9-4 7 3m-48 29 4 18m33-19-3 20" fill="none" stroke="#997341" stroke-linecap="round" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <rect width="720" height="330" rx="24" fill="#f8edda"/>
+  <g fill="#fff9ec">
+    <rect x="20" y="20" width="325" height="290" rx="20"/>
+    <rect x="375" y="20" width="325" height="290" rx="20"/>
   </g>
-  <g transform="translate(52 98)"><path d="M33 78h73l-7 44h-59Z" fill="#b48c60" stroke="#7b6149" stroke-width="3"/><ellipse cx="69.5" cy="78" rx="36.5" ry="8" fill="#dbb882" stroke="#7b6149" stroke-width="3"/><path d="M135 61h91l-7 44h-77Z" fill="#b48c60" stroke="#7b6149" stroke-width="3"/><ellipse cx="180.5" cy="61" rx="45.5" ry="8" fill="#dbb882" stroke="#7b6149" stroke-width="3"/></g>
-  <g transform="translate(408 98)"><path d="M35 71h76l-7 44h-62Z" fill="#b48c60" stroke="#7b6149" stroke-width="3"/><ellipse cx="73" cy="71" rx="38" ry="8" fill="#dbb882" stroke="#7b6149" stroke-width="3"/><path d="M145 71h76l-7 44h-62Z" fill="#b48c60" stroke="#7b6149" stroke-width="3"/><ellipse cx="183" cy="71" rx="38" ry="8" fill="#dbb882" stroke="#7b6149" stroke-width="3"/></g>
+  <g fill="#563a2b" font-family="sans-serif" font-weight="700" text-anchor="middle">
+    <text x="182" y="64" font-size="26">大きさがばらばら</text>
+    <text x="538" y="64" font-size="26">大きさをそろえる</text>
+    <g font-size="19">
+      <text x="106" y="106">町 A の一杯</text>
+      <text x="253" y="106">町 B の一杯</text>
+      <text x="466" y="106">町 A の一杯</text>
+      <text x="609" y="106">町 B の一杯</text>
+    </g>
+  </g>
+  <path d="M48 233h267m90 0h267" stroke="#c89f74" stroke-width="5" stroke-linecap="round"/>
+  <use href="#measure" transform="translate(106 188) scale(.75)"/>
+  <use href="#measure" transform="translate(253 157) scale(1.28)"/>
+  <use href="#measure" transform="translate(466 170) scale(1.06)"/>
+  <use href="#measure" transform="translate(609 170) scale(1.06)"/>
+  <g fill="#563a2b" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+    <text x="182" y="281">入る量がちがう</text>
+    <text x="538" y="281">入る量が同じ</text>
+  </g>
 </svg>
