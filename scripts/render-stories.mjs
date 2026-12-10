@@ -34,6 +34,21 @@ function render(story) {
   const canonical = site + pageURL(story);
   const categoryLinks = story.categories.filter(id => visibleCategories.has(id)).map(id =>
     `<a href="/stories/#${escape(id)}">${escape(visibleCategories.get(id))}</a>`);
+  const routes = data.featured.filter(entry => entry.showRoute && entry.route?.includes(story.id))
+    .map(entry => {
+      const steps = entry.route.map(id => stories.get(id)).filter(Boolean).map(step => {
+        const title = escape(step.title.split("：")[0]);
+        return step.id === story.id
+          ? `<li aria-current="step"><strong>${title}（この記事）</strong></li>`
+          : `<li><a href="${pageURL(step)}">${title}</a></li>`;
+      });
+      return `<nav class="person-section person-related" aria-labelledby="story-route-${entry.id}">
+        <h2 id="story-route-${entry.id}">${escape(entry.label)}</h2>
+        <ol>
+          ${steps.join("\n          ")}
+        </ol>
+      </nav>`;
+    });
   const related = data.edges
     .filter(edge => edge.sourceId === story.id || edge.targetId === story.id)
     .map(edge => ({ edge, other: stories.get(edge.sourceId === story.id ? edge.targetId : edge.sourceId) }))
@@ -87,7 +102,7 @@ function render(story) {
     </header>
     <div class="person-sections">
       <nav class="person-nav" aria-label="この記事のカテゴリ">${categoryLinks.join("")}</nav>
-      ${figure}
+      ${figure}${routes.length ? "\n      " + routes.join("\n      ") : ""}
       <nav class="guide-grid" aria-label="地図と動画">
         ${[card({ kind: "map", href: mapURL(story), title: "歴史マップでこの話を開く" }), ...videos].join("\n        ")}
       </nav>
