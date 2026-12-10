@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 196">
-  <rect width="460" height="196" rx="14" fill="#f7ead7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 318">
+  <rect width="460" height="318" rx="14" fill="#f7ead7"/>
   <path d="M36 95q24-8 45-35l45 2q-6 29 20 54-13 14-57 14H51q-21-4-15-35z" fill="#bc885e" stroke="#78563f" stroke-width="4"/>
   <path d="M39 115q53 14 104-2m-83-12 9-9m5 11 10-10m5 9 11-9" fill="none" stroke="#78563f" stroke-width="3" stroke-linecap="round"/>
   <path d="M173 107Q206 43 286 76q-1 57-113 31z" fill="#e6c49a" stroke="#976b4d" stroke-width="3"/>
@@ -9,5 +9,17 @@
   </g>
   <g fill="#4d392f" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">
     <text x="89" y="165">革の外側</text><text x="230" y="165">内側の網</text><text x="370" y="165">乾いた草</text>
+  </g>
+  <rect x="12" y="188" width="436" height="118" rx="12" fill="#fff7e9"/>
+  <g transform="translate(26 197)" stroke-linejoin="round">
+    <path d="M8 75q10-13 41-16 24-4 37-20l45 2q8 13 37 18l30 7q11 4 11 12-4 13-28 15H35Q7 90 8 75Z" fill="#b5835b" stroke="#78563f" stroke-width="3"/>
+    <path d="M20 76q14-9 40-11 14-4 25-16l45 1q18 15 47 18l20 7-7 8H31Z" fill="#e4ce83" stroke="#9a823f" stroke-width="2"/>
+    <path d="m32 75 13 6m7-12 14 10m8-15 13 12m43 0 13-13m6 16 13-11m7 13 13-8" fill="none" stroke="#8d7940" stroke-width="2"/>
+    <path d="M87 7h45v43q1 9 22 11l25 4q8 2 6 7-3 4-19 4H95q-13 0-13-11l5-21Z" fill="#d6a27d" stroke="#8c624c" stroke-width="2.5"/>
+  </g>
+  <g fill="#4d392f" font-family="sans-serif" font-weight="700">
+    <text x="256" y="228" font-size="19">靴の中の足</text>
+    <text x="256" y="258" font-size="15">すきまを草でうめて</text>
+    <text x="256" y="283" font-size="15">冷えから足を守る</text>
   </g>
 </svg>
