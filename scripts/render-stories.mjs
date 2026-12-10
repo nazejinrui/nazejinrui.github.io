@@ -17,6 +17,17 @@ const pageURL = story => `/stories/${slugOf(story)}/`;
 const card = options => guideLink({ ...options, assetRoot: "/" });
 const mapURL = story => `/#story-${story.id}`;
 
+function pageDescription(summary) {
+  const sentences = summary.trim().match(/[^。！？]+[。！？]?/gu).map(part => part.trim()).filter(Boolean);
+  if (sentences.length > 1 && sentences[0].endsWith("？")) sentences.shift();
+  let description = "";
+  for (const sentence of sentences) {
+    if (description.length + sentence.length > 140) break;
+    description += sentence;
+  }
+  return description || sentences[0].slice(0, 139) + "…";
+}
+
 function render(story) {
   const { title, summary, diagram, era, place } = story;
   const name = `${title} | なぜ人類`;
@@ -51,7 +62,7 @@ function render(story) {
         <img class="story-diagram" src="/${escape(diagram.src)}" alt="${escape(diagram.alt)}">
         <figcaption>${escape(diagram.caption)}${diagram.note ? `（${escape(diagram.note)}）` : ""}</figcaption>
       </figure>` : "";
-  return documentHTML(name, summary.split("。")[0] + "。", canonical, `<article>
+  return documentHTML(name, pageDescription(summary), canonical, `<article>
     <header class="person-hero">
       <h1>${escape(title)}</h1>
       <p>${escape([era, place].filter(Boolean).join(" ・ "))}</p>
