@@ -8,6 +8,8 @@
     <rect x="71" y="89" width="20" height="20" fill="#fff7e7"/>
     <path d="m126 135 65-42 12 11-65 42-12-3z" fill="#ac7b50"/>
     <path d="m126 135 12 1v10l-12-3z" fill="#e7bc86"/>
+    <path d="m122 128-23-14m2 9-2-9 9-2" fill="none" stroke="#57756a" stroke-width="2.5"/>
+    <g transform="translate(66 14) scale(.85)">
     <path d="m258 105 30-21h133l-29 22z" fill="#d7ac76"/>
     <path d="M258 105h134v22H258zm134 1 29-22v23l-29 20z" fill="#b28253"/>
     <path d="m288 83 8-28 24 3 9 25m12 0 4-32 34 2 7 30" fill="#dcbf86"/>
@@ -15,8 +17,16 @@
     <circle cx="293" cy="142" r="23" fill="#ba8758"/>
     <circle cx="388" cy="142" r="23" fill="#ba8758"/>
     <path d="M285 142h16m79 0h16" fill="none"/>
+    </g>
+    <g transform="translate(266 155)" stroke="#62503d" stroke-width="2.6">
+      <path d="M-2-25-11 0m17-25 8 25m-20 0h-7m27 0h6" fill="none"/>
+      <path d="M-9-25-5-51l14 2 1 24Z" fill="#668678"/>
+      <path d="M4-47l10 13 11-4m-20-8 9 3 12-4" fill="none"/>
+      <circle cx="5" cy="-59" r="8" fill="#c9916b"/>
+      <path d="M-3-60q1-10 8-9 7 0 8 8Z" fill="#74563e"/>
+    </g>
   </g>
   <g fill="#4d372c" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">
-    <text x="117" y="192">車輪と車軸</text><text x="343" y="192">荷車に付けると</text>
+    <text x="117" y="192">車輪と車軸</text><text x="343" y="192">荷物を転がして運ぶ</text>
   </g>
 </svg>
