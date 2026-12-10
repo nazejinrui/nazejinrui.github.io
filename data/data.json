@@ -5424,6 +5424,41 @@
           "label": "なぜ人類：巨大なナマケモノ、メガテリウム"
         }
       ]
+    },
+    {
+      "id": 198,
+      "title": "ローマ時代の町に残った、キリスト教徒の集まりの場",
+      "sortYear": 240,
+      "era": "3世紀前半ごろ",
+      "place": "ドゥラ・エウロポス（現在のシリア）",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "ローマ帝国の時代、ドゥラ・エウロポスの町には、キリスト教徒が集まった建物があった。中には洗礼に使われたと考えられる水槽のある部屋があり、壁には聖書の物語を描いた絵が残っていた。この建物は、後の時代に大きな教会が建てられるようになる前に、人びとが信仰をどんな場所で分かち合ったかを知る手がかりになる。",
+      "diagram": {
+        "title": "水槽と壁画が残った部屋",
+        "alt": "左は建物の中の部屋を示す模式図。右は壁のくぼみにある水槽と、その上や横の壁に残った絵の位置。",
+        "caption": "部屋に置かれた水槽と壁画が、この場所の使われ方を伝えている。",
+        "src": "assets/images/stories/tools/story-198.svg",
+        "note": "配置の模式図"
+      },
+      "sources": [
+        {
+          "label": "イェール大学美術館：ドゥラ・エウロポスのキリスト教建築",
+          "url": "https://duraeuropos.artgallery.yale.edu/christian-building"
+        },
+        {
+          "label": "イェール大学：建物の使われ方を再検討した研究",
+          "url": "https://news.yale.edu/2024/08/12/house-call-new-study-rethinks-early-christian-landmark"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "g4zT7r0yNvI",
+          "label": "なぜ人類：ローマ帝国とキリスト教（関連テーマ）"
+        }
+      ]
     }
   ],
   "edges": [
@@ -7314,6 +7349,14 @@
       "kind": "theme",
       "short": "ダーウィンが集めた化石",
       "label": "ダーウィンが旅で出会った化石から、生き物の変化についての研究へ。"
+    },
+    {
+      "id": 239,
+      "sourceId": 172,
+      "targetId": 198,
+      "kind": "theme",
+      "short": "ローマ帝国の町の暮らしと信仰",
+      "label": "ローマ市民権の話から、帝国の東の町に残った信仰の場所へ。"
     }
   ],
   "categories": [
