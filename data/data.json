@@ -8383,6 +8383,29 @@
           "url": "https://www.nakijinson.jp/spot.php?id=150"
         }
       ]
+    },
+    {
+      "id": 309,
+      "title": "京都の町を、22キロを超える土塁と堀で囲んだ",
+      "region": "japan",
+      "sortYear": 1591,
+      "era": "1591年・安土桃山時代",
+      "place": "京都",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "1591年、豊臣秀吉は京都の町の周りに「御土居（おどい）」を築かせた。土を盛った土塁と堀が続き、全長は約22.5キロあった。堀の一部には川や池など、もとからあった水辺も利用した。京都市によれば、外からの攻撃に備えるとともに、鴨川の氾濫から町を守る役割もあった。町を大きく囲った土塁は、今も各所に残っている。",
+      "sources": [
+        {
+          "label": "京都市：御土居",
+          "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000005643.html"
+        },
+        {
+          "label": "京都市：御土居跡について",
+          "url": "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000269/269410/41odoimobile.pdf#page=2"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10900,6 +10923,7 @@
         204,
         257,
         224,
+        309,
         284,
         240,
         304,
