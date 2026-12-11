@@ -8480,6 +8480,24 @@
           "url": "https://www.town.shimonita.lg.jp/sozai/file/kyouiku/hurusato/Arahune-huketu.pdf#page=2"
         }
       ]
+    },
+    {
+      "id": 313,
+      "title": "石垣島の洞穴で、旧石器時代の人骨が見つかった",
+      "region": "japan",
+      "sortYear": -20000,
+      "era": "約2万年以上前・旧石器時代",
+      "place": "沖縄・石垣島",
+      "categories": [
+        "culture"
+      ],
+      "summary": "石垣島の白保竿根田原（しらほさおねたばる）洞穴遺跡は、新石垣空港の建設に先立つ洞穴調査で見つかった。調査で見つかった人骨の一部は、骨そのものを放射性炭素年代測定にかけた結果、旧石器時代のものと分かった。研究者は骨の年代だけでなく、洞穴のどこでどのような状態で見つかったかも記録し、当時の人々と洞穴の関わりを調べている。",
+      "sources": [
+        {
+          "label": "沖縄県立埋蔵文化財センター：白保竿根田原洞穴遺跡 調査報告書",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/33/33552/49465_1_%E7%99%BD%E4%BF%9D%E7%AB%BF%E6%A0%B9%E7%94%B0%E5%8E%9F%E6%B4%9E%E7%A9%B4%E9%81%BA%E8%B7%A1.pdf#page=132"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10936,6 +10954,7 @@
       "label": "旧石器時代から現代まで、日本史をたどる",
       "route": [
         271,
+        313,
         272,
         221,
         273,
