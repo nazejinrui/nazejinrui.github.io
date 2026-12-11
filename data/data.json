@@ -8544,6 +8544,29 @@
           "url": "https://heritagemap.nabunken.go.jp/statistic/59006-%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A.html"
         }
       ]
+    },
+    {
+      "id": 316,
+      "title": "焼けた住まいの跡から、縄文の土屋根が分かった",
+      "region": "japan",
+      "sortYear": -2600,
+      "era": "約5000〜4200年前・縄文時代中期後半",
+      "place": "岩手・一戸町",
+      "categories": [
+        "culture",
+        "tools"
+      ],
+      "summary": "岩手県の御所野遺跡では、火事で焼けた縄文時代の竪穴建物が見つかった。発掘で見つかった炭になった木材の位置や、土が積もった様子から、屋根に土をのせていたことが分かった。調査に携わった人たちは、その記録をもとに建物を復元し、焼けた後にどんな跡が残るかも実験した。屋根そのものが残らなくても、落ちた土や木材の跡から造りを調べられる。",
+      "sources": [
+        {
+          "label": "一戸町：御所野遺跡",
+          "url": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/sekaiisanka/bunkazaikakari/1/01/941.html"
+        },
+        {
+          "label": "御所野縄文公園：御所野遺跡の復元と実験",
+          "url": "https://goshono-iseki.com/goshonoisekiayumi/2439.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11006,6 +11029,7 @@
         273,
         315,
         263,
+        316,
         314,
         297,
         298,
