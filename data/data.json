@@ -7579,6 +7579,29 @@
           "url": "https://nagomitown.japandx.co.jp/kanko/nagomikohun/kohun/3_707/"
         }
       ]
+    },
+    {
+      "id": 276,
+      "title": "高槻の丘で、いくつもの古墳に運ぶ埴輪を焼いた",
+      "region": "japan",
+      "sortYear": 500,
+      "era": "5世紀中ごろ〜6世紀中ごろ・古墳時代",
+      "place": "大阪・高槻",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "大阪府高槻市の新池埴輪製作遺跡では、埴輪を焼く窯18基と、大きな工房3棟、職人が暮らした集落の跡が見つかった。窯はおよそ100年の間に使われ、ここで作った埴輪は、今城塚古墳や太田茶臼山古墳などに運ばれた。古墳に並べられた埴輪と、窯や工房の跡をあわせて見ると、埴輪を作って届けた人たちの仕事が見えてくる。",
+      "sources": [
+        {
+          "label": "高槻市：史跡新池埴輪製作遺跡",
+          "url": "https://www.city.takatsuki.osaka.jp/site/history/4571.html"
+        },
+        {
+          "label": "高槻市教育委員会：新池遺跡発掘調査報告会資料",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/6/6172/4569_1_%E6%96%B0%E6%B1%A0%E9%81%BA%E8%B7%A1%E2%94%80%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E4%BC%9A%E2%94%80.pdf#page=10"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10046,6 +10069,7 @@
         231,
         275,
         239,
+        276,
         249,
         206,
         265,
