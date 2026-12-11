@@ -85,6 +85,7 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .person-nav a,.person-related a,.person-sources a{color:#733f2a;text-underline-offset:.22em}
 .person-nav a{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
 .person-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.75rem 1.4rem;border:1px solid #e5ceaf;background:linear-gradient(145deg,#fff9ed,#f4e2c9);border-radius:24px;padding:clamp(1rem,4vw,2.4rem)}
+.story-hero{grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
 .person-hero h1{font-family:Georgia,"Yu Mincho",serif;font-size:clamp(1.7rem,5.5vw,3rem);line-height:1.2;margin:.35rem 0;color:#523123}
 .person-hero p{margin:.45rem 0;line-height:1.7}
 .person-eyebrow{font-size:.82rem;color:#79513c;font-weight:700}
