@@ -8429,6 +8429,30 @@
           "url": "https://www.city.susono.shizuoka.jp/kanko/2/4/2/18354.html"
         }
       ]
+    },
+    {
+      "id": 311,
+      "title": "琵琶湖から京都へ引いた水が、舟を通し電気を生んだ",
+      "region": "japan",
+      "sortYear": 1890,
+      "era": "1890〜1891年・明治時代",
+      "place": "滋賀・大津から京都へ",
+      "categories": [
+        "tools",
+        "travel",
+        "society"
+      ],
+      "summary": "1890年、琵琶湖から京都へ水を引く第1疏水が完成した。水路には舟が通り、人や荷物を運んだ。翌年には蹴上に発電所ができ、水が高いところから低いところへ流れる力を使って電気を作った。疏水で作られた電気は、後に京都の路面電車にも使われた。一つの水路が、水の上を行く舟と、町を走る電車の両方を支えた。",
+      "sources": [
+        {
+          "label": "京都市上下水道局：琵琶湖疏水のご紹介",
+          "url": "https://www.city.kyoto.lg.jp/suido/page/0000007153.html"
+        },
+        {
+          "label": "琵琶湖疏水記念館：疏水の年表",
+          "url": "https://biwakososui-museum.city.kyoto.lg.jp/pdf/about/chronology.pdf#page=1"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10973,6 +10997,7 @@
         226,
         251,
         250,
+        311,
         287,
         266,
         253,
