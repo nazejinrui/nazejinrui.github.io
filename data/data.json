@@ -7973,6 +7973,29 @@
           "url": "https://sitereports.nabunken.go.jp/files/attach/36/36627/70932_2_%E6%BA%80%E6%BF%83%E6%B1%A0%E5%90%8D%E5%8B%9D%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=23"
         }
       ]
+    },
+    {
+      "id": 292,
+      "title": "櫛のような歯を使い、稲穂からもみを落とした",
+      "region": "japan",
+      "sortYear": 1750,
+      "era": "江戸時代中期以降",
+      "place": "鳥取・倉吉ほか",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "刈った稲からもみを外す作業を脱穀という。千歯扱き（せんばこき）では、台の上に櫛のように並んだ歯に稲穂の束を差し込み、引いてもみを落とした。棒で稲穂を挟んでしごく扱箸に比べ、一度に多くの穂を扱えた。鳥取の倉吉では江戸時代中期から千歯扱きが作られ、大正期にかけて全国に広く出回った。",
+      "sources": [
+        {
+          "label": "国指定文化財等データベース：倉吉の千歯扱きと関連資料",
+          "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/311/00000299"
+        },
+        {
+          "label": "福岡市博物館：「たくさん残っているもの」の民具学",
+          "url": "https://museum.city.fukuoka.jp/sp/exhibition/486/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10485,6 +10508,7 @@
         236,
         286,
         234,
+        292,
         227,
         225,
         258,
