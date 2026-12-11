@@ -7996,6 +7996,30 @@
           "url": "https://museum.city.fukuoka.jp/sp/exhibition/486/"
         }
       ]
+    },
+    {
+      "id": 293,
+      "title": "津軽の十三湊に、道と工房が並ぶ港町があった",
+      "region": "japan",
+      "sortYear": 1400,
+      "era": "14世紀後半〜15世紀前半・中世",
+      "place": "青森・五所川原",
+      "categories": [
+        "travel",
+        "society",
+        "culture"
+      ],
+      "summary": "津軽半島の十三湖のほとりには、十三湊（とさみなと）という港町があった。13世紀初めに成立し、14世紀後半から15世紀前半にかけて栄えた。発掘では、規則的に並ぶ道や柵、その間に建物や井戸、金属を加工した工房の跡が見つかった。港の施設と町の跡が一緒に残っているため、船が行き来した場所と、住民が働き暮らした場所をあわせて調べられる。",
+      "sources": [
+        {
+          "label": "五所川原市：十三湊遺跡",
+          "url": "https://www.city.goshogawara.lg.jp/kyouiku/bunka/tosaminatoiseki.html"
+        },
+        {
+          "label": "文化庁：史跡十三湊遺跡",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/r1392246_05.pdf#page=4"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10491,6 +10515,7 @@
         281,
         261,
         245,
+        293,
         205,
         209,
         217,
