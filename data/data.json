@@ -8967,6 +8967,30 @@
           "url": "https://www.data.jma.go.jp/sat_info/himawari/satellite.html"
         }
       ]
+    },
+    {
+      "id": 334,
+      "title": "日本の観測隊が、南極に昭和基地を開いた",
+      "region": "japan",
+      "sortYear": 1957,
+      "era": "1957年・昭和時代",
+      "place": "東京・晴海から南極へ",
+      "categories": [
+        "travel",
+        "tools",
+        "society"
+      ],
+      "summary": "日本の第1次南極地域観測隊は、1956年に観測船「宗谷」で東京の晴海を出発した。翌年、南極に昭和基地を開き、11人の隊員が現地に残って冬を越しながら観測を続けた。この活動は、各国が協力して地球を調べる「国際地球観測年」の取り組みの一つだった。基地を設けたことで、船が離れた後も現地で観測できた。",
+      "sources": [
+        {
+          "label": "国立極地研究所：日本の南極観測について",
+          "url": "https://www.nipr.ac.jp/antarctic/aboutjare/"
+        },
+        {
+          "label": "国立極地研究所 南極・北極科学館：南極観測隊のはじまり",
+          "url": "https://www.nipr.ac.jp/science-museum/archive/special/ouchi/kikaku2020SPR/pdf/02.pdf#page=1"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11542,6 +11566,7 @@
         213,
         241,
         229,
+        334,
         268,
         214,
         260,
