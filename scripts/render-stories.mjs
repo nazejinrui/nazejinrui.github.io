@@ -172,6 +172,7 @@ function renderDirectory() {
     <div class="search-toolbar" role="search" aria-label="記事一覧を検索">
       <label for="article-query">記事を探す</label>
       <input id="article-query" type="search" maxlength="100" placeholder="話の題名・場所・人物">
+      <button id="article-japan-only" type="button" class="pill" aria-pressed="false">日本の話だけ</button>
       <span id="article-count" role="status"></span>
     </div>
   </div>
@@ -183,14 +184,14 @@ function renderDirectory() {
     <ul class="guide-list">
       ${entries.map(story => {
         const names = (data.peopleByStory[story.id] ?? []).map(slug => data.peopleCards[slug].n).join(" ");
-        return `<li${names ? ` data-people="${escape(names)}"` : ""}>${card({
+        return `<li${story.region === "japan" ? ' data-region="japan"' : ""}${names ? ` data-people="${escape(names)}"` : ""}>${card({
           kind: "book", href: pageURL(story), title: story.title,
           description: [story.era, story.place].filter(Boolean).join(" ・ ")
         })}</li>`;
       }).join("\n      ")}
     </ul>
   </section>`).join("\n  ")}
-  <script src="/assets/js/story-directory.js?v=4" defer></script>`);
+  <script src="/assets/js/story-directory.js?v=5" defer></script>`);
 }
 
 function output(file, content) {

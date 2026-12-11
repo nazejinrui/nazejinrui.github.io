@@ -313,8 +313,10 @@ function drawControls(){
   $("search-clear").hidden=!state.q;
   $("search-count").textContent=(hasSearch()||state.japanOnly)?matchingStories().length+"話":"";
   const category=model.categories.find(c=>c.id===state.category);
-  $("article-directory-link").href=category?"stories/#"+encodeURIComponent(category.id):"stories/";
-  $("article-directory-label").textContent=category?category.label+"の記事一覧":"カテゴリ別の記事一覧";
+  const directoryRegion=state.japanOnly?"?region=japan":"";
+  const directoryCategory=category?"#"+encodeURIComponent(category.id):"";
+  $("article-directory-link").href="stories/"+directoryRegion+directoryCategory;
+  $("article-directory-label").textContent=state.japanOnly?"日本の記事一覧":category?category.label+"の記事一覧":"カテゴリ別の記事一覧";
   const cs=$("categories");cs.replaceChildren();
   for(const c of [{id:"all",label:"すべて"},...model.categories]){
     const b=bt(c.label,()=>{
