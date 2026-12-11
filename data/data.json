@@ -9061,6 +9061,29 @@
           "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/030/903/santigaiyou.pdf#page=29"
         }
       ]
+    },
+    {
+      "id": 338,
+      "title": "汽車の窓から見えた貝の層を、モースが発掘した",
+      "region": "japan",
+      "sortYear": 1877,
+      "era": "1877年発掘・明治時代",
+      "place": "東京・大森周辺",
+      "categories": [
+        "culture",
+        "communication"
+      ],
+      "summary": "1877年、動物学者のエドワード・モースは、横浜から東京へ向かう汽車の窓から貝の層を見つけた。後に大森貝塚と呼ばれる場所で、発掘によって土器などが見つかった。モースは出土品の図を載せた報告書を1879年に出した。発見したものを図と文章で記録し、他の人が調べられる形で残したことも、この発掘の大切な成果だ。",
+      "sources": [
+        {
+          "label": "品川区：大森貝塚",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
+        },
+        {
+          "label": "東京大学総合研究博物館：大森貝塚出土標本",
+          "url": "https://umdb.um.u-tokyo.ac.jp/DJinruis/omori_2017/outline.php"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11618,6 +11641,7 @@
         200,
         211,
         226,
+        338,
         251,
         330,
         250,
