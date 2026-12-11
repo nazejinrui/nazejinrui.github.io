@@ -9038,6 +9038,29 @@
           "url": "https://www.hkd.meti.go.jp/hokis/20130308/index.htm"
         }
       ]
+    },
+    {
+      "id": 337,
+      "title": "海を渡った楽器が、琉球で三線になった",
+      "region": "japan",
+      "sortYear": 1450,
+      "era": "14世紀末〜15世紀ごろ",
+      "place": "琉球・沖縄",
+      "categories": [
+        "culture",
+        "tools"
+      ],
+      "summary": "沖縄県によると、三線のもとになった楽器は14世紀末ごろに中国から琉球へ伝わり、15世紀ごろに琉球で三線が生まれたとされる。三本の弦をはじいて音を出し、組踊やエイサー、民謡などでも演奏される。楽器を作る技術も受け継がれ、2018年には三線が国の伝統的工芸品に指定された。",
+      "sources": [
+        {
+          "label": "沖縄県：沖縄の伝統工芸",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002692.html"
+        },
+        {
+          "label": "沖縄県：工芸品の産地概況",
+          "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/030/903/santigaiyou.pdf#page=29"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11561,6 +11584,7 @@
         205,
         209,
         323,
+        337,
         217,
         294,
         267,
