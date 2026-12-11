@@ -7881,6 +7881,29 @@
           "url": "https://www.gsi.go.jp/sokuchikijun/suijun-kijun.html"
         }
       ]
+    },
+    {
+      "id": 288,
+      "title": "各地の雨量を自動で集めるアメダスが動き始めた",
+      "region": "japan",
+      "sortYear": 1974,
+      "era": "1974年・昭和時代",
+      "place": "日本各地",
+      "categories": [
+        "tools",
+        "communication"
+      ],
+      "summary": "1974年11月、気象庁は地域気象観測システム「アメダス」の運用を始めた。最初は923地点で雨量を測り、観測所からデータを自動で集めた。後から風や気温、日照も観測する地点が加わった。離れた場所の観測値をまとめて受け取れるので、どの地域にどれほど雨が降ったかを把握し、気象警報などに役立てられる。",
+      "sources": [
+        {
+          "label": "気象庁：気象百五十年史",
+          "url": "https://www.jma.go.jp/jma/kishou/info/150th/chronicle/06_overview.pdf#page=18"
+        },
+        {
+          "label": "気象庁：気象業務の歴史",
+          "url": "https://www.jma.go.jp/jma/kishou/intro/gyomu/index2.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10417,6 +10440,7 @@
         268,
         214,
         260,
+        288,
         248,
         252,
         270,
