@@ -8457,6 +8457,29 @@
           "url": "https://biwakososui-museum.city.kyoto.lg.jp/pdf/about/chronology.pdf#page=1"
         }
       ]
+    },
+    {
+      "id": 312,
+      "title": "岩のすき間から吹く冷気で、カイコの卵を保存した",
+      "region": "japan",
+      "sortYear": 1905,
+      "era": "1905〜1914年ごろ・明治〜大正時代",
+      "place": "群馬・下仁田町",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "群馬県下仁田町の荒船風穴では、岩のすき間から冷たい風が吹き出す。1905年からここに貯蔵庫が造られ、その冷気を使ってカイコの卵を保存した。卵がかえる時期を調整できるようになり、春に加えて夏や秋にもカイコを育てられるようになった。各地の養蚕農家が、卵を預けるためにこの貯蔵庫を利用した。",
+      "sources": [
+        {
+          "label": "群馬県：荒船風穴",
+          "url": "https://worldheritage.pref.gunma.jp/tomikinu/index.php/arafunecoldstorage/"
+        },
+        {
+          "label": "下仁田町：荒船風穴",
+          "url": "https://www.town.shimonita.lg.jp/sozai/file/kyouiku/hurusato/Arahune-huketu.pdf#page=2"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11004,6 +11027,7 @@
         311,
         287,
         266,
+        312,
         253,
         212,
         285,
