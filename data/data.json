@@ -7510,6 +7510,52 @@
           "url": "https://okimu.jp/ganseki/kidspage/mamechishiki/"
         }
       ]
+    },
+    {
+      "id": 273,
+      "title": "函館の縄文の墓に、赤い漆の跡が残った",
+      "region": "japan",
+      "sortYear": -7000,
+      "era": "紀元前7000年ごろ・縄文時代早期",
+      "place": "北海道・函館",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "函館の垣ノ島B遺跡では、縄文時代早期の墓から漆を使った品が見つかった。土に埋まった状態で赤い漆の跡が残っていた。川を挟んだ対岸の垣ノ島遺跡では、後の時期に作られた赤い漆塗りの土器も見つかっている。近くの二つの遺跡を比べると、漆を使った品が異なる時期に残っていることが分かる。",
+      "sources": [
+        {
+          "label": "函館市：史跡垣ノ島遺跡",
+          "url": "https://joruri-cms.city.hakodate.hokkaido.jp/docs/2022012400119/"
+        },
+        {
+          "label": "函館市：文化財保存活用地域計画",
+          "url": "https://www.city.hakodate.hokkaido.jp/docs/2024061900039/file_contents/tougouban.pdf#page=34"
+        }
+      ]
+    },
+    {
+      "id": 274,
+      "title": "出雲の谷に、358本の銅剣が並べて埋められた",
+      "region": "japan",
+      "sortYear": -200,
+      "era": "弥生時代",
+      "place": "島根・出雲",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "出雲の荒神谷遺跡では、同じ形の銅剣が358本、4列に並んだ状態で見つかった。少し離れた穴には銅矛16本と銅鐸6個が埋まっていた。品物の数に加えて、どこにどう並べてあったかも発掘で記録された。これほど多くの青銅器がなぜここに集められ、埋められたのかは、今も研究の問いになっている。",
+      "sources": [
+        {
+          "label": "荒神谷博物館：荒神谷遺跡について",
+          "url": "https://kojindani.jp/about/remains"
+        },
+        {
+          "label": "文化遺産オンライン：荒神谷遺跡",
+          "url": "https://online.bunka.go.jp/heritages/detail/217299"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9968,7 +10014,9 @@
         271,
         272,
         221,
+        273,
         263,
+        274,
         199,
         230,
         207,
