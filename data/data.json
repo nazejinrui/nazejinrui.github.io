@@ -7068,6 +7068,57 @@
           "url": "https://www.archives.go.jp/naj_news/18/bimoji.html"
         }
       ]
+    },
+    {
+      "id": 255,
+      "title": "京から山道を越えて、熊野へ参詣した",
+      "region": "japan",
+      "sortYear": 1201,
+      "era": "1201年の旅の記録・鎌倉時代初め",
+      "place": "京都から紀伊・熊野へ",
+      "categories": [
+        "travel",
+        "culture",
+        "communication"
+      ],
+      "summary": "1201年、後鳥羽上皇が熊野へ参詣したとき、歌人の藤原定家が旅に同行した。定家の記録には、京を出てから熊野の神社を訪ね、また京に戻るまでの出来事が残る。参詣する人びとは田辺から山の中へ入り、途中にある小さな社にも立ち寄った。道の跡と旅の記録を見比べると、昔の参詣がどんな旅だったかを考えられる。",
+      "sources": [
+        {
+          "label": "ジャパンサーチ：熊野詣",
+          "url": "https://jpsearch.go.jp/gallery/ndl-ANDl1vREqzt0AZ2"
+        },
+        {
+          "label": "和歌山ミュージアムコレクション：熊野御幸記",
+          "url": "https://wakayama.museum/hakubutu-wakayama/hakubutu-wakayama-236/"
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "title": "上野と浅草を、地下を走る電車で結ぶ",
+      "region": "japan",
+      "sortYear": 1927,
+      "era": "1927年・昭和2年",
+      "place": "東京・上野と浅草",
+      "categories": [
+        "travel",
+        "tools"
+      ],
+      "summary": "1927年12月、東京の上野と浅草を結ぶ日本初の地下鉄が営業を始めた。最初に走ったのは約2.2キロメートルの区間だった。開業当初は、切符を買う代わりに、改札機に10銭硬貨を入れて通る仕組みがあった。路線はその後に延び、開業時の区間は今の東京メトロ銀座線の一部になっている。",
+      "sources": [
+        {
+          "label": "東京メトロ：沿革",
+          "url": "https://www.tokyometro.jp/corporate/profile/history/index.html"
+        },
+        {
+          "label": "地下鉄博物館：東京の地下鉄における乗車券の変遷",
+          "url": "https://www.jametro.or.jp/upload/subway/cHwRQjpiYJmX.pdf#page=21"
+        },
+        {
+          "label": "日本地下鉄協会：日本で最初の地下鉄",
+          "url": "https://www.jametro.or.jp/tips/history/when-did-subway-start/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9435,6 +9486,7 @@
         202,
         223,
         246,
+        255,
         216,
         233,
         201,
@@ -9465,6 +9517,7 @@
         253,
         212,
         219,
+        256,
         238,
         213,
         241,
