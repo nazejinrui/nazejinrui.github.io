@@ -37,17 +37,29 @@ function render(story) {
     `<a href="/stories/#${escape(id)}">${escape(visibleCategories.get(id))}</a>`);
   const routes = readingRoutes.filter(entry => entry.route.includes(story.id))
     .map(entry => {
-      const steps = entry.route.map(id => stories.get(id)).filter(Boolean).map(step => {
-        const title = escape(step.title.split("：")[0]);
+      const routeStories = entry.route.map(id => stories.get(id)).filter(Boolean);
+      const title = step => escape(step.title.split("：")[0]);
+      const steps = routeStories.map(step => {
         return step.id === story.id
-          ? `<li aria-current="step"><strong>${title}（この記事）</strong></li>`
-          : `<li><a href="${pageURL(step)}">${title}</a></li>`;
+          ? `<li aria-current="step"><strong>${title(step)}（この記事）</strong></li>`
+          : `<li><a href="${pageURL(step)}">${title(step)}</a></li>`;
       });
+      const list = `<ol>
+          ${steps.join("\n          ")}
+        </ol>`;
+      const index = routeStories.findIndex(step => step.id === story.id);
+      const neighbors = [
+        ["前の話", routeStories[index - 1]],
+        ["次の話", routeStories[index + 1]],
+      ].filter(([, step]) => step);
       return `<nav class="person-section person-related" aria-labelledby="story-route-${entry.id}">
         <h2 id="story-route-${entry.id}">${escape(entry.label)}</h2>
-        <ol>
-          ${steps.join("\n          ")}
-        </ol>
+        ${routeStories.length > 12 ? `<ul>
+          ${neighbors.map(([label, step]) => `<li><a href="${pageURL(step)}">${label}：${title(step)}</a></li>`).join("\n          ")}
+        </ul>
+        <details><summary>年代順の全${routeStories.length}話</summary>
+          ${list}
+        </details>` : list}
       </nav>`;
     });
   const related = data.edges

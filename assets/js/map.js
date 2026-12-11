@@ -475,21 +475,39 @@ function storyDiagram(spec){
   fig.append(diagramHeading(spec.title,spec.note),img,el("figcaption",spec.caption));
   return fig;
 }
+const expandedStoryRoutes=new Set();
 function storyRoute(entry,id){
   const heading=el("h3",entry.label);
   heading.id="story-route-heading-"+entry.id;
   const nav=el("nav",undefined,"story-route");
   nav.setAttribute("aria-labelledby",heading.id);
   const list=el("ol",undefined,"route-steps");
-  for(const storyId of entry.route){
-    const story=byId.get(storyId);
-    if(!story)continue;
+  const stories=entry.route.map(storyId=>byId.get(storyId)).filter(Boolean);
+  const title=story=>story.title.split("：")[0];
+  for(const story of stories){
     const item=el("li");
-    const step=bt(story.title.split("：")[0],()=>openStory(storyId),"pill");
-    if(storyId===id)step.setAttribute("aria-current","step");
+    const step=bt(title(story),()=>openStory(story.id),"pill");
+    if(story.id===id)step.setAttribute("aria-current","step");
     item.append(step);list.append(item);
   }
-  nav.append(heading,list);
+  nav.append(heading);
+  if(stories.length<=12){
+    nav.append(list);
+    return nav;
+  }
+  const index=stories.findIndex(story=>story.id===id);
+  const neighbors=el("div",undefined,"route-steps");
+  for(const [label,story] of [["前の話",stories[index-1]],["次の話",stories[index+1]]]){
+    if(story)neighbors.append(bt(label+"："+title(story),()=>openStory(story.id),"pill"));
+  }
+  const details=el("details");
+  details.open=expandedStoryRoutes.has(entry.id);
+  details.addEventListener("toggle",()=>{
+    if(details.open)expandedStoryRoutes.add(entry.id);
+    else expandedStoryRoutes.delete(entry.id);
+  });
+  details.append(el("summary","年代順の全"+stories.length+"話"),list);
+  nav.append(neighbors,details);
   return nav;
 }
 const summaryPersonLinks={
