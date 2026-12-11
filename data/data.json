@@ -8139,6 +8139,29 @@
           "url": "https://www.karatsu-bunka.or.jp/faq.html"
         }
       ]
+    },
+    {
+      "id": 299,
+      "title": "鳥取の丘に、住まいと倉庫の跡が残った",
+      "region": "japan",
+      "sortYear": 150,
+      "era": "1〜3世紀・弥生時代後半を中心に",
+      "place": "鳥取・大山町と米子市",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "鳥取県の妻木晩田（むきばんだ）遺跡では、地面を掘り下げた竪穴住居の跡と、地面に柱を立てた建物の跡がそれぞれ数百棟分見つかった。柱を立てた建物の多くは、床を地面より高くしたものなど、倉庫だったと考えられている。これらは約300年にわたる暮らしの跡だ。広い範囲を発掘したことで、住む場所や物をしまう場所が丘の上にどう広がっていたかを調べられる。",
+      "sources": [
+        {
+          "label": "鳥取県：妻木晩田遺跡",
+          "url": "https://db.pref.tottori.jp/bunkazainavi.nsf/bunkazai_web_view/764566ABC574D8D949257AB1001FB26E"
+        },
+        {
+          "label": "米子市：国史跡 妻木晩田遺跡",
+          "url": "https://www.city.yonago.lg.jp/17216.htm"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10603,6 +10626,7 @@
         298,
         274,
         199,
+        299,
         230,
         207,
         231,
