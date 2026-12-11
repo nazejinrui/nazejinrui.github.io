@@ -8067,6 +8067,28 @@
           "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94018601_03.pdf#page=5"
         }
       ]
+    },
+    {
+      "id": 296,
+      "title": "宇治の池の向こうに、極楽浄土を表すお堂を建てた",
+      "region": "japan",
+      "sortYear": 1053,
+      "era": "1053年・平安時代",
+      "place": "京都・宇治",
+      "categories": [
+        "culture"
+      ],
+      "summary": "藤原頼通は宇治の別荘を寺に改め、1053年に阿弥陀如来をまつるお堂を建てた。今の平等院鳳凰堂だ。お堂は東を向いているので、池の東側に立つと、水を隔てた西側にお堂が見える。阿弥陀如来の極楽浄土は西にあると考えられており、建物と池の配置でその世界を表した。",
+      "sources": [
+        {
+          "label": "平等院：建築",
+          "url": "https://www.byodoin.or.jp/learn/architecture/"
+        },
+        {
+          "label": "国指定文化財等データベース：平等院鳳凰堂",
+          "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1942"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10552,6 +10574,7 @@
         291,
         202,
         279,
+        296,
         223,
         269,
         246,
