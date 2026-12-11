@@ -7702,6 +7702,34 @@
           "url": "https://www.kyohaku.go.jp/old/jp/special/koremade/jishu_2019.html"
         }
       ]
+    },
+    {
+      "id": 281,
+      "title": "博多に向かう船が沈み、積み荷と荷札が海底に残った",
+      "region": "japan",
+      "sortYear": 1323,
+      "era": "1323年・鎌倉時代",
+      "place": "中国・寧波から福岡・博多へ（韓国・新安沖で沈没）",
+      "categories": [
+        "travel",
+        "communication",
+        "culture"
+      ],
+      "summary": "1323年、中国の寧波から博多に向かったとみられる船が、今の韓国の新安沖で沈んだ。海底の調査では中国の陶磁器のほか、墨で名前を書いた木の札が見つかった。京都の東福寺の名や、博多の承天寺にゆかりのある釣寂庵の名が書かれた札もあった。器は海を渡った品物を、札はその取引に関わった人や寺を知る手がかりになる。",
+      "sources": [
+        {
+          "label": "韓国国立中央博物館：新安沈没船の木簡",
+          "url": "https://www.museum.go.kr/JPN/contents/J0402000000.do?relicId=1709&schM=view&searchId=search"
+        },
+        {
+          "label": "福岡市：福岡の歴史と民俗",
+          "url": "https://bunkazai.city.fukuoka.lg.jp/chronological_tables/"
+        },
+        {
+          "label": "文化庁：諸外国における水中遺跡保護に関する取組",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/r1392246_04.pdf#page=17"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10191,6 +10219,7 @@
         233,
         201,
         280,
+        281,
         261,
         245,
         205,
