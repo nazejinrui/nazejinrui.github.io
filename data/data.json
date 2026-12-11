@@ -7652,6 +7652,33 @@
           "url": "https://www.narahaku.go.jp/collection/v-748-0_1.html"
         }
       ]
+    },
+    {
+      "id": 279,
+      "title": "『古今和歌集』を手で写した巻物が、各地に伝わった",
+      "region": "japan",
+      "sortYear": 1050,
+      "era": "11世紀中ごろ・平安時代",
+      "place": "日本",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "平安時代にまとめられた『古今和歌集』は、手で書き写されて伝わった。現存する最古の写本は「高野切」と呼ばれ、11世紀中ごろに書かれたと考えられている。一部が高野山に伝わったことが名前の由来だ。巻物の形で残ったものもあれば、切り分けられて別々の場所に伝わったものもある。残った紙には、仮名の線をつなげながら和歌を書いた筆遣いが見える。",
+      "sources": [
+        {
+          "label": "国立文化財機構 e国宝：古今和歌集巻第十九断簡（高野切本）",
+          "url": "https://emuseum.nich.go.jp/detail?content_base_id=100388&langId=ja"
+        },
+        {
+          "label": "文化遺産オンライン：古今和歌集巻第廿（高野切本）",
+          "url": "https://online.bunka.go.jp/heritages/detail/284850"
+        },
+        {
+          "label": "文化遺産データベース：古今和歌集巻第一断簡",
+          "url": "https://online.bunka.go.jp/db/heritages/detail/158351"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10132,6 +10159,7 @@
         278,
         222,
         202,
+        279,
         223,
         269,
         246,
