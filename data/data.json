@@ -6273,6 +6273,79 @@
           "url": "https://www.bousai.go.jp/kohou/kouhoubousai/h22/01/special_01.html"
         }
       ]
+    },
+    {
+      "id": 221,
+      "title": "青森に残った、縄文時代のはじめごろの土器",
+      "region": "japan",
+      "sortYear": -13000,
+      "era": "約1万5000年前・縄文時代草創期",
+      "place": "青森・大平山元遺跡",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "津軽半島の大平山元遺跡で、約1万5000年前の土器のかけらが見つかった。発掘調査では、石器を作った場所や、調理に使われた土器のかけらが散らばる場所も確認された。小さな破片でも、何と一緒にどこから出たかを調べると、当時の人びとがその場所でどんな作業をしていたかを考えられる。",
+      "sources": [
+        {
+          "label": "世界遺産 北海道・北東北の縄文遺跡群：大平山元遺跡",
+          "url": "https://jomon-japan.jp/learn/jomon-sites/odai-yamamoto"
+        },
+        {
+          "label": "文化遺産オンライン：大平山元遺跡",
+          "url": "https://online.bunka.go.jp/special_content/component/230"
+        },
+        {
+          "label": "青森県：大平山元遺跡出土品",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/_jubun_kouko_15.html"
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "title": "平安京の跡を、いまの京都の通りに探す",
+      "region": "japan",
+      "sortYear": 794,
+      "era": "794年・平安京への遷都",
+      "place": "京都・平安京",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "794年、桓武天皇は都を長岡京から平安京に移した。都には東西と南北に道が走り、北側には天皇の住まいや役所が集まる大内裏が置かれた。都の中央を南北に貫いた朱雀大路は、現在の京都の千本通にあたる。昔の都の地図に今の通りを重ねると、都がどこまで広がっていたかを想像できる。",
+      "sources": [
+        {
+          "label": "宮内庁：京都御所",
+          "url": "https://kyoto-gosho.kunaicho.go.jp/pdf/kyoto_gosho_RGB.pdf"
+        },
+        {
+          "label": "京都市：朱一学区の概要",
+          "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000191/191557/shuichi-keikaku02.pdf"
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "title": "平泉に、金箔で飾ったお堂が残る",
+      "region": "japan",
+      "sortYear": 1124,
+      "era": "1124年・平安時代後期",
+      "place": "岩手・平泉",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "1124年、奥州藤原氏の初代・藤原清衡が造営した中尊寺に、金色堂が建った。金箔で飾られた堂には阿弥陀如来がまつられ、後には奥州藤原氏の代々の墓所にもなった。東北に残るこの建物から、平泉に拠点を置いた人びとの仏教への思いや、建物を飾った技術を知ることができる。",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：中尊寺金色堂",
+          "url": "https://online.bunka.go.jp/heritages/detail/199039"
+        },
+        {
+          "label": "平泉町：中尊寺",
+          "url": "https://www.town.hiraizumi.iwate.jp/heritage/asset/chusonji.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8429,15 +8502,18 @@
       "showRoute": true
     },
     {
-      "id": 199,
-      "label": "田んぼから現代まで、日本史をたどる",
+      "id": 221,
+      "label": "土器から現代まで、日本史をたどる",
       "route": [
+        221,
         199,
         207,
         206,
         208,
         215,
+        222,
         202,
+        223,
         216,
         201,
         205,
