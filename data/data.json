@@ -5943,6 +5943,125 @@
           "url": "https://www.pref.nara.lg.jp/ikasu-nara/sekai/index.html"
         }
       ]
+    },
+    {
+      "id": 207,
+      "title": "古墳時代の大阪に、土を盛って大きな墓を造る",
+      "region": "japan",
+      "sortYear": 450,
+      "era": "5世紀・古墳時代",
+      "place": "大阪・百舌鳥と古市",
+      "categories": [
+        "society",
+        "culture"
+      ],
+      "summary": "大阪の百舌鳥・古市には、土を盛って造った古墳が残る。前方後円墳は、上から見ると丸い部分と四角い部分をつないだ形をしている。堺の大山古墳では、土を盛った部分だけで端から端まで約486メートルもある。大きさや形が違う墓が集まる景観は、当時の有力者が墓の形や規模で力を示したことを考える手がかりになる。",
+      "sources": [
+        {
+          "label": "堺市：百舌鳥・古市古墳群とは",
+          "url": "https://www.city.sakai.lg.jp/kanko/rekishi/sei/kohun_siru/kohun_gaiyo/index.html"
+        },
+        {
+          "label": "文化庁：百舌鳥・古市古墳群について",
+          "url": "https://online.bunka.go.jp/docs/special_content/mozu_furuichi_gaiyou.pdf"
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "title": "平城京の真ん中に、宮へ続く広い道があった",
+      "region": "japan",
+      "sortYear": 710,
+      "era": "710年から・奈良時代",
+      "place": "奈良・平城京",
+      "categories": [
+        "society",
+        "culture"
+      ],
+      "summary": "710年に都が平城京に移った。都の道は東西と南北に通り、街区が碁盤の目のように並んでいた。南北に延びる朱雀大路を北へたどると、宮の入口の朱雀門に着く。今の奈良では、朱雀門の南にある大路の一部が史跡として残り、都で道が通っていた位置を確かめられる。",
+      "sources": [
+        {
+          "label": "奈良市：平城京朱雀大路跡",
+          "url": "https://www.city.nara.lg.jp/site/bunkazai/2438.html"
+        },
+        {
+          "label": "奈良文化財研究所：都城発掘調査部（平城地区）",
+          "url": "https://www.nabunken.go.jp/org/tojo/index.html"
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "title": "首里を中心に、琉球の船が海を渡った",
+      "region": "japan",
+      "sortYear": 1429,
+      "era": "15世紀・琉球王国の成立",
+      "place": "琉球・首里",
+      "categories": [
+        "society",
+        "travel"
+      ],
+      "summary": "15世紀、尚巴志が琉球の有力者たちをまとめ、首里を中心に琉球王国が成立した。王国の船は、中国や日本、東南アジアなどとの交易に向かった。海を渡って品物を売り買いするだけでなく、各地と外交の関係も結んだ。首里城は、こうしたやり取りを進めた王国の政治と文化の中心だった。",
+      "sources": [
+        {
+          "label": "沖縄県：歴史概要",
+          "url": "https://www.pref.okinawa.lg.jp/kyoiku/kodomo/1002705/1002706.html"
+        },
+        {
+          "label": "首里城公園：琉球王国とは",
+          "url": "https://oki-park.jp/shurijo/about/186/"
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "title": "サケやコンブが渡った、アイヌと和人の交易",
+      "region": "japan",
+      "sortYear": 1650,
+      "era": "17世紀ごろ・江戸時代",
+      "place": "北海道・松前とその周辺",
+      "categories": [
+        "society",
+        "travel"
+      ],
+      "summary": "北海道のアイヌの人びとは、サケやコンブなどを本州の和人と取り引きしていた。交易を通じて、北海道には陶磁器や銅銭なども運ばれた。アイヌの人びとの交易相手は和人だけでなく、北の樺太やその向こうにも広がっていた。江戸時代に松前藩が和人との取り引きを管理するようになると、アイヌの人びとに不利な条件が押しつけられるようになった。",
+      "sources": [
+        {
+          "label": "北海道デジタルミュージアム：中近世の蝦夷地",
+          "url": "https://hokkaido-digital-museum.jp/hokkaido/kaitaku/k-01/"
+        },
+        {
+          "label": "ウポポイ：よくある質問",
+          "url": "https://ainu-upopoy.go.jp/faq/"
+        },
+        {
+          "label": "観光庁：アイヌの交易ネットワーク",
+          "url": "https://www.mlit.go.jp/tagengo-db/R6-00263.html"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "title": "村や町に小学校を、明治の学制",
+      "region": "japan",
+      "sortYear": 1872,
+      "era": "1872年・明治5年",
+      "place": "日本",
+      "categories": [
+        "society",
+        "culture"
+      ],
+      "summary": "1872年、明治政府は「学制」を出し、日本各地に学校を整える方針を示した。地域を学校の受け持ち区域に分け、男女ともに小学校で学べるようにする計画だった。学校を建てたり通ったりする費用は地域や家庭にもかかり、計画どおりに進まないところもあった。残された文書には、どの学校から設け、何に費用がかかるかを考えた記録がある。",
+      "sources": [
+        {
+          "label": "国立公文書館：近代教育制度のはじまり",
+          "url": "https://www.archives.go.jp/learning/archive_collection_4/collection_1/"
+        },
+        {
+          "label": "文部科学省：近代教育制度の創始",
+          "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318227.htm"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8100,16 +8219,21 @@
     },
     {
       "id": 199,
-      "label": "田んぼから汽車まで、日本史をたどる",
+      "label": "田んぼから鉄道と学校まで、日本史をたどる",
       "route": [
         199,
+        207,
         206,
+        208,
         202,
         201,
         205,
+        209,
         204,
         203,
-        200
+        210,
+        200,
+        211
       ],
       "showRoute": true
     }
