@@ -7904,6 +7904,29 @@
           "url": "https://www.jma.go.jp/jma/kishou/intro/gyomu/index2.html"
         }
       ]
+    },
+    {
+      "id": 289,
+      "title": "武蔵国へ通じる古代の道は、幅が約12メートルあった",
+      "region": "japan",
+      "sortYear": 670,
+      "era": "7世紀後半ごろ・飛鳥時代",
+      "place": "東京・国分寺",
+      "categories": [
+        "travel",
+        "society"
+      ],
+      "summary": "東京都国分寺市で、幅約12メートルの古い道路跡が見つかった。発掘では台地から谷にかけての約490メートルを確認し、道の両脇には溝の跡もあった。この道は、都と各地を結んだ東山道から分かれ、武蔵国の役所があった今の府中へ通じる「東山道武蔵路」と考えられている。路面と溝の跡から、道幅だけでなく、地形の中をどのように通っていたかも分かる。",
+      "sources": [
+        {
+          "label": "国分寺市：東山道武蔵路跡",
+          "url": "https://www.city.kokubunji.tokyo.jp/shisetsu/kouen/1005196/1004221.html"
+        },
+        {
+          "label": "国分寺市教育委員会：武蔵国分寺跡発掘調査概報",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/45/45065/48226_1_%E6%AD%A6%E8%94%B5%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E5%A0%B1.pdf#page=16"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10374,6 +10397,7 @@
         276,
         277,
         249,
+        289,
         206,
         265,
         244,
