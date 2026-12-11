@@ -8899,6 +8899,28 @@
           "url": "https://www.city.uki.kumamoto.jp/kankobunka/bunka/bunkazai/shitei/kuni_shitei/2007069"
         }
       ]
+    },
+    {
+      "id": 331,
+      "title": "渡良瀬川の鉱毒被害を、田中正造が議会で取り上げた",
+      "region": "japan",
+      "sortYear": 1891,
+      "era": "1891年・明治時代",
+      "place": "栃木・足尾と渡良瀬川流域",
+      "categories": [
+        "society"
+      ],
+      "summary": "足尾銅山から流れ出た鉱毒で、渡良瀬川の魚が減り、流域の植物が枯れるなどの被害が出た。1891年、衆議院議員の田中正造は帝国議会で、被害を受けた人をどう救い、これからの被害をどう防ぐかを政府に尋ねた。後に設けられた調査委員会の資料には、調査に使われた瓶入りの砂も残っている。",
+      "sources": [
+        {
+          "label": "国立公文書館：足尾銅山の鉱毒が問題化する",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/m24_1891_02.html"
+        },
+        {
+          "label": "国立公文書館：瓶入りの砂",
+          "url": "https://www.archives.go.jp/exhibition/digital/koubunshonosekai/contents/35.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11461,6 +11483,7 @@
         311,
         329,
         287,
+        331,
         266,
         312,
         253,
