@@ -6624,6 +6624,73 @@
           "url": "https://www.jaxa.jp/press/2010/11/20101116_hayabusa_j.html"
         }
       ]
+    },
+    {
+      "id": 236,
+      "title": "大火のあと、江戸に広い道と空き地をつくった",
+      "region": "japan",
+      "sortYear": 1657,
+      "era": "1657年・明暦の大火",
+      "place": "江戸",
+      "categories": [
+        "society",
+        "culture"
+      ],
+      "summary": "1657年、乾いた天気の続いた江戸で大火が起きた。火は強い風で広がり、多くの家が焼けた。復興では、広い道や、建物を置かない火除地をつくった。建物が途切れる場所は、火が次の家に移りにくくし、人が逃げる空間にもなる。両国橋のたもとの広小路では、後に仮設の店も営業し、火除地が人の集まる場所にもなった。",
+      "sources": [
+        {
+          "label": "防災情報のページ：明暦江戸大火",
+          "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/rep/1657_meireki_edotaika/index.html"
+        },
+        {
+          "label": "江戸東京博物館：盛り場・両国",
+          "url": "https://edo-tokyo-museum.or.jp/s-exhibition/ryogoku/"
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "title": "明治の新政府が、広く話し合う方針を掲げた",
+      "region": "japan",
+      "sortYear": 1868,
+      "era": "1868年・明治維新",
+      "place": "日本",
+      "categories": [
+        "society"
+      ],
+      "summary": "1868年、明治の新政府は「五箇条の御誓文」で政治の方針を示した。最初の条には、会議を開き、政治のことを話し合って決めるという考えが書かれていた。その年の暮れ、新政府はこの方針を形にしようと、東京に公議所を開くと知らせた。方針を書いた文書と、会議を設ける布告を合わせて見ると、政府が新しい政治の仕組みを模索したことが分かる。",
+      "sources": [
+        {
+          "label": "国立公文書館：公議所設置の布告",
+          "url": "https://www.archives.go.jp/exhibition/digital/henbou/contents/06.html"
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "title": "戦後初の衆議院選挙で、女性も投票した",
+      "region": "japan",
+      "sortYear": 1946,
+      "era": "1946年4月10日・昭和21年",
+      "place": "日本",
+      "categories": [
+        "society"
+      ],
+      "summary": "1945年に衆議院議員選挙法が改められ、女性も衆議院の選挙で投票したり、立候補したりできるようになった。翌年4月10日の総選挙では約1380万人の女性が投票し、女性の議員39人が当選した。当時の選挙ポスターには、初めて投票できるようになった女性たちに、投票を呼びかけるものも残っている。",
+      "sources": [
+        {
+          "label": "国立公文書館：時代を超えて輝く女性たち",
+          "url": "https://www.archives.go.jp/exhibition/digital/woman/contents/22.html"
+        },
+        {
+          "label": "国立国会図書館：戦後初の総選挙",
+          "url": "https://www.ndl.go.jp/modern/cha5/description05.html"
+        },
+        {
+          "label": "内閣府男女共同参画局：女性参政権行使70年",
+          "url": "https://www.gender.go.jp/policy/sanseiken70/index.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8805,9 +8872,11 @@
         224,
         203,
         210,
+        236,
         234,
         227,
         225,
+        237,
         218,
         228,
         200,
@@ -8815,6 +8884,7 @@
         226,
         212,
         219,
+        238,
         213,
         229,
         214,
