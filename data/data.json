@@ -8705,6 +8705,30 @@
           "url": "https://www2.library.pref.kumamoto.jp/wysiwyg/file/download/132/697#page=1"
         }
       ]
+    },
+    {
+      "id": 323,
+      "title": "足利学校に、学問を支える書物と土地が寄せられた",
+      "region": "japan",
+      "sortYear": 1439,
+      "era": "1439年・室町時代",
+      "place": "栃木・足利",
+      "categories": [
+        "culture",
+        "communication",
+        "society"
+      ],
+      "summary": "1439年、上杉憲実（うえすぎのりざね）は足利学校に中国の古典を学ぶための書物と、学校を支える土地を寄進した。鎌倉から僧の快元を招き、学校の運営も任せた。足利学校がいつ始まったかには諸説あるが、このころから学校の歩みを文献でたどれる。寄進された書物からは、室町時代にどのような本が学びに使われたかが分かる。",
+      "sources": [
+        {
+          "label": "足利市：足利学校の歴史",
+          "url": "https://www.city.ashikaga.tochigi.jp/education/000031/000180/p001417.html"
+        },
+        {
+          "label": "足利市：足利学校のあゆみ",
+          "url": "https://www.city.ashikaga.tochigi.jp/education/000031/000180/p001416.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11226,6 +11250,7 @@
         293,
         205,
         209,
+        323,
         217,
         294,
         267,
