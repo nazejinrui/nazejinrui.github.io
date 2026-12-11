@@ -8020,6 +8020,29 @@
           "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/r1392246_05.pdf#page=4"
         }
       ]
+    },
+    {
+      "id": 294,
+      "title": "天橋立を、空から見下ろすように描いた",
+      "region": "japan",
+      "sortYear": 1503,
+      "era": "16世紀初めごろ・室町時代",
+      "place": "京都・宮津",
+      "categories": [
+        "culture",
+        "communication"
+      ],
+      "summary": "「天橋立図」は、京都の宮津にある天橋立を、空から見下ろすように描いた水墨画だ。細長い砂州の向こうに、寺や町並み、山が一つの画面に収まっている。作者の署名や印は残っていないが、筆遣いや絵に書き込まれた地名の文字などから、雪舟が描いたと考えられている。描かれた寺の塔が1501年に建て直されたことは、制作時期を推定する手がかりの一つだ。",
+      "sources": [
+        {
+          "label": "京都国立博物館：天橋立図",
+          "url": "https://www.kyohaku.go.jp/jp/collection/meihin/suibokuga/item01/"
+        },
+        {
+          "label": "国立文化財機構 e国宝：天橋立図",
+          "url": "https://emuseum.nich.go.jp/detail?content_base_id=100950&langId=ja"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10519,6 +10542,7 @@
         205,
         209,
         217,
+        294,
         267,
         204,
         257,
