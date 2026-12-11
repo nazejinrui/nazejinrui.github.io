@@ -6062,6 +6062,73 @@
           "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318227.htm"
         }
       ]
+    },
+    {
+      "id": 212,
+      "title": "関東大震災で、東京と横浜に火が広がった",
+      "region": "japan",
+      "sortYear": 1923,
+      "era": "1923年・大正12年",
+      "place": "東京・神奈川など",
+      "categories": [
+        "society"
+      ],
+      "summary": "1923年9月1日の昼前、関東地方の南部を大きな地震が襲った。昼食の用意で火を使っていた時間と重なり、家が倒れたあと各地で火が出た。強い風もあり、東京や横浜では火が広い範囲に燃え移った。焼けた地域を記録した地図を見ると、揺れに加えて市街地の火災が被害を広げたことが分かる。後に9月1日は、この災害の教訓を伝える「防災の日」になった。",
+      "sources": [
+        {
+          "label": "国立公文書館：関東大震災",
+          "url": "https://www.archives.go.jp/exhibition/digital/saigai/contents/03_060.html"
+        },
+        {
+          "label": "内閣府：過去の災害に学ぶ 関東大震災",
+          "url": "https://www.bousai.go.jp/kohou/kouhoubousai/h21/05/past.html"
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "title": "戦後の日本で、新しい憲法が施行された",
+      "region": "japan",
+      "sortYear": 1947,
+      "era": "1946年公布・1947年施行",
+      "place": "日本",
+      "categories": [
+        "society"
+      ],
+      "summary": "戦争が終わった後、新しい憲法の案が帝国議会で審議された。成立した日本国憲法は1946年11月3日付の官報に載り、正式に発表された。実際に効力を持つようになったのは、翌年の5月3日だ。その直前には、憲法が定めた新しい国会をつくるため、衆議院と参議院の選挙が行われた。",
+      "sources": [
+        {
+          "label": "国立国会図書館：日本国憲法を公布した官報",
+          "url": "https://www.ndl.go.jp/constitution/shiryo/04/131shoshi.html"
+        },
+        {
+          "label": "国立国会図書館：憲法の施行",
+          "url": "https://www.ndl.go.jp/constitution/gaisetsu/05gaisetsu.html"
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "title": "東京から新大阪へ、開業した新幹線で4時間",
+      "region": "japan",
+      "sortYear": 1964,
+      "era": "1964年・昭和39年",
+      "place": "東京〜新大阪",
+      "categories": [
+        "travel",
+        "tools"
+      ],
+      "summary": "1964年10月1日、東海道新幹線が東京と新大阪の間で走り始めた。開業したとき、速い列車の「ひかり」はこの区間を4時間で結んだ。その翌年には3時間10分になった。明治に新橋と横浜を結んだ汽車から約90年後、鉄道で何時間もかかっていた都市どうしの移動がさらに短くなった。",
+      "sources": [
+        {
+          "label": "JR東海：新幹線の歩み",
+          "url": "https://recommend.jr-central.co.jp/gooddayexpress/history/"
+        },
+        {
+          "label": "東京都立図書館：新幹線のはじまり",
+          "url": "https://www.library.metro.tokyo.lg.jp/search/research_guide/olympic_paralympic/1964_to_2020/q1/index.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8219,7 +8286,7 @@
     },
     {
       "id": 199,
-      "label": "田んぼから鉄道と学校まで、日本史をたどる",
+      "label": "田んぼから新幹線まで、日本史をたどる",
       "route": [
         199,
         207,
@@ -8233,7 +8300,10 @@
         203,
         210,
         200,
-        211
+        211,
+        212,
+        213,
+        214
       ],
       "showRoute": true
     }
