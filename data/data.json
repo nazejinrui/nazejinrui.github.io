@@ -8729,6 +8729,29 @@
           "url": "https://www.city.ashikaga.tochigi.jp/education/000031/000180/p001416.html"
         }
       ]
+    },
+    {
+      "id": 324,
+      "title": "岡山藩が庶民のために開いた学校に、備前焼の瓦が残る",
+      "region": "japan",
+      "sortYear": 1701,
+      "era": "1701年・江戸時代（現存する講堂の建築）",
+      "place": "岡山・備前",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "江戸時代、岡山藩主の池田光政は、領内の庶民の子どもたちが学ぶための学校をつくるよう津田永忠に命じた。現在の備前市に残る閑谷学校（しずたにがっこう）だ。今も残る講堂は1701年に建てられ、屋根には地元の備前焼の瓦が使われている。大きな講堂や書物を納める文庫の建物から、学びの場を整えるために何が用意されたかが分かる。",
+      "sources": [
+        {
+          "label": "国指定文化財等データベース：旧閑谷学校講堂",
+          "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3053"
+        },
+        {
+          "label": "文化庁 日本遺産：旧閑谷学校",
+          "url": "https://www.japan-heritage.bunka.go.jp/ja/culturalproperties/result/3334/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11268,6 +11291,7 @@
         283,
         236,
         310,
+        324,
         286,
         234,
         292,
