@@ -7556,6 +7556,29 @@
           "url": "https://online.bunka.go.jp/heritages/detail/217299"
         }
       ]
+    },
+    {
+      "id": 275,
+      "title": "熊本の古墳から、銀で75文字を入れた大刀が見つかった",
+      "region": "japan",
+      "sortYear": 490,
+      "era": "5世紀末〜6世紀初め・古墳時代",
+      "place": "熊本・和水町",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "熊本の江田船山古墳から出土した鉄の大刀には、刃と反対側の峰に銀で75文字が入れられている。銘文にはムリテという人物の名が残る。同じ古墳からは鏡や耳飾り、馬具も見つかった。埼玉の稲荷山古墳の鉄剣には金で文字が入れられている。離れた二つの古墳の出土品から、当時の人が刀剣に文章を残したことが分かる。",
+      "sources": [
+        {
+          "label": "国立文化財機構 e国宝：銀象嵌銘大刀",
+          "url": "https://emuseum.nich.go.jp/detail?content_base_id=100199&content_part_id=018&content_pict_id=011&langId=ja&webView=0"
+        },
+        {
+          "label": "和水町：江田船山古墳",
+          "url": "https://nagomitown.japandx.co.jp/kanko/nagomikohun/kohun/3_707/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10021,6 +10044,7 @@
         230,
         207,
         231,
+        275,
         239,
         249,
         206,
