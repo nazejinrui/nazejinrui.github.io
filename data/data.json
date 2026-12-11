@@ -8613,6 +8613,29 @@
           "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94350901_03.pdf#page=2"
         }
       ]
+    },
+    {
+      "id": 319,
+      "title": "大阪の丘陵で、灰色の硬い土器「須恵器」を焼いた",
+      "region": "japan",
+      "sortYear": 450,
+      "era": "5世紀ごろ・古墳時代",
+      "place": "大阪・堺周辺",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "大阪の泉北丘陵に広がる陶邑窯跡群では、古墳時代から須恵器（すえき）が作られた。朝鮮半島から伝わった窯の技術を使い、高い温度で焼くと、灰色で硬い器になった。陶邑で焼かれた器は各地へ運ばれた。時期によって器の形が変わるため、陶邑の窯跡から出た器は、別の遺跡で見つかった須恵器の年代を考える手がかりにもなる。",
+      "sources": [
+        {
+          "label": "堺市：陶邑窯跡群",
+          "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/isekishokai/suemurakamaato.html"
+        },
+        {
+          "label": "堺市：大阪府陶邑窯跡群出土品",
+          "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kouko/suemuragunshutsu.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11084,6 +11107,7 @@
         299,
         230,
         207,
+        319,
         231,
         275,
         239,
