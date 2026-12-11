@@ -8682,6 +8682,29 @@
           "url": "https://www.usuki-kanko.com/sightseeing/%E8%87%BC%E6%9D%B5%E7%9F%B3%E4%BB%8F"
         }
       ]
+    },
+    {
+      "id": 322,
+      "title": "元寇に参加した武士の経験を、絵と文章で残した",
+      "region": "japan",
+      "sortYear": 1293,
+      "era": "1293年ごろ・鎌倉時代",
+      "place": "熊本・肥後ゆかり、福岡・博多湾など",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "『蒙古襲来絵詞（もうこしゅうらいえことば）』は、1274年と1281年の元寇に参加した肥後の武士、竹崎季長を中心に描く絵巻だ。絵と文章を組み合わせ、戦いを一人の武士の側から伝えている。今の絵巻には失われた箇所や、順序が入れ替わったとみられる箇所もある。描かれた場面を読むときは、どのように伝わってきたかも手がかりになる。",
+      "sources": [
+        {
+          "label": "皇居三の丸尚蔵館：蒙古襲来絵詞",
+          "url": "https://collection.shozokan.nich.go.jp/object/SZK002942"
+        },
+        {
+          "label": "くまもと文学・歴史館：蒙古襲来絵詞と竹崎季長",
+          "url": "https://www2.library.pref.kumamoto.jp/wysiwyg/file/download/132/697#page=1"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11194,6 +11217,7 @@
         233,
         307,
         201,
+        322,
         280,
         281,
         261,
