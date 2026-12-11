@@ -8779,6 +8779,29 @@
           "url": "https://www.jrhokkaido.co.jp/network/seikan/02.html"
         }
       ]
+    },
+    {
+      "id": 326,
+      "title": "札幌の川辺の集落に、麦やアワの粒が残った",
+      "region": "japan",
+      "sortYear": 850,
+      "era": "9世紀・擦文文化",
+      "place": "北海道・札幌",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "北海道大学の構内にあるサクシュコトニ川遺跡では、9世紀ごろの竪穴住居跡とともに、炭になったオオムギやコムギ、アワなどの粒が見つかった。サケの仲間の骨も残っていた。細かな種や魚の骨を調べることで、土器や建物の跡だけでは分かりにくい、当時の食べ物や農耕の手がかりが得られる。",
+      "sources": [
+        {
+          "label": "北海道大学：サクシュコトニ川遺跡 発掘調査報告書",
+          "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/66151/"
+        },
+        {
+          "label": "北海道大学埋蔵文化財調査室：擦文文化の農耕",
+          "url": "https://maibun.facility.hokudai.ac.jp/images/campus/iseki07.pdf#page=1"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11277,6 +11300,7 @@
         222,
         305,
         291,
+        326,
         202,
         279,
         296,
