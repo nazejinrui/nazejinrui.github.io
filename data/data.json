@@ -6346,6 +6346,79 @@
           "url": "https://www.town.hiraizumi.iwate.jp/heritage/asset/chusonji.html"
         }
       ]
+    },
+    {
+      "id": 224,
+      "title": "田畑を測って、耕す人の名を帳面に書いた",
+      "region": "japan",
+      "sortYear": 1589,
+      "era": "1589年の検地帳・安土桃山時代",
+      "place": "岐阜・各務原など",
+      "categories": [
+        "society",
+        "communication"
+      ],
+      "summary": "豊臣秀吉は天下統一を進めるなかで、各地で田畑を調べる検地を行った。岐阜の各務原に残る1589年の検地帳には、田畑の広さや良し悪し、とれる米の量、耕す人の名前が記されている。土地ごとにこうした情報を記録することで、どの田畑から年貢を納めるかを把握できた。今に残る帳面は、一つひとつの田畑まで調べたことを示している。",
+      "sources": [
+        {
+          "label": "各務原市：太閤検地の検地帳",
+          "url": "https://www.city.kakamigahara.lg.jp/kankobunka/bunkazai/1011619/1005229.html"
+        },
+        {
+          "label": "名古屋市博物館：豊臣秀次朱印状",
+          "url": "https://www.museum.city.nagoya.jp/collection/data/data_59/index.html"
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "title": "オランダ語の解剖書を訳して、『解体新書』を出す",
+      "region": "japan",
+      "sortYear": 1774,
+      "era": "1774年・江戸時代",
+      "place": "江戸",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "江戸時代、杉田玄白や前野良沢らは、人体のつくりを図で解説するオランダ語の本を訳した。その本はドイツ語の解剖書をオランダ語にした版だった。数年かけた翻訳は1774年に『解体新書』として出版され、文章と図で人体のつくりを伝えた。今も残る本を開くと、翻訳した文章に加え、小田野直武が描いた図を見ることができる。",
+      "sources": [
+        {
+          "label": "国立国会図書館：解体新書",
+          "url": "https://www.ndl.go.jp/nichiran/data/R/042/042-001r.html"
+        },
+        {
+          "label": "名古屋大学医学部史料室：解体新書",
+          "url": "https://www.med.nagoya-u.ac.jp/medlib/history/contents.html?id=1774kaitai&page=detail"
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "title": "富岡の工場で、繭から生糸を引いた",
+      "region": "japan",
+      "sortYear": 1872,
+      "era": "1872年・明治5年",
+      "place": "群馬・富岡",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "1872年、明治政府が建てた富岡製糸場で、繭から糸を引いて生糸を作る仕事が始まった。工場にはフランスの技術を取り入れた機械が並び、その機械を使う仕事を主に女性の工女が担った。各地から集まった工女のなかには、富岡で学んだ技術を故郷に持ち帰った人もいた。工場では、糸とともに、糸を作る技術が各地へ広がっていった。",
+      "sources": [
+        {
+          "label": "富岡市：富岡製糸場",
+          "url": "https://www.city.tomioka.lg.jp/www/contents/1000000000332/index.html"
+        },
+        {
+          "label": "富岡市：富岡製糸場の保存管理・活用計画",
+          "url": "https://www.city.tomioka.lg.jp/www/contents/1607069448021/files/kihonkeikaku.pdf"
+        },
+        {
+          "label": "文化遺産オンライン：旧富岡製糸場",
+          "url": "https://online.bunka.go.jp/db/heritages/detail/124804/2"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8520,11 +8593,14 @@
         209,
         217,
         204,
+        224,
         203,
         210,
+        225,
         218,
         200,
         211,
+        226,
         212,
         219,
         213,
