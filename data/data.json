@@ -6852,6 +6852,78 @@
           "url": "https://www.archives.go.jp/exhibition/digital/heikemonogatari/contents/22.html"
         }
       ]
+    },
+    {
+      "id": 246,
+      "title": "鎌倉から各地へ、守護や地頭を置いた",
+      "region": "japan",
+      "sortYear": 1185,
+      "era": "1185年ごろ・鎌倉幕府の成立期",
+      "place": "神奈川・鎌倉と各地",
+      "categories": [
+        "society"
+      ],
+      "summary": "源頼朝は鎌倉を拠点に、武士による政治の仕組みを築いた。1185年、平氏が滅んだ後、頼朝は朝廷に各地への守護や地頭の設置を認めさせた。守護は国ごとに警備などを担い、地頭は土地を管理し、年貢を集める仕事などを担った。鎌倉と各地を武士の役目で結ぶ仕組みは、こうして少しずつ作られた。",
+      "sources": [
+        {
+          "label": "鎌倉市：鎌倉の歴史をたどる冊子",
+          "url": "https://www.city.kamakura.kanagawa.jp/sekaiisan/documents/jh_booklet_02.pdf"
+        },
+        {
+          "label": "精選版 日本国語大辞典など：鎌倉幕府",
+          "url": "https://kotobank.jp/word/%E9%8E%8C%E5%80%89%E5%B9%95%E5%BA%9C-46545"
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "title": "牛鍋屋の客を描いた、明治の『安愚楽鍋』",
+      "region": "japan",
+      "sortYear": 1871,
+      "era": "1871年ごろ・明治のはじめ",
+      "place": "東京など",
+      "categories": [
+        "culture",
+        "communication"
+      ],
+      "summary": "明治のはじめ、牛肉を鍋で食べさせる牛鍋屋が町に広まった。仮名垣魯文が書いた『安愚楽鍋』は、そんな店に来る人びとの会話を描いた読み物だ。新しい食べ物をどう受けとめたか、客によって言葉づかいや考え方が違っている。実際の会話をそのまま書き取った記録ではないが、当時の食の変化や、人びとが何を新しいと感じたかをうかがえる。",
+      "sources": [
+        {
+          "label": "東京都立図書館：牛店雑談安愚楽鍋",
+          "url": "https://www.library.metro.tokyo.lg.jp/collection/features/digital_showcase/023/01/index.html"
+        },
+        {
+          "label": "国立国語研究所：牛店雑談安愚楽鍋",
+          "url": "https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=aguranabe"
+        },
+        {
+          "label": "キリン歴史ミュージアム：肉食の流行と牛鍋屋",
+          "url": "https://museum.kirinholdings.com/history/theme/b14_02c.html"
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "title": "沖縄で、車の通る側が右から左に変わった",
+      "region": "japan",
+      "sortYear": 1978,
+      "era": "1978年7月30日・昭和53年",
+      "place": "沖縄",
+      "categories": [
+        "society",
+        "travel"
+      ],
+      "summary": "1972年に沖縄はアメリカの統治から日本に復帰したが、車の右側通行はしばらく続いた。1978年7月30日、日本のほかの地域と同じ左側通行に変わった。前日の夜から車の通行を止め、標識や道路の表示などを切り替えた。日付にちなんで「730」と呼ばれるこの変更から、復帰の後も暮らしの決まりが段階的に変わったことが分かる。",
+      "sources": [
+        {
+          "label": "沖縄県公文書館：日本復帰への道",
+          "url": "https://www.archives.pref.okinawa.jp/event_information/past_exhibitions/934"
+        },
+        {
+          "label": "沖縄県：美ら島沖縄 復帰と730",
+          "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/014/714/1_3.pdf#page=6"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9025,6 +9097,7 @@
         222,
         202,
         223,
+        246,
         216,
         233,
         201,
@@ -9046,6 +9119,7 @@
         243,
         218,
         228,
+        247,
         200,
         211,
         226,
@@ -9056,6 +9130,7 @@
         241,
         229,
         214,
+        248,
         220,
         235
       ],
