@@ -7730,6 +7730,29 @@
           "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/r1392246_04.pdf#page=17"
         }
       ]
+    },
+    {
+      "id": 282,
+      "title": "長崎の中島川に、二つのアーチを持つ石橋が架かった",
+      "region": "japan",
+      "sortYear": 1634,
+      "era": "1634年と伝わる・江戸時代",
+      "place": "長崎・中島川",
+      "categories": [
+        "travel",
+        "tools"
+      ],
+      "summary": "長崎の眼鏡橋は、石を組んだ二つのアーチで中島川を渡る橋だ。中国から来た僧、黙子如定（もくすにょじょう）が1634年に架けたと伝わる。長崎市によると、当時の記録の多くは後の火事で失われた。1647年の洪水の翌年に工事が行われたという記録もあり、修理だったのか架け直しだったのかは、見方が分かれている。",
+      "sources": [
+        {
+          "label": "長崎市：眼鏡橋",
+          "url": "https://www.city.nagasaki.lg.jp/page/1245.html"
+        },
+        {
+          "label": "文化遺産オンライン：眼鏡橋",
+          "url": "https://online.bunka.go.jp/heritages/detail/176762"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10231,6 +10254,7 @@
         224,
         240,
         242,
+        282,
         203,
         210,
         236,
