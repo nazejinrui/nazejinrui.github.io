@@ -8875,6 +8875,30 @@
           "url": "https://www.ntt-west.co.jp/info/databook/pdf/100-134_denshindenwa_ayumi.pdf#page=1"
         }
       ]
+    },
+    {
+      "id": 330,
+      "title": "熊本の三角に、石積みの埠頭と水路を造った",
+      "region": "japan",
+      "sortYear": 1887,
+      "era": "1887年・明治時代",
+      "place": "熊本・宇城市三角町",
+      "categories": [
+        "travel",
+        "tools",
+        "society"
+      ],
+      "summary": "1887年、熊本の三角西港（みすみにしこう）が開港した。港の設計にはオランダ人技師ムルドルが関わった。船が着く石積みの埠頭に加え、港町の水を流すための排水路や、水路をまたぐ石の橋も造られた。海に面した埠頭とその奥の水路が一緒に残り、船を迎える場所と港町をどう整えたかが分かる。",
+      "sources": [
+        {
+          "label": "宇城市：三角西港の歴史・文化財指定",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/nishiko/nishiko_rekishi/2017044"
+        },
+        {
+          "label": "宇城市：石積み埠頭、排水路、道路橋",
+          "url": "https://www.city.uki.kumamoto.jp/kankobunka/bunka/bunkazai/shitei/kuni_shitei/2007069"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11432,6 +11456,7 @@
         211,
         226,
         251,
+        330,
         250,
         311,
         329,
