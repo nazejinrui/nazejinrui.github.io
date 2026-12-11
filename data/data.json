@@ -8590,6 +8590,29 @@
           "url": "https://www.pref.gunma.jp/page/5155.html"
         }
       ]
+    },
+    {
+      "id": 318,
+      "title": "飛鳥の工房跡に、銭の鋳型と作りかけの銭が残った",
+      "region": "japan",
+      "sortYear": 680,
+      "era": "7世紀後半・飛鳥時代",
+      "place": "奈良・明日香村",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "奈良の飛鳥池遺跡では、古い銭の一つである富本銭とともに、金属を流し込む鋳型や仕上げの前の銭が見つかった。完成品に加えて道具や作りかけの品が残ったことで、この場所で銭を作ったことが分かる。同じ遺跡にはガラスや漆を使った製品の資料もあり、古代の工房でどのような仕事をしていたかを調べられる。",
+      "sources": [
+        {
+          "label": "奈良文化財研究所：奈良県飛鳥池遺跡出土品",
+          "url": "https://www.nabunken.go.jp/news/2026/03/20260326press.html"
+        },
+        {
+          "label": "文化庁：奈良県飛鳥池遺跡出土品",
+          "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94350901_03.pdf#page=2"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11070,6 +11093,7 @@
         290,
         249,
         289,
+        318,
         206,
         302,
         265,
