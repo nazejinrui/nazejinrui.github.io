@@ -7629,6 +7629,29 @@
           "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/main10563.html"
         }
       ]
+    },
+    {
+      "id": 278,
+      "title": "奈良時代、印刷した祈りの言葉を小さな塔に納めた",
+      "region": "japan",
+      "sortYear": 770,
+      "era": "770年・奈良時代",
+      "place": "奈良・法隆寺ほか",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "称徳天皇の命で作られた「百万塔」は、770年に完成した。小さな木の塔には穴があり、そこに仏教の祈りの言葉である陀羅尼（だらに）を刷った紙が巻いて納められた。塔は複数の寺に配られ、法隆寺に伝わったものが今も残る。塔と紙をあわせて見ると、奈良時代に印刷がどんな目的に使われたかが分かる。",
+      "sources": [
+        {
+          "label": "国立国会図書館：書物の歴史を辿って",
+          "url": "https://www.ndl.go.jp/exhibit/50/washo_1.html"
+        },
+        {
+          "label": "奈良国立博物館：百万塔 附 無垢浄光経陀羅尼",
+          "url": "https://www.narahaku.go.jp/collection/v-748-0_1.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10106,6 +10129,7 @@
         232,
         259,
         215,
+        278,
         222,
         202,
         223,
