@@ -6129,6 +6129,74 @@
           "url": "https://www.library.metro.tokyo.lg.jp/search/research_guide/olympic_paralympic/1964_to_2020/q1/index.html"
         }
       ]
+    },
+    {
+      "id": 215,
+      "title": "楽器や薬が、奈良の正倉院に残った",
+      "region": "japan",
+      "sortYear": 756,
+      "era": "756年・奈良時代",
+      "place": "奈良・東大寺",
+      "categories": [
+        "culture"
+      ],
+      "summary": "聖武天皇が亡くなった756年、光明皇后はゆかりの品々を東大寺の大仏にささげた。楽器などの品とともに薬も納められ、寄進の品や薬の名を書いた目録が残る。正倉院の宝物には、弦が5本ある琵琶もある。品物と目録の両方を見ると、当時どんなものが大切にされ、どう記録されたかが分かる。",
+      "sources": [
+        {
+          "label": "宮内庁きっず：正倉院",
+          "url": "https://www.kunaicho.go.jp/kids/shisetsu/shosoin.html"
+        },
+        {
+          "label": "奈良国立博物館：正倉院関連年表",
+          "url": "https://shosointen-glossary.narahaku.go.jp/chronology/"
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "title": "鎌倉幕府が裁きの決まりを51条にまとめた",
+      "region": "japan",
+      "sortYear": 1232,
+      "era": "1232年・鎌倉時代",
+      "place": "神奈川・鎌倉",
+      "categories": [
+        "society",
+        "communication"
+      ],
+      "summary": "1232年、鎌倉幕府は、執権の北条泰時らが関わってまとめた「御成敗式目」を定めた。51条の決まりは、幕府が争いを裁いたり、処分を決めたりするときの基準になった。この決まりには後の時代に解説書が作られ、江戸時代には寺子屋で文字を学ぶ教材にも使われた。幕府の法令が、長い間さまざまな形で読まれた例だ。",
+      "sources": [
+        {
+          "label": "国立国会図書館：式目抄",
+          "url": "https://www.ndl.go.jp/exhibit60/copy1/4rekishi.html"
+        },
+        {
+          "label": "山梨県立図書館：貞永式目について",
+          "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000000860&ldtl=1&page=ref_view"
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "title": "応仁の乱で、お寺は宝物や文書を避難させた",
+      "region": "japan",
+      "sortYear": 1467,
+      "era": "1467〜1477年・室町時代",
+      "place": "京都",
+      "categories": [
+        "society",
+        "culture"
+      ],
+      "summary": "応仁の乱では、細川勝元の東軍と山名宗全の西軍が京都を主な戦場として争った。市街地に戦いが広がると、東寺は宝物や文書を別の寺へ移した。預け先にも戦いが及ぶといううわさが流れ、東寺では預けた品をどう引き取るか話し合った。その会議の記録から、町の人びとが争いの中で大切な品を守ろうとしたことが分かる。",
+      "sources": [
+        {
+          "label": "京都市：応仁・文明の乱",
+          "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/toshi14.html"
+        },
+        {
+          "label": "京都府立京都学・歴彩館：東寺百合文書WEB",
+          "url": "https://hyakugo.pref.kyoto.lg.jp/?p=102"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8292,10 +8360,13 @@
         207,
         206,
         208,
+        215,
         202,
+        216,
         201,
         205,
         209,
+        217,
         204,
         203,
         210,
