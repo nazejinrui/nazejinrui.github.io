@@ -7679,6 +7679,29 @@
           "url": "https://online.bunka.go.jp/db/heritages/detail/158351"
         }
       ]
+    },
+    {
+      "id": 280,
+      "title": "一遍が各地を歩いて念仏を広める姿を、絵巻に描いた",
+      "region": "japan",
+      "sortYear": 1299,
+      "era": "1299年・鎌倉時代",
+      "place": "愛知・岐阜・滋賀・京都ほか",
+      "categories": [
+        "travel",
+        "culture"
+      ],
+      "summary": "『一遍聖絵（いっぺんひじりえ）』は、僧の一遍が各地を巡り、念仏を広めた生涯を伝える絵巻だ。一遍が亡くなった後の1299年に完成したとみられ、聖戒が文章を書き、円伊が絵を描いた。第七巻には、尾張・美濃・近江を経て京都に入り、踊りながら念仏を唱える場面がある。絵巻を順に見ると、どこを通り、町のどんな場所で人々に念仏を勧めたと伝えられているかが分かる。",
+      "sources": [
+        {
+          "label": "東京国立博物館：一遍聖絵 巻第七",
+          "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8406&lang=ja"
+        },
+        {
+          "label": "京都国立博物館：国宝 一遍聖絵と時宗の名宝",
+          "url": "https://www.kyohaku.go.jp/old/jp/special/koremade/jishu_2019.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10167,6 +10190,7 @@
         216,
         233,
         201,
+        280,
         261,
         245,
         205,
