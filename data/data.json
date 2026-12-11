@@ -8043,6 +8043,30 @@
           "url": "https://emuseum.nich.go.jp/detail?content_base_id=100950&langId=ja"
         }
       ]
+    },
+    {
+      "id": 295,
+      "title": "多賀城までの距離を、奈良時代の石碑に刻んだ",
+      "region": "japan",
+      "sortYear": 762,
+      "era": "762年・奈良時代",
+      "place": "宮城・多賀城",
+      "categories": [
+        "communication",
+        "travel",
+        "society"
+      ],
+      "summary": "宮城県の多賀城跡に残る石碑には、奈良の平城京や常陸国、下野国などから多賀城までの距離が刻まれている。碑文には、大野東人が724年に多賀城を設け、762年に藤原朝狩が改修したことも書かれている。建物の跡を発掘すれば施設の造りが分かり、石碑を読めば設置や改修の年、当時どの土地との距離を記録したかが分かる。",
+      "sources": [
+        {
+          "label": "多賀城市：国宝「多賀城碑」",
+          "url": "https://www.city.tagajo.miyagi.jp/bunkazai/shiseki/bunkazai/shitebunkazai/kunishite/tagajohi.html"
+        },
+        {
+          "label": "文化庁：多賀城碑",
+          "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94018601_03.pdf#page=5"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10522,6 +10546,7 @@
         232,
         259,
         215,
+        295,
         278,
         222,
         291,
