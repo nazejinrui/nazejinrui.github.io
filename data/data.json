@@ -8567,6 +8567,29 @@
           "url": "https://goshono-iseki.com/goshonoisekiayumi/2439.html"
         }
       ]
+    },
+    {
+      "id": 317,
+      "title": "三つの郡から300戸を分け、新しい郡をつくった",
+      "region": "japan",
+      "sortYear": 711,
+      "era": "711年・奈良時代",
+      "place": "群馬・高崎",
+      "categories": [
+        "society",
+        "communication"
+      ],
+      "summary": "群馬県高崎市に残る多胡碑（たごひ）には、711年に新しい郡をつくったことが刻まれている。片岡郡・緑野郡・甘良郡から合わせて300戸を分け、上野国（こうずけのくに）に多胡郡を置いたという内容だ。碑の上には笠のような石が載っている。役所が地域の区分をどう変えたかが、紙の記録に加えて石碑からも分かる。",
+      "sources": [
+        {
+          "label": "高崎市：上野三碑 多胡碑",
+          "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/4463.html"
+        },
+        {
+          "label": "群馬県：上野三碑",
+          "url": "https://www.pref.gunma.jp/page/5155.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11053,6 +11076,7 @@
         301,
         244,
         208,
+        317,
         232,
         259,
         215,
