@@ -8825,6 +8825,29 @@
           "url": "https://www.kaiho.mlit.go.jp/info/kouhou/post-1264.html"
         }
       ]
+    },
+    {
+      "id": 328,
+      "title": "下関と門司の間を、貨物列車が海底の下で渡った",
+      "region": "japan",
+      "sortYear": 1942,
+      "era": "1942年・昭和時代",
+      "place": "山口・下関から福岡・門司へ",
+      "categories": [
+        "travel",
+        "tools"
+      ],
+      "summary": "関門海峡を渡る貨物は、以前は列車から船に積み替えて運んでいた。1942年に下関と門司を結ぶ関門鉄道トンネルが開通し、7月に貨物列車、11月に旅客列車が走り始めた。海底の下を鉄道で通れるようになり、荷物を途中で船に移す手間が減った。1944年にはもう一方の線も開通した。",
+      "sources": [
+        {
+          "label": "国立公文書館：関門海底トンネルが開通する",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/s17_1942_02.html"
+        },
+        {
+          "label": "文化庁 日本遺産：関門隧道",
+          "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3485/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11392,6 +11415,7 @@
         285,
         219,
         256,
+        328,
         238,
         213,
         241,
