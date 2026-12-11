@@ -8236,6 +8236,30 @@
           "url": "https://www.crossroadfukuoka.jp/spot/12573"
         }
       ]
+    },
+    {
+      "id": 303,
+      "title": "海を渡った器と瓦が、中世の博多に残った",
+      "region": "japan",
+      "sortYear": 1150,
+      "era": "12世紀ごろから・平安時代末期〜中世",
+      "place": "福岡・博多",
+      "categories": [
+        "travel",
+        "culture",
+        "society"
+      ],
+      "summary": "博多の町の地下には、古い港町の跡が広がっている。発掘では中国の青磁や白磁のほか、中国の寧波で使われたものと同じ系統の瓦や、墨で文字を書いた土器が見つかった。瓦や土器は、宋から来た商人が博多に住んだことを示す手がかりだ。国内の各地で作られた陶器もあり、港町には海の向こうからも列島の各地からも品物が集まった。",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：福岡県博多遺跡群出土品",
+          "url": "https://online.bunka.go.jp/heritages/detail/294910"
+        },
+        {
+          "label": "福岡市博物館：中世都市「博多」の逸品たち",
+          "url": "https://museum.city.fukuoka.jp/archives/leaflet/506/index02.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10729,6 +10753,7 @@
         279,
         296,
         223,
+        303,
         269,
         246,
         255,
