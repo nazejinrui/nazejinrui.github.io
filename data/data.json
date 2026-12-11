@@ -264,7 +264,13 @@
         "tools",
         "society"
       ],
-      "post": true
+      "post": true,
+      "videos": [
+        {
+          "instagramUrl": "https://www.instagram.com/reel/DfqYsvPEdD3/",
+          "label": "なぜ人類：ボストンの糖蜜タンク事故"
+        }
+      ]
     },
     {
       "id": 16,
@@ -393,7 +399,13 @@
       ],
       "art": "gum",
       "post": true,
-      "stonePeriod": "neolithic"
+      "stonePeriod": "neolithic",
+      "videos": [
+        {
+          "instagramUrl": "https://www.instagram.com/reel/DgyZCjvMfg9/",
+          "label": "なぜ人類：5700年前のガムで食事までバレる!?"
+        }
+      ]
     },
     {
       "id": 21,
@@ -3611,6 +3623,10 @@
         {
           "youtubeId": "zKJXsxNwIKQ",
           "label": "なぜ人類：塩と食べ物の保存"
+        },
+        {
+          "instagramUrl": "https://www.instagram.com/reel/DeiKlszE4Fv/",
+          "label": "なぜ人類：古代ローマの魚醤「ガルム」"
         }
       ]
     },
