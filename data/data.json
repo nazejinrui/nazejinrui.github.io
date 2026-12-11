@@ -7304,6 +7304,60 @@
           "url": "https://ainu-upopoy.go.jp/museum/facility/permanent-exhibition-room/"
         }
       ]
+    },
+    {
+      "id": 265,
+      "title": "罪の裁きと役所の決まりを、大宝律令にまとめた",
+      "region": "japan",
+      "sortYear": 701,
+      "era": "701年・飛鳥時代",
+      "place": "奈良・藤原京",
+      "categories": [
+        "society",
+        "communication"
+      ],
+      "summary": "701年、都が藤原京にあったころ、朝廷は「大宝律令」を定めた。「律」は罪と罰の決まり、「令」は役所の仕事などを定める決まりだ。刑部親王や藤原不比等らが、唐の制度を手本にしてまとめた。その後の養老律令にも内容が引き継がれ、残された文書から当時の朝廷がどのように国を治めようとしたかを読み取れる。",
+      "sources": [
+        {
+          "label": "奈良県立万葉文化館：大宝律令",
+          "url": "https://manyo-hyakka.pref.nara.jp/db/detailLink?cls=db_yougo3&pkey=20"
+        },
+        {
+          "label": "橿原市：藤原京と大宝律令",
+          "url": "https://www.city.kashihara.nara.jp/shiseijoho/koho/4/10309.html"
+        },
+        {
+          "label": "国立公文書館：古代から近世の文書管理",
+          "url": "https://www.archives.go.jp/exhibition/jousetsu_03_06.html"
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "title": "八幡の工場で、鉄から鋼までをつくった",
+      "region": "japan",
+      "sortYear": 1901,
+      "era": "1901年に操業開始・明治34年",
+      "place": "福岡・北九州の八幡",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "1901年、今の北九州市にある八幡で、国がつくった製鉄所の高炉に火が入った。鉱石から鉄を取り出し、その鉄を加工して鋼をつくり、レールなどの製品にする工程を一つの製鉄所で行った。工場には製造設備だけでなく、設備を直す工場も並んだ。工場の配置を見ると、多くの工程がつながって鋼の製品ができたことが分かる。",
+      "sources": [
+        {
+          "label": "北九州市：官営八幡製鐵所",
+          "url": "https://kitaq-whs.jp/about/spot/"
+        },
+        {
+          "label": "北九州市：東田第一高炉跡",
+          "url": "https://www.city.kitakyushu.lg.jp/contents/02100262.html"
+        },
+        {
+          "label": "日本製鉄：九州製鉄所の沿革",
+          "url": "https://www.nipponsteel.com/company/publications/works_brochure/pdf/kyushu.pdf#page=11"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9546,6 +9600,22 @@
       "kind": "theme",
       "short": "アイヌの歴史を資料から知る",
       "label": "サケやコンブの交易は、アイヌの歴史の一場面。博物館では交易のほか、言葉や暮らしも幅広く学べる。"
+    },
+    {
+      "id": 283,
+      "sourceId": 265,
+      "targetId": 216,
+      "kind": "theme",
+      "short": "決まりをまとめた文書",
+      "label": "朝廷が定めた大宝律令と、鎌倉幕府の御成敗式目。いつ、誰のための決まりだったかを比べられる。"
+    },
+    {
+      "id": 284,
+      "sourceId": 226,
+      "targetId": 266,
+      "kind": "theme",
+      "short": "明治の官営工場を比べる",
+      "label": "国が建てた富岡製糸場と八幡製鐵所は、糸と鋼という異なる製品を、複数の工程をつないで作った。"
     }
   ],
   "categories": [
@@ -9728,6 +9798,7 @@
         239,
         249,
         206,
+        265,
         244,
         208,
         232,
@@ -9768,6 +9839,7 @@
         226,
         251,
         250,
+        266,
         253,
         212,
         219,
