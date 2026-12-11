@@ -8337,6 +8337,29 @@
           "url": "https://repository.nabunken.go.jp/dspace/bitstream/11177/8240/1/garden_database.pdf#page=9"
         }
       ]
+    },
+    {
+      "id": 307,
+      "title": "鎌倉時代に集めた書物を、隣の寺が受け継いだ",
+      "region": "japan",
+      "sortYear": 1275,
+      "era": "1275年ごろ・鎌倉時代",
+      "place": "神奈川・横浜市金沢区",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "鎌倉時代、北条実時は現在の横浜市金沢区に書物を集め、金沢文庫を開いた。創設の年ははっきりしないが、1275年ごろと考えられている。鎌倉幕府が滅びた後、蔵書は隣の称名寺が管理した。伝わった書物や手紙は、中世の人が何を学び、どんなやり取りをしていたかを知る手がかりになっている。",
+      "sources": [
+        {
+          "label": "神奈川県立金沢文庫：金沢文庫とは",
+          "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/gaiyou/bunkogaiyou.html"
+        },
+        {
+          "label": "神奈川県立金沢文庫：収蔵資料",
+          "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/gaiyou/bunkosiryo.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10838,6 +10861,7 @@
         255,
         216,
         233,
+        307,
         201,
         280,
         281,
