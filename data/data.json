@@ -8089,6 +8089,29 @@
           "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1942"
         }
       ]
+    },
+    {
+      "id": 297,
+      "title": "縄文の人々が、秋田の台地に石を円く並べた",
+      "region": "japan",
+      "sortYear": -2000,
+      "era": "約4000年前・縄文時代後期",
+      "place": "秋田・鹿角",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "秋田県鹿角市の大湯には、石を円く並べた縄文時代の遺跡がある。「万座」と「野中堂」の二つの環状列石があり、大きい方の万座は直径が最大で約54メートルある。輪を形づくる石は、小さなまとまりをいくつもつなぐように置かれている。石の配置とその周りで見つかった土器などが、人々がこの場所をどう使ったのかを考える手がかりになっている。",
+      "sources": [
+        {
+          "label": "鹿角市：大湯環状列石（史跡）",
+          "url": "https://www.city.kazuno.lg.jp/kanko_bunka_sports/bunkazai/2/siseki/12820.html"
+        },
+        {
+          "label": "鹿角市：大湯環状列石とは",
+          "url": "https://www.city.kazuno.lg.jp/kanko_bunka_sports/bunkazai/7/5610.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10549,6 +10572,7 @@
         221,
         273,
         263,
+        297,
         274,
         199,
         230,
