@@ -9130,6 +9130,29 @@
           "url": "https://www.kepco.co.jp/brand/kuroyon_history/index.html"
         }
       ]
+    },
+    {
+      "id": 341,
+      "title": "大型機械を使って、天竜川に佐久間ダムを築いた",
+      "region": "japan",
+      "sortYear": 1956,
+      "era": "1956年完成・昭和時代",
+      "place": "静岡・愛知の県境、天竜川",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "1956年、天竜川に佐久間ダムが完成した。切り立った谷での工事には大型の建設機械が使われ、着工から約3年で発電が始まった。一方、ダムに水をためると住んでいた場所が水没するため、住民の移転と補償も必要になった。工事の記録には、建設の方法とあわせて、ダムが流域の暮らしを変えたことも残っている。",
+      "sources": [
+        {
+          "label": "国土交通政策研究所：佐久間ダムの工期と用地補償",
+          "url": "https://www.mlit.go.jp/pri/kikanshi/pdf/pri_review_36.pdf#page=4"
+        },
+        {
+          "label": "建設コンサルタンツ協会：佐久間ダムの施工",
+          "url": "https://www.jcca.or.jp/infra70n/files/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E6%95%B4%E5%82%9970%E5%B9%B4vol_03.pdf#page=5"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11708,6 +11731,7 @@
         335,
         241,
         229,
+        341,
         334,
         268,
         339,
