@@ -7166,6 +7166,56 @@
           "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00012089"
         }
       ]
+    },
+    {
+      "id": 259,
+      "title": "細い木の札に、都へ届いた荷物のことを書いた",
+      "region": "japan",
+      "sortYear": 730,
+      "era": "8世紀・奈良時代",
+      "place": "奈良・平城宮",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "奈良の平城宮跡から、細長い木に文字を書いた「木簡」が数多く見つかっている。中には、各地から納められた品に付けた荷札もあった。札を読めば、どこからどんな品が都に届いたかを調べられる。役所で使った文書や文字の練習をした跡もあり、木簡は当時の仕事や暮らしを知る手がかりになる。",
+      "sources": [
+        {
+          "label": "国立文化財機構 e国宝：平城宮跡出土木簡",
+          "url": "https://emuseum.nich.go.jp/detail?content_base_id=101305&content_part_id=1&content_pict_id=0&langId=ja"
+        },
+        {
+          "label": "文化遺産オンライン：平城宮跡出土木簡",
+          "url": "https://online.bunka.go.jp/heritages/detail/437590"
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "title": "大阪万博の会場に、太陽の塔が立った",
+      "region": "japan",
+      "sortYear": 1970,
+      "era": "1970年・昭和45年",
+      "place": "大阪・吹田",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "1970年、大阪の吹田で日本万国博覧会が開かれた。会場の中央には、芸術家の岡本太郎がデザインした太陽の塔が立った。塔の中にも展示があり、「生命の樹」と呼ばれる造形を中心に、生き物の姿が並んでいた。会期が終わって会場の多くが姿を変えた後も、塔は万博が開かれた場所に残った。",
+      "sources": [
+        {
+          "label": "万博記念公園：太陽の塔",
+          "url": "https://www.expo70-park.jp/cause/expo/tower-of-sun/"
+        },
+        {
+          "label": "大阪府日本万国博覧会記念公園事務所：大阪万博について",
+          "url": "https://taiyounotou-expo70.jp/about/expo70/"
+        },
+        {
+          "label": "文化庁：昭和の文化財 太陽の塔",
+          "url": "https://www.bunka.go.jp/kindai/showa100th/10/index.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9360,6 +9410,22 @@
       "kind": "theme",
       "short": "琵琶湖の近くに残る建物の跡",
       "label": "大津宮では柱の跡が、安土城では石垣や道が、失われた建物や敷地の広がりを知る手がかりになる。"
+    },
+    {
+      "id": 277,
+      "sourceId": 208,
+      "targetId": 259,
+      "kind": "theme",
+      "short": "都の仕事を遺跡から知る",
+      "label": "道路や宮の跡からは都の形を、木簡の文字からは都に届いた品や役所の仕事を調べられる。"
+    },
+    {
+      "id": 278,
+      "sourceId": 79,
+      "targetId": 259,
+      "kind": "theme",
+      "short": "身近な素材に仕事の記録を残す",
+      "label": "メソポタミアの粘土板と奈良の木簡には、品物や仕事に関わる記録が残っている。"
     }
   ],
   "categories": [
@@ -9544,6 +9610,7 @@
         244,
         208,
         232,
+        259,
         215,
         222,
         202,
@@ -9588,6 +9655,7 @@
         241,
         229,
         214,
+        260,
         248,
         252,
         220,
