@@ -539,6 +539,7 @@
     },
     {
       "id": 27,
+      "region": "japan",
       "title": "縄文の大きな竪穴建物",
       "sortYear": -2800,
       "era": "約4800年前",
@@ -719,6 +720,7 @@
     },
     {
       "id": 33,
+      "region": "japan",
       "title": "神社にかけた算数クイズ",
       "sortYear": 1691,
       "era": "江戸時代（17世紀以降）",
@@ -1575,6 +1577,7 @@
     },
     {
       "id": 65,
+      "region": "japan",
       "diagram": {
         "title": "分からない数に、目印をつける",
         "alt": "四角たす三角は10。三角は4。四角たす4は10になる。",
@@ -1603,6 +1606,7 @@
     },
     {
       "id": 66,
+      "region": "japan",
       "title": "山を目印に、日本地図をつなぐ",
       "era": "江戸時代・享保年間（18世紀前半）",
       "sortYear": 1720,
@@ -1636,6 +1640,7 @@
     },
     {
       "id": 67,
+      "region": "japan",
       "title": "谷山・志村予想",
       "era": "1955年の問いから",
       "sortYear": 1955,
@@ -4471,6 +4476,7 @@
     },
     {
       "id": 163,
+      "region": "japan",
       "title": "書き写して伝わった『源氏物語』",
       "sortYear": 1008,
       "era": "11世紀初め",
@@ -4541,6 +4547,7 @@
     },
     {
       "id": 165,
+      "region": "japan",
       "title": "浦賀に来た黒船、蒸気で回る水車",
       "sortYear": 1853,
       "era": "1853年",
@@ -4650,6 +4657,7 @@
     },
     {
       "id": 168,
+      "region": "japan",
       "title": "江戸時代の長崎、出島で続いた貿易",
       "sortYear": 1641,
       "era": "1641年から（オランダ商館の移転）",
@@ -4720,6 +4728,7 @@
     },
     {
       "id": 170,
+      "region": "japan",
       "title": "徳川家康、江戸に幕府を開く",
       "sortYear": 1603,
       "era": "1603年",
@@ -5652,6 +5661,262 @@
         {
           "youtubeId": "g4zT7r0yNvI",
           "label": "なぜ人類：ローマ帝国とキリスト教（関連テーマ）"
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "region": "japan",
+      "title": "弥生の田んぼ、水を引いて米を育てる",
+      "sortYear": 1,
+      "era": "約2000年前・弥生時代後期",
+      "place": "静岡・登呂遺跡",
+      "categories": [
+        "culture",
+        "tools"
+      ],
+      "summary": "水の入った田んぼで、弥生時代の人びとは稲を育てた。静岡の登呂遺跡では、水田の跡のすぐそばに、家や床の高い倉庫の跡が見つかった。水路から田に水を引き、育った稲から米を収穫する。田んぼと家の跡を合わせて見ると、米づくりが村の暮らしの一部だったことがわかる。",
+      "diagram": {
+        "title": "水路から田んぼへ",
+        "alt": "水路から田んぼへ水が流れ、手前で人が稲を収穫している。奥に弥生の村の建物がある。",
+        "caption": "水路の水を田んぼに引いて、米を育てた。",
+        "src": "assets/images/stories/tools/story-199.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "静岡市立登呂博物館：登呂遺跡とは",
+          "url": "https://www.shizuoka-toromuseum.jp/toro-site/about-torosite/"
+        },
+        {
+          "label": "静岡市立登呂博物館：登呂遺跡のあゆみ",
+          "url": "https://www.shizuoka-toromuseum.jp/toro-site/history/"
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "region": "japan",
+      "title": "明治の汽車、人を乗せて新橋から横浜へ",
+      "sortYear": 1872,
+      "era": "1872年・明治5年",
+      "place": "日本・新橋と横浜",
+      "categories": [
+        "travel",
+        "tools"
+      ],
+      "summary": "1872年、新橋と横浜を結ぶ鉄道が開業した。前を走る蒸気機関車が、石炭を燃やして水を熱し、蒸気の力で車輪を回す。うしろにつないだ客車に人を乗せ、線路の上を走った。当時の新橋駅は今の汐留、横浜駅は今の桜木町付近にあった。残っている時刻表からは、汽車が出る時刻や運賃を知ることができる。 開業した年に汽車に乗った山縣悌三郎は、窓の外の電信柱が飛んでくるように見えたと、のちに書き残した。",
+      "diagram": {
+        "title": "蒸気機関車が客車を引く",
+        "alt": "左の客車には乗客がいて、右の煙を出す蒸気機関車に引かれて新橋から横浜へ向かう。",
+        "caption": "乗客は後ろの客車に乗り、蒸気機関車が線路の上を引いた。",
+        "src": "assets/images/stories/tools/story-200.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "東京都公文書館：鉄道開業と人々のくらし",
+          "url": "https://www.soumu.metro.tokyo.lg.jp/01soumu-archives/07edo_tokyo/0703kaidoku/0703kaidoku_old/0703kaidoku12/0703kaidoku12_2"
+        },
+        {
+          "label": "印刷博物館：鉄道列車出発時刻及賃金表",
+          "url": "https://www.printing-museum.org/collection/looking/56030.php"
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "region": "japan",
+      "title": "博多湾に残る石の壁、元寇防塁",
+      "sortYear": 1276,
+      "era": "1276年・鎌倉時代",
+      "place": "福岡・博多湾",
+      "categories": [
+        "society"
+      ],
+      "summary": "博多湾の浜辺には、鎌倉時代に積まれた石の壁が残っている。1274年に元の軍が九州北部に来たあと、鎌倉幕府は再び船が来ることに備えて、九州の各地に壁づくりを分担させた。海岸沿いに築かれた石の壁は、元寇防塁と呼ばれる。1281年には元の軍が再び来た。いま残る石積みや当時の絵から、浜辺がどんな場所だったかを知ることができる。",
+      "diagram": {
+        "title": "浜辺に築いた石の壁",
+        "alt": "博多湾の海と浜辺。浜に沿って石の壁が続き、そのそばで二人が石を運んでいる。",
+        "caption": "鎌倉幕府の命令を受け、九州の各地が工事を分担した。",
+        "src": "assets/images/stories/tools/story-201.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "福岡市博物館：元寇防塁展",
+          "url": "https://museum.city.fukuoka.jp/archives/leaflet/023/index.html"
+        },
+        {
+          "label": "福岡市：史跡元寇防塁（箱崎地区）",
+          "url": "https://www.city.fukuoka.lg.jp/keizai/ds-suishin/life/genkoborui_hakozaki.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "W1llRzQ-1Gw",
+          "label": "元寇、元の軍が九州に来たとき"
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "region": "japan",
+      "title": "「安」をくずして「あ」へ、ひらがなの始まり",
+      "sortYear": 950,
+      "era": "平安時代",
+      "place": "日本",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "ひらがなの「あ」は、漢字の「安」をくずした形から生まれた。昔の人は日本語の音を書くために、漢字の読み方を借りた。「安」を「あ」の音に使うときは、「安心」の意味を表しているわけではない。筆の線を続けたり省いたりした形は草仮名と呼ばれ、平安時代の『秋萩帖』には草仮名で書かれた和歌が残っている。昔は一つの音にいくつもの字が使われた。今の「あ」「い」「な」は、そのうちの形が受け継がれたものだ。",
+      "diagram": {
+        "title": "同じ音を表す、漢字とひらがな",
+        "alt": "紙の上に、安からあ、以からい、奈からなと三つの例が並ぶ。右下に筆と墨がある。",
+        "caption": "「安」の意味を使う代わりに、音を借りて「あ」と書いた。",
+        "src": "assets/images/stories/tools/story-202.svg",
+        "note": "文字の対応を示す図"
+      },
+      "sources": [
+        {
+          "label": "東京国立博物館（e国宝）：秋萩帖",
+          "url": "https://emuseum.nich.go.jp/detail?content_base_id=100169"
+        },
+        {
+          "label": "日本学術会議：地名から見る地域の歴史と漢字表記の課題",
+          "url": "https://www.scj.go.jp/ja/event/pdf3/321-s-1218-t4.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "region": "japan",
+      "title": "大名の一行が、国元と江戸を行き来した",
+      "sortYear": 1635,
+      "era": "1635年・江戸時代",
+      "place": "日本・金沢から江戸へ",
+      "categories": [
+        "society",
+        "travel"
+      ],
+      "summary": "江戸時代、大名は自分が治める土地と江戸を定期的に行き来した。これを参勤交代という。1635年、幕府は武家諸法度にその決まりを記した。たとえば加賀藩の大名は、家来とともに金沢から江戸へ向かった。一行は旅の途中で宿に泊まり、荷物や食事も用意した。加賀藩に残る記録から、たくさんの人が関わる旅だったことがわかる。",
+      "diagram": {
+        "title": "金沢から江戸へ向かった大名の一行",
+        "alt": "左に金沢、右に江戸の建物。途中の宿に向かって、かごを担いだ人や荷物を持つ人が歩いている。",
+        "caption": "行列には大名や家来のほか、荷物を運ぶ人もいた。",
+        "src": "assets/images/stories/tools/story-203.svg",
+        "note": "旅の模式図"
+      },
+      "sources": [
+        {
+          "label": "金沢市立玉川図書館：金沢から江戸へ",
+          "url": "https://www2.lib.kanazawa.ishikawa.jp/kinsei/kanazawakara.pdf"
+        },
+        {
+          "label": "国立公文書館デジタルアーカイブ：武家諸法度の写本",
+          "url": "https://www.digital.archives.go.jp/file/3142777"
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "title": "海を渡って種子島に来た鉄砲",
+      "region": "japan",
+      "sortYear": 1543,
+      "era": "1543年・戦国時代",
+      "place": "鹿児島・種子島",
+      "categories": [
+        "travel",
+        "society"
+      ],
+      "summary": "戦国時代の1543年、種子島に異国から船が着いた。のちに書かれた『鉄炮記』によると、船にはポルトガルの商人が乗っていて、島を治めていた種子島時堯は、商人が持ってきた鉄砲を二つ買った。その後、鉄砲は島の外にも広まった。船の往来によって、遠くの道具が日本の人びとに知られるようになった例だ。",
+      "diagram": {
+        "title": "種子島の浜で、島の人と商人が出会う",
+        "alt": "種子島の浜に、海を渡ってきた船が着く。浜では島の人と商人が向かい合っている。",
+        "caption": "船に乗ってきた商人から、島を治める時堯が鉄砲を買ったと伝わる。",
+        "src": "assets/images/stories/tools/story-204.svg",
+        "note": "『鉄炮記』をもとにした模式図"
+      },
+      "sources": [
+        {
+          "label": "西之表市：市史編さんニュース「鉄砲生産技術の伝来」",
+          "url": "https://www.city.nishinoomote.lg.jp/material/files/group/91/hensan11.pdf#page=2"
+        },
+        {
+          "label": "国立国会図書館：『鉄炮記』に見える鉄砲伝来",
+          "url": "https://crd.ndl.go.jp/reference/entry/reference/show?id=1000163548"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "pN9iOHmm-YA",
+          "label": "鉄砲が種子島に伝わったとき"
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "title": "銅銭と扇が海を渡った、室町時代の日明貿易",
+      "region": "japan",
+      "sortYear": 1404,
+      "era": "15世紀初めから・室町時代",
+      "place": "日本と明（中国）",
+      "categories": [
+        "travel",
+        "society"
+      ],
+      "summary": "室町時代、日本と中国の明の間を、品物を積んだ船が行き来した。日本からは扇や刀剣などが渡り、明からは銅のお金や絹糸などが届いた。正式な船かどうかを確かめるために使われたのが、勘合という札だ。日本と明で持つ札を照らし合わせた。博多の商人たちも、この海の取引に関わった。",
+      "diagram": {
+        "title": "船が運んだ、日本と明の品物",
+        "alt": "右の日本から左の明へは扇が、明から日本へは穴の開いた銅銭と絹糸が渡ったことを矢印で示す。中央に帆船がいる。",
+        "caption": "日本から扇などが渡り、明から銅のお金や絹糸が届いた。",
+        "src": "assets/images/stories/tools/story-205.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "京都国立博物館：日明貿易の勘合",
+          "url": "https://www.kyohaku.go.jp/jp/learn/home/dictio/shoseki/nichimin/"
+        },
+        {
+          "label": "福岡市博物館：日明貿易と博多",
+          "url": "https://museum.city.fukuoka.jp/archives/leaflet/325/index.html"
+        }
+      ],
+      "videos": [
+        {
+          "youtubeId": "H4_SAjxb3AQ",
+          "label": "関連動画：交易品の一つだった日本刀"
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "title": "法隆寺に残る、木で建てた五重塔と金堂",
+      "region": "japan",
+      "sortYear": 700,
+      "era": "7世紀後半〜8世紀初め（西院の再建）",
+      "place": "奈良・斑鳩",
+      "categories": [
+        "culture"
+      ],
+      "summary": "奈良の法隆寺には、屋根が五つ重なる五重塔と、仏像をまつる金堂がある。今見られる西院の主な建物は、7世紀後半から8世紀初めにかけて再建された。木で造られた建物として世界でも最も古いものの一つだ。大陸から伝わった仏教の建物の形を、日本でどう取り入れたかを知る手がかりになる。",
+      "diagram": {
+        "title": "屋根を見比べよう",
+        "alt": "法隆寺の西院を南側から見た模式図。左の五重塔には屋根が五つあり、右の金堂には大きな屋根が二つある。手前に人がいる。",
+        "caption": "西院では、五重塔と金堂が横に並ぶ。",
+        "src": "assets/images/stories/tools/story-206.svg",
+        "note": "模式図"
+      },
+      "sources": [
+        {
+          "label": "文化庁：法隆寺地域の仏教建造物",
+          "url": "https://kunishitei.bunka.go.jp/heritage/detail/901/1"
+        },
+        {
+          "label": "奈良県：奈良県の世界遺産",
+          "url": "https://www.pref.nara.lg.jp/ikasu-nara/sekai/index.html"
         }
       ]
     }
@@ -7552,6 +7817,94 @@
       "kind": "theme",
       "short": "ローマ帝国の町の暮らしと信仰",
       "label": "ローマ市民権の話から、帝国の東の町に残った信仰の場所へ。"
+    },
+    {
+      "id": 240,
+      "sourceId": 27,
+      "targetId": 199,
+      "kind": "theme",
+      "short": "遺跡から村の暮らしを知る",
+      "label": "縄文の竪穴建物と、弥生の登呂に残る家や田んぼから、それぞれの時代の暮らしを考えられる。"
+    },
+    {
+      "id": 241,
+      "sourceId": 165,
+      "targetId": 200,
+      "kind": "theme",
+      "short": "蒸気の力で移動する",
+      "label": "黒船の蒸気船は外輪で水をかき、明治の蒸気機関車は車輪で線路の上を進んだ。"
+    },
+    {
+      "id": 242,
+      "sourceId": 155,
+      "targetId": 199,
+      "kind": "theme",
+      "short": "穀物を育てる暮らし",
+      "label": "西アジアのコムギと弥生時代の日本の稲。どちらも育てて収穫した穀物だが、稲は水を引いた田んぼでも育てられた。"
+    },
+    {
+      "id": 243,
+      "sourceId": 188,
+      "targetId": 201,
+      "kind": "theme",
+      "short": "モンゴル帝国から鎌倉時代の日本へ",
+      "label": "チンギス・カンが築いた帝国の一族から出たフビライが元を建て、その軍が九州北部に来た。"
+    },
+    {
+      "id": 244,
+      "sourceId": 202,
+      "targetId": 163,
+      "kind": "theme",
+      "short": "かなで物語を書き、書き写す",
+      "label": "平安時代に使われたかなは、『源氏物語』のような日本語の物語を書くのにも使われた。"
+    },
+    {
+      "id": 245,
+      "sourceId": 170,
+      "targetId": 203,
+      "kind": "theme",
+      "short": "江戸幕府と大名の往来",
+      "label": "徳川家康が開いた幕府は、後の時代に大名が国元と江戸を行き来する決まりを整えた。"
+    },
+    {
+      "id": 246,
+      "sourceId": 111,
+      "targetId": 200,
+      "kind": "theme",
+      "short": "蒸気の力を別の仕事に使う",
+      "label": "鉱山では蒸気機関で水をくみ上げた。鉄道では蒸気の力を使って車輪を回し、人を運んだ。"
+    },
+    {
+      "id": 247,
+      "sourceId": 204,
+      "targetId": 168,
+      "kind": "theme",
+      "short": "海を渡って届く道具や品物",
+      "label": "種子島に着いた船と、後の江戸時代に出島へ来た船。どちらも海を越えて道具や品物を運んだ。"
+    },
+    {
+      "id": 248,
+      "sourceId": 201,
+      "targetId": 205,
+      "kind": "theme",
+      "short": "博多の海から見た東アジア",
+      "label": "鎌倉時代に元の船が来た博多湾。室町時代には、博多の商人も明との貿易に関わった。"
+    },
+    {
+      "id": 249,
+      "sourceId": 205,
+      "targetId": 204,
+      "kind": "theme",
+      "short": "船で品物が行き来する",
+      "label": "日明貿易の船と、後に種子島へ来た船から、東アジアの海を品物が行き来していたことがわかる。"
+    },
+    {
+      "id": 250,
+      "sourceId": 198,
+      "targetId": 206,
+      "kind": "theme",
+      "short": "建物から信仰を知る",
+      "label": "ローマ時代の町に残った集まりの場と、奈良に残る仏教寺院。異なる時代と地域の信仰を、建物から考える。"
     }
   ],
   "categories": [
@@ -7718,6 +8071,21 @@
         73,
         123,
         106
+      ],
+      "showRoute": true
+    },
+    {
+      "id": 199,
+      "label": "田んぼから汽車まで、日本史をたどる",
+      "route": [
+        199,
+        206,
+        202,
+        201,
+        205,
+        204,
+        203,
+        200
       ],
       "showRoute": true
     }

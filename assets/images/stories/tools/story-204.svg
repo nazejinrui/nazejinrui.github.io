@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <rect width="720" height="320" rx="24" fill="#f7ecd6"/>
+  <path d="M0 139H720V320H0Z" fill="#92b8bf"/>
+  <path d="M720 137q-108-7-194 55-93 65-221 128h415Z" fill="#dfbf91"/>
+  <path d="M720 137q-108-7-194 55-93 65-221 128" fill="none" stroke="#e9efe2" stroke-width="8"/>
+  <path d="M80 204h251l-38 40H123Z" fill="#a06646" stroke="#604737" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M190 203V91m76 111v-86" stroke="#604737" stroke-width="6"/>
+  <path d="M188 101q-57 15-67 84h67zm76 23q-42 12-51 65h51z" fill="#fae4b3" stroke="#80654c" stroke-width="4"/>
+  <path d="M128 252h119m-148 12h47m91-1h58" stroke="#d9ebe3" stroke-width="5" stroke-linecap="round"/>
+  <defs><g id="person" stroke="#5b4338" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-8 30l-6 26m22-26 8 26" fill="none"/>
+    <path d="M-16-7q16-9 32 0l6 38h-44z" fill="currentColor"/>
+    <circle cy="-23" r="14" fill="#dca47f"/>
+  </g></defs>
+  <use href="#person" x="490" y="236" color="#4d7a75"/><use href="#person" x="608" y="223" color="#a75f4a"/>
+  <path d="M472 209h35l-15-19h-10zM595 201q0-21 21-17l9 17z" fill="#5d473b"/>
+  <path d="M502 236l24 10 17-3m50-20-22 15-19 3" fill="none" stroke="#5b4338" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#403226" font-family="sans-serif" font-size="25" font-weight="bold"><text x="71" y="70">海を渡ってきた船</text><text x="501" y="130">種子島の浜</text></g>
+</svg>

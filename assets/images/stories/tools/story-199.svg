@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+<rect width="720" height="320" rx="24" fill="#f8edda"/>
+<path d="M0 125Q112 20 242 117Q389 26 516 115Q626 46 720 108V154H0Z" fill="#bcc6a0"/>
+<path d="M0 146H720V320H0Z" fill="#a1ad6e"/>
+<path d="M0 230Q140 200 278 203L376 320H0Z" fill="#77aab1"/>
+<path d="M257 202L327 165H720V320H376Z" fill="#a8ccca" stroke="#767844" stroke-width="8"/>
+<path d="M337 264H720M452 166L512 320M611 166L650 320" fill="none" stroke="#767844" stroke-width="7"/>
+<path d="M283 226l26-15 21 14-26 15z" fill="#a8ccca"/>
+<path d="M274 224Q308 211 345 209l-19-12m19 12-15 15" fill="none" stroke="#fff6df" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#705039" stroke-width="4" stroke-linejoin="round"><path d="M478 131V100h68v31" fill="#c48b55"/><path d="M459 105l53-47 55 47z" fill="#a86f46"/><path d="M582 131V89h58v42m-49-15v24m40-24v24" fill="#c48b55"/><path d="M569 93l43-38 43 38z" fill="#a86f46"/></g>
+<defs><g id="rice"><path d="M0 22Q0 4-8-9M0 22Q8 1 14-8M0 22Q0 0 3-17" fill="none" stroke="#526b36" stroke-width="3"/><path d="M-7-9l-3-5m24 6 4-4m-15-5 1-6" stroke="#b87b3f" stroke-width="4" stroke-linecap="round"/></g></defs>
+<g><use href="#rice" x="355" y="216"/><use href="#rice" x="410" y="222"/><use href="#rice" x="512" y="217"/><use href="#rice" x="569" y="223"/><use href="#rice" x="655" y="217"/><use href="#rice" x="562" y="286"/><use href="#rice" x="684" y="289"/></g>
+<g stroke="#674a3b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M458 250l-8 37-14 8m32-38 4 30 13 6" fill="none"/><path d="M417 210q22-13 43 6l12 39-30 6-11-25z" fill="#bf6951"/><path d="M431 221l-18 22-20 3" fill="none"/><circle cx="406" cy="202" r="15" fill="#e6ad81"/><path d="M390 204q0-26 27-16l4 10z" fill="#594032"/></g>
+<g fill="#352d23" font-size="25" font-weight="bold" font-family="sans-serif"><text x="35" y="290">水路</text><text x="335" y="156">田んぼ</text></g>
+</svg>

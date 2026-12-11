@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <rect width="720" height="320" rx="24" fill="#f6ecd6"/>
+  <path d="M0 202q107-55 225-10 103-45 218-4 150-65 277 13v56H0z" fill="#bcc6a4"/>
+  <path d="M0 249H720V320H0z" fill="#dfc8a6"/>
+  <g stroke="#624d43" stroke-width="4" stroke-linejoin="round">
+    <path d="M233 66v-37m-11 19h22m-20-10h18" fill="none" stroke-width="3"/>
+    <path d="M199 71h68l31 176H166z" fill="#ad6f50"/>
+    <g fill="#586f6b">
+      <path d="M180 89q32-3 53-29 20 26 53 29l-16 9h-74z"/>
+      <path d="M172 119q35-3 61-28 27 25 60 28l-16 9h-88z"/>
+      <path d="M163 149q41-3 70-29 30 26 69 29l-17 9H180z"/>
+      <path d="M149 182q49-4 84-32 36 28 85 32l-18 10H167z"/>
+      <path d="M134 217q57-3 99-33 42 30 98 33l-19 11H152z"/>
+    </g>
+    <path d="M415 166h168l14 82H401z" fill="#b97551"/>
+    <path d="M390 173q54-6 110-47 53 40 107 47l-18 13H410zM376 218q65-6 124-36 58 30 121 36l-20 12H398z" fill="#586f6b"/>
+    <path d="M435 247v-16m33 16v-16m64 16v-16m33 16v-16" fill="none"/>
+    <path d="M151 249h166m75 0h215" stroke="#9b8066" stroke-width="8"/>
+  </g>
+  <g stroke="#6d4f41" stroke-width="3" stroke-linecap="round"><path d="M359 270l-5 17m12-17 4 17" fill="none"/><path d="M355 254h13l4 17h-20z" fill="#a9624b"/><circle cx="361" cy="247" r="6" fill="#dbad89"/></g>
+  <g fill="#392d25" font-family="sans-serif" font-size="24" font-weight="bold" text-anchor="middle"><text x="233" y="294">五重塔</text><text x="500" y="294">金堂</text></g>
+</svg>

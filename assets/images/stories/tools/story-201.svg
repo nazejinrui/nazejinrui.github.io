@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <rect width="720" height="320" rx="24" fill="#f4e5c9"/>
+  <path d="M0 0H720V140Q546 103 378 140T0 190Z" fill="#94bcc6"/>
+  <path d="M0 168Q190 160 351 122T720 120M12 116q121 5 236-20m249-4q112-17 207 0" fill="none" stroke="#cee4df" stroke-width="6"/>
+  <path d="M0 269q136-3 316-61t404-53v165H0z" fill="#b8bd88"/>
+  <g fill="#a19680" stroke="#675c4d" stroke-width="3" stroke-linejoin="round">
+    <path d="M33 242l8-25 49-5 12 25zM102 237l1-26 53-8 11 23zM167 226l1-25 60-11 11 20zM239 210l-1-24 57-13 15 18zM310 191l-1-22 54-11 12 18zM375 176l1-20 49-11 13 17zM438 162l1-19 50-7 12 17zM501 153l1-19 54-7 11 18zM567 145l1-18 48-3 13 18zM629 142l1-18h50l15 18z"/>
+    <path d="M33 242l69-5 65-11 72-16 71-19 65-15 63-14 63-9 66-8 62-3h66l-2 16-64 1-62 4-66 8-63 10-63 14-65 16-71 19-72 17-65 13-69 6z" fill="#8d806d"/>
+  </g>
+  <g stroke="#604837" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M471 236l-7 43m17-43 14 43m37-47-9 42m20-42 9 42" fill="none"/>
+    <path d="M464 205h22l6 33h-34z" fill="#aa624c"/><path d="M525 202h23l6 33h-34z" fill="#52776a"/>
+    <circle cx="474" cy="188" r="14" fill="#dea87f"/><circle cx="536" cy="185" r="14" fill="#dea87f"/>
+    <path d="M463 210l23 13 14-1m47-13-21 12-14 1" fill="none"/>
+    <path d="M488 215l9-16 22 1 9 17-11 10-19-1z" fill="#af9a81"/>
+  </g>
+  <g fill="#3d3027" font-family="sans-serif" font-size="25" font-weight="bold"><text x="65" y="80">博多湾</text><text x="45" y="300">石の壁</text></g>
+</svg>

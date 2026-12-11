@@ -22,12 +22,14 @@ const TIMELINES={standard:PERIODS,detailed:DETAIL_PERIODS,japan:JAPAN_PERIODS};
 const timeline=()=>TIMELINES[state.timeline];
 const periodIndex=(n,periods=timeline())=>periods.findIndex(p=>n.sortYear<p[2]);
 const categoryMatches=n=>state.category==="all"||n.categories.includes(state.category);
+const regionMatches=n=>!state.japanOnly||n.region==="japan";
+const scopeMatches=n=>categoryMatches(n)&&regionMatches(n);
 const normalizeSearch=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\u30A1-\u30F6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
 const searchWords=()=>normalizeSearch(state.q).trim().split(/\s+/).filter(Boolean);
 const searchIndex=new Map;
 const hasSearch=()=>Boolean(state.q.trim());
 const hasFilter=hasSearch;
-const matches=n=>categoryMatches(n)&&searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
+const matches=n=>scopeMatches(n)&&searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
 const strictMatch=n=>!hasFilter()||matches(n);
 const matchingStories=()=>model.nodes.filter(matches).sort(sort);
 function guideYear(y){
@@ -44,7 +46,7 @@ const periodRange=(start,end)=>{
 };
 const d=$("viewport"), g=$("graph");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
-const state={id:null,category:"all",timeline:"standard",q:"",trail:[]};
+const state={id:null,category:"all",timeline:"standard",japanOnly:false,q:"",trail:[]};
 const view={x:.5,y:.5,k:1,ky:1};
 let activeBand=null;
 const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760",communication:"#69558e"};
@@ -58,8 +60,9 @@ const hash=id=>"#story-"+id;
 let model, byId, byCat, edgesById, bands=[], points=[], art=[], relationships=[], w=1, h=1, frame=0, drag=null, suppressClick=false;
 function url(push=true){
   const filter=new URLSearchParams;
-  if(hasSearch()||state.timeline!=="standard"||(state.id&&state.category!=="all")){
+  if(state.japanOnly||hasSearch()||state.timeline!=="standard"||(state.id&&state.category!=="all")){
     if(state.timeline!=="standard")filter.set("view",state.timeline);
+    if(state.japanOnly)filter.set("region","japan");
     if(hasSearch())filter.set("q",state.q.trim());
     if(state.category!=="all")filter.set("category",state.category);
     if(state.id)filter.set("story",state.id);
@@ -73,20 +76,21 @@ function readURL(){
   state.id=s&&byId.has(Number(s[1]))?Number(s[1]):null;
   const c=model.categories.find(c=>"#category-"+encodeURIComponent(c.id)===location.hash);
   state.category=c?.id??"all";
-  state.timeline="standard";state.q="";
-  if(/^#(?:view|q|era|category)=/.test(location.hash)){
+  state.timeline="standard";state.japanOnly=false;state.q="";
+  if(/^#(?:view|q|era|category|region)=/.test(location.hash)){
     const p=new URLSearchParams(location.hash.slice(1));
     const category=p.get("category"), id=Number(p.get("story"));
     if(Object.hasOwn(TIMELINES,p.get("view")))state.timeline=p.get("view");
+    state.japanOnly=p.get("region")==="japan";
     state.q=(p.get("q")??"").slice(0,100);
     if(model.categories.some(c=>c.id===category))state.category=category;
-    if(byId.has(id)&&(!hasFilter()||matches(byId.get(id))))state.id=id;
+    if(byId.has(id)&&regionMatches(byId.get(id))&&(!hasFilter()||matches(byId.get(id))))state.id=id;
   }
 }
-let layoutCategory,layoutTimeline;
+let layoutCategory,layoutTimeline,layoutJapanOnly;
 function makeLayout(){
-  const focused=state.category!=="all";
-  const graphStories=model.nodes.filter(categoryMatches).sort(sort);
+  const focused=state.japanOnly||state.category!=="all";
+  const graphStories=model.nodes.filter(scopeMatches).sort(sort);
   const spread=[.50,.29,.72,.18,.87];
   const periods=timeline(),grouped=periods.map(()=>[]);
   for(const n of graphStories) grouped[periodIndex(n,periods)].push(n);
@@ -243,7 +247,7 @@ function go(motion=true,zoom=true){
   activeBand=null;
   $("timeline-jump").value="";
   const n=current();
-  if(n&&categoryMatches(n)){
+  if(n&&scopeMatches(n)){
     const min=w<660?1.7:1.32;
     animate(n.x,n.y,zoom?Math.max(view.k,min):view.k,motion,zoom?Math.max(view.ky,min):view.ky);
   }
@@ -272,9 +276,10 @@ function returnToMap(){
 }
 function openStory(id){
   if(!byId.has(id))return;
-  if(state.id!==id)state.trail.push({id:state.id,category:state.category,q:state.q});
+  if(state.id!==id)state.trail.push({id:state.id,category:state.category,japanOnly:state.japanOnly,q:state.q});
   if(!matches(byId.get(id))){
     state.q="";
+    if(!regionMatches(byId.get(id)))state.japanOnly=false;
     if(!categoryMatches(byId.get(id)))state.category="all";
   }
   state.id=id;url();drawControls();drawDetails(current());go();
@@ -290,14 +295,15 @@ function back(){
   else returnToMap();
 }
 function drawControls(){
-  if(layoutCategory!==state.category||layoutTimeline!==state.timeline){
-    layoutCategory=state.category;layoutTimeline=state.timeline;activeBand=null;
+  if(layoutCategory!==state.category||layoutTimeline!==state.timeline||layoutJapanOnly!==state.japanOnly){
+    layoutCategory=state.category;layoutTimeline=state.timeline;layoutJapanOnly=state.japanOnly;activeBand=null;
     buildGraph(makeLayout());
   }
   const isStandard=state.timeline==="standard",isJapan=state.timeline==="japan";
   for(const b of document.querySelectorAll("[data-timeline]"))b.setAttribute("aria-pressed",String(b.dataset.timeline===state.timeline));
+  $("japan-only").setAttribute("aria-pressed",String(state.japanOnly));
   $("timeline-note").hidden=isStandard;
-  $("timeline-note").textContent=isJapan?"世界の話も、同じ年代の日本の時代に並べています。区切りの年は目安です。":"石器・金属器の時代は地域によって異なります。年はこのマップの目安です。";
+  $("timeline-note").textContent=isJapan?(state.japanOnly?"日本の時代の区切りは目安です。":"世界の話も、同じ年代の日本の時代に並べています。区切りの年は目安です。"):"石器・金属器の時代は地域によって異なります。年はこのマップの目安です。";
   const jump=$("timeline-jump");
   $("timeline-jump-wrap").hidden=isStandard;
   jump.replaceChildren(new Option("時代と年の範囲を選ぶ",""));
@@ -305,7 +311,7 @@ function drawControls(){
   if(activeBand)jump.value=String(activeBand.index);
   const search=$("story-search");if(search.value!==state.q)search.value=state.q;
   $("search-clear").hidden=!state.q;
-  $("search-count").textContent=hasSearch()?matchingStories().length+"話":"";
+  $("search-count").textContent=(hasSearch()||state.japanOnly)?matchingStories().length+"話":"";
   const category=model.categories.find(c=>c.id===state.category);
   $("article-directory-link").href=category?"stories/#"+encodeURIComponent(category.id):"stories/";
   $("article-directory-label").textContent=category?category.label+"の記事一覧":"カテゴリ別の記事一覧";
@@ -330,7 +336,7 @@ function drawIntro(){
     const stories=matchingStories(), heading="「"+state.q.trim()+"」の検索結果";
     p.replaceChildren(el("h2",heading),el("p",stories.length?"地図の点か、下の話を選べます。":"見つかりませんでした。検索する言葉か、カテゴリを変えてみてね。"));
     for(const item of stories)f.append(bt(item.title,()=>openStory(item.id),"pill"));
-  }else for(const item of model.featured.filter(item=>categoryMatches(byId.get(item.id))))f.append(bt(item.label,()=>openStory(item.id),"pill"));
+  }else for(const item of model.featured.filter(item=>scopeMatches(byId.get(item.id))))f.append(bt(item.label,()=>openStory(item.id),"pill"));
   $("details").replaceChildren(p,f);
 }
 const artFor={gum:"assets/images/stories/art-gum.svg",bread:"assets/images/stories/art-bread.svg",jar:"assets/images/stories/art-jar.svg",stone:"assets/images/stories/art-stone.svg",home:"assets/images/stories/art-home.svg"};
@@ -596,7 +602,7 @@ function measure(){
 function setZoom(mult){
   const k=clamp(view.k*mult,.7,4.5),ky=clamp(view.ky*k/view.k,.7,4.5);
   activeBand=null;
-  if(current()&&categoryMatches(current()))animate(current().x,current().y,k);
+  if(current()&&scopeMatches(current()))animate(current().x,current().y,k);
   else animate(view.x,view.y,k,true,ky);
 }
 function bindPinch(surface, camera, redraw, halt){
@@ -685,6 +691,16 @@ function setInput(){
       $("selection-status").textContent=button.textContent+"の年表を表示しました。";
     };
   }
+  const japanOnly=$("japan-only");
+  japanOnly.disabled=false;
+  japanOnly.onclick=()=>{
+    state.japanOnly=!state.japanOnly;
+    if(state.id&&!regionMatches(current())){state.id=null;state.trail=[]}
+    url();drawControls();
+    if(!current())drawIntro();
+    go(false);
+    $("selection-status").textContent=state.japanOnly?"日本の話を"+matchingStories().length+"話表示しました。":"日本の話だけの絞り込みを解除しました。";
+  };
   $("timeline-jump").onchange=e=>{
     if(e.target.value===""){go();return;}
     const band=bands[Number(e.target.value)];
@@ -731,7 +747,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=5.52",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=5.53",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));

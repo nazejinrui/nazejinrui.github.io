@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+<rect width="720" height="320" rx="24" fill="#f8edda"/>
+<path d="M0 139Q110 74 208 138Q343 81 453 142Q578 81 720 135V239H0Z" fill="#bdc9aa"/>
+<path d="M0 232H720V320H0Z" fill="#e3ceac"/>
+<path d="M58 254H662m-600 12h598" stroke="#735b4b" stroke-width="5"/>
+<g stroke="#523f39" stroke-width="5" stroke-linejoin="round"><path d="M309 218h72" stroke-width="9"/><rect x="85" y="151" width="245" height="79" rx="8" fill="#ab654e"/><path d="M72 152q25-26 53-26h166q30 0 51 26z" fill="#65514d"/>
+<path d="M371 221h226l17 9H365z" fill="#985847"/><path d="M378 218v-77h66v77" fill="#52766b"/><path d="M367 140h88l-9-14h-69z" fill="#4d4a43"/><rect x="438" y="164" width="150" height="50" rx="15" fill="#52766b"/><path d="M548 163l4-37h-9v-13h30v13h-8l5 37" fill="#4d4a43"/>
+<g fill="#5f5952"><circle cx="128" cy="234" r="16"/><circle cx="286" cy="234" r="16"/><circle cx="418" cy="228" r="23"/><circle cx="493" cy="228" r="23"/><circle cx="567" cy="237" r="14"/></g></g>
+<path d="M418 228h75" stroke="#d4b08b" stroke-width="6" stroke-linecap="round"/>
+<path d="M558 102q-20-6-34-17t-34-9q-19 2-29-11" fill="none" stroke="#a9a398" stroke-width="13" stroke-linecap="round"/>
+<defs><g id="window"><rect width="43" height="42" rx="5" fill="#f5e1af" stroke="#6d4b3e" stroke-width="4"/><path d="M7 41q1-17 15-17t15 17" fill="#547a78"/><circle cx="22" cy="18" r="9" fill="#dda782"/><path d="M13 18q-1-13 12-11l7 8-8-2z" fill="#54443c"/></g></defs>
+<use href="#window" x="112" y="163"/><use href="#window" x="184" y="163"/><use href="#window" x="256" y="163"/>
+<g fill="#352d23" font-size="24" font-weight="bold" font-family="sans-serif" text-anchor="middle"><text x="205" y="108">人が乗る客車</text><text x="447" y="108">蒸気機関車</text><text x="88" y="301">新橋</text><text x="632" y="301">横浜</text></g>
+<path d="M133 291h445m-15-10 16 10-16 10" fill="none" stroke="#52766b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

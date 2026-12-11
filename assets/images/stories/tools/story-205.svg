@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <rect width="720" height="320" rx="24" fill="#e4eee7"/>
+  <path d="M0 0h135q19 65-3 119-21 64 4 201H0zm720 0H583q-24 96 0 149 18 60-6 171h143z" fill="#dbc29a"/>
+  <g font-family="sans-serif" font-weight="bold" font-size="25" fill="#423125" text-anchor="middle">
+    <text x="76" y="63">明（中国）</text><text x="645" y="63">日本</text><text x="360" y="64">扇など</text><text x="360" y="288">銅銭や絹糸</text>
+  </g>
+  <path d="M530 92H190l18-12m-18 12 18 12M190 242h340l-18-12m18 12-18 12" fill="none" stroke="#517b75" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M523 149q-41-68-93-24l39 45Z" fill="#e4a362" stroke="#805f4b" stroke-width="4"/>
+  <path d="M469 170l4-57m-4 57-17-49m17 49 26-43" fill="none" stroke="#805f4b" stroke-width="3"/>
+  <path d="M257 198h188l-28 29H287z" fill="#a8704d" stroke="#674d3d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M356 198v-88" stroke="#674d3d" stroke-width="5"/>
+  <path d="M353 116q-46 10-62 64h62z" fill="#f7e3b5" stroke="#886c51" stroke-width="4"/>
+  <g fill="#ba8a49" stroke="#795842" stroke-width="4"><circle cx="190" cy="170" r="20"/><circle cx="234" cy="175" r="17"/></g>
+  <g fill="#b67d79" stroke="#765655" stroke-width="3" transform="rotate(-12 550 196)">
+    <rect x="524" y="180" width="51" height="27" rx="13"/>
+    <ellipse cx="572" cy="193.5" rx="9" ry="13.5" fill="#e8bab0"/>
+    <path d="M533 187h30m-35 7h32m-27 7h27" fill="none"/>
+  </g>
+  <path d="M184 164h12v12h-12zm45 6h10v10h-10z" fill="#e4eee7" stroke="#795842" stroke-width="2"/>
+</svg>

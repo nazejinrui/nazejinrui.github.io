@@ -10,17 +10,17 @@ const location={hash:"",pathname:"/",search:""};
 const update=(_,__,path)=>{location.hash=new URL(path,"https://example.test").hash};
 const map=runInNewContext(source.replace(main,'')+'\n'+
   'model={categories:[{id:"math"},{id:"tools"}]};'+
-  'byId=new Map([[43,{id:43,categories:["math"]}],[20,{id:20,categories:["tools"]}]]);'+
+  'byId=new Map([[43,{id:43,categories:["math"],region:"japan"}],[20,{id:20,categories:["tools"]}]]);'+
   'searchIndex.set(43,"pythagoras");'+
   '({state,url,readURL});',
   {URLSearchParams,location,history:{pushState:update,replaceState:update},document:{getElementById:()=>null},matchMedia:()=>({matches:false})});
-const check=(category="all",id=null,timeline="standard",q="",expected="")=>{
-  Object.assign(map.state,{category,id,timeline,q});
+const check=(category="all",id=null,timeline="standard",q="",expected="",japanOnly=false)=>{
+  Object.assign(map.state,{category,id,timeline,q,japanOnly});
   map.url();
   assert.equal(location.hash,expected);
-  Object.assign(map.state,{category:"all",id:null,timeline:"standard",q:""});
+  Object.assign(map.state,{category:"all",id:null,timeline:"standard",q:"",japanOnly:false});
   map.readURL();
-  assert.deepEqual([map.state.category,map.state.id,map.state.timeline,map.state.q],[category,id,timeline,q]);
+  assert.deepEqual([map.state.category,map.state.id,map.state.timeline,map.state.q,map.state.japanOnly],[category,id,timeline,q,japanOnly]);
 };
 check();
 check("all",43,"standard","","#story-43");
@@ -28,6 +28,11 @@ check("math",null,"standard","","#category-math");
 check("math",43,"standard","","#category=math&story=43");
 check("math",20,"standard","","#category=math&story=20");
 check("math",43,"japan","pythagoras","#view=japan&q=pythagoras&category=math&story=43");
+check("all",null,"standard","","#region=japan",true);
+check("math",43,"japan","pythagoras","#view=japan&region=japan&q=pythagoras&category=math&story=43",true);
+location.hash="#region=japan&story=20";
+map.readURL();
+assert.equal(map.state.id,null);
 location.hash="#story-999";
 map.readURL();
 assert.equal(map.state.id,null);

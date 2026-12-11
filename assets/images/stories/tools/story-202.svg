@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <rect width="720" height="320" rx="24" fill="#e9d8ba"/>
+  <path d="M51 41Q343 55 650 31l-9 233q-284 25-597 3z" fill="#fff5de" stroke="#bc9d72" stroke-width="4"/>
+  <g font-family="serif" fill="#382b22" text-anchor="middle">
+    <text x="170" y="96" font-size="26">音を借りた漢字</text><text x="527" y="96" font-size="26">今のひらがな</text>
+    <g font-size="53"><text x="170" y="150">安</text><text x="170" y="205">以</text><text x="170" y="258">奈</text>
+    <text x="527" y="150">あ</text><text x="527" y="205">い</text><text x="527" y="258">な</text></g>
+  </g>
+  <g fill="none" stroke="#55837b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M260 130H433l-16-10m16 10-16 10M260 185H433l-16-10m16 10-16 10M260 238H433l-16-10m16 10-16 10"/>
+  </g>
+  <path d="M658 225l-53 70-9 4 1-9 52-73z" fill="#a36640" stroke="#563c2d" stroke-width="3"/>
+  <ellipse cx="669" cy="266" rx="27" ry="15" fill="#5d534e"/><ellipse cx="669" cy="263" rx="17" ry="7" fill="#322c2b"/>
+</svg>
