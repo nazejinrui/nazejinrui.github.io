@@ -8310,6 +8310,33 @@
           "url": "https://www.city.oshu.iwate.jp/web_museum/rekishi/1/4428.html"
         }
       ]
+    },
+    {
+      "id": 306,
+      "title": "平泉の庭で、水路と石組みが海辺の風景をつくった",
+      "region": "japan",
+      "sortYear": 1150,
+      "era": "12世紀・平安時代",
+      "place": "岩手・平泉",
+      "categories": [
+        "culture",
+        "tools"
+      ],
+      "summary": "平泉の毛越寺（もうつうじ）には、大泉が池を中心にした平安時代の庭園が残っている。池には遣水（やりみず）という水路から水を引き入れた。岸には砂浜や岩の多い海辺を思わせる石組みがあり、池のほとりに自然の風景を表している。奥州藤原氏の時代に建てられたお堂は失われたが、池や水路、石の配置から当時の庭の造りが分かる。",
+      "sources": [
+        {
+          "label": "毛越寺：境内のご案内",
+          "url": "https://www.motsuji.or.jp/keidai/"
+        },
+        {
+          "label": "毛越寺：毛越寺について",
+          "url": "https://www.motsuji.or.jp/about/index.html"
+        },
+        {
+          "label": "奈良文化財研究所：発掘庭園データベース",
+          "url": "https://repository.nabunken.go.jp/dspace/bitstream/11177/8240/1/garden_database.pdf#page=9"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10805,6 +10832,7 @@
         296,
         223,
         303,
+        306,
         269,
         246,
         255,
