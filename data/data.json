@@ -7018,6 +7018,56 @@
           "url": "https://whc.unesco.org/ja/list/662/"
         }
       ]
+    },
+    {
+      "id": 253,
+      "title": "室内プールを劇場に、宝塚歌劇の初公演",
+      "region": "japan",
+      "sortYear": 1914,
+      "era": "1914年・大正3年",
+      "place": "兵庫・宝塚",
+      "categories": [
+        "culture"
+      ],
+      "summary": "1914年4月、兵庫県の宝塚で、後の宝塚歌劇につながる初公演が開かれた。会場は、温泉施設の室内プールを改装した劇場だった。舞台に立った少女たちは、桃太郎を題材にした歌劇『ドンブラコ』などを演じた。鉄道会社が沿線に人を呼ぶ取り組みのなかから、歌や踊りを楽しむ新しい舞台が生まれた。",
+      "sources": [
+        {
+          "label": "宝塚歌劇公式：宝塚歌劇の歩み",
+          "url": "https://kageki.hankyu.co.jp/110-111th/history.html"
+        },
+        {
+          "label": "宝塚歌劇公式：宝塚歌劇初心者ガイド",
+          "url": "https://kageki.hankyu.co.jp/beginner/5min.html"
+        },
+        {
+          "label": "兵庫県立美術館：宝塚歌劇100年展",
+          "url": "https://www.artm.pref.hyogo.jp/exhibition/t_1408/detail01.html"
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "title": "『万葉集』の序文から、「令和」の二文字を取った",
+      "region": "japan",
+      "sortYear": 2019,
+      "era": "2019年5月・令和元年",
+      "place": "日本",
+      "categories": [
+        "communication",
+        "culture",
+        "society"
+      ],
+      "summary": "2019年5月1日、日本の元号は平成から令和に変わった。「令」と「和」は、奈良時代にまとめられた歌集『万葉集』の文章から選ばれた。出典は、梅を眺める宴で詠まれた歌の前に置かれた漢文の序文だ。千年以上前の歌集の文章から選ばれた言葉が、現代の年の表し方に使われることになった。",
+      "sources": [
+        {
+          "label": "内閣府：元号について",
+          "url": "https://www.cao.go.jp/others/soumu/gengou/index.html"
+        },
+        {
+          "label": "国立公文書館：元号の典拠となった万葉集",
+          "url": "https://www.archives.go.jp/naj_news/18/bimoji.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9412,6 +9462,7 @@
         226,
         251,
         250,
+        253,
         212,
         219,
         238,
@@ -9422,7 +9473,8 @@
         248,
         252,
         220,
-        235
+        235,
+        254
       ],
       "showRoute": true
     }
