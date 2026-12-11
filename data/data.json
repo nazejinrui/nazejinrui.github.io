@@ -8208,6 +8208,34 @@
           "url": "https://www.bunka.go.jp/seisaku/bunkazai/kokuyuzaisan/bunkazai/pdf/94267201_01.pdf#page=4"
         }
       ]
+    },
+    {
+      "id": 302,
+      "title": "博多湾近くに、海を渡る使節を迎える施設があった",
+      "region": "japan",
+      "sortYear": 700,
+      "era": "7世紀後半〜11世紀・飛鳥〜平安時代",
+      "place": "福岡・福岡市",
+      "categories": [
+        "travel",
+        "society",
+        "culture"
+      ],
+      "summary": "今の福岡市の舞鶴公園には、古代の外交施設「鴻臚館（こうろかん）」の跡がある。唐や新羅から来た使節を迎え、日本から海を渡る使節も出発前に利用した。発掘では建物の跡とともに、中国の陶磁器や西アジアに由来するガラス器などが見つかった。海を渡った使節の記録に加え、運ばれてきた品物からも交流の広がりをたどれる。",
+      "sources": [
+        {
+          "label": "福岡市：鴻臚館整備・活用事業",
+          "url": "https://www.city.fukuoka.lg.jp/keizai/ds-suishin/shisei/kourokanseibikatuyoujigyou.html"
+        },
+        {
+          "label": "福岡城・鴻臚館：鴻臚館",
+          "url": "https://fukuokajyo.com/2420/"
+        },
+        {
+          "label": "福岡県観光連盟：鴻臚館跡",
+          "url": "https://www.crossroadfukuoka.jp/spot/12573"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10685,6 +10713,7 @@
         249,
         289,
         206,
+        302,
         265,
         301,
         244,
