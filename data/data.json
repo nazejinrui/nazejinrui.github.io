@@ -8260,6 +8260,33 @@
           "url": "https://museum.city.fukuoka.jp/archives/leaflet/506/index02.html"
         }
       ]
+    },
+    {
+      "id": 304,
+      "title": "美濃の斜面に、器を焼く部屋を14もつ窯を築いた",
+      "region": "japan",
+      "sortYear": 1605,
+      "era": "17世紀初めごろ",
+      "place": "岐阜・土岐",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "岐阜県土岐市の元屋敷には、斜面を利用した登り窯の跡がある。火をたく部屋から上へ、器を焼く14の部屋が階段のように連なり、窯の長さは24メートルを超える。跡地からは青織部や黒織部などの陶器が見つかった。器そのものと窯の跡をあわせて見ると、多くの器を焼くために職人がどんな設備を使ったのかが分かる。",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：元屋敷陶器窯跡",
+          "url": "https://online.bunka.go.jp/heritages/detail/201746"
+        },
+        {
+          "label": "岐阜県：元屋敷陶器窯跡",
+          "url": "https://www.pref.gifu.lg.jp/page/366229.html"
+        },
+        {
+          "label": "土岐市：元屋敷陶器窯跡",
+          "url": "https://www.city.toki.lg.jp/kanko/bunkazai/1004852/1004853/1006503/1003297.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10775,6 +10802,7 @@
         224,
         284,
         240,
+        304,
         242,
         282,
         203,
