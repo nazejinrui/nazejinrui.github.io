@@ -7784,6 +7784,29 @@
           "url": "https://online.bunka.go.jp/db/heritages/detail/218289"
         }
       ]
+    },
+    {
+      "id": 284,
+      "title": "琉球の王は、宮古島に送る辞令に「首里之印」を押した",
+      "region": "japan",
+      "sortYear": 1595,
+      "era": "1595年・琉球王国",
+      "place": "琉球・首里と宮古島",
+      "categories": [
+        "society",
+        "communication"
+      ],
+      "summary": "1595年、琉球国王は宮古島の下地の役人に辞令を出した。残った文書には「首里之印」と刻まれた赤い印があり、文書の初めと終わりだけでなく、紙をつないだところにも押されている。こうした朱印状は、国王が人を役目に就けたり、土地を与えたりするときに使った。首里から離れた島へ、王国がどんな文書で人事を伝えたかを知る手がかりだ。",
+      "sources": [
+        {
+          "label": "文化遺産データベース：琉球国王朱印状",
+          "url": "https://online.bunka.go.jp/db/heritages/detail/604559"
+        },
+        {
+          "label": "国指定文化財等データベース：琉球国王朱印状",
+          "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/00012011"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10283,6 +10306,7 @@
         204,
         257,
         224,
+        284,
         240,
         242,
         282,
