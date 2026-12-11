@@ -8802,6 +8802,29 @@
           "url": "https://maibun.facility.hokudai.ac.jp/images/campus/iseki07.pdf#page=1"
         }
       ]
+    },
+    {
+      "id": 327,
+      "title": "東京湾の入口で、日本初の洋式灯台がともった",
+      "region": "japan",
+      "sortYear": 1869,
+      "era": "1869年・明治時代",
+      "place": "神奈川・横須賀",
+      "categories": [
+        "travel",
+        "tools"
+      ],
+      "summary": "1869年、東京湾の入口にある観音埼で、日本最初の洋式灯台が初めてともった。建設にはフランス人技師のヴェルニーらが関わった。岬から海に向けて光を出すことで、夜に通る船も航路の目印にできた。横須賀には初点灯の年を伝える石碑が残っている。",
+      "sources": [
+        {
+          "label": "横須賀市：観音埼灯台と點燈の碑",
+          "url": "https://www.city.yokosuka.kanagawa.jp/2120/g_info/l100004023.html"
+        },
+        {
+          "label": "海上保安庁：観音埼灯台とミリエ灯台",
+          "url": "https://www.kaiho.mlit.go.jp/info/kouhou/post-1264.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11351,6 +11374,7 @@
         258,
         237,
         243,
+        327,
         218,
         228,
         247,
