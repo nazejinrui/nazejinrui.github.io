@@ -8112,6 +8112,33 @@
           "url": "https://www.city.kazuno.lg.jp/kanko_bunka_sports/bunkazai/7/5610.html"
         }
       ]
+    },
+    {
+      "id": 298,
+      "title": "唐津に、米と農具が残る初期の水田があった",
+      "region": "japan",
+      "sortYear": -750,
+      "era": "約2500〜3000年前・縄文時代晩期",
+      "place": "佐賀・唐津",
+      "categories": [
+        "culture",
+        "tools"
+      ],
+      "summary": "佐賀県唐津市の菜畑遺跡で、日本列島でもとくに古い時期の水田跡が見つかった。いちばん下の水田の層からは、炭になって残った米や木の農具とともに、縄文時代の終わりごろの土器が出土した。米だけでも当時の食べ物の手がかりになる。さらに水田と農具の跡がそろうことで、この場所で人々が稲を育てていたことが分かる。",
+      "sources": [
+        {
+          "label": "佐賀県：国指定史跡 菜畑遺跡",
+          "url": "https://www.pref.saga.lg.jp/kiji0031658/index.html"
+        },
+        {
+          "label": "唐津市：末盧館",
+          "url": "https://www.city.karatsu.lg.jp/page/1223.html"
+        },
+        {
+          "label": "唐津市文化事業団：菜畑遺跡について",
+          "url": "https://www.karatsu-bunka.or.jp/faq.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10573,6 +10600,7 @@
         273,
         263,
         297,
+        298,
         274,
         199,
         230,
