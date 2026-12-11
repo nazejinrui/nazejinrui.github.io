@@ -7858,6 +7858,29 @@
           "url": "https://www.digital.archives.go.jp/file/3146780"
         }
       ]
+    },
+    {
+      "id": 287,
+      "title": "海面を観測し、土地の高さを測る基準を地上に置いた",
+      "region": "japan",
+      "sortYear": 1891,
+      "era": "1891年・明治時代",
+      "place": "東京・霊岸島と三宅坂",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "海面の高さは潮の満ち引きで変わる。明治時代、東京の霊岸島では6年以上にわたって潮位を測り、平均の海面を求めた。1891年には三宅坂に日本水準原点を設け、その平均海面から水晶板の目盛りまでの高さを測って結びつけた。地上に基準となる点を置くことで、土地の高さを測るたびに海面を観測する必要がなくなった。",
+      "sources": [
+        {
+          "label": "国土地理院：日本水準原点",
+          "url": "https://www.gsi.go.jp/sokuchikijun/suijun-genten.html"
+        },
+        {
+          "label": "国土地理院：平均海面",
+          "url": "https://www.gsi.go.jp/sokuchikijun/suijun-kijun.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10380,6 +10403,7 @@
         226,
         251,
         250,
+        287,
         266,
         253,
         212,
