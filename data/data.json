@@ -7834,6 +7834,30 @@
           "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/73701/Tangiku20181106.pdf#page=211"
         }
       ]
+    },
+    {
+      "id": 286,
+      "title": "江戸幕府は、街道や村を共通の縮尺で地図に描かせた",
+      "region": "japan",
+      "sortYear": 1702,
+      "era": "1696〜1702年ごろ・江戸時代",
+      "place": "日本各地",
+      "categories": [
+        "communication",
+        "travel",
+        "society"
+      ],
+      "summary": "江戸幕府は1696年に国ごとの地図を作るよう命じ、1702年までにほぼ全国分がそろったとされる。元禄国絵図と呼ばれるこの地図は、同じ縮尺で山や川、村、街道を描いた。街道の両側にある黒い丸は、旅人が距離を知る目印になった一里塚を表している。縮尺や記号をそろえることで、別々の国の地図も同じ約束で読める。",
+      "sources": [
+        {
+          "label": "国立公文書館：元禄国絵図",
+          "url": "https://www.digital.archives.go.jp/pickup/41"
+        },
+        {
+          "label": "国立公文書館：国絵図",
+          "url": "https://www.digital.archives.go.jp/file/3146780"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10341,6 +10365,7 @@
         210,
         283,
         236,
+        286,
         234,
         227,
         225,
