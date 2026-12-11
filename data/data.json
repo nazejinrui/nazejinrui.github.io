@@ -7358,6 +7358,63 @@
           "url": "https://www.nipponsteel.com/company/publications/works_brochure/pdf/kyushu.pdf#page=11"
         }
       ]
+    },
+    {
+      "id": 267,
+      "title": "石見の山で取れた銀が、海を渡った",
+      "region": "japan",
+      "sortYear": 1533,
+      "era": "1533年ごろから銀の生産が拡大・戦国時代",
+      "place": "島根・大田の石見銀山",
+      "categories": [
+        "tools",
+        "travel",
+        "society"
+      ],
+      "summary": "島根の石見銀山では、1533年ごろに灰吹法と呼ばれる銀の取り出し方が取り入れられ、生産が本格化した。銀の採掘や加工が行われた山には坑道が、海に運ぶ途中には道や港の跡が残る。生産された銀は海外との取引にも使われた。山から港までの遺跡をつなぐと、そこで採れた銀が遠くの地域に届くまでの流れをたどれる。",
+      "sources": [
+        {
+          "label": "島根県：石見銀山遺跡とその文化的景観",
+          "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/ginzan/outline.html"
+        },
+        {
+          "label": "ユネスコ世界遺産センター：石見銀山遺跡",
+          "url": "https://whc.unesco.org/ja/list/1246"
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "title": "お湯を注いで食べる、即席ラーメンが登場した",
+      "region": "japan",
+      "sortYear": 1958,
+      "era": "1958年・昭和33年",
+      "place": "大阪・池田",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "安藤百福は、家でお湯を使ってすぐ食べられるラーメンを作ろうと、大阪の池田で試作を重ねた。油で水分を抜いた麺には小さな穴ができ、熱い湯を注ぐと水分が中にしみ込む。乾燥した麺を保存しておき、食べるときに湯で戻せるようにした。こうして1958年に「チキンラーメン」が売り出された。",
+      "sources": [
+        {
+          "label": "カップヌードルミュージアム大阪池田：ミュージアムについて",
+          "url": "https://www.cupnoodles-museum.jp/ja/osaka_ikeda/about/"
+        },
+        {
+          "label": "日清食品：チキンラーメン発売",
+          "url": "https://www.nissin.com/jp/about/history/topics/187"
+        },
+        {
+          "label": "池田市図書館：安藤百福",
+          "url": "https://lib-ikedacity.jp/kyodo/kyodo_bunken/momofuku.html"
+        }
+      ],
+      "videos": [
+        {
+          "instagramUrl": "https://www.instagram.com/reel/Dff8dAMFQmo/",
+          "label": "なぜ人類：お湯をかけるだけでラーメンが食べられる！？"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9616,6 +9673,14 @@
       "kind": "theme",
       "short": "明治の官営工場を比べる",
       "label": "国が建てた富岡製糸場と八幡製鐵所は、糸と鋼という異なる製品を、複数の工程をつないで作った。"
+    },
+    {
+      "id": 285,
+      "sourceId": 242,
+      "targetId": 267,
+      "kind": "theme",
+      "short": "日本の産地から海の向こうへ",
+      "label": "有田で作られた器と石見で採れた銀は、別々の産地から港を経て海外へ運ばれた。"
     }
   ],
   "categories": [
@@ -9817,6 +9882,7 @@
         205,
         209,
         217,
+        267,
         204,
         257,
         224,
@@ -9848,6 +9914,7 @@
         213,
         241,
         229,
+        268,
         214,
         260,
         248,
