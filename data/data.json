@@ -8659,6 +8659,29 @@
           "url": "https://nojiriko-museum.com/?page_id=385"
         }
       ]
+    },
+    {
+      "id": 321,
+      "title": "大分の臼杵で、丘の岩肌に仏像を彫った",
+      "region": "japan",
+      "sortYear": 1180,
+      "era": "平安時代後期〜鎌倉時代",
+      "place": "大分・臼杵",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "大分県臼杵市では、丘の斜面に露出した凝灰岩を彫って、仏像の群れが造られた。岩壁に直接彫った仏像を磨崖仏（まがいぶつ）という。造られた時期を記した史料は知られていないが、像の作風から、多くは平安時代後期に造られ、一部が鎌倉時代に加わったと考えられている。岩肌に並ぶ像の姿や彫り方も、年代を知る手がかりになる。",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：臼杵磨崖仏",
+          "url": "https://online.bunka.go.jp/heritages/detail/149871"
+        },
+        {
+          "label": "臼杵市観光協会：臼杵石仏",
+          "url": "https://www.usuki-kanko.com/sightseeing/%E8%87%BC%E6%9D%B5%E7%9F%B3%E4%BB%8F"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11164,6 +11187,7 @@
         303,
         306,
         269,
+        321,
         246,
         255,
         216,
