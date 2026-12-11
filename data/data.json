@@ -8162,6 +8162,29 @@
           "url": "https://www.city.yonago.lg.jp/17216.htm"
         }
       ]
+    },
+    {
+      "id": 300,
+      "title": "埼玉の丘の斜面に、横から入る墓を掘った",
+      "region": "japan",
+      "sortYear": 640,
+      "era": "6世紀末〜7世紀後半",
+      "place": "埼玉・吉見町",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "埼玉県の吉見百穴（よしみひゃくあな）では、丘の斜面に横穴がいくつも並ぶ。横穴は古墳時代の終わりごろに掘られた墓で、吉見町によると219基が確認されている。斜面に開いた入口の奥に、亡くなった人を納める部屋があった。一つの丘に多くの墓を掘った跡から、当時の人が地形を生かして墓を造ったことが分かる。",
+      "sources": [
+        {
+          "label": "吉見町：吉見百穴",
+          "url": "https://www.town.yoshimi.saitama.jp/soshiki/shogaigakushuk/7/909.html"
+        },
+        {
+          "label": "文化遺産オンライン：吉見百穴",
+          "url": "https://online.bunka.go.jp/heritages/detail/171675"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10633,6 +10656,7 @@
         275,
         239,
         276,
+        300,
         277,
         290,
         249,
