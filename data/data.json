@@ -6806,6 +6806,52 @@
           "url": "https://www.city.matsusaka.mie.jp/site/takesiro/hangan.html"
         }
       ]
+    },
+    {
+      "id": 244,
+      "title": "丸い銭に四角い穴、有名な和同開珎",
+      "region": "japan",
+      "sortYear": 708,
+      "era": "708年・和銅元年",
+      "place": "日本",
+      "categories": [
+        "society",
+        "tools"
+      ],
+      "summary": "708年、当時の政府は「和同開珎」という銭を発行した。唐の開元通宝を手本にした銭で、丸い形の真ん中に四角い穴がある。奈良県の飛鳥池遺跡からは、それより前に作られた富本銭も見つかった。二つを比べると、和同開珎の発行より前から銭が作られていたことと、政府が和同開珎を広く使わせようとしたことが分かる。",
+      "sources": [
+        {
+          "label": "日本銀行金融研究所貨幣博物館：日本貨幣史",
+          "url": "https://www.imes.boj.or.jp/cm/history/content/"
+        },
+        {
+          "label": "東京国立博物館：古代の貨幣",
+          "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8275"
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "title": "琵琶を弾きながら語り継いだ『平家物語』",
+      "region": "japan",
+      "sortYear": 1371,
+      "era": "1371年ごろの覚一本・南北朝時代",
+      "place": "日本",
+      "categories": [
+        "culture",
+        "communication"
+      ],
+      "summary": "平家と源氏の争いなどを描いた『平家物語』は、琵琶を弾きながら話を語る琵琶法師たちに伝えられた。14世紀には、その一人だった覚一が、弟子に伝えるために物語を整理して書き写させた。その系統の本は「覚一本」と呼ばれる。いくつかの本を読み比べると、同じ場面でも言葉や内容が違うところがあり、物語が一つの形だけで伝わったわけではないことが分かる。",
+      "sources": [
+        {
+          "label": "国立公文書館：平家",
+          "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/15.html"
+        },
+        {
+          "label": "国立公文書館：平家物語諸本",
+          "url": "https://www.archives.go.jp/exhibition/digital/heikemonogatari/contents/22.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8972,6 +9018,7 @@
         231,
         239,
         206,
+        244,
         208,
         232,
         215,
@@ -8981,6 +9028,7 @@
         216,
         233,
         201,
+        245,
         205,
         209,
         217,
