@@ -8406,6 +8406,29 @@
           "url": "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000269/269410/41odoimobile.pdf#page=2"
         }
       ]
+    },
+    {
+      "id": 310,
+      "title": "芦ノ湖の水を田に引くため、箱根の山を両側から掘った",
+      "region": "japan",
+      "sortYear": 1670,
+      "era": "1670年・江戸時代",
+      "place": "神奈川・箱根から静岡・裾野へ",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "水田の水が不足していた現在の静岡県裾野市の深良地区に、芦ノ湖から水を引く工事が行われた。山をはさんだ湖側と裾野側の両方から、人の手で掘り進めた。1670年に完成した水路トンネルは長さ約1280メートルで、両端の高さには約10メートルの差がある。山を貫く水路によって、湖の水を山の向こう側の田に届けられるようになった。",
+      "sources": [
+        {
+          "label": "農林水産省：江戸時代に掘られた水路トンネル深良用水",
+          "url": "https://www.maff.go.jp/j/nousin/sekkei/museum/m_kakuti/13_fukara/"
+        },
+        {
+          "label": "裾野市：深良用水「用水隧道」",
+          "url": "https://www.city.susono.shizuoka.jp/kanko/2/4/2/18354.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10933,6 +10956,7 @@
         210,
         283,
         236,
+        310,
         286,
         234,
         292,
