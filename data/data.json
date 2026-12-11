@@ -8921,6 +8921,29 @@
           "url": "https://www.archives.go.jp/exhibition/digital/koubunshonosekai/contents/35.html"
         }
       ]
+    },
+    {
+      "id": 332,
+      "title": "地上波のテレビ放送がデジタルに切り替わった",
+      "region": "japan",
+      "sortYear": 2003,
+      "era": "2003年開始・平成時代",
+      "place": "関東・中京・近畿から全国へ",
+      "categories": [
+        "communication",
+        "tools"
+      ],
+      "summary": "2003年12月、関東・中京・近畿の三大都市圏で地上デジタルテレビ放送が始まった。2006年には全都道府県で始まり、しばらくはアナログ放送と並行して番組が送られた。多くの地域でアナログ放送は2011年7月に終了した。東日本大震災の影響を受けた岩手・宮城・福島では、終了期限が2012年3月末まで延長された。",
+      "sources": [
+        {
+          "label": "内閣官房：地上テレビジョン放送のデジタル化 主な経緯",
+          "url": "https://www.cas.go.jp/jp/seisaku/digitalbroadcast/forum/dai11/pdf/siryou1.pdf#page=2"
+        },
+        {
+          "label": "AV Watch：地上デジタルテレビ放送の開始",
+          "url": "https://av.watch.impress.co.jp/docs/20031201/gdb.htm"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11506,6 +11529,7 @@
         270,
         220,
         262,
+        332,
         235,
         254,
         264
