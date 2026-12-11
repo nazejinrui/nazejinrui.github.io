@@ -8360,6 +8360,29 @@
           "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/gaiyou/bunkosiryo.html"
         }
       ]
+    },
+    {
+      "id": 308,
+      "title": "沖縄北部のグスクに、曲がる石垣と海を渡った器が残った",
+      "region": "japan",
+      "sortYear": 1375,
+      "era": "14〜15世紀を中心に・グスク時代",
+      "place": "沖縄・今帰仁村",
+      "categories": [
+        "culture",
+        "travel"
+      ],
+      "summary": "沖縄島北部にある今帰仁城跡（なきじんじょうあと）には、地形に沿って曲がりながら続く石垣が残る。発掘では、中国の青磁や白磁のほか、タイやベトナム、日本本土などで作られた陶磁器も見つかった。石垣からは丘の上に城をどう築いたかが分かり、器からは城に暮らした人々のもとへ、海を越えてどんな品が届いたかが見えてくる。",
+      "sources": [
+        {
+          "label": "今帰仁村教育委員会：今帰仁城跡外郭西区の発掘調査",
+          "url": "https://www.nakijin.jp/material/files/group/1/naki32_6.pdf#page=133"
+        },
+        {
+          "label": "今帰仁村観光協会：世界遺産 今帰仁城跡",
+          "url": "https://www.nakijinson.jp/spot.php?id=150"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10867,6 +10890,7 @@
         281,
         261,
         245,
+        308,
         293,
         205,
         209,
