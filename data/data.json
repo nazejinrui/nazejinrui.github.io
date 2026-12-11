@@ -8185,6 +8185,29 @@
           "url": "https://online.bunka.go.jp/heritages/detail/171675"
         }
       ]
+    },
+    {
+      "id": 301,
+      "title": "美濃の村の戸籍が、奈良の正倉院に伝わった",
+      "region": "japan",
+      "sortYear": 702,
+      "era": "702年・飛鳥時代",
+      "place": "岐阜・富加町周辺と奈良",
+      "categories": [
+        "communication",
+        "society"
+      ],
+      "summary": "702年に作られた御野国（みののくに）の戸籍の一部が、奈良の正倉院に伝わった。今の岐阜県富加町周辺にあたる半布里（はにゅうり）の戸籍には、当時そこにいた人たちが戸ごとに記されている。古い戸籍の紙は、保存期間が過ぎると裏面が別の文書に使われることもあった。残った紙を読むと、役所が村の人々をどう記録したかが分かる。",
+      "sources": [
+        {
+          "label": "富加町：奈良正倉院に残る最古の戸籍",
+          "url": "https://www.town.tomika.gifu.jp/docs/271.html"
+        },
+        {
+          "label": "文化庁：御野國加毛郡半布里大宝二年戸籍断簡",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/kokuyuzaisan/bunkazai/pdf/94267201_01.pdf#page=4"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10663,6 +10686,7 @@
         289,
         206,
         265,
+        301,
         244,
         208,
         232,
