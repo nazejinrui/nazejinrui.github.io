@@ -8520,6 +8520,30 @@
           "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kuni_kasori.html"
         }
       ]
+    },
+    {
+      "id": 315,
+      "title": "若狭の湿地に、縄文の丸木舟や櫂が残った",
+      "region": "japan",
+      "sortYear": -4000,
+      "era": "縄文時代前期を中心に",
+      "place": "福井・若狭町",
+      "categories": [
+        "travel",
+        "tools",
+        "culture"
+      ],
+      "summary": "福井県の鳥浜貝塚は、三方湖に近い湿地にある。ここでは土器や石器のほかに、丸太をくりぬいた舟、水をかいて舟を進める櫂（かい）、木の櫛などが見つかった。湿地では木などの品が残りやすく、石や土器だけでは見えにくい道具も調べられる。舟と櫂は、湖の近くで暮らした人が水の上を移動したことを伝えている。",
+      "sources": [
+        {
+          "label": "福井県：鳥浜貝塚出土品",
+          "url": "https://bunkazai.pref.fukui.lg.jp/search_category/content?detail_id=581-0"
+        },
+        {
+          "label": "奈良文化財研究所：鳥浜貝塚",
+          "url": "https://heritagemap.nabunken.go.jp/statistic/59006-%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10980,6 +11004,7 @@
         272,
         221,
         273,
+        315,
         263,
         314,
         297,
