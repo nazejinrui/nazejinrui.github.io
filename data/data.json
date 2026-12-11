@@ -8944,6 +8944,29 @@
           "url": "https://av.watch.impress.co.jp/docs/20031201/gdb.htm"
         }
       ]
+    },
+    {
+      "id": 333,
+      "title": "初代「ひまわり」が、宇宙から雲の動きを見守った",
+      "region": "japan",
+      "sortYear": 1977,
+      "era": "1977年打ち上げ・昭和時代",
+      "place": "日本・西太平洋上空",
+      "categories": [
+        "tools",
+        "communication"
+      ],
+      "summary": "1977年、日本初の静止気象衛星「ひまわり」が打ち上げられた。地球の自転に合わせて赤道上空を回るので、地上からは同じ場所にとどまって見える。同じ範囲の雲を繰り返し撮影でき、画像を時間順に並べると、台風や前線がどちらへ移動しているかを追えるようになった。",
+      "sources": [
+        {
+          "label": "気象庁：気象衛星センターの沿革",
+          "url": "https://www.data.jma.go.jp/mscweb/ja/general/history.html"
+        },
+        {
+          "label": "気象庁：気象衛星観測について",
+          "url": "https://www.data.jma.go.jp/sat_info/himawari/satellite.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11523,6 +11546,7 @@
         214,
         260,
         288,
+        333,
         248,
         325,
         252,
