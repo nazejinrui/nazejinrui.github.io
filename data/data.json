@@ -7807,6 +7807,33 @@
           "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/00012011"
         }
       ]
+    },
+    {
+      "id": 285,
+      "title": "知里幸恵が、語り継がれたアイヌの神謡を本に残した",
+      "region": "japan",
+      "sortYear": 1923,
+      "era": "1923年刊行・大正時代",
+      "place": "北海道ゆかり",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "知里幸恵（ちり ゆきえ）は、祖母や伯母から聞き覚えたアイヌの口承文芸を、ローマ字でノートに書き留めた。そのうち、カムイユーカラと呼ばれる神謡13編を選んで、日本語訳を付けた。『アイヌ神謡集』は幸恵が亡くなった翌年の1923年に刊行された。アイヌ語の本文と日本語訳の両方が収められ、語り継がれてきた物語をそれぞれの言葉でたどることができる。",
+      "sources": [
+        {
+          "label": "北海道立図書館：知里幸恵ノート",
+          "url": "https://www3.library.pref.hokkaido.jp/public0/collection/4"
+        },
+        {
+          "label": "国立国会図書館サーチ：アイヌ神謡集",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001386834"
+        },
+        {
+          "label": "北海道大学：知里幸恵『アイヌ神謡集』",
+          "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/73701/Tangiku20181106.pdf#page=211"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10331,6 +10358,7 @@
         266,
         253,
         212,
+        285,
         219,
         256,
         238,
