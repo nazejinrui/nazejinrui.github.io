@@ -6759,6 +6759,53 @@
           "url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1003068/1027532/1033213/1033218.html"
         }
       ]
+    },
+    {
+      "id": 242,
+      "title": "有田で焼いた磁器が、伊万里の港から運ばれた",
+      "region": "japan",
+      "sortYear": 1615,
+      "era": "1610年代から・江戸時代",
+      "place": "佐賀・有田と伊万里",
+      "categories": [
+        "tools",
+        "culture",
+        "travel"
+      ],
+      "summary": "17世紀の初め、有田では朝鮮半島から来た陶工の技術をもとに、白くかたい焼き物の磁器が作られ始めた。初期には、中国の磁器を手本にした青い絵柄の器が作られた。有田などの器は伊万里の港から積み出されたため、「伊万里焼」としても知られる。17世紀の後半には、こうした器が国内の各地だけでなく、海外にも運ばれた。",
+      "sources": [
+        {
+          "label": "佐賀県立九州陶磁文化館：九州の古陶磁",
+          "url": "https://saga-museum.jp/ceramic/exhibition/collection/kyushu/"
+        },
+        {
+          "label": "大阪市立東洋陶磁美術館：日本陶磁概説",
+          "url": "https://www.moco.or.jp/intro/history_c/japan.php"
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "title": "明治政府が「北海道」と名づけた",
+      "region": "japan",
+      "sortYear": 1869,
+      "era": "1869年・明治2年",
+      "place": "北海道",
+      "categories": [
+        "society",
+        "communication"
+      ],
+      "summary": "1869年、明治政府は、それまで行政上「蝦夷地」と呼んでいた地域を「北海道」と改称した。各地を調査した松浦武四郎は、新しい名前の候補として「北加伊道」などを提案していた。政府は地名を変えるとともに、地域を国と郡に分けて開拓使のもとに置いた。名前を決めた文書や当時の地図は、アイヌの人びとが暮らしていた地域に明治政府が新しい行政の仕組みを設けた記録でもある。",
+      "sources": [
+        {
+          "label": "北海道立文書館：北海道の名前について",
+          "url": "https://www.pref.hokkaido.lg.jp/sm/mnj/d/faq/faq02.html"
+        },
+        {
+          "label": "松浦武四郎記念館：明治維新に開拓判官を務める",
+          "url": "https://www.city.matsusaka.mie.jp/site/takesiro/hangan.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8940,6 +8987,7 @@
         204,
         224,
         240,
+        242,
         203,
         210,
         236,
@@ -8947,6 +8995,7 @@
         227,
         225,
         237,
+        243,
         218,
         228,
         200,
