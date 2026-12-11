@@ -9107,6 +9107,29 @@
           "url": "https://www.oya909.co.jp/contents/%E6%A9%9F%E6%A2%B0%E5%8C%96%E5%BE%8C%E3%81%AE%E6%8E%A1%E6%8E%98/"
         }
       ]
+    },
+    {
+      "id": 340,
+      "title": "黒部峡谷に水をため、下流の地下で発電した",
+      "region": "japan",
+      "sortYear": 1963,
+      "era": "1963年完成・昭和時代",
+      "place": "富山・黒部峡谷",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "戦後、関西の電力需要が増える中、黒部川に水力発電の設備が造られた。1963年に完成した黒部ダムは、高さ186メートルのアーチ形の堤で水をためる。発電所はダムの下流にあり、水が流れ落ちる力で水車を回す。国立公園の景観を守るため、発電所や変電所などの設備は地下に収められた。",
+      "sources": [
+        {
+          "label": "文化庁：黒部川第四発電所",
+          "url": "https://www.bunka.go.jp/kindai/kenzoubutsu/research_doboku/denryoku/hatudensho/p007/index.html"
+        },
+        {
+          "label": "関西電力：くろよん建設ヒストリー",
+          "url": "https://www.kepco.co.jp/brand/kuroyon_history/index.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11688,6 +11711,7 @@
         334,
         268,
         339,
+        340,
         214,
         260,
         288,
