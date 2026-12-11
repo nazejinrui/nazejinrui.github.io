@@ -7950,6 +7950,29 @@
           "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/272373.pdf#page=7"
         }
       ]
+    },
+    {
+      "id": 291,
+      "title": "堤が壊れた讃岐のため池を、空海が修復した",
+      "region": "japan",
+      "sortYear": 821,
+      "era": "821年・平安時代",
+      "place": "香川・まんのう町",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "讃岐の満濃池は、田に送る水をためる池だ。818年の洪水で堤が壊れ、821年に僧の空海が修復の指揮をとった。工事は2か月余りで終わったと伝わる。その後も堤が壊れたり直されたりしており、今見られる池の姿には後の時代の工事も重なっている。ため池を使い続けるには、造るだけでなく、壊れた施設を直して水を蓄え直す仕事も必要だった。",
+      "sources": [
+        {
+          "label": "農林水産省：満濃池樋門",
+          "url": "https://www.maff.go.jp/j/nousin/sekkei/museum/m_bunka/yuukei15/index.html"
+        },
+        {
+          "label": "まんのう町：満濃池名勝調査報告書",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/36/36627/70932_2_%E6%BA%80%E6%BF%83%E6%B1%A0%E5%90%8D%E5%8B%9D%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=23"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10431,6 +10454,7 @@
         215,
         278,
         222,
+        291,
         202,
         279,
         223,
