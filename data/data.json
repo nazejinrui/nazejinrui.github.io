@@ -8636,6 +8636,29 @@
           "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kouko/suemuragunshutsu.html"
         }
       ]
+    },
+    {
+      "id": 320,
+      "title": "野尻湖の湖底から、ナウマンゾウの骨と骨の道具が出た",
+      "region": "japan",
+      "sortYear": -38000,
+      "era": "約4万年前・旧石器時代",
+      "place": "長野・信濃町",
+      "categories": [
+        "tools",
+        "culture"
+      ],
+      "summary": "長野県の野尻湖にある立が鼻遺跡では、ナウマンゾウやオオツノジカの化石が見つかった。約4万年前の地層から出たゾウの骨の一部は、人が加工した道具と考えられている。発掘調査団は、ここで人が動物を解体した可能性を指摘している。骨に残る傷や出土した位置が、自然に残った骨と人が手を加えた骨を見分ける手がかりになる。",
+      "sources": [
+        {
+          "label": "信濃町：信濃町の指定文化財",
+          "url": "https://www.town.shinano.lg.jp/docs/833.html"
+        },
+        {
+          "label": "野尻湖ナウマンゾウ博物館：野尻湖発掘の歩み",
+          "url": "https://nojiriko-museum.com/?page_id=385"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11088,9 +11111,10 @@
       "showRoute": true
     },
     {
-      "id": 271,
+      "id": 320,
       "label": "旧石器時代から現代まで、日本史をたどる",
       "route": [
+        320,
         271,
         313,
         272,
