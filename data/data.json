@@ -7257,6 +7257,53 @@
           "url": "https://www.docomo.ne.jp/corporate/technology/rd/technical_journal/bn/vol7_2/006.html"
         }
       ]
+    },
+    {
+      "id": 263,
+      "title": "遠くで取れたヒスイが、縄文の集落に届いた",
+      "region": "japan",
+      "sortYear": -3500,
+      "era": "約5500年前から交流が活発に・縄文時代",
+      "place": "青森・三内丸山遺跡",
+      "categories": [
+        "travel",
+        "tools",
+        "culture"
+      ],
+      "summary": "青森の三内丸山遺跡では、遠く離れた新潟の糸魚川周辺で取れたヒスイが見つかっている。完成した飾りだけでなく、原石や加工途中のものもあり、集落でもヒスイを加工したと考えられている。ほかにも北海道などの黒曜石が出土した。石が取れた場所を調べると、たくさんの人が暮らしたこの集落が遠くの地域ともつながっていたことが分かる。",
+      "sources": [
+        {
+          "label": "三内丸山遺跡：縄文時代の扉を開く",
+          "url": "https://sannaimaruyama.pref.aomori.jp/about/door/"
+        },
+        {
+          "label": "世界遺産 北海道・北東北の縄文遺跡群：三内丸山遺跡",
+          "url": "https://jomon-japan.jp/learn/jomon-sites/sannai-maruyama"
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "title": "白老で、アイヌの歴史や文化を伝える博物館が開いた",
+      "region": "japan",
+      "sortYear": 2020,
+      "era": "2020年7月・令和2年",
+      "place": "北海道・白老",
+      "categories": [
+        "culture",
+        "society"
+      ],
+      "summary": "2020年7月、北海道白老町のウポポイにある国立アイヌ民族博物館が一般公開された。展示では、先住民族であるアイヌの歴史や言葉、暮らしについて、資料や語りを通して学べる。年表に地図を重ねて見る展示もある。博物館は資料を集めたり調べたりして、アイヌ文化を受け継ぎ、これからの文化の創造につなげる役割も担う。",
+      "sources": [
+        {
+          "label": "国立アイヌ民族博物館：博物館について",
+          "url": "https://ainu-upopoy.go.jp/museum/about/"
+        },
+        {
+          "label": "国立アイヌ民族博物館：基本展示室",
+          "url": "https://ainu-upopoy.go.jp/museum/facility/permanent-exhibition-room/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9483,6 +9530,22 @@
       "kind": "theme",
       "short": "ポケットで情報を読む端末",
       "label": "iモードの携帯電話と、指で大きな画面を操作する初代iPhoneから、携帯端末が情報を届けてきた経緯をたどれる。"
+    },
+    {
+      "id": 281,
+      "sourceId": 221,
+      "targetId": 263,
+      "kind": "theme",
+      "short": "青森の縄文遺跡を比べる",
+      "label": "大平山元の土器の破片と三内丸山の遠方産の石から、それぞれ違う時期の暮らしが見えてくる。"
+    },
+    {
+      "id": 282,
+      "sourceId": 210,
+      "targetId": 264,
+      "kind": "theme",
+      "short": "アイヌの歴史を資料から知る",
+      "label": "サケやコンブの交易は、アイヌの歴史の一場面。博物館では交易のほか、言葉や暮らしも幅広く学べる。"
     }
   ],
   "categories": [
@@ -9657,6 +9720,7 @@
       "label": "土器から現代まで、日本史をたどる",
       "route": [
         221,
+        263,
         199,
         230,
         207,
@@ -9719,7 +9783,8 @@
         220,
         262,
         235,
-        254
+        254,
+        264
       ],
       "showRoute": true
     }
