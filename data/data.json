@@ -8287,6 +8287,29 @@
           "url": "https://www.city.toki.lg.jp/kanko/bunkazai/1004852/1004853/1006503/1003297.html"
         }
       ]
+    },
+    {
+      "id": 305,
+      "title": "胆沢城の跡から、暦や兵士の記録が見つかった",
+      "region": "japan",
+      "sortYear": 802,
+      "era": "802年・平安時代",
+      "place": "岩手・奥州",
+      "categories": [
+        "communication",
+        "society"
+      ],
+      "summary": "802年、朝廷は坂上田村麻呂に胆沢城を造らせた。この年には、朝廷の軍と戦った阿弖流為（アテルイ）と母礼（モレ）が降伏している。その後、多賀城にあった鎮守府が胆沢城に移された。発掘では木簡や文字のある土器のほか、漆がしみ込んだ紙に暦やここで働いた兵士の記録が残っていた。建物の跡に加え、記録からも役所の仕事が分かる。",
+      "sources": [
+        {
+          "label": "奥州市：胆沢城跡",
+          "url": "https://www.city.oshu.iwate.jp/kanko_bunka_sports/rekishi_bunkazai/2/13131.html"
+        },
+        {
+          "label": "奥州市：古代I（奈良時代〜平安初期）",
+          "url": "https://www.city.oshu.iwate.jp/web_museum/rekishi/1/4428.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10775,6 +10798,7 @@
         295,
         278,
         222,
+        305,
         291,
         202,
         279,
