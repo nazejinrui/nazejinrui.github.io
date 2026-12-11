@@ -6482,6 +6482,83 @@
           "url": "https://www.env.go.jp/content/000284505.pdf"
         }
       ]
+    },
+    {
+      "id": 230,
+      "title": "吉野ヶ里では、集落を壕でぐるりと囲んだ",
+      "region": "japan",
+      "sortYear": 220,
+      "era": "3世紀ごろ・弥生時代後期",
+      "place": "佐賀・吉野ヶ里",
+      "categories": [
+        "society",
+        "culture"
+      ],
+      "summary": "佐賀の吉野ヶ里遺跡には、集落を囲んだ大きな溝の跡が残る。こうした溝は環壕と呼ばれる。掘り出された柱の跡には、見張りをするやぐらや、床を高くした倉庫と考えられるものもある。遺跡では時期が進むにつれて壕に囲まれる範囲が広がったことが分かり、小さな集落が大きくなっていく様子をたどれる。",
+      "sources": [
+        {
+          "label": "佐賀県：特別史跡 吉野ヶ里遺跡",
+          "url": "https://www.pref.saga.lg.jp/kiji0031321/index.html"
+        },
+        {
+          "label": "吉野ヶ里歴史公園：吉野ヶ里の歴史",
+          "url": "https://www.yoshinogari.jp/introduction/history/"
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "title": "埼玉の古墳で、金の文字を入れた鉄剣が見つかった",
+      "region": "japan",
+      "sortYear": 471,
+      "era": "5世紀後半ごろ・古墳時代",
+      "place": "埼玉・行田の稲荷山古墳",
+      "categories": [
+        "communication",
+        "culture"
+      ],
+      "summary": "埼玉県行田市の稲荷山古墳から、表と裏に合わせて115の文字を入れた鉄剣が見つかった。鉄の表面に金で入れた文字には、持ち主の一族の名や、仕えたとみられる「ワカタケル大王」の名が残る。文字で書かれた年を西暦471年と読む説が有力だ。どんな人がどのようなつながりを持っていたのか、墓に入れた品から読み取れる例だ。",
+      "sources": [
+        {
+          "label": "埼玉県立さきたま史跡の博物館：稲荷山古墳",
+          "url": "https://sakitama-muse.spec.ed.jp/%E5%9F%BC%E7%8E%89%E5%8F%A4%E5%A2%B3%E7%BE%A4%E7%B4%B9%E4%BB%8B/%E7%A8%B2%E8%8D%B7%E5%B1%B1%E5%8F%A4%E5%A2%B3"
+        },
+        {
+          "label": "文化庁：武蔵埼玉稲荷山古墳出土品",
+          "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/872"
+        },
+        {
+          "label": "文化庁：文化財鑑賞の手引き",
+          "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/archive/pdf/93927201_02.pdf#page=34"
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "title": "網走の貝塚に、海に暮らした人びとの道具が残る",
+      "region": "japan",
+      "sortYear": 725,
+      "era": "約1300年前・オホーツク文化",
+      "place": "北海道・網走のモヨロ貝塚",
+      "categories": [
+        "culture",
+        "tools"
+      ],
+      "summary": "北海道の網走川が海に流れ込むところに、オホーツク文化の人びとの集落があった。モヨロ貝塚では、土器のほかに動物の骨や角で作った道具が見つかっている。銛や貝塚に残った骨は、海の動物をとって暮らしていたことを調べる手がかりになる。近くには住居や墓の跡もあり、川の河口で日々を過ごした人びとの暮らしが見えてくる。",
+      "sources": [
+        {
+          "label": "網走市：モヨロ貝塚などの史跡・文化財",
+          "url": "https://www.city.abashiri.hokkaido.jp/soshiki/31/1062.html"
+        },
+        {
+          "label": "北海道デジタルミュージアム：オホーツク文化・擦文文化",
+          "url": "https://hokkaido-digital-museum.jp/hokkaido/jomon/j-05/"
+        },
+        {
+          "label": "網走市観光公式サイト：モヨロ貝塚館",
+          "url": "https://visit-abashiri.jp/culture/46526727733ae8264561468c1eb5b2716a81c477.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8643,9 +8720,12 @@
       "route": [
         221,
         199,
+        230,
         207,
+        231,
         206,
         208,
+        232,
         215,
         222,
         202,
