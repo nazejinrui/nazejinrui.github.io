@@ -8752,6 +8752,29 @@
           "url": "https://www.japan-heritage.bunka.go.jp/ja/culturalproperties/result/3334/"
         }
       ]
+    },
+    {
+      "id": 325,
+      "title": "津軽海峡の海底を通る鉄道が、本州と北海道を結んだ",
+      "region": "japan",
+      "sortYear": 1988,
+      "era": "1988年開業・昭和時代",
+      "place": "青森・今別町から北海道・知内町へ",
+      "categories": [
+        "travel",
+        "tools"
+      ],
+      "summary": "1988年、青函トンネルが開業し、本州と北海道の間を列車で通り抜けられるようになった。トンネル全体は約54キロで、そのうち約23キロが津軽海峡の海底の下を通る。列車が通る本坑がつながったのは1985年で、その後、線路などを整えて運行が始まった。2016年に北海道新幹線が開業すると、同じトンネルがそのルートの一部になった。",
+      "sources": [
+        {
+          "label": "鉄道・運輸機構：青函トンネル",
+          "url": "https://www.jrtt.go.jp/construction/outline/seikan-tunnel.html"
+        },
+        {
+          "label": "JR北海道：青函トンネルの構造",
+          "url": "https://www.jrhokkaido.co.jp/network/seikan/02.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11326,6 +11349,7 @@
         260,
         288,
         248,
+        325,
         252,
         270,
         220,
