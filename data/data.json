@@ -8498,6 +8498,28 @@
           "url": "https://sitereports.nabunken.go.jp/files/attach/33/33552/49465_1_%E7%99%BD%E4%BF%9D%E7%AB%BF%E6%A0%B9%E7%94%B0%E5%8E%9F%E6%B4%9E%E7%A9%B4%E9%81%BA%E8%B7%A1.pdf#page=132"
         }
       ]
+    },
+    {
+      "id": 314,
+      "title": "貝殻が積み重なり、千葉に二つの大きな貝塚ができた",
+      "region": "japan",
+      "sortYear": -2500,
+      "era": "縄文時代中期〜後期",
+      "place": "千葉・千葉市",
+      "categories": [
+        "culture"
+      ],
+      "summary": "千葉市の加曽利貝塚には、縄文時代中期にできた輪の形の北貝塚と、後期にできた馬のひづめの形の南貝塚が並ぶ。二つを上から見ると、数字の8のような形になる。貝殻が積み重なった層には、土器や石器なども残っている。貝殻の種類や一緒に出土した品を調べると、当時の人が何を食べ、どんな道具を使ったかを考えられる。",
+      "sources": [
+        {
+          "label": "千葉市立加曽利貝塚博物館：加曽利貝塚について",
+          "url": "https://www.city.chiba.jp/kasori/infomation/overview/kasori_index.html"
+        },
+        {
+          "label": "千葉市：加曽利貝塚（特別史跡）",
+          "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kuni_kasori.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10959,6 +10981,7 @@
         221,
         273,
         263,
+        314,
         297,
         298,
         274,
