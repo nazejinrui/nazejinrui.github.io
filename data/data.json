@@ -6691,6 +6691,74 @@
           "url": "https://www.gender.go.jp/policy/sanseiken70/index.html"
         }
       ]
+    },
+    {
+      "id": 239,
+      "title": "古墳に、筒や馬の形をした埴輪を並べた",
+      "region": "japan",
+      "sortYear": 500,
+      "era": "5世紀後半ごろ・古墳時代",
+      "place": "関東など",
+      "categories": [
+        "culture",
+        "tools"
+      ],
+      "summary": "古墳の上などには、粘土を焼いて作った埴輪が並べられた。まっすぐな筒の形をしたもののほか、家や人、動物の形をしたものもある。5世紀の後半ごろからは、関東を中心に馬の形の埴輪が盛んに作られた。形の違いに加えて、どこにどんな順で置かれていたかを見ると、当時の人が古墳をどのような場所につくり上げたかを考えられる。",
+      "sources": [
+        {
+          "label": "ジャパンサーチ：埴輪",
+          "url": "https://jpsearch.go.jp/gallery/ndl-MEgwdkMvBOo"
+        },
+        {
+          "label": "古河市：展示品紹介",
+          "url": "https://www.city.ibaraki-koga.lg.jp/material/files/group/1/R3_koga01-HP.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "title": "京で阿国が演じた、かぶき踊り",
+      "region": "japan",
+      "sortYear": 1603,
+      "era": "1603年ごろ・江戸時代のはじめ",
+      "place": "京都",
+      "categories": [
+        "culture"
+      ],
+      "summary": "1603年、出雲の阿国と呼ばれた芸人が、京都で「かぶき踊り」を演じたと伝わる。当時の風変わりな若者の装いなどを取り入れた踊りだった。阿国のような女性の芸人が演じる踊りから女歌舞伎が生まれ、後に演じ手や舞台の形を変えながら、今の歌舞伎につながった。いま芝居として見られる歌舞伎の始まりには、踊りの舞台があった。",
+      "sources": [
+        {
+          "label": "日本芸術文化振興会：出雲の阿国",
+          "url": "https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic/entry.php?entryid=1013"
+        },
+        {
+          "label": "文化庁：歌舞伎ってどんな芸能？",
+          "url": "https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_061.html"
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "title": "被爆した広島で、平和記念公園の計画が進んだ",
+      "region": "japan",
+      "sortYear": 1949,
+      "era": "1949年に法律公布・昭和",
+      "place": "広島・中島地区",
+      "categories": [
+        "society",
+        "culture"
+      ],
+      "summary": "かつて店や家が並んだ広島の中島地区は、1945年の原爆投下で焼け野原になった。戦後、広島を平和記念都市として再建するための法律がつくられ、国会での可決と住民投票を経て1949年に公布された。市は公園や記念館の設計を公募し、丹下健三らの案を選んだ。中島地区には、原爆の犠牲者を追悼し、被爆の記憶を伝える平和記念公園が造られた。",
+      "sources": [
+        {
+          "label": "広島市：平和記念公園ができるまで",
+          "url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1003068/1027532/1008364.html"
+        },
+        {
+          "label": "広島市：住民投票と特別法制定",
+          "url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1003068/1027532/1033213/1033218.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8855,6 +8923,7 @@
         230,
         207,
         231,
+        239,
         206,
         208,
         232,
@@ -8870,6 +8939,7 @@
         217,
         204,
         224,
+        240,
         203,
         210,
         236,
@@ -8886,6 +8956,7 @@
         219,
         238,
         213,
+        241,
         229,
         214,
         220,
