@@ -6924,6 +6924,55 @@
           "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/014/714/1_3.pdf#page=6"
         }
       ]
+    },
+    {
+      "id": 249,
+      "title": "琵琶湖のそばに、飛鳥から都を移す",
+      "region": "japan",
+      "sortYear": 667,
+      "era": "667年・飛鳥時代",
+      "place": "滋賀・近江大津宮",
+      "categories": [
+        "society",
+        "culture"
+      ],
+      "summary": "667年、中大兄皇子は都を飛鳥から琵琶湖のそばの近江大津へ移した。翌年に即位し、天智天皇となった。都が置かれていたのは短い期間だったが、大津市の錦織遺跡では宮の建物とみられる柱の跡が見つかっている。柱の位置を手がかりに、今の町の下にどんな建物が並んでいたかを調べられる。",
+      "sources": [
+        {
+          "label": "大津市歴史博物館：近江大津宮の展示",
+          "url": "https://www.rekihaku.otsu.shiga.jp/event/jyousetsu/theme_6.html"
+        },
+        {
+          "label": "大津市歴史博物館：近江大津宮錦織遺跡",
+          "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/071.html"
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "title": "帝国議会が始まり、法律や予算を話し合った",
+      "region": "japan",
+      "sortYear": 1890,
+      "era": "1889年に憲法発布・1890年に帝国議会開設",
+      "place": "東京",
+      "categories": [
+        "society"
+      ],
+      "summary": "明治政府は1889年に大日本帝国憲法を発表した。翌年、その憲法に基づいて、衆議院と貴族院からなる帝国議会が開かれた。議員は法律の案や、国のお金の使い道を示す予算案を審議した。衆議院に議員を送る選挙はあったが、当時投票できる人は、納税額などの条件を満たす男性に限られていた。",
+      "sources": [
+        {
+          "label": "国立公文書館：大日本帝国憲法の発布",
+          "url": "https://www.archives.go.jp/exhibition/digital/modean_state/contents/constitutional-law/index.html"
+        },
+        {
+          "label": "アジア歴史資料センター：帝国議会",
+          "url": "https://www.jacar.go.jp/exhibition/glossary/term3/0010-0010-0080.html"
+        },
+        {
+          "label": "国立国会図書館：明治国家の展開",
+          "url": "https://www.ndl.go.jp/modern/cha2/index.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -9070,6 +9119,22 @@
       "kind": "theme",
       "short": "制度が地域で使われた例",
       "label": "1947年に施行された憲法は特別法に関する住民投票を定め、広島の復興を支える法律でも住民投票が行われた。"
+    },
+    {
+      "id": 271,
+      "sourceId": 249,
+      "targetId": 208,
+      "kind": "theme",
+      "short": "都の建物を発掘から調べる",
+      "label": "近江大津宮では柱の跡を、平城京では宮と都のさまざまな遺構を手がかりに、昔の配置を調べている。"
+    },
+    {
+      "id": 272,
+      "sourceId": 250,
+      "targetId": 238,
+      "kind": "theme",
+      "short": "衆議院の選挙に参加できた人",
+      "label": "明治に衆議院の選挙が始まった頃と、1946年に女性も投票した選挙を比べると、参加できる人の変化が分かる。"
     }
   ],
   "categories": [
@@ -9249,6 +9314,7 @@
         207,
         231,
         239,
+        249,
         206,
         244,
         208,
@@ -9283,6 +9349,7 @@
         200,
         211,
         226,
+        250,
         212,
         219,
         238,
