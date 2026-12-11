@@ -9015,6 +9015,29 @@
           "url": "https://www.ndl.go.jp/collect/deposit/about/earlydays"
         }
       ]
+    },
+    {
+      "id": 336,
+      "title": "二風谷で受け継がれた木彫りの盆が、伝統的工芸品に指定された",
+      "region": "japan",
+      "sortYear": 2013,
+      "era": "2013年指定・平成時代",
+      "place": "北海道・平取町二風谷",
+      "categories": [
+        "culture",
+        "tools"
+      ],
+      "summary": "北海道の沙流川流域に伝わる二風谷イタは、浅く平たい木の盆だ。彫り手は、うずまきを表すモレウノカなどのアイヌ文様や、うろこの形をした模様を木に彫る。2013年、経済産業省はこの盆と、樹皮の繊維を使った反物「二風谷アットゥㇱ」を伝統的工芸品に指定した。どちらも平取町の二風谷で受け継がれてきた技法で作られる。",
+      "sources": [
+        {
+          "label": "平取町：伝統的工芸品",
+          "url": "https://www.town.biratori.hokkaido.jp/kankojoho/manabu_taiken/ainubunka/1093.html"
+        },
+        {
+          "label": "北海道経済産業局：二風谷イタ・二風谷アットゥㇱの伝統的工芸品指定",
+          "url": "https://www.hkd.meti.go.jp/hokis/20130308/index.htm"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11605,6 +11628,7 @@
         262,
         332,
         235,
+        336,
         254,
         264
       ],
