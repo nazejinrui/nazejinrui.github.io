@@ -8852,6 +8852,29 @@
           "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3485/"
         }
       ]
+    },
+    {
+      "id": 329,
+      "title": "東京と横浜で、電話の相手につなぐ交換業務が始まった",
+      "region": "japan",
+      "sortYear": 1890,
+      "era": "1890年・明治時代",
+      "place": "東京・神奈川の横浜",
+      "categories": [
+        "communication",
+        "tools"
+      ],
+      "summary": "1890年12月、東京と横浜で電話交換の業務が始まった。電話をかけると、交換局が相手の回線につないで通話できるようにした。始まったときの加入者は東京で155、横浜で42だった。電話に加入していない人も利用できる電話所があり、この年には最初の電話加入者の名簿も発行された。",
+      "sources": [
+        {
+          "label": "NTT東日本：電信電話のあゆみ",
+          "url": "https://www.ntt-east.co.jp/databook/history-telecom.html"
+        },
+        {
+          "label": "NTT西日本：電信電話のあゆみ",
+          "url": "https://www.ntt-west.co.jp/info/databook/pdf/100-134_denshindenwa_ayumi.pdf#page=1"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11411,6 +11434,7 @@
         251,
         250,
         311,
+        329,
         287,
         266,
         312,
