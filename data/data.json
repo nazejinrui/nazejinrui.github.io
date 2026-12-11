@@ -7927,6 +7927,29 @@
           "url": "https://sitereports.nabunken.go.jp/files/attach/45/45065/48226_1_%E6%AD%A6%E8%94%B5%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E5%A0%B1.pdf#page=16"
         }
       ]
+    },
+    {
+      "id": 290,
+      "title": "大宰府へ向かう谷に、土の堤と堀を築いた",
+      "region": "japan",
+      "sortYear": 664,
+      "era": "664年・飛鳥時代",
+      "place": "福岡・太宰府市周辺",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "『日本書紀』には、664年に筑紫で大きな堤を築き、水をたくわえたとある。水城（みずき）と呼ばれるこの施設は、唐と新羅の襲来に備えたものとされる。福岡平野と筑紫平野を結ぶ場所に、長さ約1.2キロの土の堤が残る。発掘では堤の内と外の堀や、水を通すために堤の下に据えた木の樋も見つかった。",
+      "sources": [
+        {
+          "label": "太宰府市：市内の指定文化財 史跡",
+          "url": "https://www.city.dazaifu.lg.jp/site/bunkazai/2379.html"
+        },
+        {
+          "label": "福岡県：水城跡の追加指定",
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/272373.pdf#page=7"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10396,6 +10419,7 @@
         239,
         276,
         277,
+        290,
         249,
         289,
         206,
