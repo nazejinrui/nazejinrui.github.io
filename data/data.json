@@ -8991,6 +8991,30 @@
           "url": "https://www.nipr.ac.jp/science-museum/archive/special/ouchi/kikaku2020SPR/pdf/02.pdf#page=1"
         }
       ]
+    },
+    {
+      "id": 335,
+      "title": "国内の出版物を集め、国立国会図書館に残す仕組みが始まった",
+      "region": "japan",
+      "sortYear": 1948,
+      "era": "1948年・昭和時代",
+      "place": "東京・国立国会図書館",
+      "categories": [
+        "communication",
+        "culture",
+        "society"
+      ],
+      "summary": "1948年、国立国会図書館が開館した。同じ年に始まった納本制度では、国内で出た本や雑誌などを発行元が図書館に納める。図書館は集まった出版物を保存し、何が出版されたかを一覧に記録してきた。刊行当時の本や雑誌を後の世代が手に取り、その時代にどんなことが書かれ、読まれたかを調べられるようにする仕組みだ。",
+      "sources": [
+        {
+          "label": "国立国会図書館：納本制度のあゆみ",
+          "url": "https://www.ndl.go.jp/collect/deposit/about/history"
+        },
+        {
+          "label": "国立国会図書館：納本制度コトはじめ",
+          "url": "https://www.ndl.go.jp/collect/deposit/about/earlydays"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11564,6 +11588,7 @@
         328,
         238,
         213,
+        335,
         241,
         229,
         334,
