@@ -7753,6 +7753,33 @@
           "url": "https://online.bunka.go.jp/heritages/detail/176762"
         }
       ]
+    },
+    {
+      "id": 283,
+      "title": "多摩川の水を、43キロの水路で江戸へ送った",
+      "region": "japan",
+      "sortYear": 1654,
+      "era": "1653〜1654年ごろ・江戸時代",
+      "place": "東京・羽村から四谷へ",
+      "categories": [
+        "tools",
+        "society"
+      ],
+      "summary": "江戸の町に水を届けるため、幕府は玉川上水を造らせた。多摩川の水を羽村で取り入れ、四谷大木戸までの約43キロを、地面に掘った水路で流した。水は高低差を使って流れ、四谷から先の町中では、地下に埋めた石や木の管を通った。川から町まで、水を引く区間と町の中で水を配る区間で、異なる造りが使われていた。",
+      "sources": [
+        {
+          "label": "東京都水道局：玉川上水",
+          "url": "https://www.waterworks.metro.tokyo.lg.jp/kouhou/meisho/tamagawa"
+        },
+        {
+          "label": "羽村市：玉川上水をまもる",
+          "url": "https://www.city.hamura.tokyo.jp/0000001544.html"
+        },
+        {
+          "label": "文化遺産データベース：玉川上水",
+          "url": "https://online.bunka.go.jp/db/heritages/detail/218289"
+        }
+      ]
     }
   ],
   "edges": [
@@ -10257,6 +10284,7 @@
         282,
         203,
         210,
+        283,
         236,
         234,
         227,
