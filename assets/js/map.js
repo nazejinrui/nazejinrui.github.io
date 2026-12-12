@@ -113,6 +113,24 @@ function makeLayout(){
 }
 function buildGraph(graphStories){
   g.replaceChildren();
+  const eraOverview=$("era-overview"), eraList=$("era-overview-list");
+  eraOverview.hidden=state.timeline!=="japan";
+  eraList.replaceChildren();
+  eraList.scrollLeft=0;
+  if(!eraOverview.hidden){
+    for(const band of bands){
+      const button=document.createElement("button");
+      button.type="button";
+      button.setAttribute("aria-pressed","false");
+      const name=document.createElement("strong"), years=document.createElement("small");
+      name.textContent=band.label;
+      years.textContent=band.range.narrow.join("\n");
+      button.append(name,years);
+      button.addEventListener("click",()=>focusBand(band));
+      eraList.append(button);
+      band.overviewButton=button;
+    }
+  }
   const axis=svg("g",{"aria-hidden":"true"}), edges=svg("g",{"aria-hidden":"true"}), nodes=svg("g");
   const headings=svg("g",{"aria-label":"年代を選んで拡大"});
   g.append(axis,edges,nodes,headings);
@@ -195,6 +213,20 @@ function draw(){
     b.button.setAttribute("aria-disabled",String(!navigable));
     b.button.setAttribute("tabindex",available>=23&&navigable?"0":"-1");
     b.button.setAttribute("aria-pressed",String(b===activeBand));
+    if(b.overviewButton){
+      const pressed=String(b===activeBand);
+      b.overviewButton.disabled=!navigable;
+      if(b.overviewButton.getAttribute("aria-pressed")!==pressed){
+        b.overviewButton.setAttribute("aria-pressed",pressed);
+        if(b===activeBand){
+          const list=b.overviewButton.parentElement;
+          const item=b.overviewButton.getBoundingClientRect(), rail=list.getBoundingClientRect();
+          if(item.left<rail.left||item.right>rail.right){
+            list.scrollLeft+=(item.left+item.right-rail.left-rail.right)/2;
+          }
+        }
+      }
+    }
     b.hit.setAttribute("x",left);b.hit.setAttribute("width",Math.max(0,right-left));
     fitHeading(b.text,available<100?b.short:b.label,mid,available,mobile?10:12);
     const lines=available<145?b.range.narrow:[b.range.wide];
@@ -400,89 +432,6 @@ function diagramHeading(title,note){
   if(note)h.append(document.createTextNode(" "),el("small","（"+note+"）"));
   return h;
 }
-const pictureNotes={
-  52:["どっちが おおい？","雪原の左と右にいるマンモスのくらべっこ。","かぞえてみよう。","左に4頭、右に8頭。右が4頭多いね。"],
-  38:["1つに ゆび1本","3本の指に、それぞれ木の実を1つずつ対応させる図。","木の実1つにつき、ゆびを1本使ってみよう。"],
-  51:["ほねに しるしを のこす","骨の表面にある刻み目のイメージ。","刻み目をつけると、あとで見直せるね。",null,"模式図"],
-  53:["3と6、4と8、5と10","イシャンゴの骨の一列で報告された刻みのまとまりを、3組に分けて描いた図。","右は左の何ばいかな？","右はどれも2ばい。昔の人がそれを計算したかは分からないよ。","刻みのまとまりを抜粋"],
-  40:["こまで かずを のこす","粘土の丸い駒と円すい形の駒を並べたイメージ。","形がちがうと分けやすいね。",null,"駒のイメージ"]
-};
-function pictureFor(id){
-  const spec=pictureNotes[id];
-  if(!spec)return null;
-  const [title,alt,caption,answer,note]=spec;
-  const fig=el("figure",undefined,"story-picture"), s=svg("svg",{viewBox:"0 0 400 188",role:"img","aria-label":alt});
-  const add=(tag,attrs,parent=s)=>{const part=svg(tag,attrs);parent.append(part);return part};
-  const rect=(x,y,w,h,fill,rx=12)=>add("rect",{x,y,width:w,height:h,rx,fill});
-  const circle=(cx,cy,r,fill,parent=s)=>add("circle",{cx,cy,r,fill},parent);
-  const path=(d,fill,stroke="none",sw=1,parent=s)=>add("path",{d,fill,stroke,"stroke-width":sw,"stroke-linecap":"round","stroke-linejoin":"round"},parent);
-  const label=(content,x,y,fill="#254a4a",size=15)=>{
-    const t=add("text",{x,y,fill,"font-size":size,"font-weight":800,"text-anchor":"middle"});
-    t.textContent=content;
-  };
-  if(id===52){
-    const mammoth=(x,y)=>{
-      const g=add("g",{class:"drawn-mammoth",transform:"translate("+x+" "+y+") scale(.72)"});
-      add("ellipse",{cx:23,cy:42,rx:24,ry:3.5,fill:"#abc7d2",opacity:.55},g);
-      path("M6 20Q1 31 2 34M13 29v9M20 30v9M30 29v9M36 27v10","none","#755141",6,g);
-      path("M6 25Q5 5 22 7Q29 6 35 12Q47 10 47 23Q47 31 38 32L32 35L27 32L22 35L17 32L12 34Z","#a26c4f","#664636",1.6,g);
-      path("M44 22Q42 34 50 33Q53 32 53 29","none","#a26c4f",5,g);
-      path("M39 26Q49 29 52 22Q52 32 41 31Z","#fff6de","#765644",.6,g);
-      circle(41,20,1.5,"#28201b",g);circle(34,21,4,"#855840",g);
-      path("M14 15l-2 7m7-9l-2 11m7-13l-2 9","none","#bb896b",1.2,g);
-    };
-    for(const [x,count] of [[8,4],[204,8]]){
-      rect(x,8,188,170,"#e5f3f7");
-      path("M"+(x+4)+" 91l39-35 28 24 31-30 65 46","none","#b3d6df",2);
-      label(x===8?"ひだり":"みぎ",x+94,35);
-      for(let i=0;i<count;i++){
-        const cols=count===4?2:4;
-        mammoth(x+12+(i%cols)*(count===4?44:42)+(count===4?35:0),59+Math.floor(i/cols)*49);
-      }
-    }
-  }else if(id===38){
-    rect(8,8,384,170,"#fff4df");
-    const g=add("g",{transform:"translate(48 5)"});
-    path("M65 165v-24l-18-25-16-31q-4-9 3-13 7-4 13 4l15 19V35q0-10 8-10t8 9v48h6V19q0-10 8-10t8 10v61h6V28q0-10 8-10t8 10v57h6V53q0-8 7-8t8 8v58q0 20-16 33v21Z","#f5bf91","#915b3c",2,g);
-    for(const [i,x,y,yd] of [[1,118,35,43],[2,140,24,89],[3,162,33,135]]){
-      path("M"+(x+9)+" "+y+" Q200 "+y+" 235 "+yd,"none","#d3a16e",1.5);
-      circle(x,y,9,"#8f4c32");label(String(i),x,y+4,"#fff",11);
-      add("ellipse",{cx:263,cy:yd,rx:11,ry:8,fill:"#b87742",stroke:"#77512d",transform:"rotate(-22 263 "+yd+")"});
-      path("M271 "+(yd-5)+"q3-4 7-3","none","#52754d",2);
-      label(String(i),301,yd+5);
-    }
-  }else if(id===51){
-    rect(8,8,384,170,"#f4eee3");
-    path("M87 108q-24 5-32-11-11-10-3-25 7-16 26-13 13 2 24 12 105 3 196-19 22-7 33 8 14 8 12 22-1 20-24 21-11 0-25-5-86 7-195 3-7 5-12 7Z","#dfbd90","#8e694b",2);
-    path("M112 89q87 6 170-13","none","#f2d8af",6);
-    for(let i=0;i<7;i++)path("M"+(162+12*i)+" "+(73-i)+"l-4 21","none","#825a3c",2.6);
-    path("M203 104v24","none","#8e694b",1.5);label("きざみ目",203,152,"#684b3b");
-  }else if(id===53){
-    rect(8,8,384,170,"#f4eee3");
-    for(const [i,n] of [3,4,5].entries()){
-      const y=22+i*52;rect(27,y,346,42,"#ead1af",11);
-      for(const [start,k] of [[54,n],[206,n*2]]){
-        for(let j=0;j<k;j++)path("M"+(start+j*12)+" "+(y+12)+"l-2 17","none","#744933",2.6);
-      }
-      label("→",170,y+28,"#744933",18);
-    }
-  }else if(id===40){
-    rect(8,8,384,170,"#f6eee5");
-    for(const [x,count] of [[43,3],[244,2]])for(let i=0;i<count;i++){
-      const cx=x+i*53;
-      add("ellipse",{cx,cy:119,rx:19,ry:5,fill:"#a5634d",opacity:.21});
-      if(count===3){circle(cx,97,19,"#b76a4d");path("M"+(cx-12)+" 93q5-11 14-10","none","#dc9b73",3);}
-      else{path("M"+(cx-18)+" 109l15-38q4-7 8 1l14 37q-16 17-37 0Z","#b76a4d","#824731",1.5);path("M"+(cx-9)+" 102l10-24","none","#dc9b73",2.4);}
-    }
-    label("まるい こま",95,150,"#684533");
-    label("とがった こま",272,150,"#684533");
-  }
-  const description=el("figcaption",caption);
-  fig.append(diagramHeading(title,note),s,description);
-  if(answer){const reveal=el("details",undefined,"picture-answer");reveal.append(el("summary","こたえを みる"),el("p",answer));fig.append(reveal)}
-  return fig;
-}
-
 // Each person has one profile, shared by all of their stories.
 // A card can explain a different role in each story.
 const personRoleByStory={
@@ -525,6 +474,11 @@ function storyDiagram(spec){
   const img=el("img",undefined,"story-diagram");
   img.src=spec.src;img.alt=spec.alt;img.width=400;img.height=174;
   fig.append(diagramHeading(spec.title,spec.note),img,el("figcaption",spec.caption));
+  if(spec.answer){
+    const reveal=el("details",undefined,"picture-answer");
+    reveal.append(el("summary","こたえを みる"),el("p",spec.answer));
+    fig.append(reveal);
+  }
   return fig;
 }
 function storyRoute(entry,id){
@@ -615,10 +569,9 @@ function drawDetails(n){
     if(route.classList.contains("story-route-toolbar"))actions.append(route);
     else copy.append(route);
   }
-  const picture=storyDiagram(n.diagram)||pictureFor(n.id);if(picture)copy.append(picture);
+  const picture=storyDiagram(n.diagram);if(picture)copy.append(picture);
   if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
   copy.append(storySummary(n));
-  copy.append(HistoryGuide.link({href:"stories/"+(n.page??"story-"+n.id)+"/",kind:"book",title:"個別ページで読む",description:n.title}));
   if(n.videos?.length){
     const section=el("section",undefined,"story-video"),h=el("h3","動画で見る");
     h.id="story-video-heading";section.setAttribute("aria-labelledby",h.id);
@@ -681,7 +634,9 @@ function drawDetails(n){
     catch{notice.replaceChildren(el("label","この話のリンク："));const i=el("input");i.readOnly=true;i.value=url;i.setAttribute("aria-label","この話のリンク");notice.append(i);i.select()}
   });
   const notice=el("span",undefined,"copy-status");notice.setAttribute("role","status");
-  bottom.append(previous,bt("↑ マップに戻る",returnToMap),share,notice);view.append(bottom);
+  const articleLink=el("a","記事だけで開く（同じ内容）","story-article-link");
+  articleLink.href="stories/"+(n.page??"story-"+n.id)+"/";
+  bottom.append(previous,bt("↑ マップに戻る",returnToMap),share,articleLink,notice);view.append(bottom);
 }
 function measure(){
   w=d.clientWidth||1;h=d.clientHeight||1;
@@ -836,7 +791,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=7.00",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=7.21",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
@@ -850,7 +805,7 @@ async function init(){
     for(const n of model.nodes){
       const person=(model.peopleByStory[n.id]??[]).map(slug=>model.peopleCards[slug]?.n);
       const categories=n.categories.map(id=>byCat.get(id)?.label);
-      searchIndex.set(n.id,normalizeSearch([n.title,n.summary,n.place,n.era,...person,...categories].filter(Boolean).join(" ")));
+      searchIndex.set(n.id,normalizeSearch([n.title,n.previousTitle,n.summary,n.place,n.era,...person,...categories].filter(Boolean).join(" ")));
     }
     edgesById=new Map;
     for(const e of model.edges)for(const id of [e.sourceId,e.targetId]){

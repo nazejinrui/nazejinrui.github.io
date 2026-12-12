@@ -114,7 +114,8 @@ function render(story) {
   const figure = diagram ? `<figure class="story-picture">
         <h2>${escape(diagram.title)}</h2>
         <img class="story-diagram" src="/${escape(diagram.src)}" alt="${escape(diagram.alt)}">
-        <figcaption>${escape(diagram.caption)}${diagram.note ? `（${escape(diagram.note)}）` : ""}</figcaption>
+        <figcaption>${escape(diagram.caption)}${diagram.note ? `（${escape(diagram.note)}）` : ""}</figcaption>${diagram.answer ? `
+        <details class="picture-answer"><summary>こたえを みる</summary><p>${escape(diagram.answer)}</p></details>` : ""}
       </figure>` : "";
   return documentHTML(name, pageDescription(summary), canonical, `<article>
     <header class="person-hero story-hero">
@@ -211,14 +212,14 @@ function renderDirectory() {
     <ul class="guide-list">
       ${entries.map(story => {
         const names = (data.peopleByStory[story.id] ?? []).map(slug => data.peopleCards[slug].n).join(" ");
-        return `<li${story.region === "japan" ? ' data-region="japan"' : ""}${names ? ` data-people="${escape(names)}"` : ""}>${card({
+        return `<li${story.region === "japan" ? ' data-region="japan"' : ""}${names ? ` data-people="${escape(names)}"` : ""}${story.previousTitle ? ` data-previous-title="${escape(story.previousTitle)}"` : ""}>${card({
           kind: "book", href: pageURL(story), title: story.title,
           description: [story.era, story.place].filter(Boolean).join(" ・ ")
         })}</li>`;
       }).join("\n      ")}
     </ul>
   </section>`).join("\n  ")}
-  <script src="/assets/js/story-directory.js?v=5" defer></script>`);
+  <script src="/assets/js/story-directory.js?v=6" defer></script>`);
 }
 
 function output(file, content) {
