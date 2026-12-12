@@ -4,6 +4,15 @@ import { guideFold, guideLink } from "./render-guide.mjs";
 const site = "https://nazejinrui.github.io";
 const root = new URL("../", import.meta.url);
 const data = JSON.parse(readFileSync(new URL("data/data.json", root), "utf8"));
+const genericVideoLabel = /^(?:(?:なぜ人類の)?公式ショート|関連動画|動画|YouTube|Instagram)(?:で見る)?[！!。]?$/iu;
+for (const story of data.nodes) {
+  for (const video of story.videos ?? []) {
+    const title = video.label?.trim();
+    if (!title || genericVideoLabel.test(title)) {
+      throw new Error(`Story ${story.id}: video label must name the video or describe its subject (received ${JSON.stringify(video.label)})`);
+    }
+  }
+}
 const categories = data.categories.filter(({ id }) => id !== "evolution" && id !== "homes");
 const visibleCategories = new Map(categories.map(({ id, label }) => [id, label]));
 const published = data.nodes.filter(story => story.categories.some(id => visibleCategories.has(id)));
