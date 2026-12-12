@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250"><rect width="500" height="250" rx="18" fill="#faf0dd"/><g font-family="sans-serif" font-size="18" font-weight="700" fill="#403027">
+<rect x="19" y="37" width="265" height="175" rx="14" fill="#e0bf94"/><rect x="304" y="37" width="176" height="175" rx="14" fill="#e0bf94"/>
+<g stroke="#476a5b" stroke-width="7" stroke-linecap="round"><path d="M60 81h177m-177 23h177m-177 23h177m-177 23h177"/></g>
+<path d="m352 82 12-24 12 24-8 26h-8zM405 112l7-37h22l7 37z" fill="#5f816a" stroke="#405948" stroke-width="3"/>
+<text x="46" y="188">銅剣358本・4列</text><text x="315" y="149">銅矛16本</text><text x="315" y="181">銅鐸6個</text></g></svg>

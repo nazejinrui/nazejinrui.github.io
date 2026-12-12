@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250"><rect width="500" height="250" rx="18" fill="#faf0dd"/><g font-family="sans-serif" font-size="18" font-weight="700" fill="#403027">
+<path d="M40 151h105v38h210v-38h105v75H40z" fill="#bc8d63"/>
+<path d="m104 156 144-105 148 105" fill="none" stroke="#8f6241" stroke-width="24" stroke-linejoin="round"/>
+<path d="m116 159 132-93 132 93M168 187V120m161 67v-65" fill="none" stroke="#5e4935" stroke-width="7"/>
+<text x="274" y="61">屋根の土</text><text x="209" y="180">床</text></g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect width="480" height="300" rx="18" fill="#f7eedb"/>
+  <path d="M95 54Q240 16 384 65Q441 124 395 218Q284 274 105 229Q38 174 95 54Z" fill="#dce7bd" stroke="#806247" stroke-width="24"/>
+  <path d="M95 54Q240 16 384 65Q441 124 395 218Q284 274 105 229Q38 174 95 54Z" fill="none" stroke="#ad8f67" stroke-width="9"/>
+  <g stroke="#573b27" stroke-width="4" stroke-linejoin="round">
+    <path d="M143 154v27h74v-27" fill="#c18d5d"/>
+    <path d="m132 155 25-28h45l26 28z" fill="#d19c57"/>
+    <path d="M249 119h56v43h-56z" fill="#c18d5d"/>
+    <path d="m238 119 19-27h39l20 27z" fill="#d19c57"/>
+    <path d="M255 163v33m44-33v33" fill="none"/>
+  </g>
+  <g fill="#403027" font-family="sans-serif" font-size="18" font-weight="700">
+    <text x="105" y="117">住まい</text>
+    <text x="309" y="146">倉庫</text>
+    <text x="24" y="277">壕（ほり）</text>
+  </g>
+  <path d="m116 258 32-22" stroke="#403027" stroke-width="3" fill="none"/>
+  <circle cx="148" cy="236" r="4" fill="#403027"/>
+</svg>

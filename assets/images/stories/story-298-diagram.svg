@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250"><rect width="500" height="250" rx="18" fill="#faf0dd"/><g font-family="sans-serif" font-size="19" font-weight="700" fill="#403027">
+<g fill="#9cbdb0" stroke="#526d4c" stroke-width="4"><path d="M30 75h130v92H30z"/><path d="M30 121h130M95 75v92"/></g>
+<g fill="#3f3126"><ellipse cx="219" cy="105" rx="7" ry="17" transform="rotate(26 219 105)"/><ellipse cx="253" cy="135" rx="7" ry="17" transform="rotate(-22 253 135)"/><ellipse cx="278" cy="103" rx="7" ry="17" transform="rotate(33 278 103)"/></g>
+<path d="M393 51v84m-24 34 10-39h28l10 39q-24 16-48 0z" stroke="#744b31" stroke-width="10" fill="#b48150" stroke-linecap="round"/>
+<text x="33" y="216">水田の跡</text><text x="189" y="216">炭になった米</text><text x="351" y="216">木の農具</text></g></svg>

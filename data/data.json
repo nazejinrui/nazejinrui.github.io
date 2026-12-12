@@ -5965,7 +5965,14 @@
           "label": "文化庁：百舌鳥・古市古墳群について",
           "url": "https://online.bunka.go.jp/docs/special_content/mozu_furuichi_gaiyou.pdf"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-207-diagram.svg",
+        "title": "丸い部分と四角い部分がつながる",
+        "alt": "前方後円墳を上から見た模式図。丸い部分と広がる四角い部分を色分けした図。",
+        "caption": "前方後円墳は、上から見ると丸い部分と四角い部分をつないだ形をしている。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 208,
@@ -5988,7 +5995,14 @@
           "label": "奈良文化財研究所：都城発掘調査部（平城地区）",
           "url": "https://www.nabunken.go.jp/org/tojo/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-208-diagram.svg",
+        "title": "朱雀大路を北へ行くと、朱雀門",
+        "alt": "道が縦横に並ぶ平城京と、真ん中の朱雀大路の北にある朱雀門を示す図。",
+        "caption": "まっすぐな道で町を区切った。中央の大路を北へ進むと宮の入口に着く。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 209,
@@ -6011,7 +6025,14 @@
           "label": "首里城公園：琉球王国とは",
           "url": "https://oki-park.jp/shurijo/about/186/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-209-diagram.svg",
+        "title": "海を行き交う船と琉球王国",
+        "alt": "各地を結ぶ船と、王国の中心だった首里を描いた図。",
+        "caption": "琉球王国の船は海を越えて交易し、首里には王国の中心が置かれた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 210,
@@ -6038,7 +6059,14 @@
           "label": "観光庁：アイヌの交易ネットワーク",
           "url": "https://www.mlit.go.jp/tagengo-db/R6-00263.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-210-diagram.svg",
+        "title": "サケやコンブ、器や銅銭が海を渡る",
+        "alt": "北海道と本州の間で、サケとコンブ、陶磁器と銅銭が逆向きに運ばれた図。",
+        "caption": "アイヌの人びとと本州の和人は、海を越えて食べ物や道具を取引していた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 211,
@@ -6150,7 +6178,14 @@
           "label": "奈良国立博物館：正倉院関連年表",
           "url": "https://shosointen-glossary.narahaku.go.jp/chronology/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-215-diagram.svg",
+        "title": "ささげた品と、品の名前を書いた目録",
+        "alt": "五本の弦を持つ琵琶と、品物の名前を書き留めた目録を並べた図。",
+        "caption": "楽器や薬などの品だけでなく、何をささげたかを記した目録も残る。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 216,
@@ -6173,7 +6208,14 @@
           "label": "山梨県立図書館：貞永式目について",
           "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000000860&ldtl=1&page=ref_view"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-216-diagram.svg",
+        "title": "争いを裁くときに、決まりを使った",
+        "alt": "争いごとを、51条の御成敗式目に照らして判断する流れを示す図。",
+        "caption": "人々の争いを裁いたり、処分を決めたりするときの基準になった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 217,
@@ -6196,7 +6238,14 @@
           "label": "京都府立京都学・歴彩館：東寺百合文書WEB",
           "url": "https://hyakugo.pref.kyoto.lg.jp/?p=102"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-217-diagram.svg",
+        "title": "戦の間、寺の宝物と文書を移す",
+        "alt": "東寺の宝物や文書を別の寺へ移し、話し合いを記録したことを示す図。",
+        "caption": "応仁の乱の間、東寺では宝物や文書の移動を話し合い、その記録が残った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 218,
@@ -6303,7 +6352,14 @@
           "label": "青森県：大平山元遺跡出土品",
           "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/_jubun_kouko_15.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-221-diagram.svg",
+        "title": "小さな破片も土器の手がかり",
+        "alt": "土器のイメージの横に、縁や胴の破片を並べた図。",
+        "caption": "大平山元遺跡で見つかったのは土器のかけら。小さな破片でも、器の一部だったことが分かる。",
+        "note": "土器と破片のイメージ。出土品の形を復元したものではありません"
+      }
     },
     {
       "id": 222,
@@ -6326,7 +6382,14 @@
           "label": "京都市：朱一学区の概要",
           "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000191/191557/shuichi-keikaku02.pdf"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-222-diagram.svg",
+        "title": "平安京は、道を縦横に通した都",
+        "alt": "北側に大内裏、中央に南北へ走る朱雀大路があり、周りを格子状の道が区切る図。",
+        "caption": "都の北に大内裏があった。中央の朱雀大路は、現在の千本通にあたる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 223,
@@ -6349,7 +6412,14 @@
           "label": "平泉町：中尊寺",
           "url": "https://www.town.hiraizumi.iwate.jp/heritage/asset/chusonji.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-223-diagram.svg",
+        "title": "木のお堂を金箔で飾った",
+        "alt": "お堂と、木の表面にかぶせた薄い金の重なりを示す図。",
+        "caption": "金箔は金を薄くのばしたもの。金色堂では建物を飾るために使われた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 224,
@@ -6372,7 +6442,14 @@
           "label": "名古屋市博物館：豊臣秀次朱印状",
           "url": "https://www.museum.city.nagoya.jp/collection/data/data_59/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-224-diagram.svg",
+        "title": "田畑を調べて帳面に書く",
+        "alt": "田畑を区切った図と、広さ、土地の良し悪し、米の量、耕す人を書いた帳面。",
+        "caption": "検地では一つひとつの田畑を調べ、年貢を納める田畑を把握した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 225,
@@ -6497,7 +6574,7 @@
     },
     {
       "id": 230,
-      "title": "吉野ヶ里では、集落を壕でぐるりと囲んだ",
+      "title": "吉野ヶ里では、むらを深い溝で囲んだ",
       "region": "japan",
       "sortYear": 220,
       "era": "3世紀ごろ・弥生時代後期",
@@ -6506,7 +6583,7 @@
         "society",
         "culture"
       ],
-      "summary": "佐賀の吉野ヶ里遺跡には、集落を囲んだ大きな溝の跡が残る。こうした溝は環壕と呼ばれる。掘り出された柱の跡には、見張りをするやぐらや、床を高くした倉庫と考えられるものもある。遺跡では時期が進むにつれて壕に囲まれる範囲が広がったことが分かり、小さな集落が大きくなっていく様子をたどれる。",
+      "summary": "佐賀の吉野ヶ里には、弥生時代のむらの跡がある。むらの周りには、大きな溝がぐるりと掘られていた。むらを囲むこうした溝を「環壕（かんごう）」と呼ぶ。地面に残った柱の跡から、見張り台や、床を地面より高くした倉庫もあったと考えられている。古い溝と新しい溝の跡を比べると、むらがだんだん広がったことが分かる。",
       "sources": [
         {
           "label": "佐賀県：特別史跡 吉野ヶ里遺跡",
@@ -6516,7 +6593,14 @@
           "label": "吉野ヶ里歴史公園：吉野ヶ里の歴史",
           "url": "https://www.yoshinogari.jp/introduction/history/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-230-village.svg",
+        "title": "むらを上から見てみよう",
+        "alt": "大きな溝が、住まいと床の高い倉庫のあるむらをぐるりと囲む図。",
+        "caption": "茶色の輪は、地面を掘った溝。住まいや倉庫はその内側にあった。",
+        "note": "位置や形を簡略化した模式図"
+      }
     },
     {
       "id": 231,
@@ -6543,7 +6627,14 @@
           "label": "文化庁：文化財鑑賞の手引き",
           "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/archive/pdf/93927201_02.pdf#page=34"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-231-diagram.svg",
+        "title": "金の文字を表と裏に入れた鉄剣",
+        "alt": "鉄剣の表と裏に金色の線を描き、文字が両面にあることを示す図。",
+        "caption": "稲荷山の鉄剣には、表と裏を合わせて115文字が残る。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 232,
@@ -6574,7 +6665,14 @@
           "label": "横浜ユーラシア文化館：オホーツク文化の動物意匠遺物集成（2）",
           "url": "https://eurasia.yokohama-history.org/wp-content/uploads/sites/5/2026/02/YMEAC_b11_03_takahashi1.pdf#page=11"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-232-diagram.svg",
+        "title": "釣りの道具に、魚の形を刻んだ",
+        "alt": "骨で作った釣り針の部品を簡略化し、刻まれた魚の形を示す図。",
+        "caption": "モヨロ貝塚には、海の動物の骨で作った道具が残っている。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 233,
@@ -6597,7 +6695,14 @@
           "label": "鎌倉市観光協会：高徳院",
           "url": "https://www.trip-kamakura.com/facility/detail.php?area=6&genre=%E8%A6%B3%E3%82%8B&id=23"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-233-diagram.svg",
+        "title": "青銅を型に流して形をつくる",
+        "alt": "青銅を流し込む器と鋳型、その先にできた仏像の形を示す図。",
+        "caption": "金属を溶かして型に流し、冷やして形をつくる方法を鋳造という。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 234,
@@ -6729,7 +6834,14 @@
           "label": "古河市：展示品紹介",
           "url": "https://www.city.ibaraki-koga.lg.jp/material/files/group/1/R3_koga01-HP.pdf#page=10"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-239-diagram.svg",
+        "title": "筒・家・馬の形の埴輪",
+        "alt": "筒の形、屋根のある家の形、四つ足の馬の形の埴輪を並べた図。",
+        "caption": "どれも粘土を焼いて作った。形や並べ方から、古墳がどんな場所だったかを考えられる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 240,
@@ -6751,7 +6863,14 @@
           "label": "文化庁：歌舞伎ってどんな芸能？",
           "url": "https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_061.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-240-diagram.svg",
+        "title": "踊りの舞台から歌舞伎へ",
+        "alt": "扇を持って踊る人物と、後の歌舞伎につながる矢印の図。",
+        "caption": "阿国は京都でかぶき踊りを演じたと伝わる。その踊りが後の歌舞伎につながった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 241,
@@ -6798,7 +6917,14 @@
           "label": "大阪市立東洋陶磁美術館：日本陶磁概説",
           "url": "https://www.moco.or.jp/intro/history_c/japan.php"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-242-diagram.svg",
+        "title": "有田の器を伊万里の港から運ぶ",
+        "alt": "青い絵柄の白い器を、伊万里の港で船に積む流れを描いた図。",
+        "caption": "有田などで焼いた磁器は伊万里の港から運ばれ、やがて海外にも届いた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 243,
@@ -6844,7 +6970,14 @@
           "label": "東京国立博物館：古代の貨幣",
           "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8275"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-244-diagram.svg",
+        "title": "丸い銭の真ん中に四角い穴",
+        "alt": "和同開珎の丸い輪郭と、中央にある四角い穴を強調した図。",
+        "caption": "708年に発行された和同開珎には、真ん中に四角い穴が開いている。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 245,
@@ -6867,7 +7000,14 @@
           "label": "国立公文書館：平家物語諸本",
           "url": "https://www.archives.go.jp/exhibition/digital/heikemonogatari/contents/22.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-245-diagram.svg",
+        "title": "琵琶を弾いて語り、文字でも伝える",
+        "alt": "琵琶を弾いて語る様子と、書き写した巻物を並べた図。",
+        "caption": "『平家物語』は語りで伝わり、覚一が整理して書き写させた系統の本も残った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 246,
@@ -6889,7 +7029,14 @@
           "label": "精選版 日本国語大辞典など：鎌倉幕府",
           "url": "https://kotobank.jp/word/%E9%8E%8C%E5%80%89%E5%B9%95%E5%BA%9C-46545"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-246-diagram.svg",
+        "title": "守護と地頭は役目が違った",
+        "alt": "鎌倉から守護と地頭へ枝分かれし、国の警備と土地の管理を示す図。",
+        "caption": "守護は国の警備など、地頭は土地の管理や年貢集めなどを担った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 247,
@@ -6962,7 +7109,14 @@
           "label": "大津市歴史博物館：近江大津宮錦織遺跡",
           "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/071.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-249-diagram.svg",
+        "title": "飛鳥から、琵琶湖のそばの大津へ",
+        "alt": "飛鳥から近江大津へ向かう矢印と、琵琶湖を示す図。",
+        "caption": "667年、中大兄皇子は飛鳥から近江大津に都を移した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 250,
@@ -7107,7 +7261,14 @@
           "label": "和歌山ミュージアムコレクション：熊野御幸記",
           "url": "https://wakayama.museum/hakubutu-wakayama/hakubutu-wakayama-236/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-255-diagram.svg",
+        "title": "京から熊野へ、山の道を歩く",
+        "alt": "京、田辺、熊野を順に結び、田辺から先の山道を描いた図。",
+        "caption": "藤原定家は旅に同行して、道中の出来事を書き残した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 256,
@@ -7153,7 +7314,14 @@
           "label": "滋賀県：特別史跡安土城跡の調査と整備",
           "url": "https://www.pref.shiga.lg.jp/sd00/2591.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-257-diagram.svg",
+        "title": "石垣と地面の下の跡から城を調べる",
+        "alt": "安土山の斜面に沿う道と石垣、発掘で見つかった入口の跡を示す図。",
+        "caption": "安土城跡では、残った道や石垣に加えて、発掘で見つかった跡から城の配置を考える。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 258,
@@ -7208,7 +7376,14 @@
           "label": "ジャパンサーチ：平城宮4663号木簡",
           "url": "https://jpsearch.go.jp/item/cobas-179526"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-259-diagram.svg",
+        "title": "木の荷札に、塩を送った土地が書かれていた",
+        "alt": "塩を入れた袋に細長い木の荷札を結びつけた様子を示す図。",
+        "caption": "平城宮跡で見つかった木簡から、若狭国の嶋郷から塩が届いたことが分かる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 260,
@@ -7253,7 +7428,14 @@
           "label": "奈良県：後醍醐天皇と吉野",
           "url": "https://www.pref.nara.lg.jp/ikasu-nara/fukabori/detail11/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-261-diagram.svg",
+        "title": "京都と吉野に二つの朝廷があった",
+        "alt": "1336年から1392年にかけて京都の北朝と吉野の南朝が並び、後に統合された図。",
+        "caption": "京都の朝廷を北朝、吉野の朝廷を南朝と呼ぶ。1392年に統合された。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 262,
@@ -7300,7 +7482,14 @@
           "label": "世界遺産 北海道・北東北の縄文遺跡群：三内丸山遺跡",
           "url": "https://jomon-japan.jp/learn/jomon-sites/sannai-maruyama"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-263-diagram.svg",
+        "title": "糸魚川のヒスイが、青森で見つかった",
+        "alt": "糸魚川のヒスイの原石から三内丸山に向かう矢印と、加工途中の石や飾りを並べた図。",
+        "caption": "青森で原石や加工途中の石も見つかり、集落でヒスイを加工したと考えられている。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 264,
@@ -7350,7 +7539,14 @@
           "label": "国立公文書館：古代から近世の文書管理",
           "url": "https://www.archives.go.jp/exhibition/jousetsu_03_06.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-265-diagram.svg",
+        "title": "「律」と「令」は何を決めた？",
+        "alt": "大宝律令を二つに分け、律は罪と罰、令は役所の仕事などの決まりと示す図。",
+        "caption": "「律」と「令」を合わせて、朝廷が国を治めるための決まりをまとめた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 266,
@@ -7401,7 +7597,14 @@
           "label": "ユネスコ世界遺産センター：石見銀山遺跡",
           "url": "https://whc.unesco.org/ja/list/1246"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-267-diagram.svg",
+        "title": "山で採った銀が海を渡る",
+        "alt": "銀山の坑道、運搬路、銀を積む船を左から右に並べた図。",
+        "caption": "石見銀山で採れた銀は陸路で港に運ばれ、海を越える取引にも使われた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 268,
@@ -7461,7 +7664,14 @@
           "label": "文化遺産オンライン：厳島神社の社殿",
           "url": "https://online.bunka.go.jp/db/heritages/detail/191003"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-269-diagram.svg",
+        "title": "潮が満ちると、社殿のそばまで海が来る",
+        "alt": "引き潮と満ち潮で、社殿を支える柱の周りの水位が変わる様子を並べた図。",
+        "caption": "厳島神社では、潮の高さによって建物の周りの景色が変わる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 270,
@@ -7507,7 +7717,14 @@
           "label": "文化遺産オンライン：岩宿遺跡",
           "url": "https://online.bunka.go.jp/heritages/detail/204963"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-271-diagram.svg",
+        "title": "赤土の上下に残った石器",
+        "alt": "赤土の上の層と下の層に、石器が一つずつ描かれた断面図。",
+        "caption": "岩宿では、深さの違う二つの層から、異なる時期の石器が見つかった。",
+        "note": "地層と石器の形を簡略化した模式図"
+      }
     },
     {
       "id": 272,
@@ -7529,7 +7746,14 @@
           "label": "沖縄県立博物館・美術館：おきなわの岩石豆知識",
           "url": "https://okimu.jp/ganseki/kidspage/mamechishiki/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-272-diagram.svg",
+        "title": "岩の割れ目から出た二つの手がかり",
+        "alt": "岩の割れ目から見つかった人骨と木炭を並べ、それぞれで分かることを示す図。",
+        "caption": "骨の形から人の姿を考え、木炭からはおおよその年代を調べられる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 273,
@@ -7552,7 +7776,14 @@
           "label": "函館市：文化財保存活用地域計画",
           "url": "https://www.city.hakodate.hokkaido.jp/docs/2024061900039/file_contents/tougouban.pdf#page=34"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-273-diagram.svg",
+        "title": "赤い漆はどこに残った？",
+        "alt": "川をはさんで、墓の土に残った赤い漆の跡と、後の時代の赤い漆塗りの土器を並べた図。",
+        "caption": "二つの遺跡では、漆を使った品が別々の時代の層から見つかっている。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 274,
@@ -7575,7 +7806,14 @@
           "label": "文化遺産オンライン：荒神谷遺跡",
           "url": "https://online.bunka.go.jp/heritages/detail/217299"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-274-diagram.svg",
+        "title": "青銅器は二つの場所から見つかった",
+        "alt": "左に4列に並ぶ銅剣、右に別の穴にあった銅矛と銅鐸を示す図。",
+        "caption": "358本の銅剣は4列に並んでいた。少し離れた穴からは、銅矛16本と銅鐸6個が見つかった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 275,
@@ -7598,7 +7836,14 @@
           "label": "和水町：江田船山古墳",
           "url": "https://nagomitown.japandx.co.jp/kanko/nagomikohun/kohun/3_707/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-275-diagram.svg",
+        "title": "銀の文字は、刃の反対側にある",
+        "alt": "大刀の刃と峰を色分けし、峰に沿う銀色の点線を示す図。",
+        "caption": "江田船山の大刀では、刃の反対側の峰に銀で75文字が入れられた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 276,
@@ -7621,7 +7866,14 @@
           "label": "高槻市教育委員会：新池遺跡発掘調査報告会資料",
           "url": "https://sitereports.nabunken.go.jp/files/attach/6/6172/4569_1_%E6%96%B0%E6%B1%A0%E9%81%BA%E8%B7%A1%E2%94%80%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E4%BC%9A%E2%94%80.pdf#page=10"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-276-diagram.svg",
+        "title": "埴輪を作り、焼いて、古墳へ運ぶ",
+        "alt": "工房、火の入った窯、埴輪を並べた古墳を左から順に示した図。",
+        "caption": "新池には工房と窯があり、そこで作った埴輪は今城塚古墳などへ運ばれた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 277,
@@ -7644,7 +7896,14 @@
           "label": "奈良県：飛鳥水落遺跡",
           "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/main10563.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-277-diagram.svg",
+        "title": "水で時を測り、音で知らせる",
+        "alt": "水が少しずつ器にたまり、次に鐘の音で時を知らせる流れを示した図。",
+        "caption": "漏刻は水の流れを使う時計。鐘や鼓の音で時を伝えたという記録もある。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 278,
@@ -7667,7 +7926,14 @@
           "label": "奈良国立博物館：百万塔 附 無垢浄光経陀羅尼",
           "url": "https://www.narahaku.go.jp/collection/v-748-0_1.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-278-diagram.svg",
+        "title": "刷った紙を巻いて、木の塔に納める",
+        "alt": "巻いた紙と、真ん中に紙を入れる穴がある三層の小塔の断面を示す図。",
+        "caption": "祈りの言葉を刷った紙は、小さな木の塔に入れて寺に納められた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 279,
@@ -7694,7 +7960,14 @@
           "label": "文化遺産データベース：古今和歌集巻第一断簡",
           "url": "https://online.bunka.go.jp/db/heritages/detail/158351"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-279-diagram.svg",
+        "title": "手で書き写された巻物が、断片でも残った",
+        "alt": "左に広げた巻物、右に切り分けられた紙を並べた図。",
+        "caption": "高野切には、巻物として残ったものと、切り分けられて伝わったものがある。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 280,
@@ -7717,7 +7990,14 @@
           "label": "京都国立博物館：国宝 一遍聖絵と時宗の名宝",
           "url": "https://www.kyohaku.go.jp/old/jp/special/koremade/jishu_2019.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-280-diagram.svg",
+        "title": "絵巻を開いて、一遍の旅をたどる",
+        "alt": "尾張、美濃、近江、京都の順に旅をたどる図。",
+        "caption": "第七巻には、各地を通って都に入り、京都で踊りながら念仏を唱える場面がある。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 281,
@@ -7745,7 +8025,14 @@
           "label": "文化庁：諸外国における水中遺跡保護に関する取組",
           "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/r1392246_04.pdf#page=17"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-281-diagram.svg",
+        "title": "沈んだ船に残った、器と荷札",
+        "alt": "寧波から博多への航路の途中に新安沖を示し、海底で見つかった器と木の札を描いた図。",
+        "caption": "陶磁器からは運んだ品物、名前のある札からは取引に関わった寺などが分かる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 282,
@@ -7768,7 +8055,14 @@
           "label": "文化遺産オンライン：眼鏡橋",
           "url": "https://online.bunka.go.jp/heritages/detail/176762"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-282-diagram.svg",
+        "title": "石のアーチが水に映って眼鏡の形に",
+        "alt": "二つの石のアーチと、川に映った逆向きのアーチを並べた図。",
+        "caption": "眼鏡橋は石を組んだ二つのアーチで川を渡る。水面に映ると輪が二つ並んで見える。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 283,
@@ -7818,7 +8112,14 @@
           "label": "国指定文化財等データベース：琉球国王朱印状",
           "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/00012011"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-284-diagram.svg",
+        "title": "紙をつないだところにも赤い印",
+        "alt": "二枚の紙を合わせた辞令のはじめ、継ぎ目、おわりに赤い印を示す図。",
+        "caption": "宮古島に送られた琉球国王の辞令では、紙の継ぎ目にも「首里之印」が押された。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 285,
@@ -7938,7 +8239,14 @@
           "label": "国分寺市教育委員会：武蔵国分寺跡発掘調査概報",
           "url": "https://sitereports.nabunken.go.jp/files/attach/45/45065/48226_1_%E6%AD%A6%E8%94%B5%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E6%A6%82%E5%A0%B1.pdf#page=16"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-289-diagram.svg",
+        "title": "幅12メートルの道と両脇の溝",
+        "alt": "道路の断面に、左右に一つずつ溝があり、その間の道幅を矢印で示す図。",
+        "caption": "溝の位置が分かると、昔の道がどれくらい広かったかを調べられる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 290,
@@ -7961,7 +8269,14 @@
           "label": "福岡県：水城跡の追加指定",
           "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/272373.pdf#page=7"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-290-diagram.svg",
+        "title": "堤の下の木の樋で、堀に水を通す",
+        "alt": "盛り土の左右に堀があり、堤の下を通る木の樋でつながった断面図。",
+        "caption": "発掘では土の堤の内側と外側に堀があり、その間に水を通す木の樋が見つかった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 291,
@@ -7984,7 +8299,14 @@
           "label": "まんのう町：満濃池名勝調査報告書",
           "url": "https://sitereports.nabunken.go.jp/files/attach/36/36627/70932_2_%E6%BA%80%E6%BF%83%E6%B1%A0%E5%90%8D%E5%8B%9D%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=23"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-291-diagram.svg",
+        "title": "堤を直して、田に送る水をためる",
+        "alt": "左では堤の切れ目から水が流れ、右では修復した堤が水をせき止めている図。",
+        "caption": "満濃池は洪水で堤が壊れ、821年に空海が修復を指揮した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 292,
@@ -8031,7 +8353,14 @@
           "label": "文化庁：史跡十三湊遺跡",
           "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/r1392246_05.pdf#page=4"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-293-diagram.svg",
+        "title": "港のそばに、道や工房が並ぶ町があった",
+        "alt": "十三湖に着く船の横に、道で区切った建物と工房がある模式図。",
+        "caption": "十三湊では、港の施設と町の跡が一緒に見つかった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 294,
@@ -8054,7 +8383,14 @@
           "label": "国立文化財機構 e国宝：天橋立図",
           "url": "https://emuseum.nich.go.jp/detail?content_base_id=100950&langId=ja"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-294-diagram.svg",
+        "title": "砂州の向こうに町と山",
+        "alt": "水辺を横切る細長い砂州、町、寺、山を上から見た模式図。",
+        "caption": "『天橋立図』は砂州と周辺の山や町を見下ろすように描いている。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 295,
@@ -8078,7 +8414,14 @@
           "label": "文化庁：多賀城碑",
           "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94018601_03.pdf#page=5"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-295-diagram.svg",
+        "title": "石碑に刻んだ、距離と改修の年",
+        "alt": "多賀城碑を簡略化し、各地からの距離、724年の設置、762年の改修を横に示す図。",
+        "caption": "建物の跡とあわせて、石碑から多賀城がいつ造られ、直されたかが分かる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 296,
@@ -8100,7 +8443,14 @@
           "label": "国指定文化財等データベース：平等院鳳凰堂",
           "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1942"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-296-diagram.svg",
+        "title": "池の東側から、西のお堂を見る",
+        "alt": "東の見学者が、池をはさんで西側の鳳凰堂を見る配置図。",
+        "caption": "池をはさんだ先にお堂が見えるようにして、西方の極楽浄土を表した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 297,
@@ -8123,7 +8473,14 @@
           "label": "鹿角市：大湯環状列石とは",
           "url": "https://www.city.kazuno.lg.jp/kanko_bunka_sports/bunkazai/7/5610.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-297-diagram.svg",
+        "title": "小さな石のまとまりで、大きな輪をつくる",
+        "alt": "万座と野中堂の二つの輪を、石のまとまりが連なる様子で描いた図。",
+        "caption": "大きい方の万座は、端から端まで最大で約54メートルある。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 298,
@@ -8150,7 +8507,14 @@
           "label": "唐津市文化事業団：菜畑遺跡について",
           "url": "https://www.karatsu-bunka.or.jp/faq.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-298-diagram.svg",
+        "title": "田の跡、米、木の農具",
+        "alt": "水田の区画、炭になった米粒、木の農具を横に並べた図。",
+        "caption": "田の跡と農具が、米をこの場所で育てていたことを示す手がかりになる。",
+        "note": "出土した資料の種類を示す模式図"
+      }
     },
     {
       "id": 299,
@@ -8173,7 +8537,14 @@
           "label": "米子市：国史跡 妻木晩田遺跡",
           "url": "https://www.city.yonago.lg.jp/17216.htm"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-299-diagram.svg",
+        "title": "住まいと倉庫は、床の高さが違う",
+        "alt": "地面より低い床をもつ竪穴住居と、柱で床を持ち上げた倉庫を横から比べた図。",
+        "caption": "妻木晩田遺跡には、住まいや倉庫と考えられる建物の跡が残っていた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 300,
@@ -8196,7 +8567,14 @@
           "label": "文化遺産オンライン：吉見百穴",
           "url": "https://online.bunka.go.jp/heritages/detail/171675"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-300-diagram.svg",
+        "title": "横穴の奥に墓の部屋がある",
+        "alt": "丘の斜面を横から切り、入口から奥の部屋につながる様子を示す図。",
+        "caption": "吉見百穴では、丘の斜面に入口を開けて墓を造った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 301,
@@ -8219,7 +8597,14 @@
           "label": "文化庁：御野國加毛郡半布里大宝二年戸籍断簡",
           "url": "https://www.bunka.go.jp/seisaku/bunkazai/kokuyuzaisan/bunkazai/pdf/94267201_01.pdf#page=4"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-301-diagram.svg",
+        "title": "戸籍には、村の人々が戸ごとに書かれた",
+        "alt": "村のいくつかの戸と、それぞれの人々を戸籍にまとめる様子を示した図。",
+        "caption": "半布里の戸籍には、村にいた人々が戸ごとに記されている。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 302,
@@ -8247,7 +8632,14 @@
           "label": "福岡県観光連盟：鴻臚館跡",
           "url": "https://www.crossroadfukuoka.jp/spot/12573"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-302-diagram.svg",
+        "title": "海を渡る使節が立ち寄った鴻臚館",
+        "alt": "海を渡る船と、博多湾の近くに設けられた鴻臚館を描いた図。",
+        "caption": "鴻臚館は、外国から来た使節を迎え、日本から海を渡る使節も利用した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 303,
@@ -8271,7 +8663,14 @@
           "label": "福岡市博物館：中世都市「博多」の逸品たち",
           "url": "https://museum.city.fukuoka.jp/archives/leaflet/506/index02.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-303-diagram.svg",
+        "title": "港町に、海の向こうから器や瓦が集まった",
+        "alt": "船の横に青磁と白磁の器、建物に使う瓦を並べた図。",
+        "caption": "輸入された器に加え、寧波と同じ系統の瓦も、宋の商人と博多のつながりを示す。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 304,
@@ -8298,7 +8697,14 @@
           "label": "土岐市：元屋敷陶器窯跡",
           "url": "https://www.city.toki.lg.jp/kanko/bunkazai/1004852/1004853/1006503/1003297.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-304-diagram.svg",
+        "title": "火をたく部屋から斜面の上へ",
+        "alt": "たき口から上へ、器を焼く十四の部屋が階段状に続くように描いた図。",
+        "caption": "元屋敷の登り窯は斜面を使い、火をたく部屋の上に器を焼く部屋を14設けた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 305,
@@ -8321,7 +8727,14 @@
           "label": "奥州市：古代I（奈良時代〜平安初期）",
           "url": "https://www.city.oshu.iwate.jp/web_museum/rekishi/1/4428.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-305-diagram.svg",
+        "title": "文字が残った三つの資料",
+        "alt": "細長い木簡、文字を書いた土器、漆がしみ込んだ紙を横に並べた図。",
+        "caption": "胆沢城では木や土器、紙に残った文字から、役所の仕事や働いていた人について調べられる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 306,
@@ -8348,7 +8761,14 @@
           "label": "奈良文化財研究所：発掘庭園データベース",
           "url": "https://repository.nabunken.go.jp/dspace/bitstream/11177/8240/1/garden_database.pdf#page=9"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-306-diagram.svg",
+        "title": "水路から池へ、庭に水を引く",
+        "alt": "細く曲がる遣水が大泉が池に流れ込む様子と、岸の石組みを上から示した図。",
+        "caption": "毛越寺の庭には、池に水を入れる遣水と、自然の海辺を思わせる石組みがある。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 307,
@@ -8371,7 +8791,14 @@
           "label": "神奈川県立金沢文庫：収蔵資料",
           "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/gaiyou/bunkosiryo.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-307-diagram.svg",
+        "title": "集めた書物を、隣の寺が受け継いだ",
+        "alt": "金沢文庫の書物から称名寺へ矢印を描いた図。",
+        "caption": "鎌倉幕府が滅びた後、称名寺が金沢文庫の蔵書を管理した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 308,
@@ -8394,7 +8821,14 @@
           "label": "今帰仁村観光協会：世界遺産 今帰仁城跡",
           "url": "https://www.nakijinson.jp/spot.php?id=150"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-308-diagram.svg",
+        "title": "丘の地形に沿う石垣、海を渡った器",
+        "alt": "曲がりながら丘に沿う石垣と、城跡から見つかった器を並べた図。",
+        "caption": "今帰仁城跡では、城の造りと、海を越えて届いた品の両方を調べられる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 309,
@@ -8417,7 +8851,14 @@
           "label": "京都市：御土居跡について",
           "url": "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000269/269410/41odoimobile.pdf#page=2"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-309-diagram.svg",
+        "title": "土を盛り、堀を掘って町を囲む",
+        "alt": "御土居を横から見て、町の外側に堀、内側に盛り土があることを示す図。",
+        "caption": "京都を囲んだ御土居は、土塁と堀を合わせて町を守った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 310,
@@ -8505,7 +8946,14 @@
           "label": "沖縄県立埋蔵文化財センター：白保竿根田原洞穴遺跡 調査報告書",
           "url": "https://sitereports.nabunken.go.jp/files/attach/33/33552/49465_1_%E7%99%BD%E4%BF%9D%E7%AB%BF%E6%A0%B9%E7%94%B0%E5%8E%9F%E6%B4%9E%E7%A9%B4%E9%81%BA%E8%B7%A1.pdf#page=132"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-313-diagram.svg",
+        "title": "洞穴の骨から年代を調べる",
+        "alt": "洞穴の堆積物に残る骨と、それを採取して年代を測る流れを描いた図。",
+        "caption": "白保の洞穴では、見つかった骨そのものを測り、いつごろの人骨かを調べた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 314,
@@ -8527,7 +8975,14 @@
           "label": "千葉市：加曽利貝塚（特別史跡）",
           "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kuni_kasori.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-314-diagram.svg",
+        "title": "上から見ると、8の字に見える",
+        "alt": "円に近い北貝塚と、馬のひづめのように一部が開いた南貝塚を上から見た図。",
+        "caption": "北貝塚は縄文中期、南貝塚は後期にできた。形の違いも見てみよう。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 315,
@@ -8551,7 +9006,14 @@
           "label": "奈良文化財研究所：鳥浜貝塚",
           "url": "https://heritagemap.nabunken.go.jp/statistic/59006-%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-315-diagram.svg",
+        "title": "丸太をくりぬいた舟を、櫂で進める",
+        "alt": "水に浮かぶ丸木舟を上から見た図。となりに水をかく櫂がある。",
+        "caption": "舟と櫂が残ったおかげで、水の上を移動する道具があったと分かる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 316,
@@ -8574,7 +9036,14 @@
           "label": "御所野縄文公園：御所野遺跡の復元と実験",
           "url": "https://goshono-iseki.com/goshonoisekiayumi/2439.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-316-diagram.svg",
+        "title": "屋根にのっていた土",
+        "alt": "竪穴建物を横から切った図。柱と木の上に土をのせた屋根がある。",
+        "caption": "御所野遺跡では、焼けた木や落ちた土の位置から、屋根の造りを調べた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 317,
@@ -8597,7 +9066,14 @@
           "label": "群馬県：上野三碑",
           "url": "https://www.pref.gunma.jp/page/5155.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-317-diagram.svg",
+        "title": "三つの郡から戸を分けて、新しい郡へ",
+        "alt": "片岡郡、緑野郡、甘良郡から矢印が集まり、多胡郡に300戸と書かれた図。",
+        "caption": "多胡碑には、711年に三つの郡から合わせて300戸を分けたことが刻まれている。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 318,
@@ -8620,7 +9096,14 @@
           "label": "文化庁：奈良県飛鳥池遺跡出土品",
           "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94350901_03.pdf#page=2"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-318-diagram.svg",
+        "title": "鋳型と作りかけの銭",
+        "alt": "丸いくぼみがある鋳型と、取り出して仕上げる前の銭を並べた図。",
+        "caption": "完成品と一緒に鋳型や作りかけの品が見つかり、ここで銭を作ったことが分かる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 319,
@@ -8643,7 +9126,14 @@
           "label": "堺市：大阪府陶邑窯跡群出土品",
           "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kouko/suemuragunshutsu.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-319-diagram.svg",
+        "title": "坂に沿う窯で、器を焼く",
+        "alt": "窯の断面に、下側の火から上側の器へ熱が流れる様子を示した図。",
+        "caption": "陶邑では斜面に造った窯で高い温度を保ち、灰色で硬い須恵器を焼いた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 320,
@@ -8666,7 +9156,14 @@
           "label": "野尻湖ナウマンゾウ博物館：野尻湖発掘の歩み",
           "url": "https://nojiriko-museum.com/?page_id=385"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-320-diagram.svg",
+        "title": "湖底の地層に残った骨",
+        "alt": "湖底の地層の中に骨を描き、横の拡大図で表面の傷を示した図。",
+        "caption": "骨の傷や、どの層のどこにあったかを調べ、人が手を加えた可能性を考える。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 321,
@@ -8689,7 +9186,14 @@
           "label": "臼杵市観光協会：臼杵石仏",
           "url": "https://www.usuki-kanko.com/sightseeing/%E8%87%BC%E6%9D%B5%E7%9F%B3%E4%BB%8F"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-321-diagram.svg",
+        "title": "岩壁そのものに、仏像を彫る",
+        "alt": "岩の面にくぼみを彫り、その中に像が残るように削った様子を示す図。",
+        "caption": "岩壁に直接彫られた仏像を、磨崖仏（まがいぶつ）と呼ぶ。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 322,
@@ -8712,7 +9216,14 @@
           "label": "くまもと文学・歴史館：蒙古襲来絵詞と竹崎季長",
           "url": "https://www2.library.pref.kumamoto.jp/wysiwyg/file/download/132/697#page=1"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-322-diagram.svg",
+        "title": "絵と文で、武士一人の経験を伝える",
+        "alt": "絵巻にある絵と文章を色分けし、竹崎季長という武士の経験を伝えると示す図。",
+        "caption": "『蒙古襲来絵詞』は、元寇に参加した竹崎季長を中心に描いた絵巻だ。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 323,
@@ -8736,7 +9247,14 @@
           "label": "足利市：足利学校のあゆみ",
           "url": "https://www.city.ashikaga.tochigi.jp/education/000031/000180/p001416.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-323-diagram.svg",
+        "title": "本と土地が学びを支える",
+        "alt": "上杉憲実が漢籍と土地を寄せ、足利学校を支えた図。",
+        "caption": "1439年、上杉憲実は中国の古い本や土地を足利学校に寄せた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 324,
@@ -8805,7 +9323,14 @@
           "label": "北海道大学埋蔵文化財調査室：擦文文化の農耕",
           "url": "https://maibun.facility.hokudai.ac.jp/images/campus/iseki07.pdf#page=1"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-326-diagram.svg",
+        "title": "小さな粒や骨から、食べ物が分かる",
+        "alt": "炭になった麦とアワの粒、魚の骨を並べた図。",
+        "caption": "竪穴住居の跡だけでは、何を食べたかは分かりにくい。粒や骨も大切な手がかりだ。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 327,
@@ -9060,7 +9585,14 @@
           "label": "沖縄県：工芸品の産地概況",
           "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/030/903/santigaiyou.pdf#page=29"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-337-diagram.svg",
+        "title": "三本の弦をはじいて音を出す",
+        "alt": "三線の細長いさおと、胴まで伸びる三本の弦を示した図。",
+        "caption": "三線は中国から伝わった楽器をもとに沖縄で使われるようになった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 338,
@@ -11756,51 +12288,8 @@
     }
   ],
   "peopleByStory": {
-    "75": [
-      "pascal"
-    ],
-    "76": [
-      "eratosthenes"
-    ],
-    "77": [
-      "euclid",
-      "al-tusi"
-    ],
-    "78": [
-      "archimedes"
-    ],
-    "72": [
-      "euler",
-      "fermat"
-    ],
-    "73": [
-      "newton"
-    ],
-    "74": [
-      "pythagoras"
-    ],
-    "69": [
-      "euler"
-    ],
-    "70": [
-      "babbage"
-    ],
-    "71": [
-      "lovelace",
-      "babbage"
-    ],
-    "67": [
-      "taniyama",
-      "shimura",
-      "richard-taylor",
-      "wiles"
-    ],
-    "68": [
-      "pascal"
-    ],
-    "4": [
-      "pascal",
-      "fermat"
+    "1": [
+      "brahmagupta"
     ],
     "2": [
       "al-khwarizmi"
@@ -11808,12 +12297,37 @@
     "3": [
       "fibonacci"
     ],
+    "4": [
+      "pascal",
+      "fermat"
+    ],
     "5": [
       "newton",
       "leibniz"
     ],
-    "35": [
-      "nightingale"
+    "6": [
+      "quetelet"
+    ],
+    "14": [
+      "pasteur"
+    ],
+    "16": [
+      "roger-boisjoly"
+    ],
+    "17": [
+      "earle-dickson",
+      "josephine-dickson"
+    ],
+    "18": [
+      "durand",
+      "robert-yeates",
+      "ezra-warner"
+    ],
+    "21": [
+      "appert"
+    ],
+    "22": [
+      "durand"
     ],
     "30": [
       "euclid"
@@ -11824,12 +12338,27 @@
     "32": [
       "descartes"
     ],
+    "33": [
+      "hasegawa-rinkan"
+    ],
     "34": [
       "euler"
+    ],
+    "35": [
+      "nightingale"
     ],
     "36": [
       "riemann",
       "euler"
+    ],
+    "37": [
+      "alpoge"
+    ],
+    "38": [
+      "bede"
+    ],
+    "39": [
+      "herodotus"
     ],
     "43": [
       "pythagoras"
@@ -11902,72 +12431,75 @@
       "seki",
       "sawaguchi"
     ],
-    "39": [
-      "herodotus"
+    "66": [
+      "takebe"
+    ],
+    "67": [
+      "taniyama",
+      "shimura",
+      "richard-taylor",
+      "wiles"
+    ],
+    "68": [
+      "pascal"
+    ],
+    "69": [
+      "euler"
+    ],
+    "70": [
+      "babbage"
+    ],
+    "71": [
+      "lovelace",
+      "babbage"
+    ],
+    "72": [
+      "euler",
+      "fermat"
+    ],
+    "73": [
+      "newton"
+    ],
+    "74": [
+      "pythagoras"
+    ],
+    "75": [
+      "pascal"
+    ],
+    "76": [
+      "eratosthenes"
+    ],
+    "77": [
+      "euclid",
+      "al-tusi"
+    ],
+    "78": [
+      "archimedes"
     ],
     "80": [
       "cai-lun"
     ],
-    "1": [
-      "brahmagupta"
-    ],
-    "38": [
-      "bede"
-    ],
     "81": [
       "gutenberg",
       "johann-fust"
-    ],
-    "66": [
-      "takebe"
-    ],
-    "33": [
-      "hasegawa-rinkan"
-    ],
-    "21": [
-      "appert"
     ],
     "82": [
       "morse",
       "alfred-vail",
       "annie-ellsworth"
     ],
-    "6": [
-      "quetelet"
-    ],
-    "22": [
-      "durand"
-    ],
-    "18": [
-      "durand",
-      "robert-yeates",
-      "ezra-warner"
-    ],
     "83": [
       "cyrus-field"
-    ],
-    "14": [
-      "pasteur"
     ],
     "84": [
       "alexander-bell",
       "thomas-watson"
     ],
-    "17": [
-      "earle-dickson",
-      "josephine-dickson"
-    ],
-    "16": [
-      "roger-boisjoly"
-    ],
-    "37": [
-      "alpoge"
+    "87": [
+      "maxwell"
     ],
     "89": [
       "faraday"
-    ],
-    "87": [
-      "maxwell"
     ],
     "90": [
       "hertz"
@@ -11985,14 +12517,8 @@
       "mccarthy",
       "shannon"
     ],
-    "103": [
-      "kao"
-    ],
     "96": [
       "kleinrock"
-    ],
-    "99": [
-      "martin-cooper"
     ],
     "97": [
       "cerf",
@@ -12000,6 +12526,12 @@
     ],
     "98": [
       "tim-berners-lee"
+    ],
+    "99": [
+      "martin-cooper"
+    ],
+    "103": [
+      "kao"
     ],
     "104": [
       "einstein"

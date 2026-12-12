@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250"><rect width="500" height="250" rx="18" fill="#faf0dd"/><g font-family="sans-serif" font-size="18" font-weight="700" fill="#403027">
+<path d="M24 146h452v86H24z" fill="#c59871"/>
+<path d="m36 146 83-70 83 70M68 148v25h102v-25" stroke="#6b4b32" stroke-width="7" fill="#d9aa74"/>
+<path d="M308 145v-37h105v37m-96 0v-36m87 36v-36" stroke="#6b4b32" stroke-width="7" fill="none"/>
+<path d="M293 109h135l-68-52z" fill="#d9aa74" stroke="#6b4b32" stroke-width="6"/>
+<text x="57" y="210">床を掘り下げる</text><text x="299" y="210">床を持ち上げる</text></g></svg>

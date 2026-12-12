@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250"><rect width="500" height="250" rx="18" fill="#faf0dd"/><g font-family="sans-serif" font-size="18" font-weight="700" fill="#403027">
+<path d="M52 133l22-55 42 4 29 40-21 31-54 1z" fill="#729e77" stroke="#486b4b" stroke-width="4"/>
+<path d="M169 116h111m-14-14 14 14-14 14" fill="none" stroke="#8b674d" stroke-width="5"/>
+<path d="m319 97 37-15 24 32-18 34-36-5z" fill="#7eae84" stroke="#486b4b" stroke-width="4"/>
+<ellipse cx="424" cy="118" rx="20" ry="27" fill="#729e77" stroke="#486b4b" stroke-width="4"/><circle cx="424" cy="104" r="5" fill="#faf0dd"/>
+<text x="33" y="195">新潟・糸魚川</text><text x="304" y="195">青森・三内丸山</text><text x="171" y="89">石が届く</text></g></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250"><rect width="500" height="250" rx="18" fill="#faf0dd"/><g font-family="sans-serif" font-size="19" font-weight="700" fill="#403027">
+<path d="M22 30H478V80Q335 107 225 80T22 98Z" fill="#b0b578"/>
+<path d="M22 98Q113 53 225 80T478 80V153Q340 180 225 152T22 171Z" fill="#d79468"/>
+<path d="M22 171Q120 130 225 152T478 153V225H22Z" fill="#a85e44"/>
+<g fill="#514c4a" stroke="#373336" stroke-width="3"><path d="m121 103 36-12 21 27-34 21-25-15z"/><path d="m155 169 33-9 22 21-40 33-21-13z"/></g>
+<g fill="#39291e"><text x="219" y="120">上の層　約2万5千年前</text></g>
+<text x="219" y="192" fill="#fff5da">下の層　約3万5千年前</text></g></svg>
