@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250">
+  <rect width="500" height="250" rx="18" fill="#faf0dd"/>
+  <path d="M21 113q74-30 119 1 40 29 83 12v19q-50 19-90-11-43-29-112 0z" fill="#89bbc0"/>
+  <rect x="266" y="40" width="200" height="149" rx="11" fill="#ddd0ac" stroke="#9f8968" stroke-width="4"/>
+  <path d="M219 134h116" fill="none" stroke="#629ca3" stroke-width="10"/>
+  <path d="M310 124l15 10-15 10" fill="none" stroke="#4d7979" stroke-width="4"/>
+  <rect x="329" y="97" width="117" height="73" rx="7" fill="#9ec9cc" stroke="#84998c" stroke-width="4"/>
+  <g fill="#403027" font-family="sans-serif" font-size="19" font-weight="700">
+    <text x="35" y="88">雨の季節の川</text><text x="272" y="65">町</text>
+    <text x="345" y="140">貯水池</text><text x="194" y="218">溝で水を運ぶ</text>
+  </g>
+</svg>

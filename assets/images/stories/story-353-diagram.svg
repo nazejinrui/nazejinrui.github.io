@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250">
+  <rect width="500" height="250" rx="18" fill="#faf0dd"/>
+  <path d="M34 115q41-62 129 0l47-28v56l-47-28q-88 61-129 0z" fill="#9ebdb3"/>
+  <circle cx="69" cy="108" r="5" fill="#40574d"/>
+  <path d="M231 113h54m-13-9 13 9-13 9" fill="none" stroke="#86694c" stroke-width="4"/>
+  <circle cx="377" cy="108" r="65" fill="#e6d2aa" stroke="#718e86" stroke-width="5"/>
+  <path d="M423 153l31 31" stroke="#718e86" stroke-width="11" stroke-linecap="round"/>
+  <path d="M340 84q38-27 74 2-5 42-26 69-5 10-10-1-18-35-38-70z" fill="#fff8e7" stroke="#9f7755" stroke-width="4"/>
+  <path d="M344 85q35-22 66 2" fill="none" stroke="#bd724e" stroke-width="6"/>
+  <g fill="#403027" font-family="sans-serif" font-size="19" font-weight="700">
+    <text x="54" y="209">淡水魚</text><text x="295" y="209">歯の表面を調べる</text>
+  </g>
+</svg>

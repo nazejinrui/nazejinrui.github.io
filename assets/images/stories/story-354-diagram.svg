@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250">
+  <rect width="500" height="250" rx="18" fill="#faf0dd"/>
+  <path d="M25 173h450v39H25z" fill="#d6b997"/>
+  <path d="M61 119h299v14H61z" fill="#9a7957"/>
+  <path d="M91 133h32l6 40H83zm113 0h32l8 40h-47zm104 0h31l8 40h-46z" fill="#a09a86"/>
+  <path d="M112 117q38-72 76 0zm71 0q39-90 78 0z" fill="#d4ad71"/>
+  <path d="M143 153h46m-10-7 10 7-10 7m70-7h41m-10-7 10 7-10 7" stroke="#638b90" stroke-width="3" fill="none"/>
+  <g fill="#403027" font-family="sans-serif" font-size="19" font-weight="700"><text x="161" y="57">穀物</text><text x="368" y="132">床</text><text x="150" y="233">床の下に空気が通る</text></g>
+</svg>

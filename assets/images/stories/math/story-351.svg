@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250">
+  <rect width="500" height="250" rx="18" fill="#faf0dd"/>
+  <g font-family="sans-serif" font-size="19" font-weight="700" fill="#403027">
+    <circle cx="69" cy="82" r="34" fill="#91b8bd"/><circle cx="69" cy="82" r="4"/>
+    <path d="M69 82h320" stroke="#8a725b" stroke-width="3" stroke-dasharray="5 5"/>
+    <circle cx="229" cy="82" r="10" fill="#a77154"/><circle cx="389" cy="82" r="10" fill="#a77154"/>
+    <text x="32" y="134">地球の中心</text><text x="183" y="55">距離 1倍</text><text x="343" y="55">距離 2倍</text>
+    <rect x="173" y="154" width="112" height="21" rx="4" fill="#77916d"/>
+    <rect x="375" y="154" width="28" height="21" rx="4" fill="#77916d"/>
+    <text x="170" y="208">引く力の基準</text><text x="347" y="208">力は4分の1</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250">
+  <rect width="500" height="250" rx="18" fill="#faf0dd"/>
+  <path d="M106 178V106l24 72Z" fill="#e6c39a" stroke="#916547" stroke-width="4"/>
+  <path d="M333 178V34l48 144Z" fill="#c7d5ad" stroke="#637c56" stroke-width="4"/>
+  <path d="M180 124h80m-12-9 12 9-12 9" fill="none" stroke="#795943" stroke-width="4"/>
+  <g fill="#403027" font-family="sans-serif" font-size="19" font-weight="700">
+    <text x="35" y="144">たて 3</text><text x="88" y="211">横 1</text>
+    <text x="261" y="111">たて 6</text><text x="326" y="211">横 2</text>
+    <text x="184" y="105">2倍</text>
+  </g>
+</svg>
