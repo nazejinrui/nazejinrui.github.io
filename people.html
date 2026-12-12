@@ -11,12 +11,26 @@
 <link rel="stylesheet" href="assets/css/map.css?v=4.9">
 <link rel="stylesheet" href="assets/css/guide-ui.css?v=1">
 <script src="assets/js/guide-ui.js?v=1" defer></script>
+<style>
+.people-search{margin-block:1rem .7rem}
+.people-search label{display:block;font-weight:700;margin-bottom:.3rem}
+.people-search-row{display:flex;gap:.45rem;align-items:stretch}
+.people-search-row input,.people-search-row button{min-height:44px;font:inherit;color:inherit;background:#fffaf2;border:1px solid #a6896e;border-radius:8px;padding:.5rem .65rem}
+.people-search-row input{min-width:0;flex:1}
+</style>
 </head>
 <body><main class="person-page">
 <nav class="person-nav" aria-label="サイト内リンク"><a href="./"><img src="assets/images/brand/nazejinrui-avatar.jpg" alt="" width="28" height="28">歴史マップ</a></nav>
 
 <header class="person-hero"><div><p class="person-eyebrow">人類の歴史マップ</p><h1>人物図鑑</h1><p>数のきまりや、紙に刷った本、遠くから届く声。どんな人がかかわっていたのか、見てみよう。</p></div><span class="person-symbol" aria-hidden="true">✦</span></header>
-<div id="directory-sort" hidden style="display:none">
+<div id="directory-sort" hidden>
+  <div class="people-search">
+    <label for="people-search">人物を探す</label>
+    <div class="people-search-row">
+      <input type="search" id="people-search" placeholder="名前や読み方で検索" autocomplete="off" maxlength="100">
+      <button type="button" id="people-clear" hidden>クリア</button>
+    </div>
+  </div>
   <label for="people-category"><strong>カテゴリ</strong></label>
   <select id="people-category" style="max-width:100%;font:inherit;color:inherit;background:#fffaf2;border:1px solid #b79b7b;border-radius:8px;padding:.45em .65em;margin:0 1em .5em .45em"><option value="all">すべて</option><option value="math">数学の歴史</option><option value="alcohol">酒の歴史</option><option value="tools">道具の歴史</option><option value="communication">文字・情報・通信の歴史</option><option value="culture">暮らし・文化</option><option value="society">政治・社会</option></select>
   <label for="people-order"><strong>並び順</strong></label>
@@ -124,27 +138,48 @@
   const select = document.getElementById('people-order');
   const category = document.getElementById('people-category');
   const count = document.getElementById('people-count');
+  const search = document.getElementById('people-search');
+  const clear = document.getElementById('people-clear');
   const directory = document.getElementById('people-directory');
   const oldest = Array.from(directory.children).sort((a, b) => Number(a.dataset.year) - Number(b.dataset.year));
   const newest = oldest.slice().reverse();
   const collator = new Intl.Collator('ja');
   const byName = oldest.slice().sort((a, b) => collator.compare(a.dataset.reading, b.dataset.reading));
   const variants = { oldest, newest, name: byName };
+  const normalize = text => text.normalize('NFKC').toLowerCase()
+    .replace(/[ァ-ヶ]/g, kana => String.fromCharCode(kana.charCodeAt(0) - 96))
+    .replace(/[\s・]+/g, '');
+  const searchIndex = new Map(oldest.map(row => [
+    row,
+    [row.querySelector('strong').textContent, row.dataset.reading, row.dataset.aliases || ''].map(normalize)
+  ]));
   function draw() {
     const filter = category.value;
+    const query = normalize(search.value);
     const found = (variants[select.value] || oldest).filter(row =>
-      filter === 'all' || row.dataset.categories.split(' ').includes(filter)
+      (filter === 'all' || row.dataset.categories.split(' ').includes(filter)) &&
+      (!query || searchIndex.get(row).some(name => name.includes(query)))
     );
     directory.replaceChildren(...found);
-    count.textContent = found.length ? found.length + '人' : 'このカテゴリの人物はまだいません。';
+    clear.hidden = !search.value;
+    count.textContent = found.length ? found.length + '人' :
+      query ? '該当する人物が見つかりません。' : 'このカテゴリの人物はまだいません。';
   }
   select.value = 'oldest';
   category.value = 'all';
   select.addEventListener('change', draw);
   category.addEventListener('change', draw);
+  search.addEventListener('input', event => {
+    if (!event.isComposing) draw();
+  });
+  search.addEventListener('compositionend', draw);
+  clear.addEventListener('click', () => {
+    search.value = '';
+    draw();
+    search.focus();
+  });
   draw();
   controls.hidden = false;
-  controls.style.display = '';
 })();
 </script>
 </body></html>
