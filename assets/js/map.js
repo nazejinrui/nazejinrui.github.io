@@ -301,7 +301,7 @@ function drawControls(){
   }
   const isStandard=state.timeline==="standard",isJapan=state.timeline==="japan";
   for(const b of document.querySelectorAll("[data-timeline]"))b.setAttribute("aria-pressed",String(b.dataset.timeline===state.timeline));
-  $("japan-only").setAttribute("aria-pressed",String(state.japanOnly));
+  $("japan-only").setAttribute("aria-checked",String(state.japanOnly));
   $("timeline-note").hidden=isStandard;
   $("timeline-note").textContent=isJapan?(state.japanOnly?"日本の時代の区切りは目安です。":"世界の話も、同じ年代の日本の時代に並べています。区切りの年は目安です。"):"石器・金属器の時代は地域によって異なります。年はこのマップの目安です。";
   const jump=$("timeline-jump");
@@ -486,6 +486,9 @@ function storyRoute(entry,id){
   for(const story of stories){
     const item=el("li");
     const step=bt(title(story),()=>openStory(story.id),"pill");
+    if(stories.length>12 && story.era){
+      step.replaceChildren(el("span",story.era,"story-route-era"),el("span",title(story),"story-route-title"));
+    }
     if(story.id===id)step.setAttribute("aria-current","step");
     item.append(step);list.append(item);
   }
