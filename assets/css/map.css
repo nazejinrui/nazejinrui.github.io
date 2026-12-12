@@ -61,10 +61,13 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 
 /* A gesture starting on the map pans the map, not the page. */
 #viewport{touch-action:none;overscroll-behavior:contain}
+.zoom-controls button:disabled{opacity:.45;cursor:default}
 .touch-tip{display:none}
+.map-pinch-tip{display:none;margin:0;padding:.45rem .75rem;font-size:.8rem;color:var(--sub);border-bottom:1px solid var(--stroke)}
 @media(any-pointer:coarse){
  html{overscroll-behavior-y:none}
  .touch-tip{display:inline}
+ .map-pinch-tip{display:block}
 }
 
 

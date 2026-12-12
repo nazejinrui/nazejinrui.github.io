@@ -143,14 +143,29 @@ function buildGraph(graphStories){
     const title=svg("title");title.textContent=n.title+"｜"+n.era;
     const hit=svg("circle",{class:"hit",r:14}), halo=svg("circle",{class:"halo",r:11}), dot=svg("circle",{class:"point",r:6});
     const t=svg("text",{class:"node-label",x:11,y:4,"aria-hidden":"true"});t.textContent=n.title;
-    node.style.setProperty("--tone",color(n));node.append(title,halo,dot,t,hit);
+    const leader=svg("path",{fill:"none",stroke:"#907d6b","stroke-width":1,"pointer-events":"none","aria-hidden":"true"});
+    node.style.setProperty("--tone",color(n));node.append(title,leader,halo,dot,t,hit);
     node.addEventListener("click",ev=>{if(!suppressClick)openStory(n.id);ev.stopPropagation()});
     node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openStory(n.id)}});
-    nodes.append(node);return {n,node,hit,halo,dot,t};
+    nodes.append(node);return {n,node,hit,halo,dot,t,leader};
   });
   art=points;
 }
 const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
+const MIN_ZOOM=.7, MAX_ZOOM=9;
+let labelMeasure;
+
+function fitStoryLabel(title, width){
+  if(labelMeasure.measureText(title).width<=width)return title;
+  const characters=Array.from(title);
+  let low=0, high=characters.length;
+  while(high-low>1){
+    const mid=Math.floor((low+high)/2);
+    if(labelMeasure.measureText(characters.slice(0,mid).join("")+"…").width<=width)low=mid;
+    else high=mid;
+  }
+  return low>=4?characters.slice(0,low).join("")+"…":"";
+}
 const sx=x=>w*(.5+(x-view.x)*view.k);
 const sy=y=>h*(.5+(y-view.y)*view.ky);
 function fitHeading(node,label,x,width,base){
@@ -167,6 +182,9 @@ function fitHeading(node,label,x,width,base){
 function draw(){
   const active=state.id, nearby=new Set(active?links(active).map(e=>neighbor(e,active)):[]);
   const mobile=w<660;
+  const narrowLabel=matchMedia("(max-width:680px)").matches;
+  $("zoom-out").disabled=view.k<=MIN_ZOOM+.001;
+  $("zoom-in").disabled=view.k>=MAX_ZOOM-.001;
   const periodHasMatches=hasFilter()?new Set(matchingStories().map(n=>periodIndex(n))):null;
   for(const b of bands){
     const x=sx(b.start),z=sx(b.start+b.width),left=Math.max(x,2),right=Math.min(z,w-2),available=right-left-4,mid=(left+right)*.5;
@@ -197,7 +215,8 @@ function draw(){
       a.setAttribute("class","arrow "+classes+(hidden?" era-excluded":""));a.setAttribute("d","M"+tx+" "+ty+" L"+(bx-3*ay)+" "+(by+3*ax)+" L"+(bx+3*ay)+" "+(by-3*ax)+" Z");
     }
   }
-  const placements=[];
+  const placements=[], visiblePoints=[];
+  const featuredIds=new Set(model.featured.map(entry=>entry.id));
   for(const p of art){
     const {n,node,dot,hit,t}=p, selected=n.id===active, direct=nearby.has(n.id);
     const x=sx(n.x),y=sy(n.y),visible=x>6&&x<w-6&&y>54&&y<h-7;
@@ -206,19 +225,52 @@ function draw(){
     node.setAttribute("class",["node",selected?"selected":active&&!direct?"dim":"",!selected&&!direct&&!matches(n)?"filtered":"",visible?"":"offscreen",excluded?"era-excluded":""].join(" "));
     node.setAttribute("aria-pressed",String(selected));node.setAttribute("tabindex",visible&&!excluded?"0":"-1");
     dot.setAttribute("r",selected?"7.5":mobile?"4.4":"5.7");hit.setAttribute("r",mobile?"12":"15");
-    t.classList.add("omit");
-    // Selected and connected labels win, but every node dot is still drawn.
-    if(visible&&!excluded&&(selected||matches(n)||direct)){
-      const width=Math.min(mobile?139:210,n.title.length*(selected?(mobile?12:13):(mobile?9.5:11.4))+8),left=x+13+width>w-4;
-      const rect={l:left?x-12-width:x+12,r:left?x-12:x+12+width,u:y-10,b:y+10};
-      placements.push({p,x,y,width,left,rect,rank:selected?100:direct?80:model.featured.some(f=>f.id===n.id)?30:10});
+    t.classList.add("omit");p.leader.setAttribute("d","");
+    if(!visible||excluded)continue;
+    visiblePoints.push({x,y,r: selected?10:8});
+    if(selected||matches(n)||direct){
+      placements.push({p,x,y,selected,rank:selected?100:direct?80:featuredIds.has(n.id)?30:10});
     }
   }
   const used=[];
-  for(const {p,left,rect,rank} of placements.sort((a,b)=>b.rank-a.rank)){
-    if(rank!==100&&(rect.l<4||rect.r>w-4||used.some(r=>rect.l<r.r+4&&rect.r>r.l-4&&rect.u<r.b&&rect.b>r.u)))continue;
-    p.t.setAttribute("x",left?"-12":"12");p.t.setAttribute("text-anchor",left?"end":"start");
-    p.t.classList.remove("omit");used.push(rect);
+  labelMeasure??=document.createElement("canvas").getContext("2d");
+  if(!labelMeasure)return;
+  const fontFamily=getComputedStyle(g).fontFamily;
+  for(const {p,x,y,selected} of placements.sort((a,b)=>b.rank-a.rank)){
+    const fontSize=selected?(narrowLabel?13:14):(narrowLabel?11:12);
+    labelMeasure.font="750 "+fontSize+"px "+fontFamily;
+    for(const offset of [0,-17,17,-29,29]){
+      const top=y+offset-fontSize, bottom=y+offset+7;
+      if(top<52||bottom>h-2)continue;
+      const start=x+12, end=x-12;
+      let right=w-4, left=4;
+      // Leave room around every visible marker and every label already placed.
+      for(const point of visiblePoints){
+        if(point.y+point.r<=top||point.y-point.r>=bottom)continue;
+        if(point.x+point.r>start)right=Math.min(right,point.x-point.r);
+        if(point.x-point.r<end)left=Math.max(left,point.x+point.r);
+      }
+      for(const rect of used){
+        if(rect.b+2<=top||rect.u-2>=bottom)continue;
+        if(rect.r+4>start)right=Math.min(right,rect.l-4);
+        if(rect.l-4<end)left=Math.max(left,rect.r+4);
+      }
+      const useLeft=end-left>right-start;
+      const available=Math.min(mobile?176:260,(useLeft?end-left:right-start)-4);
+      if(available<36)continue;
+      const label=fitStoryLabel(p.n.title,available);
+      if(!label)continue;
+      const width=labelMeasure.measureText(label).width+4;
+      p.t.textContent=label;
+      const direction=useLeft?-1:1;
+      p.t.setAttribute("x",direction*12);
+      p.t.setAttribute("y",offset+4);
+      if(offset)p.leader.setAttribute("d","M"+(direction*4)+" 0 L"+(direction*10)+" "+offset);
+      p.t.setAttribute("text-anchor",useLeft?"end":"start");
+      p.t.classList.remove("omit");
+      used.push({l:useLeft?end-width:start,r:useLeft?end:start+width,u:top,b:bottom});
+      break;
+    }
   }
 }
 function animate(x,y,k,motion=true,ky=k){
@@ -636,7 +688,7 @@ function measure(){
   g.setAttribute("viewBox","0 0 "+w+" "+h);draw();
 }
 function setZoom(mult){
-  const k=clamp(view.k*mult,.7,4.5),ky=clamp(view.ky*k/view.k,.7,4.5);
+  const k=clamp(view.k*mult,MIN_ZOOM,MAX_ZOOM),ky=clamp(view.ky*k/view.k,MIN_ZOOM,MAX_ZOOM);
   activeBand=null;
   if(current()&&scopeMatches(current()))animate(current().x,current().y,k);
   else animate(view.x,view.y,k,true,ky);
@@ -651,8 +703,8 @@ function bindPinch(surface, camera, redraw, halt){
   }
   function zoom(base,k,px=base.px,py=base.py){
     if(!Number.isFinite(k)||k<=0)return;
-    k=clamp(k,.7,4.5);
-    const ky=clamp(base.ky*k/base.k,.7,4.5);
+    k=clamp(k,MIN_ZOOM,MAX_ZOOM);
+    const ky=clamp(base.ky*k/base.k,MIN_ZOOM,MAX_ZOOM);
     Object.assign(camera,{k,ky,x:base.wx-(px-.5)/k,y:base.wy-(py-.5)/ky});redraw();
   }
   // Chromium/Firefox on macOS represent a trackpad pinch as a Ctrl-modified wheel event.
@@ -703,7 +755,8 @@ function setInput(){
   bindPinch(d,view,draw,()=>{
     activeBand=null;cancelAnimationFrame(frame);frame=0;
     if(drag&&d.hasPointerCapture(drag.id))d.releasePointerCapture(drag.id);
-    if(drag){drag=null;suppressClick=true;d.classList.remove("dragging")}
+    suppressClick=true;
+    if(drag){drag=null;d.classList.remove("dragging")}
   });
   const search=$("story-search");
   search.disabled=false;

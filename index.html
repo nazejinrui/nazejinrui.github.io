@@ -8,10 +8,10 @@
 <title>人類の歴史マップ | なぜ人類</title>
 <link rel="canonical" href="https://nazejinrui.github.io/">
 <link rel="icon" href="assets/images/brand/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/map.css?v=4.19">
+<link rel="stylesheet" href="assets/css/map.css?v=4.21">
 <link rel="stylesheet" href="assets/css/guide-ui.css?v=1">
 <script src="assets/js/guide-ui.js?v=1" defer></script>
-<script src="assets/js/map.js?v=6.46-search-top" defer></script>
+<script src="assets/js/map.js?v=6.48-search-top" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
@@ -67,7 +67,8 @@
       <span id="timeline-note" class="era-note" hidden></span>
     </div>
     <p id="load-status" role="status">話を読み込んでいます…</p>
-    <div id="viewport" tabindex="-1" aria-label="人類の歴史マップ" hidden>
+    <p id="map-pinch-tip" class="map-pinch-tip">地図の上で指を2本広げると拡大、近づけると縮小できます。</p>
+    <div id="viewport" tabindex="-1" aria-label="人類の歴史マップ" aria-describedby="map-pinch-tip" hidden>
       <svg id="graph" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="年代と話のつながり"></svg>
     </div>
     <div class="legend"><span class="reading">昔 ⟶ 今</span><span><i class="dotted"></i>共通点</span><span><i></i>影響・伝播</span><span class="scale-note">年代名を押すと拡大。ピンチでも拡大・縮小。年代の区切りはこの図での目安。間隔は年数に比例しません。</span><span class="touch-tip">ページを動かすときは地図の外をスワイプ。</span></div>
