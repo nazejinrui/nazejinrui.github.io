@@ -132,3 +132,14 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .route-steps{display:flex;flex-wrap:wrap;gap:5px;margin:0;padding:0;list-style:none}
 .route-steps .pill{white-space:normal;text-align:left}
 .route-steps [aria-current=step]{border-color:var(--accent);color:#15564d;background:var(--accent-bg)}
+
+.story-route-toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-width:360px;margin:10px 0 0}
+.story-route-toolbar>.pill{min-height:44px;padding-inline:4px;white-space:nowrap}
+.story-route-toolbar>.pill:disabled{opacity:.45;cursor:default}
+.story-route-dialog{box-sizing:border-box;width:min(560px,calc(100% - 24px));max-height:min(80dvh,640px);padding:0;overflow:hidden;border:1px solid #dfcbb4;border-radius:18px;background:#fffaf0;color:inherit}
+.story-route-dialog[open]{display:flex;flex-direction:column}
+.story-route-dialog::backdrop{background:#30251980}
+.story-route-dialog-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid #dfcbb4}
+.story-route-dialog-header h3{margin:0}
+.story-route-dialog .route-steps{display:grid;overflow:auto;overscroll-behavior:contain;padding:12px 16px}
+.story-route-dialog .route-steps button{width:100%}

@@ -475,7 +475,6 @@ function storyDiagram(spec){
   fig.append(diagramHeading(spec.title,spec.note),img,el("figcaption",spec.caption));
   return fig;
 }
-const expandedStoryRoutes=new Set();
 function storyRoute(entry,id){
   const heading=el("h3",entry.label);
   heading.id="story-route-heading-"+entry.id;
@@ -496,18 +495,29 @@ function storyRoute(entry,id){
     return nav;
   }
   const index=stories.findIndex(story=>story.id===id);
-  const neighbors=el("div",undefined,"route-steps");
-  for(const [label,story] of [["前の話",stories[index-1]],["次の話",stories[index+1]]]){
-    if(story)neighbors.append(bt(label+"："+title(story),()=>openStory(story.id),"pill"));
-  }
-  const details=el("details");
-  details.open=expandedStoryRoutes.has(entry.id);
-  details.addEventListener("toggle",()=>{
-    if(details.open)expandedStoryRoutes.add(entry.id);
-    else expandedStoryRoutes.delete(entry.id);
-  });
-  details.append(el("summary","年代順の全"+stories.length+"話"),list);
-  nav.append(neighbors,details);
+  nav.classList.add("story-route-toolbar");
+  const dialog=el("dialog",undefined,"story-route-dialog");
+  dialog.setAttribute("aria-labelledby",heading.id);
+  const close=bt("閉じる",()=>dialog.close(),"pill");
+  close.autofocus=true;
+  const header=el("div",undefined,"story-route-dialog-header");
+  header.append(heading,close);
+  dialog.append(header,list);
+  const all=bt("全"+stories.length+"話",()=>{
+    dialog.showModal();
+    list.querySelector('[aria-current="step"]')?.scrollIntoView({block:"nearest"});
+  },"pill");
+  all.setAttribute("aria-haspopup","dialog");
+  const neighbor=(label,story)=>{
+    const button=bt(label,()=>openStory(story.id),"pill");
+    button.disabled=!story;
+    if(story)button.title=title(story);
+    return button;
+  };
+  list.addEventListener("click",event=>{
+    if(event.target.closest("button"))dialog.close();
+  },{capture:true});
+  nav.append(neighbor("前の話",stories[index-1]),all,neighbor("次の話",stories[index+1]),dialog);
   return nav;
 }
 const summaryPersonLinks={
@@ -545,7 +555,10 @@ function drawDetails(n){
   const title=el("h2",n.title);title.id="story-title";title.tabIndex=-1;
   copy.append(tags,title,el("p",[n.era,n.place].filter(Boolean).join(" ・ "),"meta"));
   for(const entry of model.featured){
-    if(entry.showRoute&&entry.route?.includes(n.id))copy.append(storyRoute(entry,n.id));
+    if(!entry.showRoute||!entry.route?.includes(n.id))continue;
+    const route=storyRoute(entry,n.id);
+    if(route.classList.contains("story-route-toolbar"))actions.append(route);
+    else copy.append(route);
   }
   const picture=storyDiagram(n.diagram)||pictureFor(n.id);if(picture)copy.append(picture);
   if(n.id===49)copy.append(HistoryGuide.link({href:"galois-root-symmetry.html",kind:"math",title:"ガロアの発見を図でくわしく見る",description:"三角形と、解どうしの入れ替えを比べる"}));
