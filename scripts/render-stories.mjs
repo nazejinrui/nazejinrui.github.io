@@ -133,7 +133,13 @@ function render(story) {
         <h2 id="related-stories">なぜつながる？</h2>
         ${relatedSections}
       </nav>` : ""}
-      ${sources}
+      ${sources}${story.id === 98 ? "\n      " + card({
+        kind: "try",
+        title: "リンクを押すと、ブラウザーはサーバーのどの入口に行く？",
+        description: "IT図鑑の無料図解で見る",
+        href: "https://free.itzukan.com/materials/network/port-number/?utm_source=nazejinrui&utm_medium=referral&utm_campaign=history_to_it&utm_content=story_98",
+        external: true,
+      }) : ""}
     </div>
   </article>`);
 }
