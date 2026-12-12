@@ -151,7 +151,14 @@
           "url": "https://doi.org/10.1073/pnas.0407921102"
         }
       ],
-      "stonePeriod": "neolithic"
+      "stonePeriod": "neolithic",
+      "diagram": {
+        "src": "assets/images/stories/story-7-diagram.svg",
+        "title": "土器の内側に、飲み物の手がかり",
+        "alt": "賈湖の土器の内側から採った付着物を調べ、米・蜂蜜・果実の手がかりを得た図。",
+        "caption": "器が空でも、内側に残った成分からどんな飲み物が入っていたかを推定できる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 8,
@@ -168,7 +175,14 @@
           "instagramUrl": "https://www.instagram.com/reel/DeabYLdFcWl/",
           "label": "なぜ人類：シュメール人はビールをストローで飲んだ"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-8-diagram.svg",
+        "title": "ビールを配った記録が、粘土板に残る",
+        "alt": "ビールを入れた器と、労働者に何を配ったかを記録する粘土板を示す図。",
+        "caption": "メソポタミアには、働いた人に配ったビールを粘土板に記録した例がある。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 9,
@@ -185,7 +199,14 @@
           "youtubeId": "twpDECf45uY",
           "label": "古代のワインと地中海世界"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-9-diagram.svg",
+        "title": "ワインを壺に入れ、海を渡って運ぶ",
+        "alt": "細長い運搬用の壺と、壺を積んで地中海を渡る船の模式図。",
+        "caption": "地中海のワイン交易では、ワインを入れた壺が船で運ばれた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 10,
@@ -196,7 +217,14 @@
       "categories": [
         "alcohol",
         "tools"
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-10-diagram.svg",
+        "title": "蒸気を冷やすと、しずくになる",
+        "alt": "液体から出た蒸気が、冷やされてしずくに戻る流れを三段階で示した図。",
+        "caption": "蒸留は、出てきた蒸気を冷やして液体として集めるしくみだ。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 11,
@@ -206,7 +234,14 @@
       "summary": "蒸留酒は当初、薬として広まった。各地の素材と結びついて、ワインからはブランデー、穀物からはウイスキーのように、その土地の蒸留酒が生まれていく。",
       "categories": [
         "alcohol"
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-11-diagram.svg",
+        "title": "材料によって、各地の蒸留酒が生まれた",
+        "alt": "ワインからブランデー、穀物からウイスキーにつながる二つの例。",
+        "caption": "各地の材料に蒸留が結びつき、ワインからはブランデー、穀物からはウイスキーが作られた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 12,
@@ -218,7 +253,14 @@
         "travel",
         "alcohol",
         "society"
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-12-diagram.svg",
+        "title": "糖蜜とラム酒の交易は、奴隷貿易と結びついた",
+        "alt": "カリブ海の糖蜜がニューイングランドに運ばれる流れと、強制的に連れてこられた人々の流れを示す図。",
+        "caption": "糖蜜やラム酒の交易は、アフリカから人々を強制的に連れてきて働かせた奴隷貿易と結びついていた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 13,
@@ -229,7 +271,14 @@
       "categories": [
         "society",
         "alcohol"
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-13-diagram.svg",
+        "title": "憲法の修正で禁じ、別の修正で廃止した",
+        "alt": "憲法修正第18条が施行された1920年と、第21条で廃止された1933年を示す年表。",
+        "caption": "米国の禁酒法は1920年に施行され、1933年に憲法修正第21条によって廃止された。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 14,
@@ -251,7 +300,14 @@
           "youtubeId": "sLChbwreqTw",
           "label": "なぜ人類の補足動画"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-14-diagram.svg",
+        "title": "酵母が糖を使うと発酵が進む",
+        "alt": "酵母と糖から、発酵でアルコールと二酸化炭素が生じる流れを描いた図。",
+        "caption": "パストゥールは、酵母がアルコール発酵に関わっていることを示した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 15,
@@ -270,7 +326,14 @@
           "instagramUrl": "https://www.instagram.com/reel/DfqYsvPEdD3/",
           "label": "なぜ人類：ボストンの糖蜜タンク事故"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-15-diagram.svg",
+        "title": "タンクが壊れ、糖蜜が通りへ流れ出た",
+        "alt": "タンクの割れ目から糖蜜が流れ、ボストンの通りの家に迫る図。",
+        "caption": "1919年、ボストンの糖蜜タンクが壊れ、流れ出た糖蜜が周辺の通りを襲った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 16,
@@ -312,7 +375,14 @@
         "culture",
         "tools"
       ],
-      "post": true
+      "post": true,
+      "diagram": {
+        "src": "assets/images/stories/story-17-diagram.svg",
+        "title": "布の中央にガーゼを先につけておく",
+        "alt": "粘着する帯の真ん中にガーゼをつけ、傷に当てる部分と肌に貼る部分を示す図。",
+        "caption": "粘着する帯にガーゼをあらかじめつけて、小さな傷に自分で貼りやすくした。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 18,
@@ -495,7 +565,14 @@
           "instagramUrl": "https://www.instagram.com/reel/DYRxspyP3Pi/",
           "label": "なぜ人類：石を削って道具を作る"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-23-diagram.svg",
+        "title": "石の道具と、骨に残った切り跡",
+        "alt": "割って作った石の道具と、表面に細い切り跡が付いた動物の骨を並べた図。",
+        "caption": "ケニアの遺跡で、石の道具と切り跡が残る動物の骨が見つかった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 24,
@@ -6090,7 +6167,14 @@
           "label": "文部科学省：近代教育制度の創始",
           "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318227.htm"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-211-diagram.svg",
+        "title": "地域を分け、小学校を置く計画",
+        "alt": "三つの地域にそれぞれ一つずつ小学校を置く姿を描いた図。",
+        "caption": "学制は各地を学校の受け持ち区域に分け、小学校で学べるようにする計画だった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 212,
@@ -6112,7 +6196,14 @@
           "label": "内閣府：過去の災害に学ぶ 関東大震災",
           "url": "https://www.bousai.go.jp/kohou/kouhoubousai/h21/05/past.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-212-diagram.svg",
+        "title": "地震の後、町に火が広がる",
+        "alt": "揺れで倒れた家と、風に乗って広がる火を順に描いた図。",
+        "caption": "関東大震災では、揺れの後に起きた火災が東京や横浜で広がった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 213,
@@ -6134,7 +6225,14 @@
           "label": "国立国会図書館：憲法の施行",
           "url": "https://www.ndl.go.jp/constitution/gaisetsu/05gaisetsu.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-213-diagram.svg",
+        "title": "憲法を発表した日と、効力を持った日",
+        "alt": "二枚のカレンダーに公布の日付と施行の日付を示した図。",
+        "caption": "日本国憲法は1946年11月3日に正式に発表され、1947年5月3日に効力を持った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 214,
@@ -6157,7 +6255,14 @@
           "label": "東京都立図書館：新幹線のはじまり",
           "url": "https://www.library.metro.tokyo.lg.jp/search/research_guide/olympic_paralympic/1964_to_2020/q1/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-214-diagram.svg",
+        "title": "東京から新大阪へ、「ひかり」の時間",
+        "alt": "開業時の4時間と翌年の3時間10分を同じ目盛りで示す棒の図。",
+        "caption": "東海道新幹線の「ひかり」は開業時に東京と新大阪を4時間で結び、翌年には3時間10分に縮まった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 215,
@@ -6273,7 +6378,14 @@
           "label": "郵政博物館：郵便の創業",
           "url": "https://www.postalmuseum.jp/publication/description/0329_Yu_Maejima_Panf.pdf"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-218-diagram.svg",
+        "title": "切手を貼った手紙が街道を進む",
+        "alt": "切手を貼った封筒と、東京から宿場を経て京都・大阪へ運ぶ順序を表した図。",
+        "caption": "明治の郵便は切手で料金を先に払い、東海道に沿って手紙を届けた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 219,
@@ -6300,7 +6412,14 @@
           "label": "港区観光協会：NHK放送博物館で「放送100年」の歴史を紐解く",
           "url": "https://visit-minato-city.tokyo/ja-jp/articles/597"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-219-diagram.svg",
+        "title": "一つの放送局から、大勢のラジオへ",
+        "alt": "一つの放送局から出た電波を、離れた三つのラジオが受け取る図。",
+        "caption": "ラジオ放送では、同じ電波を受け取った人たちが離れた場所でも同じ番組を聞ける。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 220,
@@ -6326,7 +6445,14 @@
           "label": "防災情報のページ：防災ボランティア",
           "url": "https://www.bousai.go.jp/kohou/kouhoubousai/h22/01/special_01.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-220-diagram.svg",
+        "title": "各地から届いた支援を、避難所で配る",
+        "alt": "届いた物資を仕分け、食事を作り、避難した人に届ける支援の図。",
+        "caption": "阪神・淡路大震災では、各地のボランティアが物資の仕分けや食事の配布を行った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 221,
@@ -6473,7 +6599,14 @@
           "label": "名古屋大学医学部史料室：解体新書",
           "url": "https://www.med.nagoya-u.ac.jp/medlib/history/contents.html?id=1774kaitai&page=detail"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-225-diagram.svg",
+        "title": "人体の図が載った本を日本語に",
+        "alt": "オランダ語の解剖書から、文章と人体の図を載せた日本語の解体新書につながる図。",
+        "caption": "オランダ語版の解剖書を訳し、1774年に図と文章で人体を説明する『解体新書』を出版した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 226,
@@ -6504,7 +6637,14 @@
           "label": "農林水産省：富岡製糸場を描いた錦絵",
           "url": "https://www.maff.go.jp/j/meiji150/you/04.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-226-diagram.svg",
+        "title": "繭から糸を引き、技術を各地へ",
+        "alt": "繭から糸を引いて巻き取る様子と、工女たちが地元に技術を持ち帰る図。",
+        "caption": "富岡製糸場では繭から生糸をつくり、そこで学んだ技術は各地に広がった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 227,
@@ -6531,7 +6671,14 @@
           "label": "ジャパンサーチ：鈴木春信",
           "url": "https://jpsearch.go.jp/gallery/ndl-Pm670ra6BjP"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-227-diagram.svg",
+        "title": "色ごとの版を重ねて一枚にする",
+        "alt": "一つの紙に青と赤の形を別々の版で重ね、花の絵になる図。",
+        "caption": "錦絵では色ごとの版で同じ紙に順に刷り、多くの色を一枚に重ねた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 228,
@@ -6549,7 +6696,14 @@
           "label": "国立公文書館：廃藩置県が断行される",
           "url": "https://www.archives.go.jp/ayumi/kobetsu/m04_1871_04.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-228-diagram.svg",
+        "title": "藩から、府・県へ",
+        "alt": "以前は藩知事が治め、廃藩置県の後は政府が任命した知事などが府や県を治める図。",
+        "caption": "廃藩置県で藩は廃止され、政府が任命した知事などが府や県を治めた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 229,
@@ -6571,7 +6725,14 @@
           "label": "環境省：水俣病のこれまでの経緯",
           "url": "https://www.env.go.jp/content/000284505.pdf"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-229-diagram.svg",
+        "title": "工場の排水から、海の生き物と人へ",
+        "alt": "工場の排水に含まれるメチル水銀が海に入り、魚や貝を食べた人に届く流れを示す図。",
+        "caption": "海に流れたメチル水銀は魚や貝にたまり、それを多く食べた住民に水俣病が起きた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 230,
@@ -6722,7 +6883,14 @@
           "label": "日本取引所グループ：堂島米市場",
           "url": "https://www.jpx.co.jp/dojima/ja/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-234-diagram.svg",
+        "title": "お米を受け取るしるしと、取引の約束",
+        "alt": "米俵のある蔵、蔵で米を受け取れる米切手、別の取引を記録する帳面を並べた図。",
+        "caption": "堂島では米切手を売買し、米をその場で受け渡さず帳面に記す取引もあった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 235,
@@ -6745,7 +6913,14 @@
           "label": "JAXA：カプセル内の微粒子の起源",
           "url": "https://www.jaxa.jp/press/2010/11/20101116_hayabusa_j.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-235-diagram.svg",
+        "title": "小惑星の粒を持ち帰り、地上で調べる",
+        "alt": "イトカワの表面の粒が、帰還カプセルで地球に運ばれ、地上で調べられる図。",
+        "caption": "はやぶさが持ち帰ったカプセルから、イトカワ由来の粒が見つかった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 236,
@@ -6768,7 +6943,14 @@
           "label": "江戸東京博物館：盛り場・両国",
           "url": "https://edo-tokyo-museum.or.jp/s-exhibition/ryogoku/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-236-diagram.svg",
+        "title": "家並みの間に、建物のない場所",
+        "alt": "江戸の復興で家と家の間に広い空き地を設けたことを示す図。",
+        "caption": "火除地は地面を広く空けて、火が次の家へ移りにくくし、人の逃げ場にもなった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 237,
@@ -6786,7 +6968,14 @@
           "label": "国立公文書館：公議所設置の布告",
           "url": "https://www.archives.go.jp/exhibition/digital/henbou/contents/06.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-237-diagram.svg",
+        "title": "話し合う方針を書き、会議の場を設ける",
+        "alt": "五箇条の御誓文を示す紙と、公議所の会議を表す机と人を並べた図。",
+        "caption": "明治の新政府は会議で話し合う方針を示し、その年に公議所を開くと知らせた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 238,
@@ -6812,7 +7001,14 @@
           "label": "内閣府男女共同参画局：女性参政権行使70年",
           "url": "https://www.gender.go.jp/policy/sanseiken70/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-238-diagram.svg",
+        "title": "女性が投票し、議員に選ばれた",
+        "alt": "投票箱に票を入れる人と、議席を示す丸を並べた図。",
+        "caption": "1946年の総選挙で約1380万人の女性が投票し、女性議員39人が当選した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 239,
@@ -6894,7 +7090,14 @@
           "label": "広島市：住民投票と特別法制定",
           "url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1003068/1027532/1033213/1033218.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-241-diagram.svg",
+        "title": "中島地区に、追悼と記憶を伝える公園",
+        "alt": "戦前に家が並んだ中島地区と、戦後に記念公園が造られた同じ地区を並べた図。",
+        "caption": "原爆で焼けた広島の中島地区には、犠牲者を追悼し、記憶を伝える公園が造られた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 242,
@@ -6948,7 +7151,14 @@
           "label": "松浦武四郎記念館：明治維新に開拓判官を務める",
           "url": "https://www.city.matsusaka.mie.jp/site/takesiro/hangan.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-243-diagram.svg",
+        "title": "地名を変え、地域の区分も決める",
+        "alt": "蝦夷地から北海道への改称と、新たに国・郡に区分されたことを示す図。",
+        "caption": "明治政府は1869年に行政上の名称を北海道に改め、地域を国と郡に分けた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 244,
@@ -7064,7 +7274,14 @@
           "label": "キリン歴史ミュージアム：肉食の流行と牛鍋屋",
           "url": "https://museum.kirinholdings.com/history/theme/b14_02c.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-247-diagram.svg",
+        "title": "牛鍋屋で、新しい食べ方を話し合う",
+        "alt": "牛鍋を囲む客と、店の会話を描いた『安愚楽鍋』を並べた図。",
+        "caption": "牛鍋屋でのさまざまな客の会話を、仮名垣魯文が『安愚楽鍋』に描いた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 248,
@@ -7087,7 +7304,14 @@
           "label": "沖縄県：美ら島沖縄 復帰と730",
           "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/014/714/1_3.pdf#page=6"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-248-diagram.svg",
+        "title": "同じ進行方向でも、走る側が入れ替わる",
+        "alt": "道路を上から見た二つの図で、上向きの矢印が右の車線から左の車線へ移る様子を示す。",
+        "caption": "沖縄では1978年7月30日に、車の右側通行が左側通行に切り替わった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 249,
@@ -7143,7 +7367,14 @@
           "label": "国立国会図書館：明治国家の展開",
           "url": "https://www.ndl.go.jp/modern/cha2/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-250-diagram.svg",
+        "title": "帝国議会には二つの院があった",
+        "alt": "帝国議会の下に衆議院と貴族院があり、法律や予算の案を審議した図。",
+        "caption": "大日本帝国憲法が発表された翌年、衆議院と貴族院からなる帝国議会が開かれた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 251,
@@ -7165,7 +7396,14 @@
           "label": "国立公文書館：琉球藩を廃し沖縄県を設置する",
           "url": "https://www.archives.go.jp/ayumi/kobetsu/m12_1879_01.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-251-diagram.svg",
+        "title": "琉球王国から、政府による統治へ",
+        "alt": "琉球王国、琉球藩、沖縄県の順に統治の仕組みが変わったことを示す図。",
+        "caption": "明治政府は1872年に琉球藩を置き、1879年に藩を廃止して沖縄県を設置した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 252,
@@ -7188,7 +7426,14 @@
           "label": "ユネスコ世界遺産センター：屋久島",
           "url": "https://whc.unesco.org/ja/list/662/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-252-diagram.svg",
+        "title": "海辺から山へ登ると、森の姿が変わる",
+        "alt": "海のそばの森から、山のヤクスギが育つ森、高い場所へと移り変わる屋久島の断面図。",
+        "caption": "屋久島では海岸から山へ登ると植物が移り変わり、雨の多い山の森にはヤクスギが育つ。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 253,
@@ -7214,7 +7459,14 @@
           "label": "兵庫県立美術館：宝塚歌劇100年展",
           "url": "https://www.artm.pref.hyogo.jp/exhibition/t_1408/detail01.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-253-diagram.svg",
+        "title": "室内プールを、歌と踊りの舞台へ",
+        "alt": "室内プールを改装して劇場をつくり、少女たちが初公演を開いたことを示す図。",
+        "caption": "1914年の初公演は、温泉施設の室内プールを改装した劇場で開かれた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 254,
@@ -7238,7 +7490,14 @@
           "label": "国立公文書館：元号の典拠となった万葉集",
           "url": "https://www.archives.go.jp/naj_news/18/bimoji.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-254-diagram.svg",
+        "title": "昔の歌集にある二文字が、今の元号に",
+        "alt": "万葉集の梅の宴の序文にある令と和が、令和の元号に使われたことを示す図。",
+        "caption": "元号「令和」の二文字は、『万葉集』にある梅の宴の序文から選ばれた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 255,
@@ -7296,7 +7555,14 @@
           "label": "日本地下鉄協会：日本で最初の地下鉄",
           "url": "https://www.jametro.or.jp/tips/history/when-did-subway-start/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-256-diagram.svg",
+        "title": "上野と浅草を、地下の線路で結ぶ",
+        "alt": "地上の上野と浅草を地下に降りる通路でつなぎ、その間を電車が走る図。",
+        "caption": "1927年に開業した地下鉄は、上野と浅草の約2.2キロを結んだ。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 257,
@@ -7350,7 +7616,14 @@
           "label": "文化庁：伊能忠敬の全国測量に関する資料",
           "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00012089"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-258-diagram.svg",
+        "title": "海岸で測った場所をつないで地図に",
+        "alt": "海岸の測量点を順番につなぎ、海岸線を描く流れを示す図。",
+        "caption": "伊能忠敬の測量隊は現地で得た位置や距離の記録をつないで地図を作った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 259,
@@ -7411,7 +7684,14 @@
           "label": "文化庁：昭和の文化財 太陽の塔",
           "url": "https://www.bunka.go.jp/kindai/showa100th/10/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-260-diagram.svg",
+        "title": "太陽の塔の中に、生き物の展示",
+        "alt": "太陽の塔の中に入ると、生命の樹を中心に生き物の展示があったことを示す図。",
+        "caption": "1970年の大阪万博では、太陽の塔の中にも入ることができ、生命の樹を中心に生き物が展示された。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 261,
@@ -7459,7 +7739,14 @@
           "label": "NTTドコモ：iモードサービスの概要",
           "url": "https://www.docomo.ne.jp/corporate/technology/rd/technical_journal/bn/vol7_2/006.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-262-diagram.svg",
+        "title": "携帯電話で、ニュースを読みメールを送る",
+        "alt": "ボタン付きの携帯電話の画面と、外出先でも使えたニュースとメールを示す図。",
+        "caption": "iモードで、外出先の携帯電話からニュースを読んだりメールを送ったりできるようになった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 263,
@@ -7513,7 +7800,14 @@
           "label": "国立アイヌ民族博物館：基本展示室",
           "url": "https://ainu-upopoy.go.jp/museum/facility/permanent-exhibition-room/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-264-diagram.svg",
+        "title": "博物館では、資料や語りから学べる",
+        "alt": "アイヌ文化を伝える資料や語り、地図と年表の展示を並べた図。",
+        "caption": "国立アイヌ民族博物館では、資料や語りからアイヌの歴史・言葉・暮らしを学べる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 265,
@@ -7574,7 +7868,14 @@
           "label": "日本製鉄：九州製鉄所の沿革",
           "url": "https://www.nipponsteel.com/company/publications/works_brochure/pdf/kyushu.pdf#page=11"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-266-diagram.svg",
+        "title": "鉱石から鉄、鋼へ。最後にレールにする",
+        "alt": "鉱石を高炉で鉄にし、鋼に加工してレールを作る三つの段階を示す図。",
+        "caption": "官営八幡製鉄所では、鉱石から鉄を取り出す工程から、鋼の製品を作る工程までを同じ製鉄所で行った。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 267,
@@ -7638,7 +7939,14 @@
           "instagramUrl": "https://www.instagram.com/reel/Dff8dAMFQmo/",
           "label": "なぜ人類：お湯をかけるだけでラーメンが食べられる！？"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-268-diagram.svg",
+        "title": "乾かした麺の小さな穴に、お湯が入る",
+        "alt": "水分を抜いて穴ができた麺と、お湯が穴にしみ込む様子を拡大した図。",
+        "caption": "油で水分を抜いた麺にできた小さな穴から、お湯がしみ込む。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 269,
@@ -7695,7 +8003,14 @@
           "label": "デンソーウェーブ：QRコードの開発の道のり",
           "url": "https://www.qrcode.com/history/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-270-diagram.svg",
+        "title": "三つの角の目印で、コードの向きが分かる",
+        "alt": "QRコードをかたどった模式図で、三つの角の四角い目印と、それ以外に情報が入る範囲を示す。",
+        "caption": "QRコードは縦と横に情報を入れ、角の三つの目印で機械が向きを見分ける。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 271,
@@ -8090,7 +8405,14 @@
           "label": "文化遺産データベース：玉川上水",
           "url": "https://online.bunka.go.jp/db/heritages/detail/218289"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-283-diagram.svg",
+        "title": "川から水路、町の中は地下の管",
+        "alt": "多摩川から水を取り入れ、掘った水路と町の地下の管へ流す図。",
+        "caption": "羽村から四谷までは地面に掘った水路、四谷から先は地下の管で水を届けた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 284,
@@ -8147,7 +8469,14 @@
           "label": "北海道大学：知里幸恵『アイヌ神謡集』",
           "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/73701/Tangiku20181106.pdf#page=211"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-285-diagram.svg",
+        "title": "語り継いだ物語を、二つの言葉で本に",
+        "alt": "口で伝えてきた神謡を、ローマ字で記したアイヌ語と日本語訳の両方で残した図。",
+        "caption": "知里幸恵は語り継がれてきた神謡13編をアイヌ語で記し、日本語訳を添えた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 286,
@@ -8171,7 +8500,14 @@
           "label": "国立公文書館：国絵図",
           "url": "https://www.digital.archives.go.jp/file/3146780"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-286-diagram.svg",
+        "title": "同じ記号で、別の国の地図も読める",
+        "alt": "二枚の地図に街道を引き、道の両側に一里塚を表す黒丸を置いた図。",
+        "caption": "元禄国絵図では、街道を挟む黒丸が、距離の目印だった一里塚を表す。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 287,
@@ -8194,7 +8530,14 @@
           "label": "国土地理院：平均海面",
           "url": "https://www.gsi.go.jp/sokuchikijun/suijun-kijun.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-287-diagram.svg",
+        "title": "平均の海面と、地上の目盛りを結ぶ",
+        "alt": "潮位から求めた平均海面の線と、地上の水晶板に刻んだ基準の目盛りの高さを比べる図。",
+        "caption": "海の高さを長く測って求めた平均海面と、地上の水準原点の高さを結びつけた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 288,
@@ -8217,7 +8560,14 @@
           "label": "気象庁：気象業務の歴史",
           "url": "https://www.jma.go.jp/jma/kishou/intro/gyomu/index2.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-288-diagram.svg",
+        "title": "離れた観測所の雨量を、一か所に集める",
+        "alt": "各地の雨量計で測った値を集めて比べる様子を描いた図。",
+        "caption": "アメダスは1974年に全国923地点の雨量観測から始まり、観測データを自動で集めた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 289,
@@ -8330,7 +8680,14 @@
           "label": "福岡市博物館：「たくさん残っているもの」の民具学",
           "url": "https://museum.city.fukuoka.jp/sp/exhibition/486/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-292-diagram.svg",
+        "title": "櫛のような歯に稲穂を通して、もみを落とす",
+        "alt": "台に並ぶ歯の間を稲穂の束が通り、もみが下に落ちる図。",
+        "caption": "千歯扱きは、櫛のような歯に稲穂の束を通して、もみを外す道具だ。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 293,
@@ -8882,7 +9239,14 @@
           "label": "裾野市：深良用水「用水隧道」",
           "url": "https://www.city.susono.shizuoka.jp/kanko/2/4/2/18354.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-310-diagram.svg",
+        "title": "山にトンネルを掘り、湖から田へ",
+        "alt": "芦ノ湖と田の間を山が隔て、トンネルを通った水が田に届く図。",
+        "caption": "深良用水では山の両側から掘り進め、完成したトンネルで芦ノ湖の水を田へ流した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 311,
@@ -8906,7 +9270,14 @@
           "label": "琵琶湖疏水記念館：疏水の年表",
           "url": "https://biwakososui-museum.city.kyoto.lg.jp/pdf/about/chronology.pdf#page=1"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-311-diagram.svg",
+        "title": "一本の水路が舟と電車を支えた",
+        "alt": "琵琶湖から流れる水で舟を運び、発電して路面電車も走らせたことを示す図。",
+        "caption": "琵琶湖疏水は舟の通り道になり、水の力でつくった電気は路面電車にも使われた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 312,
@@ -8929,7 +9300,14 @@
           "label": "下仁田町：荒船風穴",
           "url": "https://www.town.shimonita.lg.jp/sozai/file/kyouiku/hurusato/Arahune-huketu.pdf#page=2"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-312-diagram.svg",
+        "title": "岩のすき間の冷たい風で卵を保存する",
+        "alt": "岩のすき間から冷たい空気が貯蔵庫に流れ、カイコの卵が保存される図。",
+        "caption": "荒船風穴では岩の間から来る冷気でカイコの卵を保存し、かえる時期を調整した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 313,
@@ -9278,7 +9656,14 @@
           "label": "文化庁 日本遺産：旧閑谷学校",
           "url": "https://www.japan-heritage.bunka.go.jp/ja/culturalproperties/result/3334/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-324-diagram.svg",
+        "title": "学ぶ講堂、本を納める文庫",
+        "alt": "大きな講堂と本を収納する文庫を並べて役割を示す図。",
+        "caption": "閑谷学校には、地域の子どもが学ぶ講堂と、本を納める文庫が用意された。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 325,
@@ -9301,7 +9686,14 @@
           "label": "JR北海道：青函トンネルの構造",
           "url": "https://www.jrhokkaido.co.jp/network/seikan/02.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-325-diagram.svg",
+        "title": "約54キロのうち、約23キロが海底の下",
+        "alt": "トンネル全体の長さを示す棒の内側で、津軽海峡の下を通る区間を色分けした図。",
+        "caption": "青函トンネルは、本州と北海道を結ぶ全長約54キロのトンネルで、約23キロが海底の下にある。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 326,
@@ -9354,7 +9746,14 @@
           "label": "海上保安庁：観音埼灯台とミリエ灯台",
           "url": "https://www.kaiho.mlit.go.jp/info/kouhou/post-1264.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-327-diagram.svg",
+        "title": "岬から海へ光を送り、船の目印に",
+        "alt": "岬に立つ観音埼灯台から光が海へ広がり、夜の船が見える図。",
+        "caption": "東京湾の入口で、観音埼灯台の光は夜に行き交う船の目印になった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 328,
@@ -9377,7 +9776,14 @@
           "label": "文化庁 日本遺産：関門隧道",
           "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3485/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-328-diagram.svg",
+        "title": "船への積み替えから、海底の鉄道へ",
+        "alt": "海峡の水面に船、海底より下に列車が通る鉄道トンネルを置いた断面図。",
+        "caption": "関門鉄道トンネルの開通で、貨物を船に積み替えず列車で海峡を渡れるようになった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 329,
@@ -9400,7 +9806,14 @@
           "label": "NTT西日本：電信電話のあゆみ",
           "url": "https://www.ntt-west.co.jp/info/databook/pdf/100-134_denshindenwa_ayumi.pdf#page=1"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-329-diagram.svg",
+        "title": "交換局で相手の電話につなぐ",
+        "alt": "電話をかけた人と相手の間で、交換局が二本の回線をつなぐ図。",
+        "caption": "明治の電話は、交換局で相手の回線につないでもらうと話せた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 330,
@@ -9424,7 +9837,14 @@
           "label": "宇城市：石積み埠頭、排水路、道路橋",
           "url": "https://www.city.uki.kumamoto.jp/kankobunka/bunka/bunkazai/shitei/kuni_shitei/2007069"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-330-diagram.svg",
+        "title": "船が着く埠頭と、町の水を流す水路",
+        "alt": "海に面した石積みの埠頭、その奥の排水路と橋を上から見た図。",
+        "caption": "三角西港では船のための埠頭と、港町の水を流す水路や橋をあわせて整えた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 331,
@@ -9446,7 +9866,14 @@
           "label": "国立公文書館：瓶入りの砂",
           "url": "https://www.archives.go.jp/exhibition/digital/koubunshonosekai/contents/35.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-331-diagram.svg",
+        "title": "川を流れた鉱毒が下流にも届く",
+        "alt": "足尾銅山のそばから渡良瀬川を下り、下流の田畑へ汚れが届く図。",
+        "caption": "銅山の鉱毒は渡良瀬川の下流にも広がり、魚や植物などに被害が出た。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 332,
@@ -9469,7 +9896,14 @@
           "label": "AV Watch：地上デジタルテレビ放送の開始",
           "url": "https://av.watch.impress.co.jp/docs/20031201/gdb.htm"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-332-diagram.svg",
+        "title": "デジタル放送が始まり、アナログと並行した",
+        "alt": "アナログ放送と地上デジタル放送がしばらく同時に続いたことを示す時間図。",
+        "caption": "2003年に地上デジタル放送が始まった。アナログ放送は多くの地域で2011年、東北3県では2012年に終了した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 333,
@@ -9492,7 +9926,14 @@
           "label": "気象庁：気象衛星観測について",
           "url": "https://www.data.jma.go.jp/sat_info/himawari/satellite.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-333-diagram.svg",
+        "title": "同じ場所の雲を、時間を変えて見比べる",
+        "alt": "衛星から同じ範囲を繰り返し撮り、台風を示す雲の渦が移動したことを比べる図。",
+        "caption": "静止気象衛星ひまわりで同じ範囲を撮り続けると、雲の動きを時間順に追える。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 334,
@@ -9516,7 +9957,14 @@
           "label": "国立極地研究所 南極・北極科学館：南極観測隊のはじまり",
           "url": "https://www.nipr.ac.jp/science-museum/archive/special/ouchi/kikaku2020SPR/pdf/02.pdf#page=1"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-334-diagram.svg",
+        "title": "観測船で着き、基地で冬も観測する",
+        "alt": "南極に向かう宗谷と、船が離れた後も隊員が観測を続けた昭和基地を並べた図。",
+        "caption": "観測隊は宗谷で南極へ向かい、1957年に開いた昭和基地では11人が冬を越した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 335,
@@ -9540,7 +9988,14 @@
           "label": "国立国会図書館：納本制度コトはじめ",
           "url": "https://www.ndl.go.jp/collect/deposit/about/earlydays"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-335-diagram.svg",
+        "title": "出版された本を集め、後の世代へ",
+        "alt": "発行元から図書館の棚に本が届き、後の読者が調べられる流れを表す図。",
+        "caption": "納本制度では本や雑誌を発行元から集めて保存し、後の世代が調べられるようにする。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 336,
@@ -9563,7 +10018,14 @@
           "label": "北海道経済産業局：二風谷イタ・二風谷アットゥㇱの伝統的工芸品指定",
           "url": "https://www.hkd.meti.go.jp/hokis/20130308/index.htm"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-336-diagram.svg",
+        "title": "平たい木の盆に、模様を彫る",
+        "alt": "二風谷イタの浅い木の盆とうずまき、うろこ状の模様の例を描いた図。",
+        "caption": "二風谷イタには、うずまきなどのアイヌ文様やうろこ状の模様が彫られる。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 337,
@@ -9616,7 +10078,14 @@
           "label": "東京大学総合研究博物館：大森貝塚出土標本",
           "url": "https://umdb.um.u-tokyo.ac.jp/DJinruis/omori_2017/outline.php"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-338-diagram.svg",
+        "title": "貝の層を見つけ、出土品を図に残す",
+        "alt": "地面に残る貝の層と、見つかった土器の図を載せた報告書を並べた図。",
+        "caption": "モースは大森貝塚を発掘し、出土品が後から調べられるように図を載せた報告書を出した。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 339,
@@ -9639,7 +10108,14 @@
           "label": "大谷資料館：機械化後の採掘",
           "url": "https://www.oya909.co.jp/contents/%E6%A9%9F%E6%A2%B0%E5%8C%96%E5%BE%8C%E3%81%AE%E6%8E%A1%E6%8E%98/"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-339-diagram.svg",
+        "title": "石を背負って運ぶ作業から、機械で持ち上げる作業へ",
+        "alt": "大谷石の塊を背負う様子と、モーターで巻き上げる様子を並べた図。",
+        "caption": "大谷では、切り出した石を人が背負って運ぶ方法から機械で巻き上げる方法へと変わった。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 340,
@@ -9662,7 +10138,14 @@
           "label": "関西電力：くろよん建設ヒストリー",
           "url": "https://www.kepco.co.jp/brand/kuroyon_history/index.html"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-340-diagram.svg",
+        "title": "ためた水を地下へ流し、水車を回す",
+        "alt": "ダムにためた水が地下の水路を流れ、地下の発電所で水車を回す図。",
+        "caption": "黒部川では水が流れ落ちる力で発電した。設備は景観を守るため地下に設けられた。",
+        "note": "しくみを示す模式図"
+      }
     },
     {
       "id": 341,
@@ -9685,7 +10168,14 @@
           "label": "建設コンサルタンツ協会：佐久間ダムの施工",
           "url": "https://www.jcca.or.jp/infra70n/files/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E6%95%B4%E5%82%9970%E5%B9%B4vol_03.pdf#page=5"
         }
-      ]
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-341-diagram.svg",
+        "title": "発電を始めた一方、水がたまる地域では移転",
+        "alt": "ダムの上流に水がたまり家の移転が必要になる様子と、下流側の発電設備を示す図。",
+        "caption": "佐久間ダムは発電に使われた。上流で水没する地域では住民の移転と補償が必要になった。",
+        "note": "しくみを示す模式図"
+      }
     }
   ],
   "edges": [
