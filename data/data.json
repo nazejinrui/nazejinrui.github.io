@@ -14759,6 +14759,9 @@
     "359": [
       "ishikawa-kuraji",
       "louis-braille"
+    ],
+    "355": [
+      "yoshida-mitsuyoshi"
     ]
   },
   "peopleCards": {
@@ -15382,6 +15385,12 @@
       "date": "1809〜1852年 · フランス",
       "desc": "指先で読み書きする、6点のしくみを考えた。",
       "symbol": "L"
+    },
+    "yoshida-mitsuyoshi": {
+      "n": "吉田光由",
+      "date": "江戸時代のはじめ",
+      "desc": "そろばんで暮らしの計算を学ぶ本『塵劫記』を出した。",
+      "symbol": "吉"
     }
   }
 }
