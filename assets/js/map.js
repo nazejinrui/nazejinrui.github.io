@@ -29,8 +29,16 @@ const searchWords=()=>normalizeSearch(state.q).trim().split(/\s+/).filter(Boolea
 const searchIndex=new Map;
 const hasSearch=()=>Boolean(state.q.trim());
 const hasFilter=hasSearch;
-const matches=n=>scopeMatches(n)&&searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
-const strictMatch=n=>!hasFilter()||matches(n);
+const DENSITY_NOTES={
+  major:"歴史の流れをつかむ入口になる話を表示します。",
+  detail:"地域の出来事や道具など、テーマを掘り下げる話を表示します。",
+  all:"主要な話と細かい話をまとめて表示します。"
+};
+let highlightIds;
+const densityMatches=n=>state.density==="all"||highlightIds.has(n.id)===(state.density==="major");
+const searchMatches=n=>searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
+const matches=n=>scopeMatches(n)&&(hasSearch()?searchMatches(n):densityMatches(n));
+const strictMatch=n=>n.id===state.id||matches(n);
 const matchingStories=()=>model.nodes.filter(matches).sort(sort);
 function guideYear(y){
   if(y>=0)return y+"年";
@@ -46,7 +54,7 @@ const periodRange=(start,end)=>{
 };
 const d=$("viewport"), g=$("graph");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
-const state={id:null,category:"all",timeline:"standard",japanOnly:false,q:"",trail:[]};
+const state={id:null,category:"all",timeline:"standard",japanOnly:false,density:"major",q:"",trail:[]};
 const view={x:.5,y:.5,k:1,ky:1};
 let activeBand=null;
 const paintColors={math:"#347d9b",alcohol:"#b86421",evolution:"#7953a6",tools:"#247768",homes:"#a54760",communication:"#69558e"};
@@ -60,7 +68,8 @@ const hash=id=>"#story-"+id;
 let model, byId, byCat, edgesById, bands=[], points=[], art=[], relationships=[], w=1, h=1, frame=0, drag=null, suppressClick=false;
 function url(push=true){
   const filter=new URLSearchParams;
-  if(state.japanOnly||hasSearch()||state.timeline!=="standard"||(state.id&&state.category!=="all")){
+  if(state.japanOnly||hasSearch()||state.density!=="major"||state.timeline!=="standard"||(state.id&&state.category!=="all")){
+    if(state.density!=="major")filter.set("density",state.density);
     if(state.timeline!=="standard")filter.set("view",state.timeline);
     if(state.japanOnly)filter.set("region","japan");
     if(hasSearch())filter.set("q",state.q.trim());
@@ -76,21 +85,22 @@ function readURL(){
   state.id=s&&byId.has(Number(s[1]))?Number(s[1]):null;
   const c=model.categories.find(c=>"#category-"+encodeURIComponent(c.id)===location.hash);
   state.category=c?.id??"all";
-  state.timeline="standard";state.japanOnly=false;state.q="";
-  if(/^#(?:view|q|era|category|region)=/.test(location.hash)){
+  state.timeline="standard";state.japanOnly=false;state.density="major";state.q="";
+  if(/^#(?:view|q|era|category|region|density)=/.test(location.hash)){
     const p=new URLSearchParams(location.hash.slice(1));
     const category=p.get("category"), id=Number(p.get("story"));
     if(Object.hasOwn(TIMELINES,p.get("view")))state.timeline=p.get("view");
+    if(Object.hasOwn(DENSITY_NOTES,p.get("density")))state.density=p.get("density");
     state.japanOnly=p.get("region")==="japan";
     state.q=(p.get("q")??"").slice(0,100);
     if(model.categories.some(c=>c.id===category))state.category=category;
     if(byId.has(id)&&regionMatches(byId.get(id))&&(!hasFilter()||matches(byId.get(id))))state.id=id;
   }
 }
-let layoutCategory,layoutTimeline,layoutJapanOnly;
+let layoutKey;
 function makeLayout(){
   const focused=state.japanOnly||state.category!=="all";
-  const graphStories=model.nodes.filter(scopeMatches).sort(sort);
+  const graphStories=model.nodes.filter(strictMatch).sort(sort);
   const spread=[.50,.29,.72,.18,.87];
   const periods=timeline(),grouped=periods.map(()=>[]);
   for(const n of graphStories) grouped[periodIndex(n,periods)].push(n);
@@ -364,7 +374,7 @@ function returnToMap(){
 function openStory(id){
   if(!byId.has(id))return;
   if(state.id!==id)state.trail.push({id:state.id,category:state.category,japanOnly:state.japanOnly,q:state.q});
-  if(!matches(byId.get(id))){
+  if(!scopeMatches(byId.get(id))||(hasSearch()&&!searchMatches(byId.get(id)))){
     state.q="";
     if(!regionMatches(byId.get(id)))state.japanOnly=false;
     if(!categoryMatches(byId.get(id)))state.category="all";
@@ -382,10 +392,19 @@ function back(){
   else returnToMap();
 }
 function drawControls(){
-  if(layoutCategory!==state.category||layoutTimeline!==state.timeline||layoutJapanOnly!==state.japanOnly){
-    layoutCategory=state.category;layoutTimeline=state.timeline;layoutJapanOnly=state.japanOnly;activeBand=null;
+  const selectedExtra=current()&&!matches(current())?state.id:null;
+  const key=JSON.stringify([state.category,state.timeline,state.japanOnly,
+    hasSearch()?searchWords():state.density,selectedExtra]);
+  if(layoutKey!==key){
+    layoutKey=key;activeBand=null;
     buildGraph(makeLayout());
   }
+  $("story-density").value=state.density;
+  $("density-count").textContent=matchingStories().length+"話"+(selectedExtra?" ＋ 開いた話":"");
+  $("density-note").textContent=hasSearch()
+    ?"検索中は、選択中のカテゴリ・地域のすべての話が対象です。"
+    :DENSITY_NOTES[state.density]+" 検索では、表示量にかかわらず話を探せます。"
+      +(selectedExtra?" 開いた話を一時表示しています。":"");
   const isStandard=state.timeline==="standard",isJapan=state.timeline==="japan";
   for(const b of document.querySelectorAll("[data-timeline]"))b.setAttribute("aria-pressed",String(b.dataset.timeline===state.timeline));
   $("japan-only").setAttribute("aria-checked",String(state.japanOnly));
@@ -398,6 +417,7 @@ function drawControls(){
   if(activeBand)jump.value=String(activeBand.index);
   const search=$("story-search");if(search.value!==state.q)search.value=state.q;
   $("search-clear").hidden=!state.q;
+  $("search-scope-note").hidden=!hasSearch();
   $("search-count").textContent=(hasSearch()||state.japanOnly)?matchingStories().length+"話":"";
   const category=model.categories.find(c=>c.id===state.category);
   const directoryRegion=state.japanOnly?"?region=japan":"";
@@ -408,7 +428,7 @@ function drawControls(){
   for(const c of [{id:"all",label:"すべて"},...model.categories]){
     const b=bt(c.label,()=>{
       state.category=c.id;
-      if(state.id&&!matches(current())){state.id=null;state.trail=[]}
+      if(state.id&&!scopeMatches(current())){state.id=null;state.trail=[]}
       url();drawControls();
       if(!state.id)drawIntro();
       go(false);
@@ -425,7 +445,7 @@ function drawIntro(){
     const stories=matchingStories(), heading="「"+state.q.trim()+"」の検索結果";
     p.replaceChildren(el("h2",heading),el("p",stories.length?"地図の点か、下の話を選べます。":"見つかりませんでした。検索する言葉か、カテゴリを変えてみてね。"));
     for(const item of stories)f.append(bt(item.title,()=>openStory(item.id),"pill"));
-  }else for(const item of model.featured.filter(item=>scopeMatches(byId.get(item.id))))f.append(bt(item.label,()=>openStory(item.id),"pill"));
+  }else for(const item of model.featured.filter(item=>matches(byId.get(item.id))))f.append(bt(item.label,()=>openStory(item.id),"pill"));
   $("details").replaceChildren(p,f);
 }
 const artFor={gum:"assets/images/stories/art-gum.svg",bread:"assets/images/stories/art-bread.svg",jar:"assets/images/stories/art-jar.svg",stone:"assets/images/stories/art-stone.svg",home:"assets/images/stories/art-home.svg"};
@@ -566,6 +586,7 @@ function drawDetails(n){
   if(n.post)tags.append(el("span","なぜ人類の投稿","tag post"));
   const title=el("h2",n.title);title.id="story-title";title.tabIndex=-1;
   copy.append(tags,title,el("p",[n.era,n.place].filter(Boolean).join(" ・ "),"meta"));
+  if(!matches(n))copy.append(el("p","この話を地図に一時表示しています。表示量の設定はそのままです。","meta"));
   for(const entry of model.featured){
     if(!entry.showRoute||!entry.route?.includes(n.id))continue;
     const route=storyRoute(entry,n.id);
@@ -730,6 +751,15 @@ function setInput(){
   search.addEventListener("compositionend",()=>searchFor(search.value,!hasSearch()));
   search.addEventListener("keydown",e=>{if(e.key==="Escape"&&!e.isComposing&&search.value){e.preventDefault();searchFor("",true);}});
   $("search-clear").onclick=()=>{searchFor("",true);search.focus();};
+  const density=$("story-density");
+  density.disabled=false;
+  density.onchange=()=>{
+    state.density=density.value;
+    url();drawControls();
+    if(current())drawDetails(current());else drawIntro();
+    go(false);
+    $("selection-status").textContent=$("density-count").textContent+"を表示しています。";
+  };
   for(const button of document.querySelectorAll("[data-timeline]")){
     button.disabled=false;
     button.onclick=()=>{
@@ -796,7 +826,7 @@ async function init(){
   try{
     const inline=$("map-data");
     if(inline)model=JSON.parse(inline.textContent);
-    else {const res=await fetch("data/data.json?v=7.21",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
+    else {const res=await fetch("data/data.json?v=7.22-story-density",{cache:"no-cache"});if(!res.ok)throw new Error("data/data.json "+res.status);model=await res.json()}
     // Temporarily unpublished categories stay in data/data.json so they can be restored.
     const hiddenCategories=new Set(["evolution","homes"]);
     const visibleCategories=model.categories.filter(c=>!hiddenCategories.has(c.id));
@@ -805,6 +835,7 @@ async function init(){
     model={...model,categories:visibleCategories,nodes:visibleNodes,
       edges:model.edges.filter(e=>visibleIds.has(e.sourceId)&&visibleIds.has(e.targetId)),
       featured:model.featured.filter(f=>visibleIds.has(f.id))};
+    highlightIds=new Set(model.highlightStoryIds);
     byId=new Map(model.nodes.map(n=>[n.id,n]));
     byCat=new Map(model.categories.map(c=>[c.id,c]));
     for(const n of model.nodes){
