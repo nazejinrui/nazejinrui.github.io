@@ -14834,7 +14834,8 @@
     ],
     "117": [
       "kenneth-appel",
-      "wolfgang-haken"
+      "wolfgang-haken",
+      "francis-guthrie"
     ]
   },
   "peopleCards": {
@@ -15608,6 +15609,12 @@
       "date": "1928〜2022年 · ドイツ・アメリカ",
       "desc": "コンピューターを使う共同研究で、四色定理を証明した。",
       "symbol": "H"
+    },
+    "francis-guthrie": {
+      "n": "フランシス・ガスリー",
+      "date": "1831〜1899年 · イギリス・南アフリカ",
+      "desc": "どんな地図も四色でぬり分けられるかと問いかけた。",
+      "symbol": "G"
     }
   }
 }
