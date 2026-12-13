@@ -14899,21 +14899,21 @@
       "date": "1930〜2012年 · アメリカ",
       "desc": "船長。着陸船イーグルを月面に降ろし、人類で初めて月に足を踏み出した。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-neil-armstrong.svg"
+      "portrait": "assets/images/people/portrait-neil-armstrong.webp"
     },
     "buzz-aldrin": {
       "n": "バズ・オルドリン",
       "date": "1930年生まれ · アメリカ",
       "desc": "月着陸船操縦士。アームストロングと一緒に月面へ降り、観測装置を置いて月の岩や砂を集めた。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-buzz-aldrin.svg"
+      "portrait": "assets/images/people/portrait-buzz-aldrin.webp"
     },
     "michael-collins": {
       "n": "マイケル・コリンズ",
       "date": "1930〜2021年 · アメリカ",
       "desc": "司令船操縦士。司令船コロンビアで月を回り、月面から戻った仲間2人を迎えた。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-michael-collins.svg"
+      "portrait": "assets/images/people/portrait-michael-collins.webp"
     },
     "kepler": {
       "n": "ヨハネス・ケプラー",
