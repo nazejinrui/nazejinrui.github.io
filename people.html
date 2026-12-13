@@ -17,6 +17,13 @@
 .people-search-row{display:flex;gap:.45rem;align-items:stretch}
 .people-search-row input,.people-search-row button{min-height:44px;font:inherit;color:inherit;background:#fffaf2;border:1px solid #a6896e;border-radius:8px;padding:.5rem .65rem}
 .people-search-row input{min-width:0;flex:1}
+.people-book-filter{display:inline-grid;place-items:center;width:44px;height:44px;margin:0 0 .3rem .45rem;vertical-align:middle;background:#fffaf2;color:#65462f;border:1px solid #a6896e;border-radius:8px;cursor:pointer}
+.people-book-filter[aria-pressed="true"]{background:#65462f;color:#fffaf2;border-color:#65462f}
+.people-book-filter:focus-visible{outline:2px solid #65462f;outline-offset:2px}
+.people-book-filter svg{width:22px;height:22px}
+.people-book-icon{display:inline-flex;vertical-align:middle;color:#65462f;margin-inline-start:.4em}
+.people-book-icon svg{width:1.2em;height:1.2em}
+.people-book-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 </style>
 </head>
 <body><main class="person-page">
@@ -39,6 +46,7 @@
     <option value="newest">年代順（新しい順）</option>
     <option value="name">名前順（五十音）</option>
   </select>
+  <button class="people-book-filter" type="button" id="people-book-only" aria-label="絵本あり" title="絵本あり" aria-pressed="false" aria-controls="people-directory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C9.5 4.8 6 4.5 2.5 5.4v13.1c3.5-.9 7-.6 9.5 1.1 2.5-1.7 6-2 9.5-1.1V5.4C18 4.5 14.5 4.8 12 6.5Zm0 0v13.1"/></svg></button>
 </div>
 <p style="font-size:.9rem">年代は生まれた時期が目安です。生年がわからない人物は、記録のある活動年や時代を目安に並べています。</p>
 <p id="people-count" role="status" aria-live="polite"></p>
@@ -89,7 +97,8 @@
   <li data-year="1807" data-categories="communication" data-reading="アルフレッドヴェイル"><a class="person-card guide-row" href="person-alfred-vail.html"><img class="person-thumb" src="assets/images/people/portrait-alfred-vail.webp" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>アルフレッド・ヴェイル</strong><small>1807〜1859年 · アメリカ</small><span>モールスらと電信を実用化し、1844年の送受信に関わった。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
   <li data-year="1791" data-categories="communication" data-reading="マイケルファラデー"><a class="person-card guide-row" href="person-faraday.html"><img class="person-thumb" src="assets/images/people/portrait-faraday.webp" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>マイケル・ファラデー</strong><small>1791〜1867年 · イギリス</small><span>磁石の動きを、電気の変化にして取り出す方法を調べた。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
   <li data-year="1810" data-categories="tools" data-reading="ピーターデュランド"><a class="person-card guide-row" href="person-durand.html"><img class="person-thumb" src="assets/images/people/portrait-durand.webp" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>ピーター・デュランド</strong><small>1810年に活動 · イギリス</small><span>金属缶も使える食品保存法の特許を取得した。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
-  <li data-year="1811" data-categories="math" data-reading="エヴァリストガロア"><a class="person-card guide-row" href="person-galois.html"><img class="person-thumb" src="assets/images/people/portrait-galois.jpg" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>エヴァリスト・ガロア</strong><small>1811〜1832年 · フランス ／ 無料絵本あり</small><span>方程式の答えどうしを入れ替えて、かくれたルールを見つけた。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
+  <!-- 公開済みの絵本がある人物だけに data-has-book を付ける。 -->
+  <li data-year="1811" data-categories="math" data-reading="エヴァリストガロア" data-has-book><a class="person-card guide-row" href="person-galois.html"><img class="person-thumb" src="assets/images/people/portrait-galois.jpg" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>エヴァリスト・ガロア</strong><small>1811〜1832年 · フランス <span class="people-book-icon" title="無料絵本あり"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C9.5 4.8 6 4.5 2.5 5.4v13.1c3.5-.9 7-.6 9.5 1.1 2.5-1.7 6-2 9.5-1.1V5.4C18 4.5 14.5 4.8 12 6.5Zm0 0v13.1"/></svg><span class="people-book-sr">無料絵本あり</span></span></small><span>方程式の答えどうしを入れ替えて、かくれたルールを見つけた。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
   <li data-year="1815" data-categories="math communication" data-reading="エイダラブレス"><a class="person-card guide-row" href="person-lovelace.html"><img class="person-thumb" src="assets/images/people/portrait-lovelace.svg" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>エイダ・ラブレス</strong><small>1815〜1852年 · イギリス</small><span>未完成の解析機関に、どう計算させるかを注釈に書き残した。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
   <li data-year="1819" data-categories="communication" data-reading="サイラスウェストフィールド"><a class="person-card guide-row" href="person-cyrus-field.html"><img class="person-thumb" src="assets/images/people/portrait-cyrus-field.webp" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>サイラス・ウェスト・フィールド</strong><small>1819〜1892年 · アメリカ</small><span>大西洋を横断する海底ケーブルの計画を推進した。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
   <li data-year="1820" data-categories="math" data-reading="ナイチンゲール"><a class="person-card guide-row" href="person-nightingale.html"><img class="person-thumb" src="assets/images/people/portrait-nightingale.jpg" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>フローレンス・ナイチンゲール</strong><small>1820〜1910年 · イギリス</small><span>病気の被害を数字と花びらのような図で伝えた。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
@@ -172,6 +181,7 @@
   const controls = document.getElementById('directory-sort');
   const select = document.getElementById('people-order');
   const category = document.getElementById('people-category');
+  const bookOnly = document.getElementById('people-book-only');
   const count = document.getElementById('people-count');
   const search = document.getElementById('people-search');
   const clear = document.getElementById('people-clear');
@@ -191,19 +201,26 @@
   function draw() {
     const filter = category.value;
     const query = normalize(search.value);
+    const withBook = bookOnly.getAttribute('aria-pressed') === 'true';
     const found = (variants[select.value] || oldest).filter(row =>
       (filter === 'all' || row.dataset.categories.split(' ').includes(filter)) &&
+      (!withBook || row.hasAttribute('data-has-book')) &&
       (!query || searchIndex.get(row).some(name => name.includes(query)))
     );
     directory.replaceChildren(...found);
     clear.hidden = !search.value;
     count.textContent = found.length ? found.length + '人' :
-      query ? '該当する人物が見つかりません。' : 'このカテゴリの人物はまだいません。';
+      query ? '該当する人物が見つかりません。' :
+      withBook ? '絵本がある人物は見つかりません。' : 'このカテゴリの人物はまだいません。';
   }
   select.value = 'oldest';
   category.value = 'all';
   select.addEventListener('change', draw);
   category.addEventListener('change', draw);
+  bookOnly.addEventListener('click', () => {
+    bookOnly.setAttribute('aria-pressed', String(bookOnly.getAttribute('aria-pressed') !== 'true'));
+    draw();
+  });
   search.addEventListener('input', event => {
     if (!event.isComposing) draw();
   });
