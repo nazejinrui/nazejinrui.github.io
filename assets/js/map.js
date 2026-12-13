@@ -35,7 +35,7 @@ const DENSITY_NOTES={
   all:"主要な話と細かい話をまとめて表示します。"
 };
 let highlightIds;
-const densityMatches=n=>state.density==="all"||highlightIds.has(n.id)===(state.density==="major");
+const densityMatches=(n,mode=state.density)=>mode==="all"||highlightIds.has(n.id)===(mode==="major");
 const searchMatches=n=>searchWords().every(w=>searchIndex.get(n.id)?.includes(w));
 const matches=n=>scopeMatches(n)&&(hasSearch()?searchMatches(n):densityMatches(n));
 const strictMatch=n=>n.id===state.id||matches(n);
@@ -399,10 +399,17 @@ function drawControls(){
     layoutKey=key;activeBand=null;
     buildGraph(makeLayout());
   }
-  $("story-density").value=state.density;
+  const densitySelect=$("story-density");
+  const scopedStories=model.nodes.filter(scopeMatches);
+  for(const option of densitySelect.options){
+    const count=scopedStories.filter(n=>densityMatches(n,option.value)).length;
+    const label=option.dataset.label??(option.dataset.label=option.textContent);
+    option.textContent=label+"（"+count+"話）";
+  }
+  densitySelect.value=state.density;
   $("density-count").textContent=matchingStories().length+"話"+(selectedExtra?" ＋ 開いた話":"");
   $("density-note").textContent=hasSearch()
-    ?"検索中は、選択中のカテゴリ・地域のすべての話が対象です。"
+    ?"検索中は、選択中のカテゴリ・地域のすべての話が対象です。選択肢の件数は検索前の件数です。"
     :DENSITY_NOTES[state.density]+" 検索では、表示量にかかわらず話を探せます。"
       +(selectedExtra?" 開いた話を一時表示しています。":"");
   const isStandard=state.timeline==="standard",isJapan=state.timeline==="japan";
