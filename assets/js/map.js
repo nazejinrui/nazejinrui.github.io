@@ -170,7 +170,8 @@ function buildGraph(graphStories){
   art=points;
 }
 const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
-const MIN_ZOOM=.7, MAX_ZOOM=9;
+const MIN_ZOOM=.7;
+const maxZoom=()=>matchMedia("(max-width:680px)").matches?18:9;
 let labelMeasure;
 
 function fitStoryLabel(title, width){
@@ -202,7 +203,7 @@ function draw(){
   const mobile=w<660;
   const narrowLabel=matchMedia("(max-width:680px)").matches;
   $("zoom-out").disabled=view.k<=MIN_ZOOM+.001;
-  $("zoom-in").disabled=view.k>=MAX_ZOOM-.001;
+  $("zoom-in").disabled=view.k>=maxZoom()-.001;
   const periodHasMatches=hasFilter()?new Set(matchingStories().map(n=>periodIndex(n))):null;
   for(const b of bands){
     const x=sx(b.start),z=sx(b.start+b.width),left=Math.max(x,2),right=Math.min(z,w-2),available=right-left-4,mid=(left+right)*.5;
@@ -268,11 +269,13 @@ function draw(){
   labelMeasure??=document.createElement("canvas").getContext("2d");
   if(!labelMeasure)return;
   const fontFamily=getComputedStyle(g).fontFamily;
+  const offsets=mobile?[0,-19,19,-34,34,-48,48]:[0,-17,17,-29,29];
+  const maxLabelWidth=mobile?(view.k>=6?220:176):260;
   for(const {p,x,y,selected} of placements.sort((a,b)=>b.rank-a.rank)){
     const fontSize=selected?(narrowLabel?13:14):(narrowLabel?11:12);
     labelMeasure.font="750 "+fontSize+"px "+fontFamily;
-    for(const offset of [0,-17,17,-29,29]){
-      const top=y+offset-fontSize, bottom=y+offset+7;
+    for(const offset of offsets){
+      const top=y+offset-fontSize-(mobile?2:0), bottom=y+offset+(mobile?9:7);
       if(top<52||bottom>h-2)continue;
       const start=x+12, end=x-12;
       let right=w-4, left=4;
@@ -288,7 +291,7 @@ function draw(){
         if(rect.l-4<end)left=Math.max(left,rect.r+4);
       }
       const useLeft=end-left>right-start;
-      const available=Math.min(mobile?176:260,(useLeft?end-left:right-start)-4);
+      const available=Math.min(maxLabelWidth,(useLeft?end-left:right-start)-4);
       if(available<36)continue;
       const label=fitStoryLabel(p.n.title,available);
       if(!label)continue;
@@ -643,7 +646,8 @@ function measure(){
   g.setAttribute("viewBox","0 0 "+w+" "+h);draw();
 }
 function setZoom(mult){
-  const k=clamp(view.k*mult,MIN_ZOOM,MAX_ZOOM),ky=clamp(view.ky*k/view.k,MIN_ZOOM,MAX_ZOOM);
+  const limit=maxZoom();
+  const k=clamp(view.k*mult,MIN_ZOOM,limit),ky=clamp(view.ky*k/view.k,MIN_ZOOM,limit);
   activeBand=null;
   if(current()&&scopeMatches(current()))animate(current().x,current().y,k);
   else animate(view.x,view.y,k,true,ky);
@@ -658,8 +662,9 @@ function bindPinch(surface, camera, redraw, halt){
   }
   function zoom(base,k,px=base.px,py=base.py){
     if(!Number.isFinite(k)||k<=0)return;
-    k=clamp(k,MIN_ZOOM,MAX_ZOOM);
-    const ky=clamp(base.ky*k/base.k,MIN_ZOOM,MAX_ZOOM);
+    const limit=maxZoom();
+    k=clamp(k,MIN_ZOOM,limit);
+    const ky=clamp(base.ky*k/base.k,MIN_ZOOM,limit);
     Object.assign(camera,{k,ky,x:base.wx-(px-.5)/k,y:base.wy-(py-.5)/ky});redraw();
   }
   // Chromium/Firefox on macOS represent a trackpad pinch as a Ctrl-modified wheel event.
