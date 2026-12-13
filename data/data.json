@@ -14757,7 +14757,8 @@
       "aoki-konyo"
     ],
     "359": [
-      "ishikawa-kuraji"
+      "ishikawa-kuraji",
+      "louis-braille"
     ]
   },
   "peopleCards": {
@@ -15375,6 +15376,12 @@
       "date": "1627〜1691年 · アイルランド・イングランド",
       "desc": "フックとともに、空気の押され方と大きさを調べた。",
       "symbol": "B"
+    },
+    "louis-braille": {
+      "n": "ルイ・ブライユ",
+      "date": "1809〜1852年 · フランス",
+      "desc": "指先で読み書きする、6点のしくみを考えた。",
+      "symbol": "L"
     }
   }
 }
