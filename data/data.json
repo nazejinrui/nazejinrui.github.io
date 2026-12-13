@@ -14776,7 +14776,8 @@
       "edward-morse"
     ],
     "323": [
-      "uesugi-norizane"
+      "uesugi-norizane",
+      "kaigen"
     ],
     "307": [
       "hojo-sanetoki"
@@ -15623,6 +15624,12 @@
       "date": "紀元前26世紀ごろに在位 · エジプト",
       "desc": "ギザでいちばん大きなピラミッドが造られた時代の王。",
       "symbol": "K"
+    },
+    "kaigen": {
+      "n": "快元",
+      "date": "15世紀に活動 · 日本・足利",
+      "desc": "室町時代に足利学校の運営を任された僧。",
+      "symbol": "快"
     }
   }
 }
