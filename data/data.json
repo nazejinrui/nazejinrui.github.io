@@ -14846,53 +14846,53 @@
       "n": "ナポレオン・ボナパルト",
       "date": "1769〜1821年 · フランス",
       "desc": "フランスの政府を率い、民法を一冊の法典にまとめる事業を進めた。",
-      "portrait": "assets/images/people/portrait-napoleon.svg"
+      "portrait": "assets/images/people/portrait-napoleon.webp"
     },
     "chinggis-khan": {
       "n": "チンギス・カン",
       "date": "1162年ごろ〜1227年 · モンゴル高原",
       "desc": "モンゴル高原の諸集団をまとめ、モンゴル帝国の土台をつくった。",
-      "portrait": "assets/images/people/portrait-chinggis-khan.svg"
+      "portrait": "assets/images/people/portrait-chinggis-khan.webp"
     },
     "mendel": {
       "n": "グレゴール・メンデル",
       "date": "1822〜1884年 · ブルノで研究",
       "desc": "エンドウの種の形などを世代ごとに数え、特徴が親から子に伝わる規則を見つけた。",
-      "portrait": "assets/images/people/portrait-mendel.svg"
+      "portrait": "assets/images/people/portrait-mendel.webp"
     },
     "darwin": {
       "n": "チャールズ・ダーウィン",
       "date": "1809〜1882年 · イギリス",
       "desc": "生き物の特徴が世代を重ねて変わるしくみの一つを、自然選択で説明した。",
-      "portrait": "assets/images/people/portrait-darwin.svg"
+      "portrait": "assets/images/people/portrait-darwin.webp"
     },
     "einstein": {
       "n": "アルベルト・アインシュタイン",
       "date": "1879〜1955年 · ドイツ生まれ",
       "desc": "光を手がかりに、動き方によって時間の測り方が変わると示した。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-einstein.svg"
+      "portrait": "assets/images/people/portrait-einstein.webp"
     },
     "steve-jobs": {
       "n": "スティーブ・ジョブズ",
       "date": "1955〜2011年 · アメリカ",
       "desc": "電話も音楽もWebも、指で使えるiPhoneを発表した。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-steve-jobs.svg"
+      "portrait": "assets/images/people/portrait-steve-jobs.webp"
     },
     "elon-musk": {
       "n": "イーロン・マスク",
       "date": "1971年生まれ · 南アフリカ出身",
       "desc": "SpaceXを立ち上げ、ロケットの一部を回収して再利用する開発を進めた。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-elon-musk.svg"
+      "portrait": "assets/images/people/portrait-elon-musk.webp"
     },
     "alfred-nobel": {
       "n": "アルフレッド・ノーベル",
       "date": "1833〜1896年 · スウェーデン生まれ",
       "desc": "自分の財産を、人類に役立つ仕事をした人への賞に使うよう遺言に残した。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-alfred-nobel.svg"
+      "portrait": "assets/images/people/portrait-alfred-nobel.webp"
     },
     "neil-armstrong": {
       "n": "ニール・アームストロング",
@@ -14920,49 +14920,49 @@
       "date": "1571〜1630年 · ドイツ",
       "desc": "火星の観測記録を調べ、惑星は太陽のまわりをだ円の軌道で回ると突き止めた。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-kepler.svg"
+      "portrait": "assets/images/people/portrait-kepler.webp"
     },
     "galileo": {
       "n": "ガリレオ・ガリレイ",
       "date": "1564〜1642年 · イタリア",
       "desc": "自分で改良した望遠鏡を空へ向け、木星のまわりを回る月を見つけた。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-galileo.svg"
+      "portrait": "assets/images/people/portrait-galileo.webp"
     },
     "perelman": {
       "n": "グリゴリー・ペレルマン",
       "date": "1966年生まれ · ロシア",
       "desc": "どんな輪っかも一点に縮められる空間について、ポアンカレ予想を証明した。",
       "symbol": "◯",
-      "portrait": "assets/images/people/portrait-perelman.svg"
+      "portrait": "assets/images/people/portrait-perelman.webp"
     },
     "leeuwenhoek": {
       "n": "アントニ・ファン・レーウェンフック",
       "date": "1632〜1723年 · オランダ",
       "desc": "一枚のレンズの顕微鏡で、水の中に動く小さな生き物を見つけた。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-leeuwenhoek.svg"
+      "portrait": "assets/images/people/portrait-leeuwenhoek.webp"
     },
     "robert-hooke": {
       "n": "ロバート・フック",
       "date": "1635〜1703年 · イングランド",
       "desc": "顕微鏡でコルクを見て、小さな部屋のような形を「セル」と呼んだ。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-robert-hooke.svg"
+      "portrait": "assets/images/people/portrait-robert-hooke.webp"
     },
     "thomas-newcomen": {
       "n": "トーマス・ニューコメン",
       "date": "1664〜1729年 · イングランド",
       "desc": "蒸気を使い、鉱山にたまった水をくみ上げる機械を実用化した。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-thomas-newcomen.svg"
+      "portrait": "assets/images/people/portrait-thomas-newcomen.webp"
     },
     "james-watt": {
       "n": "ジェームズ・ワット",
       "date": "1736〜1819年 · スコットランド",
       "desc": "蒸気を冷やす部屋を分け、蒸気機関の燃料のむだを減らした。",
       "symbol": "✦",
-      "portrait": "assets/images/people/portrait-james-watt.svg"
+      "portrait": "assets/images/people/portrait-james-watt.webp"
     },
     "faraday": {
       "n": "マイケル・ファラデー",
@@ -15262,37 +15262,37 @@
       "n": "エラトステネス",
       "date": "紀元前3世紀ごろ · アレクサンドリアなど",
       "desc": "2つの町の影を比べて、地球一周を見積もったと伝わる。",
-      "portrait": "assets/images/people/portrait-eratosthenes.svg"
+      "portrait": "assets/images/people/portrait-eratosthenes.webp"
     },
     "babbage": {
       "n": "チャールズ・バベッジ",
       "date": "1791〜1871年 · イギリス",
       "desc": "指示を変えれば別の計算ができる、歯車式の機械を設計した。",
-      "portrait": "assets/images/people/portrait-babbage.svg"
+      "portrait": "assets/images/people/portrait-babbage.webp"
     },
     "lovelace": {
       "n": "エイダ・ラブレス",
       "date": "1815〜1852年 · イギリス",
       "desc": "未完成の解析機関に、どう計算させるかを注釈に書き残した。",
-      "portrait": "assets/images/people/portrait-lovelace.svg"
+      "portrait": "assets/images/people/portrait-lovelace.webp"
     },
     "taniyama": {
       "n": "谷山豊",
       "date": "1927〜1958年 · 日本",
       "desc": "別々に見える楕円曲線とモジュラー形式が、つながるのではないかと考えた。",
-      "portrait": "assets/images/people/portrait-taniyama.svg"
+      "portrait": "assets/images/people/portrait-taniyama.webp"
     },
     "shimura": {
       "n": "志村五郎",
       "date": "1930〜2019年 · 日本",
       "desc": "谷山豊と研究し、楕円曲線とモジュラー形式を結ぶ予想を発展させた。",
-      "portrait": "assets/images/people/portrait-shimura.svg"
+      "portrait": "assets/images/people/portrait-shimura.webp"
     },
     "pascal": {
       "n": "ブレーズ・パスカル",
       "date": "1623〜1662年 · フランス",
       "desc": "勝負を途中でやめたら、賞金をどう分ける？ フェルマーと手紙で考えた。",
-      "portrait": "assets/images/people/portrait-pascal.svg"
+      "portrait": "assets/images/people/portrait-pascal.webp"
     },
     "leibniz": {
       "n": "ゴットフリート・ライプニッツ",
