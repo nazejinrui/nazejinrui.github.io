@@ -1,0 +1,6 @@
+/* Access settings: page-local layout, with no effect on other controls. */
+.analytics-choice{box-sizing:border-box;max-width:66rem;margin:1.5rem auto;padding:1rem;color:inherit;border:1px solid currentColor;border-radius:.5rem;text-align:start}
+.analytics-choice summary{cursor:pointer;font-weight:700}
+.analytics-choice p{margin:.7rem 0;line-height:1.6}
+.analytics-choice button{min-height:44px;padding:.35rem .7rem;margin:.15rem .25rem .15rem 0;font:inherit;cursor:pointer}
+@media(max-width:70rem){.analytics-choice{margin-inline:1rem}}

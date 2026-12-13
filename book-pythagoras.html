@@ -47,6 +47,8 @@
 .book-interest{margin-top:1rem}.book-interest .guide-label{line-height:1.6}
 .book .book-cover-page .nico-intro{margin:.75rem 0 1rem;padding:.65rem .8rem;border-inline-start:3px solid #936244;border-radius:.3rem;background:#f4e6d3;color:#473326;line-height:1.9}
 </style>
+<link rel="stylesheet" href="assets/css/analytics-choice.css">
+<script src="assets/js/nz-ga4.js" data-measurement-id="G-MH6P6HSPR2" defer></script>
 </head><body><main class="person-page book">
 <nav class="person-nav" aria-label="サイト内リンク"><a href="https://nazejinrui.github.io/">歴史マップ</a><a href="https://nazejinrui.github.io/people.html">人物図鑑</a><a href="https://nazejinrui.github.io/book-galois.html">ガロアの無料絵本</a></nav>
 <div class="book-reader-ui" role="group" aria-label="ページをめくる" hidden><button type="button" id="reader-prev" aria-controls="book-rail">← まえ</button><div class="book-reader-status"><span id="reader-status" aria-live="polite"></span><small>スワイプ・← → キー</small></div><button type="button" id="reader-next" aria-controls="book-rail">読む →</button></div>
@@ -95,6 +97,25 @@
   const status = document.getElementById('reader-status');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let index = 0, timer, pending = null;
+  // Read events use physical snap position, not render()'s optimistic index.
+  let readingFrom = null, readingTarget = null, swipe = false;
+  const beginSwipe = e => {
+    if (!e.isTrusted) return;
+    if (!swipe) readingFrom = index;
+    readingTarget = null;
+    swipe = true;
+  };
+  const reportSettled = i => {
+    if (readingFrom === null || (!swipe && readingTarget !== i)) return;
+    if (!rail.clientWidth || Math.abs(rail.scrollLeft - i * rail.clientWidth) > 2) return;
+    const from = readingFrom;
+    readingFrom = readingTarget = null;
+    swipe = false;
+    const box = rail.getBoundingClientRect();
+    if (from === i || document.visibilityState !== 'visible' || box.bottom <= 0 || box.top >= innerHeight) return;
+    window.nzAnalytics?.settled(from, i, slides.length - 2);
+  };
+
   const find = () => {
     const id = location.hash.slice(1);
     return Math.max(0, slides.findIndex(s => s.id === id ||
@@ -119,13 +140,17 @@
     const hash = '#' + slides[i].id;
     if (updateHash && location.hash !== hash) history.replaceState(history.state, '', hash);
   }
-  function go(i, smooth = true, updateHash = true) {
+  function go(i, smooth = true, updateHash = true, intentional = false) {
     if (i < 0 || i >= slides.length) return;
     const focused = document.activeElement;
     if (slides[index].contains(focused)) rail.focus({preventScroll:true});
+    readingFrom = intentional && !document.hidden ? index : null;
+    readingTarget = intentional ? i : null;
+    swipe = false;
     pending = smooth && !motion.matches ? i : null;
     render(i, updateHash);
     rail.scrollTo({left: i * rail.clientWidth, behavior: pending === null ? 'auto' : 'smooth'});
+    if (pending === null && intentional) requestAnimationFrame(() => reportSettled(i));
     if ((focused === prev && prev.disabled) || (focused === next && next.disabled)) {
       (prev.disabled ? next : prev).focus({preventScroll:true});
     }
@@ -137,16 +162,17 @@
     if (entries.some(entry => entry.target === slides[index])) size();
   });
   slides.forEach(slide => observer.observe(slide));
-  prev.addEventListener('click', () => go(index - 1));
-  next.addEventListener('click', () => go(index + 1));
-  rail.addEventListener('touchstart', () => { pending = null; }, {passive:true});
-  rail.addEventListener('wheel', () => { pending = null; }, {passive:true});
+  prev.addEventListener('click', e => go(index - 1, true, true, e.isTrusted));
+  next.addEventListener('click', e => go(index + 1, true, true, e.isTrusted));
+  rail.addEventListener('touchstart', e => { pending = null; beginSwipe(e); }, {passive:true});
+  rail.addEventListener('wheel', e => { pending = null; beginSwipe(e); }, {passive:true});
   rail.addEventListener('scroll', () => {
     clearTimeout(timer);
     timer = setTimeout(() => {
       const target = Math.max(0, Math.min(slides.length - 1, Math.round(rail.scrollLeft / rail.clientWidth)));
       if (pending !== null && target !== pending) return;
       pending = null;
+      reportSettled(target);
       if (target !== index) {
         if (slides[index].contains(document.activeElement)) rail.focus({preventScroll:true});
         render(target, true);
@@ -160,7 +186,7 @@
         e.target.closest?.('input,textarea,select,[contenteditable]')) return;
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
       e.preventDefault();
-      go(index + (e.key === 'ArrowRight' ? 1 : -1));
+      go(index + (e.key === 'ArrowRight' ? 1 : -1), true, true, e.isTrusted);
     }
   });
   book.addEventListener('click', e => {
@@ -169,7 +195,14 @@
     const i = slides.findIndex(slide => '#' + slide.id === a.getAttribute('href'));
     if (i < 0) return;
     e.preventDefault();
-    go(i);
+    go(i, true, true, e.isTrusted);
   });
 })();
-</script></body></html>
+</script><details data-ga4-settings class="analytics-choice">
+<summary>アクセス解析の設定</summary>
+<p>保護者の方へ：このサイトでは、同意した場合だけ、ページの閲覧やコンテンツの利用状況を Google アナリティクスで計測します。計測にはブラウザの識別用 Cookie が使われます。広告目的では使いません。許可しなくてもサイトは利用でき、あとからこの設定で取り消せます。</p>
+<p><a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noreferrer">Google によるデータの取り扱い</a></p>
+<p><button type="button" data-ga4-allow>許可する</button> <button type="button" data-ga4-reject>許可しない・取り消す</button></p>
+<p data-ga4-status role="status">アクセス解析：無効です</p>
+</details>
+</body></html>
