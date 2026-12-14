@@ -9,10 +9,10 @@ assert.match(source,main);
 const location={hash:"",pathname:"/",search:""};
 const update=(_,__,path)=>{location.hash=new URL(path,"https://example.test").hash};
 const map=runInNewContext(source.replace(main,'')+'\n'+
-  'model={categories:[{id:"math"},{id:"tools"}]};'+
+  'model={categories:[{id:"math"},{id:"tools"}],bookSpreadPreview:{entries:[{key:"genji",id:43},{key:"edo-print",title:"Edo printing"}]}};'+
   'byId=new Map([[43,{id:43,categories:["math"],region:"japan"}],[20,{id:20,categories:["tools"]}]]);'+
   'searchIndex.set(43,"pythagoras");'+
-  '({state,url,readURL});',
+  '({state,url,readURL,detailStory});',
   {URLSearchParams,location,history:{pushState:update,replaceState:update},document:{getElementById:()=>null},matchMedia:()=>({matches:false})});
 const check=(category="all",id=null,timeline="standard",q="",expected="",japanOnly=false)=>{
   Object.assign(map.state,{category,id,timeline,q,japanOnly});
@@ -36,4 +36,16 @@ assert.equal(map.state.id,null);
 location.hash="#story-999";
 map.readURL();
 assert.equal(map.state.id,null);
+location.hash="#view=japan&region=japan&q=pythagoras&category=math&story=43&tag-story=edo-print";
+map.readURL();
+assert.equal(map.state.id,43);
+assert.equal(map.state.category,"math");
+assert.equal(map.state.japanOnly,true);
+assert.equal(map.state.q,"pythagoras");
+assert.equal(map.detailStory().title,"Edo printing");
+map.url();
+assert.equal(location.hash,"#view=japan&region=japan&q=pythagoras&category=math&story=43&tag-story=edo-print");
+location.hash="#tag-story=unknown";
+map.readURL();
+assert.equal(map.detailStory(),undefined);
 console.log("Story URL round trips passed.");

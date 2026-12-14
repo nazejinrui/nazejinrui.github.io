@@ -183,3 +183,5 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .density-toolbar select{min-height:44px;max-width:100%;padding:.35rem .55rem;color:inherit;background:#fffdf7;border:1px solid #997b5f;border-radius:8px;font:inherit}
 .density-toolbar p{flex-basis:100%;margin:0;color:#69503d;font-size:.87rem}
 .search-scope-note{flex-basis:100%;font-size:.81rem;color:#69503d}
+
+.story-book-tag{margin:.65rem 0}.story-book-tag summary{width:fit-content;cursor:pointer;border:1px solid var(--stroke)}.story-book-tag ul{display:grid;gap:.55rem;list-style:none;padding:0;margin:.65rem 0}.story-book-tag small{display:block;margin-top:.2rem}.story-book-tag .linkcard{width:100%;overflow-wrap:anywhere}
