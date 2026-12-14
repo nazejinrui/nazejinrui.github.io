@@ -856,11 +856,13 @@ async function init(){
       edgesById.get(id).push(e);
     }
     readURL();setInput();drawControls();
-    $("load-status").hidden=true;d.hidden=false;
+    d.hidden=false;
     measure();new ResizeObserver(measure).observe(d);
     if(current())drawDetails(current());else drawIntro();
     go(false);
     if(current())requestAnimationFrame(scrollToStory);
-  }catch(err){console.error(err);$("load-status").textContent="話を読み込めませんでした。ページを再読み込みしてください。"}
+    $("load-status").hidden=true;
+    dispatchEvent(new Event("history-map-ready"));
+  }catch(err){console.error(err);$("load-status").textContent="話を読み込めませんでした。ページを再読み込みしてください。";dispatchEvent(new Event("history-map-error"))}
 }
 init();
