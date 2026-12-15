@@ -1,5 +1,6 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { guideFold, guideLink } from "./render-guide.mjs";
+import { footerStylesheet, siteFooter } from "./render-footer.mjs";
 
 const site = "https://nazejinrui.github.io";
 const root = new URL("../", import.meta.url);
@@ -166,12 +167,13 @@ function documentHTML(name, description, canonical, body) {
 <link rel="icon" href="/assets/images/brand/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/map.css?v=4.28-sticky-nav">
 <link rel="stylesheet" href="/assets/css/guide-ui.css?v=1">
+${footerStylesheet}
 </head>
 <body>
 <main class="person-page">
   <nav class="person-nav" aria-label="サイト内リンク"><a href="/"><img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="28" height="28">人類の歴史マップ</a>${canonical.endsWith("/stories/") ? "" : '<a href="/stories/">カテゴリ別の記事一覧</a>'}</nav>
   ${body}
-  <footer class="history-footer"><span aria-hidden="true">✦</span> なぜ人類</footer>
+  ${siteFooter}
 </main>
 </body>
 </html>
