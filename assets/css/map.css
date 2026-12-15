@@ -21,7 +21,6 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .mast.shell{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,310px);align-items:center;gap:20px;padding-block:23px 19px}
 .mast h1{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;font-size:clamp(29px,4.6vw,52px);letter-spacing:.035em;font-weight:800;line-height:1.2;margin-top:5px;color:#382b23}
 .mast p{font-size:clamp(12px,1.4vw,15px);line-height:1.6;margin:6px 0 0;max-width:37em}
-.mast-brand{font-size:14px;font-weight:800;letter-spacing:.08em;color:#82472f}
 .mast-art{width:100%;max-height:156px;justify-self:end;display:block}
 .socials{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
 .socials .social-profile{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:4px 10px;border:1px solid #dbc5ab;border-radius:100px;background:#fffaf0;color:#79432e;text-decoration:none;font-weight:750;font-size:12px;white-space:nowrap}

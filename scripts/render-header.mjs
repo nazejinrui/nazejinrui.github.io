@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=2">';
+export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=3">';
 
 const links = [
   ["/", "歴史マップ"],
@@ -13,7 +13,7 @@ const links = [
 export function siteHeader(path) {
   const entries = links.map(([href, label], index) => {
     const current = path === href ? ' aria-current="page"' : "";
-    const logo = index === 0 ? '<img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26">' : "";
+    const logo = index === 0 ? '<img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26"><span class="site-nav-brand">なぜ人類</span> ' : "";
     return `  <a href="${href}"${current}>${logo}${label}</a>`;
   });
   return `<nav class="site-nav" aria-label="サイト内リンク">
