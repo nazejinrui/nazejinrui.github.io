@@ -1,4 +1,5 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
+import { headerStylesheet, siteHeader } from "./render-header.mjs";
 import { guideFold, guideLink } from "./render-guide.mjs";
 import { footerStylesheet, siteFooter } from "./render-footer.mjs";
 
@@ -168,10 +169,11 @@ function documentHTML(name, description, canonical, body) {
 <link rel="stylesheet" href="/assets/css/map.css?v=4.28-sticky-nav">
 <link rel="stylesheet" href="/assets/css/guide-ui.css?v=1">
 ${footerStylesheet}
+${headerStylesheet}
 </head>
 <body>
+${siteHeader(new URL(canonical).pathname)}
 <main class="person-page">
-  <nav class="person-nav" aria-label="サイト内リンク"><a href="/"><img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="28" height="28">人類の歴史マップ</a>${canonical.endsWith("/stories/") ? "" : '<a href="/stories/">カテゴリ別の記事一覧</a>'}</nav>
   ${body}
   ${siteFooter}
 </main>

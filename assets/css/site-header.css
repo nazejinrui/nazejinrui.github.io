@@ -1,41 +1,44 @@
-/* Keep site navigation reachable without pinning page titles or book controls. */
-html{scroll-padding-block-start:3.5rem}
-.nav-sticky,
-.person-nav[aria-label="サイト内リンク"],
-.back-nav[aria-label="サイト内リンク"]{
- position:sticky;
- inset-block-start:0;
- z-index:20;
- display:flex;
- flex-wrap:nowrap;
- align-items:center;
- gap:clamp(.65rem,3vw,1.1rem);
- min-block-size:3rem;
- overflow-x:auto;
- overscroll-behavior-inline:contain;
- scrollbar-width:thin;
- white-space:nowrap;
- background:#fff8ec;
- border-block-end:1px solid #e5ceaf;
- color:#493229;
+/* Shared site navigation for every public page. */
+html { scroll-padding-block-start: 3.5rem; }
+
+.site-nav {
+  box-sizing: border-box;
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: clamp(.65rem, 3vw, 1.1rem);
+  width: min(100%, 1450px);
+  min-block-size: 3rem;
+  margin: 0 auto;
+  padding: 2px clamp(12px, 3vw, 36px);
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  white-space: nowrap;
+  background: #fff8ec;
+  border-block-end: 1px solid #e5ceaf;
+  color: #493229;
+  font: .88rem/1.55 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans CJK JP", Meiryo, sans-serif;
 }
-.nav-sticky>a,
-.person-nav[aria-label="サイト内リンク"]>a,
-.back-nav[aria-label="サイト内リンク"]>a{
- display:inline-flex;
- flex:none;
- align-items:center;
- gap:.4rem;
- min-block-size:44px;
- color:#733f2a;
- text-underline-offset:.22em;
+
+.site-nav > a {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: .4rem;
+  min-block-size: 44px;
+  color: #733f2a;
+  text-decoration: underline;
+  text-underline-offset: .22em;
 }
-.nav-sticky{padding-block:2px;font-size:.88rem}
-.nav-sticky img{border-radius:50%}
-.nav-sticky a:focus-visible,
-.person-nav[aria-label="サイト内リンク"]>a:focus-visible,
-.back-nav[aria-label="サイト内リンク"]>a:focus-visible{outline:2px solid #8a5138;outline-offset:-2px}
-@media print{
- html{scroll-padding-block-start:0}
- .nav-sticky,.person-nav[aria-label="サイト内リンク"],.back-nav[aria-label="サイト内リンク"]{position:static;overflow:visible}
+
+.site-nav > [aria-current="page"] { font-weight: 700; }
+.site-nav img { border-radius: 50%; }
+.site-nav a:focus-visible { outline: 2px solid #8a5138; outline-offset: -2px; }
+
+@media print {
+  html { scroll-padding-block-start: 0; }
+  .site-nav { position: static; overflow: visible; }
 }

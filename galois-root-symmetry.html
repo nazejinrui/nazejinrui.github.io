@@ -2,9 +2,15 @@
 <link rel="stylesheet" href="assets/css/guide-ui.css?v=1">
 <script src="assets/js/guide-ui.js?v=1" defer></script><link rel="stylesheet" href="assets/css/galois-guide.css?v=2">
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=1">
+<link rel="stylesheet" href="/assets/css/site-header.css?v=2">
 </head>
-<body><main class="person-page g-page">
-<nav class="person-nav" aria-label="サイト内リンク"><a href="./">歴史マップ</a><a href="people.html">人物図鑑</a></nav>
+<body>
+<nav class="site-nav" aria-label="サイト内リンク">
+  <a href="/"><img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26">歴史マップ</a>
+  <a href="/people.html">人物図鑑</a>
+  <a href="/stories/">記事一覧</a>
+</nav>
+<main class="person-page g-page">
 <header class="g-intro"><p class="person-eyebrow">ガロアの絵本 ／ 図でくわしく</p><h1>ガロアは何を見つけたの？</h1><p>方程式の答えを入れ替えても、<strong>計算の決まりがくずれない</strong>入れ替えがあります。</p></header>
 <section class="g-demo" aria-labelledby="triangle-title">
 <div><svg class="g-triangle" viewBox="0 0 200 200" role="img" aria-label="正三角形の3つの角に赤・黄・青の印"><path d="M100 24 165.818 138H34.182Z" fill="none" stroke="#725140" stroke-width="3" stroke-dasharray="3 5"/><g id="triangle-piece"><path d="M100 24 165.818 138H34.182Z" fill="#efc78a" stroke="#725140" stroke-width="2"/><g stroke="#fffaf2" stroke-width="2"><circle cx="100" cy="48" r="10" fill="#a23434"/><circle cx="145" cy="126" r="10" fill="#35729a"/><circle cx="55" cy="126" r="10" fill="#b27812"/></g></g></svg></div><div><h2 id="triangle-title">まずは、三角形を回そう</h2><p>色の場所が替わっても、形は同じ。</p><button type="button" id="triangle-turn" hidden>↻ くるっと回す</button><p id="triangle-status" aria-live="polite"></p><small>絵本の三角形は考え方を伝えるためのたとえです。</small></div>
