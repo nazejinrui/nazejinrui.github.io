@@ -23,7 +23,13 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     const file = new URL(page, root);
     const original = readFileSync(file, "utf8");
     if (!commonFooter.test(original)) throw new Error(`Missing common footer in ${page}`);
-    const next = original.replace(css, "").replace(/\s*<\/head>/, "\n" + footerStylesheet + "\n</head>").replace(commonFooter, siteFooter);
+    const settings = original.match(commonFooter)[0].match(/<details data-ga4-settings\b[\s\S]*?<\/details>/)?.[0];
+    const footer = settings ? siteFooter.replace("</footer>", settings + "\n</footer>") : siteFooter;
+    const stylesheet = settings ? footerStylesheet.replace("?v=1", "?v=20261215-settings") : footerStylesheet;
+    const withStylesheet = original.match(css)
+      ? original.replace(css, stylesheet)
+      : original.replace(/\s*<\/head>/, "\n" + stylesheet + "\n</head>");
+    const next = withStylesheet.replace(commonFooter, footer);
     if (checking && original !== next) throw new Error(`Footer is out of date in ${page}`);
     if (!checking && original !== next) writeFileSync(file, next);
   }
