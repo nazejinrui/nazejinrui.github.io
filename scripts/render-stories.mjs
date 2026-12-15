@@ -164,7 +164,7 @@ function documentHTML(name, description, canonical, body) {
 <meta property="og:image" content="${site}/assets/images/brand/nazejinrui-avatar.jpg">
 <meta property="og:image:alt" content="なぜ人類のアイコン">
 <link rel="icon" href="/assets/images/brand/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/css/map.css?v=4.16">
+<link rel="stylesheet" href="/assets/css/map.css?v=4.28-sticky-nav">
 <link rel="stylesheet" href="/assets/css/guide-ui.css?v=1">
 </head>
 <body>
