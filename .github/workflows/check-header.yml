@@ -1,4 +1,4 @@
-name: Check shared header
+name: Check shared layout
 
 on:
   push:
@@ -13,3 +13,4 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/render-header.mjs --check
+      - run: node scripts/render-footer.mjs --check

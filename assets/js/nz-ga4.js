@@ -78,27 +78,29 @@
   window.nzAnalytics = Object.freeze({consent, settled});
   const key = 'nazejinrui.analytics.v1';
   const panel = document.querySelector('[data-ga4-settings]');
+  const status = panel?.querySelector('[data-ga4-status]');
+  const render = () => {
+    if (status) status.textContent = active ? 'アクセス解析：許可しています' : 'アクセス解析：無効です';
+  };
+  function change(next) {
+    let saved = false;
+    try { localStorage.setItem(key, next ? 'grant' : 'deny'); saved = true; } catch {}
+    consent(next);
+    render();
+    if (!next && loaded && saved) location.reload();
+  }
   if (panel) {
-    const status = panel.querySelector('[data-ga4-status]');
-    const render = () => { status.textContent = active ? 'アクセス解析：許可しています' : 'アクセス解析：無効です'; };
-    function change(next) {
-      let saved = false;
-      try { localStorage.setItem(key, next ? 'grant' : 'deny'); saved = true; } catch {}
-      consent(next);
-      render();
-      if (!next && loaded && saved) location.reload();
-    }
     panel.querySelector('[data-ga4-allow]').addEventListener('click', () => change(true));
     panel.querySelector('[data-ga4-reject]').addEventListener('click', () => change(false));
-    try { if (localStorage.getItem(key) === 'grant') consent(true); } catch {}
-    addEventListener('storage', e => {
-      if (e.key !== key && e.key !== null) return;
-      const next = e.key === key && e.newValue === 'grant';
-      consent(next);
-      render();
-      if (!next && loaded) location.reload();
-    });
-    render();
   }
+  try { if (localStorage.getItem(key) === 'grant') consent(true); } catch {}
+  addEventListener('storage', e => {
+    if (e.key !== key && e.key !== null) return;
+    const next = e.key === key && e.newValue === 'grant';
+    consent(next);
+    render();
+    if (!next && loaded) location.reload();
+  });
+  render();
 
 })();

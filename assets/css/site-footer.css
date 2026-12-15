@@ -79,3 +79,17 @@
 @media (max-width: 360px) {
   .history-network .footer-settings-actions { grid-template-columns: minmax(0, 1fr); }
 }
+
+.history-network .hn-settings-link {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  border-top: 1px solid #b39778;
+  color: #794427;
+  font-size: .88rem;
+  text-underline-offset: .22em;
+}
+.hn-settings-destination:not(:target) { display: none; }
+.hn-settings-destination { display: block; }
+.hn-settings-destination .analytics-choice { border-top: 0; }

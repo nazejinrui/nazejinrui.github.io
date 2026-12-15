@@ -37,10 +37,11 @@
 
 本文・図解・出典・動画・関連記事はマップと同じデータを使います。個別ページの図解は node の `diagram` がある場合に表示します。マップ専用の図解は記事の「歴史マップでこの話を開く」から見られます。内容やレイアウトを変更したら `node scripts/render-stories.mjs` で個別HTML・カテゴリ別一覧・sitemap.xml の個別記事欄を再生成し、生成された変更もコミットします。差分の確認には `node scripts/render-stories.mjs --check` を使えます。GitHub Pages は生成済み HTML をそのまま配信します。
 
-## 共通ヘッダー
+## 共通ヘッダー・フッター
 
 リンクの文言・順序・遷移先とロゴは `scripts/render-header.mjs`、見た目は `assets/css/site-header.css` で管理します。記事生成も同じテンプレートを使います。ヘッダー変更や新規ページの追加時は `node scripts/render-header.mjs` を実行し、生成結果もコミットします。GitHub Actions は `node scripts/render-header.mjs --check` で全ページの欠落・重複・内容のずれを検査します。
 
+フッターは `scripts/render-footer.mjs` と `assets/css/site-footer.css` で管理します。`node scripts/render-footer.mjs` で全ページに反映し、`--check` で確認します。アクセス解析の設定は全ページのフッターからトップの設定欄へ移動できます。
 
 ## 人物紹介を書く
 

@@ -21,7 +21,7 @@ ${entries.join("\n")}
 </nav>`;
 }
 
-function* pagesIn(directory) {
+export function* pagesIn(directory) {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
     if (entry.name.startsWith(".") || entry.name === "node_modules") continue;
     const file = join(directory, entry.name);
