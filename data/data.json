@@ -11556,6 +11556,94 @@
         "caption": "水が抜けると、木の皮の細いすじが重なって残り、うすい紙になる。",
         "note": "しくみを示す模式図"
       }
+    },
+    {
+      "id": 378,
+      "title": "宇宙船を回すと、床に立てる？",
+      "sortYear": 1966,
+      "era": "1966年9月14日",
+      "place": "地球の周回軌道・NASA",
+      "categories": [
+        "space"
+      ],
+      "summary": "映画に出てくる、くるくる回る宇宙船。回る部屋の外側を床にすると、床が足を中心に向かって押すので、足もとに重さを感じる。1966年、NASAのジェミニ11号はアジェナとロープでつながった状態でゆっくり回った。生まれた人工重力は地上の約6700分の1。宇宙飛行士には感じられないほど弱く、手を離したカメラがゆっくり動いた。牛乳からクリームを分ける遠心分離機も、回転を利用する。バターを作るときは、分けたクリームをかき混ぜて脂肪を集める。",
+      "sources": [
+        {
+          "label": "NASA：ジェミニ11号",
+          "url": "https://www.nasa.gov/mission/gemini-xi/"
+        },
+        {
+          "label": "NASA：回転実験とカメラの動き",
+          "url": "https://www.nasa.gov/history/55-years-ago-gemini-xi-achieves-one-orbit-rendezvous-record-altitude/"
+        },
+        {
+          "label": "ASHRAE：乳製品の製造工程",
+          "url": "https://handbook.ashrae.org/Handbooks/R26/SI/R26_Ch33/R26_ch33_si.aspx"
+        }
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-378-diagram.svg",
+        "title": "ロープでつないだ2機が回る",
+        "alt": "ジェミニ11号とアジェナがロープの両端にあり、2機が回る向きを矢印で示した図。",
+        "caption": "実験では、体で感じられないほど弱い人工重力が生まれた。",
+        "note": "模式図"
+      }
+    },
+    {
+      "id": 379,
+      "title": "宇宙飛行士は、なぜ浮く？",
+      "sortYear": 2000,
+      "era": "2000年11月2日",
+      "place": "地球の周回軌道・国際宇宙ステーション",
+      "categories": [
+        "space"
+      ],
+      "summary": "国際宇宙ステーション（ISS）では、手を離したものがふわりと浮く。ISSにも地球の引力は届いている。ISSは地球に引かれながら横に速く進むので、地球の表面にぶつからずに回り続ける。人も物もISSと一緒に落ち続けるから、中では床に体を押されず、浮いたように見える。2000年11月2日、ISSに初めて長期滞在する3人が到着した。",
+      "sources": [
+        {
+          "label": "NASA：微小重力とは",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"
+        },
+        {
+          "label": "NASA：ISS最初の長期滞在チームが到着",
+          "url": "https://www.nasa.gov/history/space-station-20th-expedition-1-arrives-at-the-international-space-station/"
+        }
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-379-diagram.svg",
+        "title": "宇宙船も、中の人も一緒に落ち続ける",
+        "alt": "地球のまわりを進むISSと、その中で浮く人を描いた図。",
+        "caption": "ISSも中の人も、地球に引かれながら同じ軌道を進む。",
+        "note": "模式図"
+      }
+    },
+    {
+      "id": 380,
+      "title": "地球の音を宇宙へ",
+      "sortYear": 1977,
+      "era": "1977年",
+      "place": "アメリカから打ち上げ・太陽系探査",
+      "categories": [
+        "space"
+      ],
+      "summary": "地球を知らない相手に、どんな音を届けたい？ 1977年に打ち上げられたNASAの探査機ボイジャー1号と2号には、金でおおったレコードが1枚ずつ積まれた。クジラの声や人の笑い声、各地の音楽、55の言語のあいさつ、地球の画像が入っている。音を宇宙に流す放送ではなく、いつか拾った相手が再生できるように残した記録だ。",
+      "sources": [
+        {
+          "label": "NASA：ゴールデンレコードの中身",
+          "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/"
+        },
+        {
+          "label": "NASA：地球の音と音楽",
+          "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/"
+        }
+      ],
+      "diagram": {
+        "src": "assets/images/stories/story-380-diagram.svg",
+        "title": "レコードを探査機にのせて運ぶ",
+        "alt": "左に金色のレコード、右にボイジャー探査機。矢印はレコードを探査機に積んだことを示す。",
+        "caption": "ボイジャー1号と2号が、それぞれ同じ地球の記録を運んだ。",
+        "note": "模式図"
+      }
     }
   ],
   "edges": [
@@ -14118,6 +14206,46 @@
       "kind": "theme",
       "short": "植物からうすい紙を作る",
       "label": "紙作りでは水の中の植物の繊維を集める。高知では楮を使い、透けて見えるほどうすい和紙を作った。"
+    },
+    {
+      "id": 378,
+      "sourceId": 378,
+      "targetId": 379,
+      "kind": "theme",
+      "short": "宇宙で重さを感じる条件",
+      "label": "回転する部屋では床が足を押す。国際宇宙ステーションでは、人も船も一緒に自由落下する。"
+    },
+    {
+      "id": 379,
+      "sourceId": 73,
+      "targetId": 379,
+      "kind": "theme",
+      "short": "地球に引かれながら回る",
+      "label": "月も国際宇宙ステーションも、地球の引力を受けながら軌道を回る。"
+    },
+    {
+      "id": 380,
+      "sourceId": 123,
+      "targetId": 378,
+      "kind": "theme",
+      "short": "月をめざした宇宙飛行",
+      "label": "ジェミニ計画では、アポロ計画でも使う宇宙船同士の接近と結合を試した。"
+    },
+    {
+      "id": 381,
+      "sourceId": 123,
+      "targetId": 380,
+      "kind": "theme",
+      "short": "宇宙に持っていった地球の記録",
+      "label": "アポロ11号は人が乗って月へ行った。ボイジャーは無人で、地球の記録を載せて太陽系の外へ向かった。"
+    },
+    {
+      "id": 382,
+      "sourceId": 380,
+      "targetId": 235,
+      "kind": "theme",
+      "short": "地球から運ぶ、地球へ持ち帰る",
+      "label": "ボイジャーは地球の記録を運び、はやぶさは小惑星の粒を地球へ持ち帰った。"
     }
   ],
   "categories": [

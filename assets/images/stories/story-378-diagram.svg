@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250">
+  <rect width="560" height="250" rx="18" fill="#f6ead6"/>
+  <g fill="#533b2c" font-family="sans-serif" font-size="20" text-anchor="middle">
+    <ellipse cx="280" cy="120" rx="185" ry="76" fill="none" stroke="#a98970" stroke-dasharray="8 7"/><path d="M135 72Q230 24 337 54l-13-10m13 10-16 4" fill="none" stroke="#617d72" stroke-width="5"/><path d="M113 120H443" stroke="#845b48" stroke-width="4"/><circle cx="280" cy="120" r="6" fill="#845b48"/><path d="M74 105h55l23 15-23 15H74Z" fill="#bc805c"/><rect x="418" y="101" width="69" height="38" rx="13" fill="#8caa98"/><text x="111" y="179">ジェミニ11号</text><text x="453" y="179">アジェナ</text>
+  </g>
+</svg>
