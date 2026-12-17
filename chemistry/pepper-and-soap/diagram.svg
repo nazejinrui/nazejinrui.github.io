@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 245">
+  <rect width="540" height="245" rx="18" fill="#f4ead7"/>
+  <g fill="#523c2d" font-family="sans-serif" text-anchor="middle" font-size="21"><ellipse cx="270" cy="117" rx="216" ry="84" fill="#aacece" stroke="#547f7d" stroke-width="5"/><circle cx="270" cy="117" r="14" fill="#e8f2df"/><g fill="#553b31"><circle cx="110" cy="117" r="5"/><circle cx="129" cy="89" r="5"/><circle cx="157" cy="155" r="5"/><circle cx="415" cy="113" r="5"/><circle cx="391" cy="82" r="5"/><circle cx="403" cy="153" r="5"/></g><path d="M239 117H155m13-11-13 11 13 11m134-11h84m-13-11 13 11-13 11" fill="none" stroke="#405f58" stroke-width="5"/><text x="270" y="221">コショウが水面の流れに乗る</text></g>
+</svg>
