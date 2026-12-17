@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 245">
+  <rect width="540" height="245" rx="18" fill="#f4ead7"/>
+  <g fill="#523c2d" font-family="sans-serif" text-anchor="middle" font-size="21"><path d="M52 167q13-72 81-70 66 0 79 70zM327 167q7-121 80-121 73 0 82 121z" fill="#dfaf72" stroke="#93603d" stroke-width="5"/><path d="M231 120h75m-12-10 12 10-12 10" fill="none" stroke="#617d72" stroke-width="5"/><g fill="#fff1c9"><circle cx="114" cy="135" r="6"/><circle cx="150" cy="146" r="8"/><circle cx="389" cy="95" r="17"/><circle cx="431" cy="119" r="16"/><circle cx="379" cy="141" r="13"/><circle cx="452" cy="150" r="8"/></g><text x="133" y="215">小さな泡</text><text x="411" y="215">大きくなった泡</text></g>
+</svg>

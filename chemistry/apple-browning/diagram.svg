@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 245">
+  <rect width="540" height="245" rx="18" fill="#f4ead7"/>
+  <g fill="#523c2d" font-family="sans-serif" text-anchor="middle" font-size="21"><path d="M126 56Q69 29 63 96q0 67 64 76 64-9 64-76-6-67-65-40Z" fill="#f5e7b8" stroke="#ac5148" stroke-width="7"/><path d="M412 56q-57-27-63 40 0 67 64 76 64-9 64-76-6-67-65-40Z" fill="#c69364" stroke="#ac5148" stroke-width="7"/><path d="M127 57l8-23m278 23 8-23m-198 77h92m-12-11 12 11-12 11" fill="none" stroke="#665344" stroke-width="5"/><text x="127" y="213">切った直後</text><text x="416" y="213">しばらく後</text></g>
+</svg>
