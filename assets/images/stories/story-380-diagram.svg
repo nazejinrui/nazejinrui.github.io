@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250">
+  <rect width="560" height="250" rx="18" fill="#f6ead6"/>
+  <g fill="#533b2c" font-family="sans-serif" font-size="20" text-anchor="middle">
+    <circle cx="143" cy="123" r="72" fill="#e5bf69" stroke="#a37343" stroke-width="5"/><circle cx="143" cy="123" r="52" fill="none" stroke="#af844f" stroke-width="2"/><circle cx="143" cy="123" r="31" fill="none" stroke="#af844f" stroke-width="2"/><circle cx="143" cy="123" r="6" fill="#956147"/><path d="M231 123h67m-13-10 13 10-13 10" fill="none" stroke="#617d72" stroke-width="5"/><path d="m358 62 128 65q-52 58-128-65Z" fill="#fdf5e5" stroke="#845b48" stroke-width="4"/><path d="m419 115-26 43m-35 10h81m-40-3 41 46m-52-47-43 34" stroke="#845b48" stroke-width="5"/><text x="143" y="221">地球の音と画像</text><text x="443" y="221">ボイジャー</text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250">
+  <rect width="560" height="250" rx="18" fill="#f6ead6"/>
+  <g fill="#533b2c" font-family="sans-serif" font-size="20" text-anchor="middle">
+    <circle cx="280" cy="143" r="50" fill="#82adad"/><path d="m257 124 31-18 20 6-14 15-14 5 9 14-15 20-12-17z" fill="#a4bc82"/><ellipse cx="280" cy="125" rx="165" ry="91" fill="none" stroke="#a98970" stroke-dasharray="8 7"/><path d="M204 46Q284 24 359 46l-11-12m11 12-16 4" fill="none" stroke="#617d72" stroke-width="5"/><rect x="384" y="92" width="78" height="39" rx="12" fill="#fff8ea" stroke="#845b48" stroke-width="3"/><path d="M379 110h-24m112 0h24" stroke="#845b48" stroke-width="5"/><circle cx="407" cy="108" r="7" fill="#af6a54"/><path d="M407 115v9m-9-4h18" stroke="#af6a54" stroke-width="3"/><text x="432" y="160">ISS</text><text x="280" y="223">地球</text>
+  </g>
+</svg>
