@@ -60,7 +60,7 @@ html {
 
 /* Use the same base as the map on the article and people templates.
    Dedicated readers keep their own illustration and contrast palettes. */
-body:has(> .person-page) {
+body:has(> .person-page:not(:where(.book))) {
   background: var(--nz-paper);
   --bg: var(--nz-paper);
   --paper: var(--nz-paper);
@@ -70,37 +70,37 @@ body:has(> .person-page) {
   --accent: var(--nz-blue);
   --accent-bg: var(--nz-selected);
 }
-.person-page { color: var(--nz-ink); }
-.person-page .person-hero {
+.person-page:not(:where(.book)) { color: var(--nz-ink); }
+.person-page:not(:where(.book)) .person-hero {
   background: var(--nz-surface);
   border-color: var(--nz-line);
   color: var(--nz-ink);
 }
-.person-page .person-hero h1 {
+.person-page:not(:where(.book)) .person-hero h1 {
   color: var(--nz-ink);
   font-family: inherit;
 }
-.person-page .person-hero p { color: var(--nz-muted); }
-.person-page > :is(.person-section, .person-sections),
-.person-page #article-search .search-toolbar {
+.person-page:not(:where(.book)) .person-hero p { color: var(--nz-muted); }
+.person-page:not(:where(.book)) > :is(.person-section, .person-sections),
+.person-page:not(:where(.book)) #article-search .search-toolbar {
   color: var(--nz-ink);
   background: var(--nz-surface);
   border-color: var(--nz-line);
 }
-.person-page :is(.person-section, .person-sections) h2 { color: var(--nz-ink); }
-.person-page :is(.guide-row, .guide-fold[open], .guide-answer) {
+.person-page:not(:where(.book)) :is(.person-section, .person-sections) h2 { color: var(--nz-ink); }
+.person-page:not(:where(.book)) :is(.guide-row, .guide-fold[open], .guide-answer) {
   color: var(--nz-ink);
   background: var(--nz-paper);
   border-color: var(--nz-line);
 }
-.person-page .guide-row:hover { background: var(--nz-selected); }
-.person-page .guide-row:focus-visible { outline-color: var(--nz-blue); }
-.person-page .guide-label small { color: var(--nz-muted); }
-.person-page .guide-end { color: var(--nz-blue); }
-.person-page .guide-icon.book { background: var(--nz-selected); color: var(--nz-blue); }
+.person-page:not(:where(.book)) .guide-row:hover { background: var(--nz-selected); }
+.person-page:not(:where(.book)) .guide-row:focus-visible { outline-color: var(--nz-blue); }
+.person-page:not(:where(.book)) .guide-label small { color: var(--nz-muted); }
+.person-page:not(:where(.book)) .guide-end { color: var(--nz-blue); }
+.person-page:not(:where(.book)) .guide-icon.book { background: var(--nz-selected); color: var(--nz-blue); }
 
 @media (max-width: 540px) {
-  .person-page .person-hero:has(> h1 + p:last-child) {
+  .person-page:not(:where(.book)) .person-hero:has(> h1 + p:last-child) {
     grid-template-columns: minmax(0, 1fr);
     gap: .2rem;
   }
