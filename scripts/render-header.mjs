@@ -5,7 +5,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=3">';
 
 const links = [
-  ["/", "歴史マップ"],
+  ["/", "なぜ人類"],
+  ["/?view=map", "歴史マップ"],
   ["/people.html", "人物図鑑"],
   ["/stories/", "記事一覧"],
 ];
@@ -13,8 +14,8 @@ const links = [
 export function siteHeader(path) {
   const entries = links.map(([href, label], index) => {
     const current = path === href ? ' aria-current="page"' : "";
-    const logo = index === 0 ? '<img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26"><span class="site-nav-brand">なぜ人類</span> ' : "";
-    return `  <a href="${href}"${current}>${logo}${label}</a>`;
+    const logo = index === 0 ? '<img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26">' : "";
+    return `  <a href="${href}"${current}>${logo}${index === 0 ? `<span class="site-nav-brand">${label}</span>` : label}</a>`;
   });
   return `<nav class="site-nav" aria-label="サイト内リンク">
 ${entries.join("\n")}
