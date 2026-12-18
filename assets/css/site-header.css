@@ -1,5 +1,15 @@
 /* Shared site navigation for every public page. */
-html { scroll-padding-block-start: 3.5rem; }
+html {
+  scroll-padding-block-start: 3.5rem;
+  --nz-paper: #fff;
+  --nz-surface: #f5f8fc;
+  --nz-ink: #172238;
+  --nz-muted: #42536b;
+  --nz-line: #d6e0ee;
+  --nz-outline: #9db2cf;
+  --nz-blue: #174f9b;
+  --nz-selected: #edf5ff;
+}
 
 .site-nav {
   box-sizing: border-box;
@@ -9,17 +19,17 @@ html { scroll-padding-block-start: 3.5rem; }
   display: flex;
   align-items: center;
   gap: clamp(.65rem, 3vw, 1.1rem);
-  width: min(100%, 1450px);
+  width: 100%;
   min-block-size: 3rem;
   margin: 0 auto;
-  padding: 2px clamp(12px, 3vw, 36px);
+  padding: 2px max(clamp(12px, 3vw, 36px), calc((100% - 1450px) / 2 + 36px));
   overflow-x: auto;
   overscroll-behavior-inline: contain;
   scrollbar-width: thin;
   white-space: nowrap;
-  background: #fff8ec;
-  border-block-end: 1px solid #e5ceaf;
-  color: #493229;
+  background: var(--nz-paper);
+  border-block-end: 1px solid var(--nz-line);
+  color: var(--nz-ink);
   font: .88rem/1.55 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans CJK JP", Meiryo, sans-serif;
 }
 
@@ -29,20 +39,72 @@ html { scroll-padding-block-start: 3.5rem; }
   align-items: center;
   gap: .4rem;
   min-block-size: 44px;
-  color: #733f2a;
-  text-decoration: underline;
+  color: var(--nz-muted);
+  text-decoration: none;
   text-underline-offset: .22em;
 }
 
+.site-nav > a:is(:hover, [aria-current="page"]) {
+  color: var(--nz-blue);
+  text-decoration: underline;
+}
 .site-nav > [aria-current="page"] { font-weight: 700; }
 .site-nav img { border-radius: 50%; }
-.site-nav-brand { color: #493229; font-weight: 800; }
+.site-nav-brand { color: var(--nz-ink); font-weight: 800; }
 
 @media (max-width: 390px) {
   .site-nav { gap: .6rem; font-size: .81rem; }
   .site-nav > a { gap: .3rem; }
 }
-.site-nav a:focus-visible { outline: 2px solid #8a5138; outline-offset: -2px; }
+.site-nav a:focus-visible { outline: 2px solid var(--nz-blue); outline-offset: -2px; }
+
+/* Use the same base as the map on the article and people templates.
+   Dedicated readers keep their own illustration and contrast palettes. */
+body:has(> .person-page) {
+  background: var(--nz-paper);
+  --bg: var(--nz-paper);
+  --paper: var(--nz-paper);
+  --ink: var(--nz-ink);
+  --sub: var(--nz-muted);
+  --stroke: var(--nz-line);
+  --accent: var(--nz-blue);
+  --accent-bg: var(--nz-selected);
+}
+.person-page { color: var(--nz-ink); }
+.person-page .person-hero {
+  background: var(--nz-surface);
+  border-color: var(--nz-line);
+  color: var(--nz-ink);
+}
+.person-page .person-hero h1 {
+  color: var(--nz-ink);
+  font-family: inherit;
+}
+.person-page .person-hero p { color: var(--nz-muted); }
+.person-page > :is(.person-section, .person-sections),
+.person-page #article-search .search-toolbar {
+  color: var(--nz-ink);
+  background: var(--nz-surface);
+  border-color: var(--nz-line);
+}
+.person-page :is(.person-section, .person-sections) h2 { color: var(--nz-ink); }
+.person-page :is(.guide-row, .guide-fold[open], .guide-answer) {
+  color: var(--nz-ink);
+  background: var(--nz-paper);
+  border-color: var(--nz-line);
+}
+.person-page .guide-row:hover { background: var(--nz-selected); }
+.person-page .guide-row:focus-visible { outline-color: var(--nz-blue); }
+.person-page .guide-label small { color: var(--nz-muted); }
+.person-page .guide-end { color: var(--nz-blue); }
+.person-page .guide-icon.book { background: var(--nz-selected); color: var(--nz-blue); }
+
+@media (max-width: 540px) {
+  .person-page .person-hero:has(> h1 + p:last-child) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .2rem;
+  }
+}
 
 @media print {
   html { scroll-padding-block-start: 0; }

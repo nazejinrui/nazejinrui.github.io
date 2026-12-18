@@ -25,7 +25,7 @@
   <a href="/people.html">人物図鑑</a>
   <a href="/stories/">記事一覧</a>
 </nav>
-<section class="feature06"><h1>宇宙で歩ける？</h1><div class="compare06"><figure><span class="scene06 scene06--float"><img loading="eager" width="1500" height="500" src="/assets/images/stories/space-room-comparison.webp" alt="回転していない宇宙船の室内で人が浮く模式図"></span><figcaption>回していない部屋 · 浮く（想像図）</figcaption></figure><figure><span class="scene06 scene06--walk"><img loading="eager" width="1500" height="500" src="/assets/images/stories/space-room-comparison.webp" alt="仮想の回転室で人が外側の床に立ち中心向きの力を受ける図"></span><figcaption>回転する部屋 · 歩く（想像図）</figcaption></figure></div><a class="action06" href="/stories/story-378/">ちがいを見る →</a><nav class="entries06" aria-label="知りたいことから探す"><a href="#main">歴史マップ</a><a href="/stories/#space">宇宙の話</a><a href="/nande.html">こどものなんで？</a></nav></section><header class="mast shell">
+<section class="feature06"><h1>宇宙で歩ける？</h1><div class="compare06"><figure><span class="scene06 scene06--float"><img loading="eager" width="1500" height="500" src="/assets/images/stories/space-room-comparison.webp" alt="回転していない宇宙船の室内で人が浮く模式図"></span><figcaption>回していない部屋 · 浮く（想像図）</figcaption></figure><figure><span class="scene06 scene06--walk"><img loading="eager" width="1500" height="500" src="/assets/images/stories/space-room-comparison.webp" alt="仮想の回転室で人が外側の床に立ち中心向きの力を受ける図"></span><figcaption>回転する部屋 · 歩く（想像図）</figcaption></figure></div><a class="action06" href="/stories/story-378/">ちがいを見る →</a><nav class="entries06" aria-label="知りたいことから探す"><a href="#main" id="map-jump">歴史マップ</a><a href="/stories/#space">宇宙の話</a><a href="/nande.html">こどものなんで？</a></nav></section><header class="mast shell">
   <div class="mast-copy">
     <h2>人類の歴史マップ</h2>
     <p>昔の人はどうやって数えた？ 点を押して、昔と今のつながりをたどろう。</p>
@@ -46,7 +46,7 @@
  <path d="M65 62v14m-7-7h14m224 47v14m-7-7h14" stroke="#af7952" stroke-width="2" stroke-linecap="round"/>
 </svg>
 </header>
-<main id="main" class="shell">
+<main id="main" class="shell" tabindex="-1">
   <section class="map-frame" aria-label="時代と話のつながり">
     <div class="search-toolbar" role="search" aria-label="マップの話を検索">
       <label for="story-search">話を探す</label>
@@ -149,6 +149,17 @@
 </details>
 </section>
 </main>
+<script>
+  document.getElementById("map-jump").addEventListener("click", (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const map = document.getElementById("main");
+    if (!map) return;
+    // The URL fragment holds the selected story and filters, not just an anchor.
+    event.preventDefault();
+    map.focus({preventScroll: true});
+    map.scrollIntoView({block: "start"});
+  });
+</script>
 <noscript>この関連図を開くにはJavaScriptを有効にしてください。</noscript>
 </body>
 </html>
