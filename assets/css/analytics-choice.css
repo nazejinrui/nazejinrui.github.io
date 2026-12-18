@@ -4,3 +4,5 @@
 .analytics-choice p{margin:.7rem 0;line-height:1.6}
 .analytics-choice button{min-height:44px;padding:.35rem .7rem;margin:.15rem .25rem .15rem 0;font:inherit;cursor:pointer}
 @media(max-width:70rem){.analytics-choice{margin-inline:1rem}}
+.analytics-choice-shortcut{display:inline-flex;box-sizing:border-box;align-items:center;min-height:44px;color:inherit;font-size:.875rem;text-decoration:underline;text-underline-offset:.18em}
+.analytics-choice-shortcut:focus-visible{outline:2px solid currentColor;outline-offset:3px}
