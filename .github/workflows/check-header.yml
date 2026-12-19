@@ -14,3 +14,4 @@ jobs:
           node-version: 22
       - run: node scripts/render-header.mjs --check
       - run: node scripts/render-footer.mjs --check
+      - run: node scripts/render-survival.mjs --check
