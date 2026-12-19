@@ -49,15 +49,6 @@
   }
   if (current.origin !== origin) return;
 
-  // Persist an explicit rejection even if the GA4 script is unavailable.
-  const panel = document.querySelector('[data-ga4-settings]');
-  panel?.querySelector('[data-ga4-reject]')?.addEventListener('click', () => {
-    try { localStorage.setItem(optOut, '1'); } catch {}
-  }, true);
-  panel?.querySelector('[data-ga4-allow]')?.addEventListener('click', () => {
-    try { localStorage.removeItem(optOut); } catch {}
-  }, true);
-
   if (privacySignal() || !publicRoute(current) || !publicNavigationEntry() || !publicReferrer()) return;
   try {
     if (localStorage.getItem(ga4Choice) === 'deny' || localStorage.getItem(optOut) === '1') return;
