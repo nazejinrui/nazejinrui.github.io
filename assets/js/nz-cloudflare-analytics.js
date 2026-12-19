@@ -42,6 +42,11 @@
   }
 
   const current = new URL(location.href);
+  function publicNavigationEntry() {
+    const original = performance.getEntriesByType?.('navigation')?.[0]?.name;
+    try { return !original || publicRoute(new URL(original)); }
+    catch { return false; }
+  }
   if (current.origin !== origin) return;
 
   // Persist an explicit rejection even if the GA4 script is unavailable.
@@ -53,7 +58,7 @@
     try { localStorage.removeItem(optOut); } catch {}
   }, true);
 
-  if (privacySignal() || !publicRoute(current) || !publicReferrer()) return;
+  if (privacySignal() || !publicRoute(current) || !publicNavigationEntry() || !publicReferrer()) return;
   try {
     if (localStorage.getItem(ga4Choice) === 'deny' || localStorage.getItem(optOut) === '1') return;
   } catch {
