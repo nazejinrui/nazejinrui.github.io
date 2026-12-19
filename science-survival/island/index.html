@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="/science-survival/roadmap.css">
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
 <link rel="stylesheet" href="/assets/css/site-header.css?v=4">
+<script defer src="/science-survival/island-story.js"></script>
 </head>
 <body>
 <nav class="site-nav" aria-label="サイト内リンク">
@@ -25,7 +26,13 @@
 <main class="survival">
 <nav class="survival-back" aria-label="シリーズ内リンク"><a href="/science-survival/">← 理系サバイバル</a></nav>
 <header class="survival-hero survival--island"><p class="survival-kicker">海辺での想定</p><h1>もし無人島で一人になったら？</h1><figure class="survival-figure"><img class="survival-scene" src="/assets/images/science-survival/island.webp" width="1536" height="864" alt="無人島の岸で、波から離れた人物がオレンジの布で合図する場面。近くに荷物と水のボトル" decoding="async"><figcaption>日本沿岸の無人島を想定したイメージ</figcaption></figure><p>船のトラブルで、日本沿岸の無人島にたどり着いた。手元には携帯電話、飲み水、笛、上着。電波が届くかは分からない。</p><p><strong>岸に上がったら、そこで待つ？ まず波が届かない場所を探す？</strong></p></header>
-<section aria-labelledby="roadmap"><h2 id="roadmap">救助・合流までのロードマップ</h2>
+<section class="survival-story" data-island-story aria-labelledby="island-interactive-title">
+<div class="survival-story-top"><h2 id="island-interactive-title">選んで進む｜無人島サバイバル</h2><button type="button" data-story-saved>マイロードマップ</button></div>
+<p>スマホの状態などを選ぶと話が変わる。最後に、あなたが選んだ行動をまとめられます。</p>
+<h3 data-story-title tabindex="-1"></h3><div data-story-status role="status"></div><div data-story-screen></div>
+<template data-story-source><img src="/assets/images/science-survival/island-steps.webp" width="1536" height="1024" alt=""></template>
+<noscript><p>分岐を体験するにはJavaScriptが必要です。下のロードマップはそのまま読めます。</p></noscript></section>
+<section aria-labelledby="roadmap"><h2 id="roadmap">基本のロードマップ</h2>
 <p>状況に応じた優先順位。時間や救助を約束するものではありません。</p>
 <ol class="survival-steps"><li><h3><svg class="survival-phase-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 32q5-5 10 0t10 0m-20 6q5-5 10 0t10 0M24 41l10-14 10 14M22 19h20m-6-6 6 6-6 6"/><path d="M32 28l-7-9"/></svg>波から離れる</h3><div class="survival-step-body"><figure class="survival-stage-art" data-stage="1"><img src="/assets/images/science-survival/island-steps.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="海辺の波打ち際から、草の生える高い場所へ歩く"></figure><div class="survival-step-copy"><p><strong>やること</strong>　波や潮の届く範囲、崖の下を避け、無理なく行ける安全な場所へ。</p><p><strong>なぜ？</strong>　今は乾いていても、波や潮が上がると岸辺は危険になる。</p></div></div></li>
 <li><h3><svg class="survival-phase-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="10" width="17" height="26" rx="3"/><path d="M20 31h5m11-16q5 3 5 8m-3-13q8 5 8 13M9 42h30"/><circle cx="22.5" cy="18" r="2.5"/></svg>位置を知らせる</h3><div class="survival-step-body"><figure class="survival-stage-art" data-stage="2"><img src="/assets/images/science-survival/island-steps.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="安全な場所で携帯電話を使い、沖の岩などを目印に現在地を伝える"></figure><div class="survival-step-copy"><p><strong>やること</strong>　日本の海の事故は118番。いつ・どこで・何があったかを伝え、位置情報が分かれば知らせる。電波が入らなければ、安全な場所から笛や目立つ合図を使う。</p><p><strong>なぜ？</strong>　捜す人にとって、場所の情報は手がかり。伝えた場所が安全なら、そこを離れないほうが見つけてもらいやすい。</p></div></div></li>
