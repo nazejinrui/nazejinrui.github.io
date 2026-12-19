@@ -17,6 +17,24 @@
   .map-only .feature06, .map-only .home-hero-heading, .map-only .home-recommendations,
   html:not(.map-only) .map-only-heading { display: none; }
   .map-only #history-map-title { color: #172238; font: inherit; font-size: clamp(1.55rem, 4vw, 2.2rem); font-weight: 800; }
+  .search-toolbar .map-help-trigger {
+    flex: 0 0 44px; inline-size: 44px; min-block-size: 44px; padding: 0;
+    border: 1px solid #a8c1e6; background: #fff; color: #174f9b;
+    font: 800 1.1rem/1 system-ui, sans-serif;
+  }
+  .map-help-trigger:hover { background: #edf5ff; }
+  .map-help-dialog {
+    box-sizing: border-box; inline-size: min(28rem, calc(100% - 2rem));
+    max-block-size: calc(100% - 2rem); overflow: auto; padding: 1.25rem;
+    border: 1px solid #ccd9ec; border-radius: 12px; background: #fff; color: #172238;
+  }
+  .map-help-dialog::backdrop { background: rgb(23 34 56 / 48%); }
+  .map-help-dialog h2 { margin: 0; font-size: 1.2rem; }
+  .map-help-dialog ul { padding-inline-start: 1.35rem; margin-block: .85rem 1rem; line-height: 1.6; }
+  .map-help-dialog li + li { margin-block-start: .4rem; }
+  .map-help-dialog form { display: flex; justify-content: flex-end; margin: 0; }
+  .map-help-dialog button { min-block-size: 44px; padding-inline: 1rem; color: #174f9b; }
+  .map-help-dialog button:focus-visible { outline: 2px solid #0756ba; outline-offset: 2px; }
 </style>
 <link rel="icon" href="assets/images/brand/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/map.css?v=4.30-header-brand">
@@ -64,12 +82,21 @@
     <div class="search-toolbar" role="search" aria-label="マップの話を検索">
       <label for="story-search">話を探す</label>
       <input type="search" id="story-search" aria-describedby="search-scope-note" placeholder="例：アルキメデス" maxlength="100" autocomplete="off" enterkeyhint="search" disabled>
+      <button type="button" class="map-help-trigger" id="map-help-open" aria-haspopup="dialog" aria-controls="map-help" aria-label="地図の使い方" title="地図の使い方">?</button>
       <button type="button" id="search-clear" aria-label="検索をクリア" hidden>クリア</button>
       <span id="search-count" class="era-count"></span>
       <span id="search-scope-note" class="search-scope-note" hidden>表示量にかかわらず、選択中のカテゴリと地域のすべての話を検索します。</span>
     </div>
-    <div class="map-caption"><span class="map-leaf" aria-hidden="true">✦</span><div><h2>時代をたどる</h2><p>年表の区切り方を切り替えられます。地図の年代名を押すと拡大。</p></div></div>
-    <details class="filters06"><summary>絞り込み</summary>
+    <dialog class="map-help-dialog" id="map-help" aria-labelledby="map-help-title">
+      <h2 id="map-help-title">地図の使い方</h2>
+      <ul>
+        <li><strong>時代を変える：</strong>「絞り込み」の「年表の区切り」で、標準・細かい区分・日本史を切り替えられます。</li>
+        <li><strong>時代を拡大する：</strong>地図の年代名を押すと、その時代が拡大されます。</li>
+        <li><strong>元に戻す：</strong>「全体表示」を押すと、地図全体に戻ります。</li>
+      </ul>
+      <form method="dialog"><button type="submit" autofocus>閉じる</button></form>
+    </dialog>
+    <details class="filters06" open><summary>絞り込み</summary>
     <div class="toolbar">
       <div id="categories" aria-label="カテゴリ"></div>
     </div>
@@ -163,6 +190,10 @@
 </section>
 </main>
 <script>
+  const mapHelp = document.getElementById("map-help");
+  const mapHelpOpen = document.getElementById("map-help-open");
+  mapHelpOpen.addEventListener("click", () => { if (!mapHelp.open) mapHelp.showModal(); });
+  mapHelp.addEventListener("close", () => mapHelpOpen.focus({preventScroll: true}));
   if (document.documentElement.classList.contains("map-only")) {
     document.querySelector('.site-nav a[href="/"]').removeAttribute("aria-current");
     document.querySelector('.site-nav a[href="/?view=map"]').setAttribute("aria-current", "page");
