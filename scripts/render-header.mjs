@@ -2,11 +2,12 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=3">';
+export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=4">';
 
 const links = [
   ["/", "なぜ人類"],
   ["/?view=map", "歴史マップ"],
+  ["/nande.html", "こどものなぜ"],
   ["/people.html", "人物図鑑"],
   ["/stories/", "記事一覧"],
 ];
@@ -15,7 +16,8 @@ export function siteHeader(path) {
   const entries = links.map(([href, label], index) => {
     const current = path === href ? ' aria-current="page"' : "";
     const logo = index === 0 ? '<img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26">' : "";
-    return `  <a href="${href}"${current}>${logo}${index === 0 ? `<span class="site-nav-brand">${label}</span>` : label}</a>`;
+    const brand = index === 0 ? ' class="site-nav-home" aria-label="なぜ人類 トップ"' : "";
+    return `  <a href="${href}"${brand}${current}>${logo}${index === 0 ? `<span class="site-nav-brand">${label}</span>` : label}</a>`;
   });
   return `<nav class="site-nav" aria-label="サイト内リンク">
 ${entries.join("\n")}
