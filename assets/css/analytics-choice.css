@@ -1,8 +1,57 @@
-/* Access settings: page-local layout, with no effect on other controls. */
-.analytics-choice{box-sizing:border-box;max-width:66rem;margin:1.5rem auto;padding:1rem;color:inherit;border:1px solid currentColor;border-radius:.5rem;text-align:start}
-.analytics-choice summary{cursor:pointer;font-weight:700}
-.analytics-choice p{margin:.7rem 0;line-height:1.6}
-.analytics-choice button{min-height:44px;padding:.35rem .7rem;margin:.15rem .25rem .15rem 0;font:inherit;cursor:pointer}
-@media(max-width:70rem){.analytics-choice{margin-inline:1rem}}
-.analytics-choice-shortcut{display:inline-flex;box-sizing:border-box;align-items:center;min-height:44px;color:inherit;font-size:.875rem;text-decoration:underline;text-underline-offset:.18em}
-.analytics-choice-shortcut:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+/* Nonmodal analytics banner. Equal-weight buttons are shared with the policy. */
+.nz-consent-banner {
+  box-sizing: border-box;
+  position: fixed;
+  z-index: 60;
+  inset-inline: max(.65rem, env(safe-area-inset-left, 0px)) max(.65rem, env(safe-area-inset-right, 0px));
+  bottom: max(.65rem, env(safe-area-inset-bottom, 0px));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .65rem 1.4rem;
+  width: auto;
+  max-width: 46rem;
+  margin-inline: auto;
+  max-height: 72vh;
+  overflow: auto;
+  padding: .8rem 1rem;
+  border: 1px solid var(--nz-line, #d6e0ee);
+  border-radius: .95rem;
+  background: var(--nz-paper, #fff);
+  color: var(--nz-ink, #172238);
+  box-shadow: 0 .45rem 1.8rem #17223825;
+  font: .875rem/1.55 system-ui, sans-serif;
+  text-align: start;
+  animation: nz-consent-enter .22s ease-out both;
+}
+.nz-consent-copy h2 { margin: 0 0 .14rem; color: inherit; line-height: 1.4; font-size: .96rem }
+.nz-consent-copy p { margin: 0; color: var(--nz-muted, #42536b) }
+.nz-consent-copy a { color: var(--nz-blue, #174f9b); text-underline-offset: .19em; overflow-wrap: anywhere }
+.nz-consent-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; max-width: 24rem }
+.nz-consent-actions button {
+  box-sizing: border-box;
+  min-height: 44px;
+  min-width: 0;
+  margin: 0;
+  padding: .4rem clamp(.55rem, 2vw, .9rem);
+  border: 1px solid var(--nz-outline, #9db2cf);
+  border-radius: .55rem;
+  background: var(--nz-surface, #f5f8fc);
+  color: var(--nz-blue, #174f9b);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.nz-consent-actions button:hover:not(:disabled) { background: var(--nz-selected, #edf5ff) }
+.nz-consent-actions button:disabled { opacity: .55; cursor: default }
+.nz-consent-banner a:focus-visible, .nz-consent-actions button:focus-visible {
+  outline: 2px solid var(--nz-blue, #174f9b);
+  outline-offset: 2px;
+}
+[data-nz-banner-status]:not([hidden]) { margin-top: .35rem }
+@keyframes nz-consent-enter {
+  from { transform: translateY(.75rem); opacity: 0 }
+  to { transform: none; opacity: 1 }
+}
+@media (max-width: 38rem) { .nz-consent-banner { grid-template-columns: minmax(0, 1fr) } .nz-consent-banner .nz-consent-actions { max-width: none } }
+@media (prefers-reduced-motion: reduce) { .nz-consent-banner { animation: none } }
