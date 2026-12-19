@@ -80,7 +80,7 @@
   const panel = document.querySelector('[data-ga4-settings]');
   const status = panel?.querySelector('[data-ga4-status]');
   const render = () => {
-    if (status) status.textContent = active ? 'アクセス解析：許可しています' : 'アクセス解析：無効です';
+    if (status) status.textContent = active ? 'Google アナリティクス：許可しています' : 'Google アナリティクス：無効です';
   };
   function change(next) {
     let saved = false;

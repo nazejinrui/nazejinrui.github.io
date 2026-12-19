@@ -59,3 +59,6 @@
 ## 動作確認
 
 このフォルダで python -m http.server 8000 を実行し、http://localhost:8000/ を開きます。HTTPで確認してください（マップがJSONを取得するため）。公開ページやアセットを移動したときは python scripts/check-site.py でリンク切れを確認できます。旧クイズのアセットは残しています。
+
+## Cloudflare Web Analytics（公開閲覧の集計）
+Cloudflare Web Analytics と既存の同意式 GA4 は別々に集計します。両者の数値は足し合わせません。共通フッターが自サイトの計測コードを参照します。計測コードは本番ホストの公開トップ・歴史マップ・人物・記事などの通常の閲覧に限り、Cloudflare の非プロキシ用公式ビーコンを読み込みます（DNS 変更なし）。絵本・購入・プレビュー、未知の URL パラメーター、外部の詳細参照 URL、拒否済み、Do Not Track・Global Privacy Control のときは読み込みません。Cookie は使用しません。Cloudflare による URL の query/hash 除去と1ページロードにつきPV1件は、公式ビーコンを差し替えず送信だけを遮断して検証します。

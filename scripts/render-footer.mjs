@@ -13,6 +13,7 @@ export const siteFooter = `<footer class="history-network">
     </div>
   </nav>
   <a class="hn-settings-link" href="/#analytics-settings">アクセス解析の設定</a>
+  <script src="/assets/js/nz-cloudflare-analytics.js?v=2" defer></script>
 </footer>`;
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
