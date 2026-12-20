@@ -19,35 +19,58 @@ const steps = [
     wait:['まだ船は見えない','安全な場所を保つ。笛や目立つ上着を手元に置き、人や船に気づいたときに合図できるようにする。']
   }}
 ];
-const owns = (choices,id) => typeof id === 'string' && Object.prototype.hasOwnProperty.call(choices,id);
-const valid = (route) => Array.isArray(route) && route.length === steps.length && route.every((id,i)=>owns(steps[i].choices,id));
-const routeKey = (route) => route.join('|');
-function read(storage) {
-  const data = JSON.parse(storage.getItem(key) || '[]');
-  return Array.isArray(data) ? data.filter(valid).slice(0,12) : [];
+const own=(obj,id)=>typeof id==='string'&&Object.prototype.hasOwnProperty.call(obj,id);
+const lab={
+  clue:{title:'シートの裏に水滴。水はどこから？',scene:'連絡できないまま朝になった。手元の水は残り少ない。乾いていたシートの裏に水滴がある。飲めるかは分からない。でも「水が姿を変えた」手がかりかもしれない。海水から塩と水を分けたいなら、どっちを模型で試す？',choices:{
+    cloth:['布でこせば、塩だけ残る？','予想：布は細かいものも止めるから、塩も引っかかるかもしれない。'],
+    vapor:['水だけ蒸発させて、冷やしたら？','予想：水が空気に出ていくなら、塩は元の場所に残るかもしれない。']
+  }},
+  cloth:{title:'透明になっても、塩はどこへ？',scene:'模型では、砂は布に引っかかった。でも水に溶けた塩は水といっしょに通った。見た目が透明でも、中身まで同じとは限らない。',diagram:['海水と砂','布でこす','砂は残る。溶けた塩は通る'],choices:{
+    change:['布では分けられない。蒸発の模型で確かめる','水だけが蒸発し、残った側に塩がとどまる。水蒸気を冷やすと水滴になる。ただし、現地の水滴の安全性や量は、この模型では分からない。']
+  }},
+  vapor:{title:'水は姿を変え、塩は残った',scene:'模型では、水は蒸発（じょうはつ）して、冷やすと別の場所で水滴になった。塩は元の側に残った。シートの水滴も、水蒸気が冷えた可能性がある。でも由来も安全性も分からない。',diagram:['塩が溶けた水','水が蒸発。塩は残る','冷えると水滴'],choices:{
+    limits:['仕組みは分かった。飲める水ができたとは決めつけない','模型では塩と水を分けられた。現地で飲める量や安全性は確認できていないので、手元の飲み水と合図を優先する。']
+  }}
+};
+const nodes={safe:steps[0],phone:steps[1],weather:steps[2],boat:steps[3],...lab};
+const groups={safe:'行動',phone:'状況と行動',clue:'見つけた手がかりと予想',cloth:'模型で分かったこと',vapor:'模型で分かったこと',weather:'体を守る判断',boat:'次に取る行動'};
+const nextFor=(id,choice)=>({safe:'phone',phone:choice==='call'?'weather':'clue',clue:choice,cloth:'weather',vapor:'weather',weather:'boat',boat:null})[id];
+function validateTrail(trail){
+  if(!Array.isArray(trail)||trail.length>6)return false;
+  let next='safe';
+  for(const pair of trail){
+    if(!next||!Array.isArray(pair)||pair.length!==2||pair[0]!==next||!own(nodes[next].choices,pair[1]))return false;
+    next=nextFor(next,pair[1]);
+  }
+  return next;
 }
-function save(storage, route) {
-  if (!valid(route)) return false;
-  let past;
-  try { past=read(storage); } catch (_) { past=[]; }
-  storage.setItem(key, JSON.stringify([route,...past.filter(r=>routeKey(r)!==routeKey(route))].slice(0,12)));
-  return true;
+function snapshot(trail){
+  if(validateTrail(trail)!==null)return null;
+  return {v:2,id:trail.map(x=>x.join(':')).join('|'),rows:trail.map(([id,choice])=>({
+    scene:id,choice,group:groups[id],title:nodes[id].title,label:nodes[id].choices[choice][0],detail:nodes[id].choices[choice][1]
+  }))};
 }
-function context(route, step) {
-  if (step < 2) return '';
-  const state = route[1];
-  if (step === 2) return {
-    call:'118番で居場所を伝えられた。指示があれば優先しよう。',
-    wet:'スマホは使えない。笛と目立つ色が、今の連絡手段だ。',
-    offline:'まだ圏外。スマホは使える状態なので、電波が戻ったら連絡できる。'
-  }[state];
-  const weather=route[2]==='rain'?'雨風をよけながら':'日陰で体力を温存しながら';
-  return state==='call'?weather+'、通報で伝えた場所が安全ならそこを保とう。':weather+'、安全な場所から見つけてもらう準備をしよう。';
+function oldSnapshot(old){
+  const legacy=['safe','phone','weather','boat'];
+  if(old.length!==legacy.length||!old.every((k,i)=>own(nodes[legacy[i]].choices,k)))return null;
+  return {v:2,id:'legacy:'+old.join('|'),rows:old.map((choice,i)=>{
+    const id=legacy[i],data=nodes[id].choices[choice];return {scene:id,choice,group:groups[id],title:nodes[id].title,label:data[0],detail:data[1]};
+  })};
 }
-if (typeof module==='object' && module.exports) module.exports={steps,valid,save,read,context};
+const safeText=(s)=>typeof s==='string'&&s.length>0&&s.length<2000;
+function read(storage){
+  const data=JSON.parse(storage.getItem(key)||'[]');
+  if(!Array.isArray(data))return [];
+  return data.map(x=>Array.isArray(x)?oldSnapshot(x):x).filter(x=>x&&x.v===2&&safeText(x.id)&&Array.isArray(x.rows)&&x.rows.length>=4&&x.rows.length<=12&&x.rows.every(y=>y&&['scene','choice','group','title','label','detail'].every(k=>safeText(y[k])))).slice(0,100);
+}
+function save(storage,trail){
+  const row=snapshot(trail);if(!row)return false;
+  let past;try{past=read(storage);}catch(_){past=[];}
+  storage.setItem(key,JSON.stringify([row,...past.filter(r=>r.id!==row.id||JSON.stringify(r.rows)!==JSON.stringify(row.rows))].slice(0,100)));return true;
+}
 const modeForHash = (hash) => hash==='#story' ? 'story' : hash==='#roadmap'||hash==='#sources' ? 'basic' : 'choose';
-if (typeof module==='object' && module.exports) module.exports.modeForHash=modeForHash;
-if (typeof document==='undefined') return;
+if(typeof module==='object'&&module.exports)module.exports={steps,nodes,nextFor,validateTrail,snapshot,read,save,modeForHash};
+if(typeof document==='undefined')return;
 const root=document.querySelector('[data-island-story]');
 if (!root) return;
 const title=root.querySelector('[data-story-title]');
@@ -81,68 +104,65 @@ function sceneImage(stage,route) {
 function render(focus=false) {
   status.textContent='';
   screen.replaceChildren();
-  const index=route.length;
-  if (index===steps.length) {
+  const nodeId=validateTrail(route);
+  if(nodeId===null){
     title.textContent='わたしのロードマップ';
-    screen.append(make('p','選んだ状況と、そのときに取る行動をまとめました。救助の到着を保証するものではありません。'));
-    appendRoute(route);
+    screen.append(make('p','見つけた手がかり、予想、取った行動を順番に振り返れます。これは物語の記録で、救助や飲み水の確保を保証するものではありません。'));
+    appendRows(snapshot(route).rows);
     const buttons=make('div',null,'survival-story-actions');
     buttons.append(button('マイロードマップに保存',()=>{
-      try {
-        if(!save(window.localStorage,route)) throw new Error('incomplete');
+      try{
+        if(!save(window.localStorage,route))throw new Error('incomplete');
         status.textContent='保存しました。同じブラウザのマイロードマップから開けます。';
-      } catch (_) {
-        status.textContent='このブラウザでは保存できません。結果は画面で確認できます。';
-      }
+      }catch(_){status.textContent='このブラウザでは保存できません。結果は画面で確認できます。';}
     },true),button('ひとつ戻る',()=>{route.pop();render(true);}),button('もう一度選ぶ',()=>{route=[];render(true);}));
     screen.append(buttons);
-  } else {
-    const step=steps[index];
-    title.textContent=(index+1)+' / '+steps.length+'　'+step.title;
-    if(index>0) screen.append(make('p',steps[index-1].choices[route[index-1]][1],'survival-story-feedback'));
-    const changed=context(route,index);
-    if(changed) screen.append(make('p',changed));
-    const frame=sceneImage(index===1?1:index===2?3:index===3?4:1,route);
-    if(frame) screen.append(frame);
+  }else{
+    const step=nodes[nodeId], planned=route.find(p=>p[0]==='phone')?.[1], total=!planned?'':planned==='call'?' / 4':' / 6';
+    title.textContent=(route.length+1)+total+'　'+step.title;
+    const previous=route.at(-1);
+    if(previous)screen.append(make('p',nodes[previous[0]].choices[previous[1]][1],'survival-story-feedback'));
+    const imageStage={safe:1,phone:1,weather:3,boat:4}[nodeId];
+    if(imageStage){const frame=sceneImage(imageStage,route);if(frame)screen.append(frame);}
     screen.append(make('p',step.scene));
-    const choices=make('div',null,'survival-story-choices');
-    for(const [id,data] of Object.entries(step.choices)){
-      choices.append(button(data[0],()=>{route.push(id);render(true);},index===0));
+    if(nodeId==='weather'&&planned!=='call')screen.append(make('p','水の仕組みは手がかりになった。でも救助への合図は続けよう。模型は飲料水の作り方ではありません。','survival-story-feedback'));
+    if(step.diagram){
+      const box=make('div',null,'survival-lab-diagram');
+      box.append(make('p','模型の結果。実際に飲める水が得られたわけではありません。','survival-lab-label'));
+      const model=make('ol',null,'survival-lab-phases');
+      for(const x of step.diagram)model.append(make('li',x));
+      box.append(model);screen.append(box);
     }
+    const choices=make('div',null,'survival-story-choices');
+    for(const [id,data] of Object.entries(step.choices))choices.append(button(data[0],()=>{route.push([nodeId,id]);render(true);},Object.keys(step.choices).length===1));
     screen.append(choices);
-    if(index) screen.append(button('ひとつ戻る',()=>{route.pop();render(true);}));
+    if(route.length)screen.append(button('ひとつ戻る',()=>{route.pop();render(true);}));
   }
-  if (focus) title.focus();
+  if(focus)title.focus();
 }
-function appendRoute(result) {
+function appendRows(rows,container=screen) {
   const list=make('ol',null,'survival-story-result');
-  for(let i=0;i<steps.length;i++){
+  for(const row of rows){
     const line=make('li');
-    const data=steps[i].choices[result[i]];
-    line.append(make('strong',data[0]),make('p',data[1]));
+    line.append(make('small',row.group,'survival-lab-label'),make('strong',row.label),make('p',row.detail));
     list.append(line);
   }
-  screen.append(list);
+  container.append(list);
 }
 function savedView(focus=true) {
   status.textContent='';
-  title.textContent='マイロードマップ';
-  screen.replaceChildren();
-  screen.append(make('p','ここに保存したルートはこのブラウザ内だけで見られます。ログインや端末間の同期はありません。'));
+  title.textContent='マイロードマップ'; screen.replaceChildren();
+  screen.append(make('p','保存したルートはこのブラウザ内だけで見られます。ログインや端末間の同期はありません。'));
   let picked=[];
-  try { picked=read(window.localStorage); }
-  catch (_) { screen.append(make('p','このブラウザの保存データを開けませんでした。')); }
+  try{picked=read(window.localStorage);}catch(_){screen.append(make('p','このブラウザの保存データを開けませんでした。'));}
   if(!picked.length)screen.append(make('p','保存したロードマップはまだありません。'));
-  for(const item of picked) {
-    const caption=item.slice(1).map((id,i)=>steps[i+1].choices[id][0]).join(' → ');
+  for(const record of picked){
     const details=make('details',null,'survival-story-saved');
-    const list=make('ol');
-    details.append(make('summary',caption));
-    item.forEach((id,i)=>list.append(make('li',steps[i].choices[id][1])));
-    details.append(list);
-    screen.append(details);
+    const caption=record.rows.filter(x=>x.scene==='phone'||x.scene==='clue').map(x=>x.label).join(' → ');
+    details.append(make('summary',caption||'保存したルート'));
+    appendRows(record.rows,details);screen.append(details);
   }
-  screen.append(button(route.length===steps.length?'いまの結果に戻る':'ストーリーに戻る',()=>render(true),true));
+  screen.append(button(validateTrail(route)===null?'いまの結果に戻る':'ストーリーに戻る',()=>render(true),true));
   if(focus)title.focus();
 }
 root.querySelector('[data-story-saved]').addEventListener('click',()=>savedView());
