@@ -52,10 +52,35 @@ html {
 .site-nav img { border-radius: 50%; }
 .site-nav-brand { color: var(--nz-ink); font-weight: 800; }
 
-@media (max-width: 480px) {
-  .site-nav { justify-content: space-between; gap: clamp(.25rem, 1.2vw, .5rem); padding-inline: clamp(7px, 2vw, 12px); font-size: .81rem; }
-  .site-nav > .site-nav-home { justify-content: center; min-inline-size: 44px; }
-  .site-nav-brand { display: none; }
+.site-nav > .site-nav-purchases {
+  color: var(--nz-blue);
+  font-weight: 700;
+  text-underline-offset: .22em;
+}
+
+@media (max-width: 510px) {
+  html { scroll-padding-block-start: 6.5rem; }
+  .site-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: .25rem;
+    row-gap: 0;
+    padding-inline: clamp(7px, 2vw, 12px);
+    font-size: .81rem;
+  }
+  .site-nav > a { justify-content: center; }
+  .site-nav > .site-nav-home {
+    grid-column: span 2;
+    justify-content: flex-start;
+    justify-self: start;
+    min-inline-size: 44px;
+    padding-inline: .25rem;
+  }
+  .site-nav > .site-nav-purchases {
+    grid-column: span 2;
+    justify-self: end;
+    padding-inline: .55rem;
+  }
 }
 .site-nav a:focus-visible { outline: 2px solid var(--nz-blue); outline-offset: -2px; }
 

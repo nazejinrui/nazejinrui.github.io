@@ -34,7 +34,10 @@ try {
       const link = nav.getByRole('link',{name:'\u3053\u3069\u3082\u306e\u306a\u305c',exact:true});
       assert.equal(await link.getAttribute('href'),'/nande.html');
       assert.equal(await link.getAttribute('aria-current'), path==='/nande.html'?'page':null);
-      assert.equal(await nav.locator(':scope > a').count(),5);
+      assert.equal(await nav.locator(':scope > a').count(),6);
+      const bought = nav.getByRole('link',{name:'購入した絵本',exact:true});
+      assert.equal(await bought.count(),1);
+      assert.equal(await bought.getAttribute('href'),'https://nazejinrui-newton-live.itzukan-official.workers.dev/book');
       const fits=await nav.evaluate(el => {
         const box=el.getBoundingClientRect();
         return [...el.querySelectorAll('a')].every(a=> {
