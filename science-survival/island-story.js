@@ -45,6 +45,8 @@ function context(route, step) {
   return state==='call'?weather+'、通報で伝えた場所が安全ならそこを保とう。':weather+'、安全な場所から見つけてもらう準備をしよう。';
 }
 if (typeof module==='object' && module.exports) module.exports={steps,valid,save,read,context};
+const modeForHash = (hash) => hash==='#story' ? 'story' : hash==='#roadmap'||hash==='#sources' ? 'basic' : 'choose';
+if (typeof module==='object' && module.exports) module.exports.modeForHash=modeForHash;
 if (typeof document==='undefined') return;
 const root=document.querySelector('[data-island-story]');
 if (!root) return;
@@ -144,5 +146,28 @@ function savedView(focus=true) {
   if(focus)title.focus();
 }
 root.querySelector('[data-story-saved]').addEventListener('click',()=>savedView());
+function showMode(focus=false) {
+  const mode=modeForHash(window.location.hash);
+  const intro=document.querySelector('[data-island-intro]');
+  const pageTitle=document.querySelector('[data-island-mode-title]');
+  const back=document.querySelector('[data-island-mode-back]');
+  const roadmap=document.querySelector('[data-island-basic]');
+  const note=document.querySelector('[data-island-basic-note]');
+  const sources=document.querySelector('[data-island-sources]');
+  intro.hidden=mode!=='choose';
+  pageTitle.hidden=mode==='choose';
+  back.hidden=mode==='choose';
+  root.hidden=mode!=='story';
+  roadmap.hidden=mode!=='basic';
+  note.hidden=mode!=='basic';
+  sources.hidden=mode==='choose';
+  if(focus){
+    const target=mode==='story'?title:mode==='basic'?roadmap.querySelector('h2'):intro.querySelector('h1');
+    target.setAttribute('tabindex','-1');
+    target.focus();
+  }
+}
 render();
+showMode();
+window.addEventListener('hashchange',()=>showMode(true));
 })();

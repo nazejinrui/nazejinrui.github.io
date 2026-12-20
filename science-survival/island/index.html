@@ -25,25 +25,29 @@
 </nav>
 <main class="survival">
 <nav class="survival-back" aria-label="シリーズ内リンク"><a href="/science-survival/">← 理系サバイバル</a></nav>
-<header class="survival-hero survival--island"><p class="survival-kicker">海辺での想定</p><h1>もし無人島で一人になったら？</h1><figure class="survival-figure"><img class="survival-scene" src="/assets/images/science-survival/island.webp" width="1536" height="864" alt="無人島の岸で、波から離れた人物がオレンジの布で合図する場面。近くに荷物と水のボトル" decoding="async"><figcaption>日本沿岸の無人島を想定したイメージ</figcaption></figure><p>船のトラブルで、日本沿岸の無人島にたどり着いた。手元には携帯電話、飲み水、笛、上着。電波が届くかは分からない。</p><p><strong>岸に上がったら、そこで待つ？ まず波が届かない場所を探す？</strong></p></header>
-<section class="survival-story" data-island-story aria-labelledby="island-interactive-title">
+<header class="survival-hero survival--island" data-island-intro><p class="survival-kicker">海辺での想定</p><h1>もし無人島で一人になったら？</h1><div class="survival-mode-picker" data-island-picker aria-label="読み方を選ぶ">
+<a class="survival-mode-choice survival-mode-choice-primary" href="#story"><strong>選んで進む</strong><span>スマホや天気の状況を選び、自分のロードマップを作る</span></a>
+<a class="survival-mode-choice" href="#roadmap"><strong>基本ロードマップを確認する</strong><span>4つのステップをイラストでまとめて読む</span></a>
+</div><figure class="survival-figure"><img class="survival-scene" src="/assets/images/science-survival/island.webp" width="1536" height="864" alt="無人島の岸で、波から離れた人物がオレンジの布で合図する場面。近くに荷物と水のボトル" decoding="async"><figcaption>日本沿岸の無人島を想定したイメージ</figcaption></figure><p>船のトラブルで、日本沿岸の無人島にたどり着いた。手元には携帯電話、飲み水、笛、上着。電波が届くかは分からない。</p><p><strong>岸に上がったら、そこで待つ？ まず波が届かない場所を探す？</strong></p></header>
+<h1 data-island-mode-title hidden>もし無人島で一人になったら？</h1>
+<p class="survival-mode-back" data-island-mode-back hidden><a href="#choose">← 読み方を選び直す</a></p>
+<section id="story" hidden class="survival-story" data-island-story aria-labelledby="island-interactive-title">
 <div class="survival-story-top"><h2 id="island-interactive-title">選んで進む｜無人島サバイバル</h2><button type="button" data-story-saved>マイロードマップ</button></div>
 <p>スマホの状態などを選ぶと話が変わる。最後に、あなたが選んだ行動をまとめられます。</p>
 <h3 data-story-title tabindex="-1"></h3><div data-story-status role="status"></div><div data-story-screen></div>
 <template data-story-source><img src="/assets/images/science-survival/island-steps.webp" width="1536" height="1024" alt=""></template>
 <noscript><p>分岐を体験するにはJavaScriptが必要です。下のロードマップはそのまま読めます。</p></noscript></section>
-<section aria-labelledby="roadmap"><h2 id="roadmap">基本のロードマップ</h2>
+<section data-island-basic aria-labelledby="roadmap"><h2 id="roadmap">基本のロードマップ</h2>
 <p>状況に応じた優先順位。時間や救助を約束するものではありません。</p>
 <ol class="survival-steps"><li><h3><svg class="survival-phase-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 32q5-5 10 0t10 0m-20 6q5-5 10 0t10 0M24 41l10-14 10 14M22 19h20m-6-6 6 6-6 6"/><path d="M32 28l-7-9"/></svg>波から離れる</h3><div class="survival-step-body"><figure class="survival-stage-art" data-stage="1"><img src="/assets/images/science-survival/island-steps.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="海辺の波打ち際から、草の生える高い場所へ歩く"></figure><div class="survival-step-copy"><p><strong>やること</strong>　波や潮の届く範囲、崖の下を避け、無理なく行ける安全な場所へ。</p><p><strong>なぜ？</strong>　今は乾いていても、波や潮が上がると岸辺は危険になる。</p></div></div></li>
 <li><h3><svg class="survival-phase-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="10" width="17" height="26" rx="3"/><path d="M20 31h5m11-16q5 3 5 8m-3-13q8 5 8 13M9 42h30"/><circle cx="22.5" cy="18" r="2.5"/></svg>位置を知らせる</h3><div class="survival-step-body"><figure class="survival-stage-art" data-stage="2"><img src="/assets/images/science-survival/island-steps.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="安全な場所で携帯電話を使い、沖の岩などを目印に現在地を伝える"></figure><div class="survival-step-copy"><p><strong>やること</strong>　日本の海の事故は118番。いつ・どこで・何があったかを伝え、位置情報が分かれば知らせる。電波が入らなければ、安全な場所から笛や目立つ合図を使う。</p><p><strong>なぜ？</strong>　捜す人にとって、場所の情報は手がかり。伝えた場所が安全なら、そこを離れないほうが見つけてもらいやすい。</p></div></div></li>
 <li><h3><svg class="survival-phase-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22l14-10 14 10m-24 0v17m20-17v17M6 39h36"/><path d="M24 23c-2 4-6 7-6 11a6 6 0 0 0 12 0c0-4-4-7-6-11Z"/></svg>体温と水を守る</h3><div class="survival-step-body"><figure class="survival-stage-art" data-stage="3"><img src="/assets/images/science-survival/island-steps.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="木陰で休み、持っていた飲料水を飲む"></figure><div class="survival-step-copy"><p><strong>やること</strong>　日差しや雨風をよけ、手元の飲料水を使う。海水は飲まない。水の安全性は見た目で決めない。</p><p><strong>なぜ？</strong>　雨風は体温を奪い、暑さは水分を失わせる。海水を飲むと、塩分を排出するため、かえって水が必要になる。</p></div></div></li>
 <li><h3><svg class="survival-phase-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 36h32l-6 7H14Zm11 0V24h12l6 12M15 15v13m18-13v9M6 10l6 3m12-7v8m16-4-6 3"/><circle cx="13" cy="20" r="3"/></svg>救助と合流する</h3><div class="survival-step-body"><figure class="survival-stage-art" data-stage="4"><img src="/assets/images/science-survival/island-steps.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="波が届かない場所から、沖の捜索船にオレンジの布で合図する"></figure><div class="survival-step-copy"><p><strong>やること</strong>　安全な場所から連絡や合図を続ける。安全が保てるなら、泳いで渡ったり、危険な場所を移動したりしない。</p><p><strong>なぜ？</strong>　危険な移動で体力を失うより、捜索する人に見つけてもらうことを優先する。</p></div></div></li></ol></section>
-<section class="survival-note"><h2>この場面で大事なこと</h2><p>捜している人に居場所を知らせる。</p></section>
-<section aria-labelledby="sources"><h2 id="sources">出典・さらに読む</h2><ul><li><a href="https://www.kaiho.mlit.go.jp/doc/tel118.html">海上保安庁：海の事件・事故は118番</a></li>
+<section data-island-basic-note class="survival-note"><h2>この場面で大事なこと</h2><p>捜している人に居場所を知らせる。</p></section>
+<section data-island-sources aria-labelledby="sources"><h2 id="sources">出典・さらに読む</h2><ul><li><a href="https://www.kaiho.mlit.go.jp/doc/tel118.html">海上保安庁：海の事件・事故は118番</a></li>
 <li><a href="https://www.nps.gov/articles/gtgemergencyplan.htm">米国国立公園局：緊急時の計画</a></li>
 <li><a href="https://oceanservice.noaa.gov/facts/drinksw.html">NOAA：海水を飲んではいけない理由</a></li>
 <li><a href="https://www.cdc.gov/water-emergency/about/">CDC：非常時の安全な水</a></li></ul></section>
-<p><a href="/science-survival/mars/">もう一つの場面：もし火星で一人になったら？ →</a></p>
 </main>
 <footer class="history-network">
   <div class="hn-brand"><img src="/assets/images/brand/nazejinrui-avatar.jpg" width="42" height="42" alt=""><div class="hn-brand-name"><strong>なぜ人類</strong><small>人類の歴史マップ</small></div><p class="hn-tagline">昔と今をつなぐ、小さな歴史図鑑。</p></div>
