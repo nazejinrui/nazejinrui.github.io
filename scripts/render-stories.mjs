@@ -218,6 +218,7 @@ function renderDirectory() {
     </div>
   </div>
   <nav class="person-nav person-sections" aria-label="カテゴリ">
+    <a href="/science-survival/">理系サバイバル</a>
     ${sections.map(({ id, label }) => `<a href="#${id}">${escape(label)}</a>`).join("\n    ")}
   </nav>
   ${sections.map(({ id, label, entries }) => `<section id="${id}" class="person-sections">
