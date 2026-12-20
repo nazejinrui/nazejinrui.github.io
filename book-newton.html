@@ -35,6 +35,17 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 .ns-trial{display:grid;gap:.14rem;justify-items:center;text-align:center;background:#fffaf2;padding:.48rem .18rem;border:1px solid #e8dac7;border-radius:8px;color:#594635;line-height:1.36;font-size:clamp(.76rem,2.7vw,.97rem)}
 .ns-trial svg{display:block;width:100%;max-width:174px;height:auto}
 .ns-trial span{font-weight:700}
+.ns-related{margin:1.5rem 0 0;padding-top:1rem;border-top:1px solid #ded6cb}
+.ns-related h2{margin:0 0 .65rem;color:#344354;font-size:1.15rem}
+.ns-related-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+.ns-related-book{min-width:0;display:grid;grid-template-columns:minmax(50px,64px) minmax(0,1fr) auto;gap:.53rem;align-items:center;padding:.47rem;background:#fff;border:1px solid #e2d8c9;border-radius:10px;color:#253e54;text-decoration:none;line-height:1.35}
+.ns-related-book img{width:100%;height:53px;object-fit:cover;border-radius:5px}
+.ns-related-book small{display:block;font-size:.73rem;font-weight:720;color:#466d52;margin-bottom:.14rem}
+.ns-related-book strong{display:block;font-size:.89rem;overflow-wrap:anywhere}
+.ns-related-book:hover strong,.ns-related-book:focus-visible strong{text-decoration:underline;text-underline-offset:.17em}
+.ns-related-book:focus-visible{outline:2px solid #174f9b;outline-offset:2px}
+.ns-related-arrow{color:#2d6390;font-weight:700}
+@media(max-width:560px){.ns-related-grid{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
 <link rel="stylesheet" href="/assets/css/site-header.css?v=5">
@@ -96,6 +107,21 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 <p>本編10ページをWebで読めて、PDFもダウンロードできます。</p>
 <a class="ns-buy" href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book">続きを購入する（税込300円）</a>
 <p class="ns-login">買い切り。購入に進むときにGoogleログインが必要です。</p>
+</section>
+<section class="ns-related" aria-labelledby="ns-related-heading">
+<h2 id="ns-related-heading">ほかの絵本も読む</h2>
+<div class="ns-related-grid">
+<a class="ns-related-book" href="/book-pythagoras.html">
+<img src="/assets/images/books/pythagoras/cover.webp" width="96" height="72" loading="lazy" alt="">
+<span><small>全編無料</small><strong>ピタゴラスと、ななめのひみつ</strong></span>
+<span class="ns-related-arrow" aria-hidden="true">→</span>
+</a>
+<a class="ns-related-book" href="/book-galois.html">
+<img src="/assets/images/people/portrait-galois.jpg?v=2" width="96" height="72" loading="lazy" alt="">
+<span><small>全編無料</small><strong>ガロアと、未来にとどいた手紙</strong></span>
+<span class="ns-related-arrow" aria-hidden="true">→</span>
+</a>
+</div>
 </section>
 </main>
 <footer class="history-network">
