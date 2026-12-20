@@ -29,6 +29,12 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 .ns-locked{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:.48em;padding:.35rem .78rem;background:#172d47;color:#fff;border:1px solid #cfdeee;border-radius:99px;font-weight:750;font-size:.9rem;box-shadow:0 2px 7px #17324b38}
 .ns-locked svg{width:1em;height:1em;flex:none}
 .ns-question{font-weight:700}
+.ns-compare{margin:.85rem 0 .7rem;padding:clamp(8px,2vw,14px);border:1px solid #e9dac4;border-radius:12px;background:#f8f1e6}
+.ns-compare figcaption{margin:0 0 .45rem;text-align:center;font-weight:720;font-size:clamp(.88rem,2.9vw,1.02rem);color:#594635}
+.ns-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(5px,2vw,11px)}
+.ns-trial{display:grid;gap:.14rem;justify-items:center;text-align:center;background:#fffaf2;padding:.48rem .18rem;border:1px solid #e8dac7;border-radius:8px;color:#594635;line-height:1.36;font-size:clamp(.76rem,2.7vw,.97rem)}
+.ns-trial svg{display:block;width:100%;max-width:174px;height:auto}
+.ns-trial span{font-weight:700}
 </style>
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
 <link rel="stylesheet" href="/assets/css/site-header.css?v=5">
@@ -60,7 +66,25 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 <section class="ns-page" aria-labelledby="ns-two">
 <h2 id="ns-two"><span>2</span>少し先に落ちる</h2>
 <img src="/assets/images/books/newton-sample/scene-2.webp" alt="川辺に、手前と少し先に落ちた二つの小石" width="640" height="428" loading="lazy">
-<p>小石が前へ進みながら落ちるところを、頭の中に<ruby>描<rt>えが</rt></ruby>いてみよう。はじめより少し先で、地面につきます。前へ進むことと、下へ落ちることは、一緒に起きるんだね。</p>
+<p>同じ小石で、同じ高さから2回ためしてみよう。</p>
+<figure class="ns-compare" aria-labelledby="ns-compare-caption">
+<figcaption id="ns-compare-caption">同じ高さから、落とし方を変える</figcaption>
+<div class="ns-compare-grid">
+<div class="ns-trial"><b>1回目：手を開く</b><svg viewBox="0 0 160 104" aria-hidden="true" focusable="false">
+<path d="M12 23h136" fill="none" stroke="#bcb1a2" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M12 88h136" fill="none" stroke="#8e775d" stroke-width="2" stroke-linecap="round"/>
+<path d="M40 23v64" fill="none" stroke="#985736" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/><path d="m34 79 6 8 6-8" fill="none" stroke="#985736" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="40" cy="88" r="4.5" fill="#985736"/>
+<circle cx="40" cy="23" r="6" fill="#715340" stroke="#fff8ee" stroke-width="2"/>
+</svg><span><ruby>真下<rt>ました</rt></ruby>に落ちる</span></div>
+<div class="ns-trial"><b>2回目：前に投げる</b><svg viewBox="0 0 160 104" aria-hidden="true" focusable="false">
+<path d="M12 23h136" fill="none" stroke="#bcb1a2" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M12 88h136" fill="none" stroke="#8e775d" stroke-width="2" stroke-linecap="round"/>
+<path d="M40 23Q88 23 128 87" fill="none" stroke="#27658a" stroke-width="3" stroke-linecap="round"/><path d="m119 81 9 6-2-10" fill="none" stroke="#27658a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="128" cy="88" r="4.5" fill="#27658a"/>
+<circle cx="40" cy="23" r="6" fill="#715340" stroke="#fff8ee" stroke-width="2"/>
+</svg><span>少し先に落ちる</span></div>
+</div>
+</figure>
+<p>手を開くだけなら、小石は真下に落ちる。前に投げると、小石は前に進みながら下にも落ちる。だから、少し先の地面に着くんだね。</p>
 </section>
 <section class="ns-end" aria-labelledby="ns-pay">
 <h2 id="ns-pay">無料見本はここまで</h2>
