@@ -2,8 +2,8 @@
 'use strict';
 const key = 'nazejinrui.island.routes.v1';
 const steps = [
-  {title:'波の届く場所から離れよう', scene:'岸にたどり着いた。まずは波と潮が届かず、崖の下でもない場所へ。手元にはスマホ、笛、上着、飲み水がある。', choices:{
-    safe:['安全な場所へ移動する','波と潮が届かない安全な場所に移動した。']
+  {title:'日が暮れる前に、島にいることを知らせろ', mission:'最初の課題', scene:'船のトラブルで無人島に流れ着いた。戻る船はない。手元にはスマホ、笛、上着、少しの飲み水。スマホが使えるかはまだ分からない。', choices:{
+    safe:['まず波の届かない、足元が安全な場所へ','波と潮が届かない安全な場所に移動した。']
   }},
   {title:'スマホは使える？', scene:'足元が安全になった。次は、外に自分の居場所を知らせたい。スマホの状態は？', choices:{
     call:['スマホが使えて、通話できる','日本の海の事故として118番へ。分かる範囲で現在地、目印、何が起きたかを伝え、指示を聞く。'],
@@ -21,7 +21,7 @@ const steps = [
 ];
 const own=(obj,id)=>typeof id==='string'&&Object.prototype.hasOwnProperty.call(obj,id);
 const lab={
-  clue:{title:'シートの裏に水滴。水はどこから？',scene:'連絡できないまま朝になった。手元の水は残り少ない。乾いていたシートの裏に水滴がある。飲めるかは分からない。でも「水が姿を変えた」手がかりかもしれない。海水から塩と水を分けたいなら、どっちを模型で試す？',choices:{
+  clue:{title:'飲み水が残り少ない。海水から塩を分けられる？',mission:'次の課題',scene:'連絡できないまま朝になった。飲み水は残り少ない。海は目の前だけど、海水は飲めない。',clue:'荷物にかぶせたシートの裏に、水滴を見つけた。飲めるかは分からない。でも水が姿を変えた手がかりかも。どっちの予想を模型で試す？',choices:{
     cloth:['布でこせば、塩だけ残る？','予想：布は細かいものも止めるから、塩も引っかかるかもしれない。'],
     vapor:['水だけ蒸発させて、冷やしたら？','予想：水が空気に出ていくなら、塩は元の場所に残るかもしれない。']
   }},
@@ -75,6 +75,7 @@ const root=document.querySelector('[data-island-story]');
 if (!root) return;
 const title=root.querySelector('[data-story-title]');
 const screen=root.querySelector('[data-story-screen]');
+const tag=root.querySelector('[data-story-mission-tag]');
 const status=root.querySelector('[data-story-status]');
 const artSource=root.querySelector('[data-story-source]');
 let route=[];
@@ -105,6 +106,10 @@ function render(focus=false) {
   status.textContent='';
   screen.replaceChildren();
   const nodeId=validateTrail(route);
+  const mission=nodes[nodeId]?.mission;
+  root.dataset.storyMission=mission?'yes':'no';
+  tag.hidden=!mission;
+  tag.textContent=mission||'';
   if(nodeId===null){
     title.textContent='わたしのロードマップ';
     screen.append(make('p','見つけた手がかり、予想、取った行動を順番に振り返れます。これは物語の記録で、救助や飲み水の確保を保証するものではありません。'));
@@ -119,12 +124,14 @@ function render(focus=false) {
     screen.append(buttons);
   }else{
     const step=nodes[nodeId], planned=route.find(p=>p[0]==='phone')?.[1], total=!planned?'':planned==='call'?' / 4':' / 6';
-    title.textContent=(route.length+1)+total+'　'+step.title;
+    title.textContent=mission?step.title:(route.length+1)+total+'　'+step.title;
     const previous=route.at(-1);
     if(previous)screen.append(make('p',nodes[previous[0]].choices[previous[1]][1],'survival-story-feedback'));
     const imageStage={safe:1,phone:1,weather:3,boat:4}[nodeId];
+    if(mission)screen.append(make('p',step.scene,'survival-mission-stakes'));
     if(imageStage){const frame=sceneImage(imageStage,route);if(frame)screen.append(frame);}
-    screen.append(make('p',step.scene));
+    if(!mission)screen.append(make('p',step.scene));
+    if(step.clue){const note=make('div',null,'survival-story-feedback');note.append(make('strong','手がかり'),make('p',step.clue));screen.append(note);}
     if(nodeId==='weather'&&planned!=='call')screen.append(make('p','水の仕組みは手がかりになった。でも救助への合図は続けよう。模型は飲料水の作り方ではありません。','survival-story-feedback'));
     if(step.diagram){
       const box=make('div',null,'survival-lab-diagram');
@@ -152,6 +159,7 @@ function appendRows(rows,container=screen) {
 function savedView(focus=true) {
   status.textContent='';
   title.textContent='マイロードマップ'; screen.replaceChildren();
+  root.dataset.storyMission='no';tag.hidden=true;
   screen.append(make('p','保存したルートはこのブラウザ内だけで見られます。ログインや端末間の同期はありません。'));
   let picked=[];
   try{picked=read(window.localStorage);}catch(_){screen.append(make('p','このブラウザの保存データを開けませんでした。'));}
