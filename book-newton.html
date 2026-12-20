@@ -35,19 +35,10 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 .ns-trial{display:grid;gap:.14rem;justify-items:center;text-align:center;background:#fffaf2;padding:.48rem .18rem;border:1px solid #e8dac7;border-radius:8px;color:#594635;line-height:1.36;font-size:clamp(.76rem,2.7vw,.97rem)}
 .ns-trial svg{display:block;width:100%;max-width:174px;height:auto}
 .ns-trial span{font-weight:700}
-.ns-related{margin:1.5rem 0 0;padding-top:1rem;border-top:1px solid #ded6cb}
-.ns-related h2{margin:0 0 .65rem;color:#344354;font-size:1.15rem}
-.ns-related-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
-.ns-related-book{min-width:0;display:grid;grid-template-columns:minmax(50px,64px) minmax(0,1fr) auto;gap:.53rem;align-items:center;padding:.47rem;background:#fff;border:1px solid #e2d8c9;border-radius:10px;color:#253e54;text-decoration:none;line-height:1.35}
-.ns-related-book img{width:100%;height:53px;object-fit:cover;border-radius:5px}
-.ns-related-book small{display:block;font-size:.73rem;font-weight:720;color:#466d52;margin-bottom:.14rem}
-.ns-related-book strong{display:block;font-size:.89rem;overflow-wrap:anywhere}
-.ns-related-book:hover strong,.ns-related-book:focus-visible strong{text-decoration:underline;text-underline-offset:.17em}
-.ns-related-book:focus-visible{outline:2px solid #174f9b;outline-offset:2px}
-.ns-related-arrow{color:#2d6390;font-weight:700}
-@media(max-width:560px){.ns-related-grid{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
+<link rel="stylesheet" href="/assets/css/book-reader.css?v=1">
+<script src="/assets/js/book-reader.js?v=1" defer></script>
 <link rel="stylesheet" href="/assets/css/site-header.css?v=5">
 </head>
 <body>
@@ -60,21 +51,23 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
   <a href="/people.html">人物図鑑</a>
   <a href="/stories/">記事一覧</a>
 </nav>
-<main class="newton-sample" id="main">
+<main class="book newton-sample" id="main">
 <p class="ns-crumb"><a href="/person-newton.html">人物図鑑：ニュートン</a></p>
+<div class="book-reader-ui" role="group" aria-label="ページをめくる" hidden><button type="button" id="reader-prev" aria-controls="book-rail">← まえ</button><div class="book-reader-status"><span id="reader-status" aria-live="polite"></span><small>左右にスワイプ・← → キー</small></div><button type="button" id="reader-next" aria-controls="book-rail">読む →</button></div>
+<div class="book-rail" id="book-rail" role="region" aria-label="絵本のページ" tabindex="0" data-last-label="無料見本のおわり">
+<section class="ns-page ns-front" id="top" aria-labelledby="ns-title">
 <span class="ns-tag">無料の見本</span>
-<h1>ニュートンと、月が落ちないわけ</h1>
+<h1 id="ns-title">ニュートンと、月が落ちないわけ</h1>
 <p class="ns-intro">表紙と最初の2場面を、ログインなしで読めます。</p>
-<section class="ns-page" aria-label="表紙">
 <img src="/assets/images/books/newton-sample/cover.webp" alt="ニュートンが窓辺に座り、夜空の月を見つめている" width="640" height="428" fetchpriority="high">
 <p class="ns-note">ニュートンは実在の人物です。小石を使う場面と問いかけは、絵本のために作りました。</p>
 </section>
-<section class="ns-page" aria-labelledby="ns-one">
+<section class="ns-page" id="p1" aria-labelledby="ns-one">
 <h2 id="ns-one"><span>1</span>手のひらの小石</h2>
 <img src="/assets/images/books/newton-sample/scene-1.webp" alt="開いた手のひらの下に、落ちる途中の小石" width="640" height="428" loading="lazy">
 <p>手のひらをひらくと、小石はぽとり。空にういたままではいません。小石を地面のほうへ引っぱる力があるのです。この力を<ruby>重力<rt>じゅうりょく</rt></ruby>と呼びます。</p>
 </section>
-<section class="ns-page" aria-labelledby="ns-two">
+<section class="ns-page" id="p2" aria-labelledby="ns-two">
 <h2 id="ns-two"><span>2</span>少し先に落ちる</h2>
 <img src="/assets/images/books/newton-sample/scene-2.webp" alt="川辺に、手前と少し先に落ちた二つの小石" width="640" height="428" loading="lazy">
 <p>同じ小石で、同じ高さから2回ためしてみよう。</p>
@@ -97,7 +90,7 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 </figure>
 <p>手を開くだけなら、小石は真下に落ちる。前に投げると、小石は前に進みながら下にも落ちる。だから、少し先の地面に着くんだね。</p>
 </section>
-<section class="ns-end" aria-labelledby="ns-pay">
+<section class="ns-end" id="afterword" aria-labelledby="ns-pay">
 <h2 id="ns-pay">無料見本はここまで</h2>
 <div class="ns-peek">
 <div class="ns-paper"><img src="/assets/images/books/newton-sample/next-page-preview.png" width="77" height="108" loading="lazy" alt=""></div>
@@ -108,21 +101,16 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 <a class="ns-buy" href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book">続きを購入する（税込300円）</a>
 <p class="ns-login">買い切り。購入に進むときにGoogleログインが必要です。</p>
 </section>
-<section class="ns-related" aria-labelledby="ns-related-heading">
-<h2 id="ns-related-heading">ほかの絵本も読む</h2>
-<div class="ns-related-grid">
-<a class="ns-related-book" href="/book-pythagoras.html">
-<img src="/assets/images/books/pythagoras/cover.webp" width="96" height="72" loading="lazy" alt="">
-<span><small>全編無料</small><strong>ピタゴラスと、ななめのひみつ</strong></span>
-<span class="ns-related-arrow" aria-hidden="true">→</span>
-</a>
-<a class="ns-related-book" href="/book-galois.html">
-<img src="/assets/images/people/portrait-galois.jpg?v=2" width="96" height="72" loading="lazy" alt="">
-<span><small>全編無料</small><strong>ガロアと、未来にとどいた手紙</strong></span>
-<span class="ns-related-arrow" aria-hidden="true">→</span>
-</a>
 </div>
+<!-- related-books:start -->
+<section class="related-books" aria-labelledby="related-books-heading">
+  <h2 id="related-books-heading">ほかの絵本も読む</h2>
+  <div class="related-books-grid">
+    <a class="related-books-book" href="/book-pythagoras.html"><img src="/assets/images/books/pythagoras/cover.webp" width="96" height="72" loading="lazy" alt=""><span><small>全編無料</small><strong>ピタゴラスと、ななめのひみつ</strong></span><span class="related-books-arrow" aria-hidden="true">→</span></a>
+    <a class="related-books-book" href="/book-galois.html"><img src="/assets/images/people/portrait-galois.jpg?v=2" width="96" height="72" loading="lazy" alt=""><span><small>全編無料</small><strong>ガロアと、未来にとどいた手紙</strong></span><span class="related-books-arrow" aria-hidden="true">→</span></a>
+  </div>
 </section>
+<!-- related-books:end -->
 </main>
 <footer class="history-network">
   <div class="hn-brand"><img src="/assets/images/brand/nazejinrui-avatar.jpg" width="42" height="42" alt=""><div class="hn-brand-name"><strong>なぜ人類</strong><small>人類の歴史マップ</small></div><p class="hn-tagline">昔と今をつなぐ、小さな歴史図鑑。</p></div>

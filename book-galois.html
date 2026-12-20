@@ -6,31 +6,6 @@
 <link rel="stylesheet" href="assets/css/galois-guide.css?v=2">
 <style>
 .book{max-width:52rem}.book .person-hero{margin-bottom:1.4rem}.book-nav{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;justify-content:space-between}.book-nav a,.book-start{display:inline-block;border:1px solid #b68e66;background:#fff8eb;border-radius:.55rem;padding:.55rem .8rem;color:#633f2c;font-weight:650;text-decoration:none}.book-nav a:hover,.book-start:hover{text-decoration:underline}.book-spread{margin:1.5rem 0 2rem;overflow:hidden;background:#fffaf1;border:1px solid #d8bc9e;border-radius:1rem;scroll-margin-top:.75rem}.book-picture{width:100%;height:auto;display:block;background:#eddbc0}.book-caption{padding:clamp(.85rem,3vw,1.6rem)}.book-caption h2{margin:.15rem 0 .5rem}.book-caption p{font-size:clamp(1rem,3.7vw,1.22rem);line-height:1.8;margin:.3rem 0 1rem}.book-caption .page-number{font-size:.82rem;color:#704b34;margin:0}.book .cover{width:clamp(6.5rem,25vw,10rem);height:auto;margin:.5rem 0;border-radius:.75rem}.book-note{margin:1.3rem 0}.book-nav a:focus-visible,.book-start:focus-visible{outline:3px solid #855142;outline-offset:3px}
-.book-reader-ui[hidden]{display:none}
-.book.is-reader{max-width:50rem;padding-top:clamp(.5rem,2vw,1.25rem)}
-.book.is-reader .person-nav{margin-bottom:.5rem}
-.book-reader-ui{display:grid;grid-template-columns:minmax(4rem,1fr) auto minmax(4rem,1fr);align-items:center;gap:.3rem;position:sticky;top:0;z-index:2;padding:.35rem 0;background:#fff8eb}
-.book-reader-ui button{min-height:44px;border:1px solid #b68e66;border-radius:.65rem;background:#fffdf8;color:#633f2c;font:inherit;font-weight:700;cursor:pointer;padding:.35rem .5rem}
-.book-reader-ui button:disabled{opacity:.42;cursor:default}
-.book-reader-ui button:focus-visible,.book-rail:focus-visible{outline:3px solid #855142;outline-offset:2px}
-.book-reader-status{text-align:center;color:#704b34;white-space:nowrap;font-size:.86rem}
-.book-reader-status small{display:block;font-size:.68rem}
-.book.is-reader .book-rail{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-width:none;border-radius:1rem}
-.book.is-reader .book-rail::-webkit-scrollbar{display:none}
-.book.is-reader .book-rail> *{flex:0 0 100%;box-sizing:border-box;min-width:0;margin:0;scroll-snap-align:start;scroll-snap-stop:always}
-.book.is-reader .book-spread{border:none;background:#fffaf1}
-.book.is-reader .book-cover-page{display:block;padding:clamp(.75rem,2vw,1.35rem);border:1px solid #d8bc9e;border-radius:1rem;background:#fffaf1;text-align:center}
-.book.is-reader .book-cover-page p{margin:.4rem auto .6rem;max-width:33em}
-.book.is-reader .book-cover-page h1{font-size:clamp(1.45rem,4vw,2.4rem);margin:.45rem 0}
-.book.is-reader .book-picture{width:100%;height:auto;max-height:56vh;max-height:56svh;object-fit:contain;background:#f2e1cb}
-.book.is-reader .book-caption{padding:.65rem clamp(.85rem,3vw,1.4rem) .8rem}
-.book.is-reader .book-caption h2{font-size:clamp(1.05rem,3.8vw,1.35rem)}
-.book.is-reader .book-caption p{margin:.15rem 0;font-size:clamp(.95rem,3.8vw,1.12rem);line-height:1.7}
-.book.is-reader .book-caption .page-number,.book.is-reader .book-nav{display:none}
-.book.is-reader .book-note{padding:clamp(.85rem,3vw,1.4rem)}
-.book.is-reader .history-footer{margin-top:.65rem;padding-top:.3rem;padding-bottom:.3rem}
-@media(max-height:500px) and (orientation:landscape){.book.is-reader .book-picture{max-height:42svh}}
-@media print{.book-reader-ui{display:none!important}.book.is-reader .book-rail{display:block;height:auto!important;overflow:visible}.book.is-reader .book-spread{break-inside:avoid;margin-bottom:1rem}}
 
 
 /* Native ruby keeps the reading attached to its kanji when the line wraps. */
@@ -48,6 +23,8 @@
 </style><script src="assets/js/nz-ga4.js?v=20261219-consent" data-measurement-id="G-MH6P6HSPR2" defer></script>
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
 <link rel="stylesheet" href="assets/css/reader-feedback.css">
+<link rel="stylesheet" href="/assets/css/book-reader.css?v=1">
+<script src="/assets/js/book-reader.js?v=1" defer></script>
 <link rel="stylesheet" href="/assets/css/site-header.css?v=5">
 </head>
 <body>
@@ -73,7 +50,7 @@
 <section class="book-spread" id="p5" aria-labelledby="book-scene-6"><img class="book-picture" src="assets/images/books/galois/galois-spread-5.jpg" width="624" height="416" loading="lazy" decoding="async" alt="めがねの数学者が、手書きの原稿と刷り上がった冊子を机に並べる。"><div class="book-caption"><p class="page-number">7 ／ 8</p><h2 id="book-scene-6"><ruby>本<rp>（</rp><rt>ほん</rt><rp>）</rp></ruby>にのる</h2><div class="book-beats"><p>それから<ruby>14年<rp>（</rp><rt>じゅうよねん</rt><rp>）</rp></ruby>。</p><p><ruby>数学者<rp>（</rp><rt>すうがくしゃ</rt><rp>）</rp></ruby>のリウヴィルが、ガロアの<ruby>研究<rp>（</rp><rt>けんきゅう</rt><rp>）</rp></ruby>を<ruby>本<rp>（</rp><rt>ほん</rt><rp>）</rp></ruby>にのせました。</p></div><nav class="book-nav" aria-label="7場面目の移動"><a href="#p4">← まえへ</a><a href="#p6">つぎへ →</a></nav></div></section>
 <section class="book-spread" id="p6" aria-labelledby="book-scene-7"><img class="book-picture" src="assets/images/books/galois/galois-spread-6.jpg" width="624" height="416" loading="lazy" decoding="async" alt="明るい部屋で、黄色い服の女の子が本を開き、色のついたコマを動かす。"><div class="book-caption"><p class="page-number">8 ／ 8</p><h2 id="book-scene-7">また、だれかの「どうして？」</h2><div class="book-beats"><p><ruby>今度<rp>（</rp><rt>こんど</rt><rp>）</rp></ruby>は、きみの<ruby>番<rp>（</rp><rt>ばん</rt><rp>）</rp></ruby>。</p><p>コマを<ruby>入<rp>（</rp><rt>い</rt><rp>）</rp></ruby>れ<ruby>替<rp>（</rp><rt>か</rt><rp>）</rp></ruby>えて、<ruby>変<rp>（</rp><rt>か</rt><rp>）</rp></ruby>わらないところを<ruby>見<rp>（</rp><rt>み</rt><rp>）</rp></ruby>つけてみよう。</p></div><nav class="book-nav" aria-label="8場面目の移動"><a href="#p5">← まえへ</a><a href="#afterword">おわりに ↓</a></nav></div></section>
 <section id="afterword" class="person-section book-note"><h2>おわりに</h2><p>ガロアは1832年5月29日、友人オーギュスト・シュヴァリエに手紙を残しました。翌日の決闘で負傷し、その翌日に20歳で亡くなりました。1846年、ジョゼフ・リウヴィルが主な論文を発表しました。決闘になった詳しい理由は、今もわかっていません。三角形を回すのは、答えを入れ替えても関係が変わらないことを考えるためのたとえです。ガロアがこの方法でひらめいたという記録はありません。発見の場面やせりふ、決闘の直後や手紙を開く場面の描写は、絵本のための演出です。</p>
-<nav class="guide-grid book-next-links" aria-label="絵本を読み終えたら"><a class="guide-row" href="book-pythagoras.html"><span class="guide-icon book" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#book"></use></svg></span><span class="guide-label"><strong>ピタゴラスと、ななめのひみつ</strong><small>全8場面の無料絵本を読む</small></span><span class="guide-end" aria-hidden="true">→</span></a><a class="guide-row" href="galois-root-symmetry.html"><span class="guide-icon math" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#math"></use></svg></span><span class="guide-label"><strong>図でくわしく見る</strong><small>ガロアが見つけた決まりを、三角形で試す</small></span><span class="guide-end" aria-hidden="true">→</span></a>
+<nav class="guide-grid book-next-links" aria-label="絵本を読み終えたら"><a class="guide-row" href="galois-root-symmetry.html"><span class="guide-icon math" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#math"></use></svg></span><span class="guide-label"><strong>図でくわしく見る</strong><small>ガロアが見つけた決まりを、三角形で試す</small></span><span class="guide-end" aria-hidden="true">→</span></a>
 <a class="guide-row" href="person-galois.html"><span class="guide-icon life" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#life"></use></svg></span><span class="guide-label"><strong>ガロアの人生</strong><small>人物図鑑で、20歳で残した手紙を知る</small></span><span class="guide-end" aria-hidden="true">→</span></a>
 <a class="guide-row" href="./#story-49"><span class="guide-icon map" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#map"></use></svg></span><span class="guide-label"><strong>歴史マップで見る</strong><small>ほかの数学の発見とのつながり</small></span><span class="guide-end" aria-hidden="true">→</span></a>
 <a class="guide-row" href="#top"><span class="guide-icon book" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#book"></use></svg></span><span class="guide-label"><strong>表紙に戻る</strong><small>この絵本を最初から読む</small></span><span class="guide-end" aria-hidden="true">↑</span></a></nav>
@@ -83,6 +60,15 @@
   </section>
 </section>
 </div>
+<!-- related-books:start -->
+<section class="related-books" aria-labelledby="related-books-heading">
+  <h2 id="related-books-heading">ほかの絵本も読む</h2>
+  <div class="related-books-grid">
+    <a class="related-books-book" href="/book-pythagoras.html"><img src="/assets/images/books/pythagoras/cover.webp" width="96" height="72" loading="lazy" alt=""><span><small>全編無料</small><strong>ピタゴラスと、ななめのひみつ</strong></span><span class="related-books-arrow" aria-hidden="true">→</span></a>
+    <a class="related-books-book" href="/book-newton.html"><img src="/assets/images/books/newton-sample/cover.webp" width="96" height="72" loading="lazy" alt=""><span><small>無料の見本</small><strong>ニュートンと、月が落ちないわけ</strong></span><span class="related-books-arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+<!-- related-books:end -->
 <footer class="history-network">
   <div class="hn-brand"><img src="/assets/images/brand/nazejinrui-avatar.jpg" width="42" height="42" alt=""><div class="hn-brand-name"><strong>なぜ人類</strong><small>人類の歴史マップ</small></div><p class="hn-tagline">昔と今をつなぐ、小さな歴史図鑑。</p></div>
   <nav id="sister-site" aria-labelledby="sister-site-title">
@@ -96,120 +82,7 @@
   <script src="/assets/js/nz-analytics-preferences.js?v=1" defer></script>
   <script src="/assets/js/nz-cloudflare-analytics.js?v=3" defer></script>
 </footer></main>
-<script>
-(() => {
-  const book = document.querySelector('.book');
-  const rail = document.querySelector('.book-rail');
-  const ui = document.querySelector('.book-reader-ui');
-  if (!book || !rail || !ui) return;
-  const slides = [...rail.children];
-  const prev = document.getElementById('reader-prev');
-  const next = document.getElementById('reader-next');
-  const status = document.getElementById('reader-status');
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  let index = 0, timer, pending = null;
-  // Read events use physical snap position, not render()'s optimistic index.
-  let readingFrom = null, readingTarget = null, swipe = false;
-  const beginSwipe = e => {
-    if (!e.isTrusted) return;
-    if (!swipe) readingFrom = index;
-    readingTarget = null;
-    swipe = true;
-  };
-  const reportSettled = i => {
-    if (readingFrom === null || (!swipe && readingTarget !== i)) return;
-    if (!rail.clientWidth || Math.abs(rail.scrollLeft - i * rail.clientWidth) > 2) return;
-    const from = readingFrom;
-    readingFrom = readingTarget = null;
-    swipe = false;
-    const box = rail.getBoundingClientRect();
-    if (from === i || document.visibilityState !== 'visible' || box.bottom <= 0 || box.top >= innerHeight) return;
-    window.nzAnalytics?.settled(from, i, slides.length - 2);
-  };
 
-  const find = () => {
-    const id = location.hash.slice(1);
-    return Math.max(0, slides.findIndex(s => s.id === id ||
-      (id && [...s.querySelectorAll('[id]')].some(node => node.id === id))));
-  };
-  const size = () => {
-    // Allow the note to grow when its source disclosure is opened.
-    rail.style.height = Math.ceil(slides[index].getBoundingClientRect().height) + 'px';
-  };
-  function render(i, updateHash) {
-    index = i;
-    slides.forEach((s, k) => {
-      s.inert = k !== i;
-      if (k !== i) s.setAttribute('aria-hidden','true');
-      else s.removeAttribute('aria-hidden');
-    });
-    prev.disabled = i === 0;
-    next.disabled = i === slides.length - 1;
-    next.textContent = i === 0 ? '読む →' : 'つぎ →';
-    status.textContent = i === 0 ? '表紙' : i === slides.length - 1 ? 'おわりに' : i + ' / ' + (slides.length - 2);
-    size();
-    const hash = '#' + slides[i].id;
-    if (updateHash && location.hash !== hash) history.replaceState(history.state, '', hash);
-  }
-  function go(i, smooth = true, updateHash = true, intentional = false) {
-    if (i < 0 || i >= slides.length) return;
-    const focused = document.activeElement;
-    if (slides[index].contains(focused)) rail.focus({preventScroll:true});
-    readingFrom = intentional && !document.hidden ? index : null;
-    readingTarget = intentional ? i : null;
-    swipe = false;
-    pending = smooth && !motion.matches ? i : null;
-    render(i, updateHash);
-    rail.scrollTo({left: i * rail.clientWidth, behavior: pending === null ? 'auto' : 'smooth'});
-    if (pending === null && intentional) requestAnimationFrame(() => reportSettled(i));
-    if ((focused === prev && prev.disabled) || (focused === next && next.disabled)) {
-      (prev.disabled ? next : prev).focus({preventScroll:true});
-    }
-  }
-  book.classList.add('is-reader');
-  ui.hidden = false;
-  go(find(), false, false);
-  const observer = new ResizeObserver(entries => {
-    if (entries.some(entry => entry.target === slides[index])) size();
-  });
-  slides.forEach(slide => observer.observe(slide));
-  prev.addEventListener('click', e => go(index - 1, true, true, e.isTrusted));
-  next.addEventListener('click', e => go(index + 1, true, true, e.isTrusted));
-  rail.addEventListener('touchstart', e => { pending = null; beginSwipe(e); }, {passive:true});
-  rail.addEventListener('wheel', e => { pending = null; beginSwipe(e); }, {passive:true});
-  rail.addEventListener('scroll', () => {
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      const target = Math.max(0, Math.min(slides.length - 1, Math.round(rail.scrollLeft / rail.clientWidth)));
-      if (pending !== null && target !== pending) return;
-      pending = null;
-      reportSettled(target);
-      if (target !== index) {
-        if (slides[index].contains(document.activeElement)) rail.focus({preventScroll:true});
-        render(target, true);
-      }
-    }, 105);
-  }, {passive:true});
-  addEventListener('resize', () => go(index, false, false), {passive:true});
-  addEventListener('hashchange', () => go(find(), false, false));
-  addEventListener('keydown', e => {
-    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey ||
-        e.target.closest?.('input,textarea,select,[contenteditable]')) return;
-    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-      e.preventDefault();
-      go(index + (e.key === 'ArrowRight' ? 1 : -1), true, true, e.isTrusted);
-    }
-  });
-  book.addEventListener('click', e => {
-    const a = e.target.closest('a[href^="#"]');
-    if (!a || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
-    const i = slides.findIndex(slide => '#' + slide.id === a.getAttribute('href'));
-    if (i < 0) return;
-    e.preventDefault();
-    go(i, true, true, e.isTrusted);
-  });
-})();
-</script>
 </body></html>
 
 
