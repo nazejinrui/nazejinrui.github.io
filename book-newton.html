@@ -23,6 +23,12 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 .ns-end{background:#e9f1fb;border:1px solid #bdcee4;border-radius:16px;text-align:center;padding:clamp(17px,4vw,28px);line-height:1.65}
 .ns-end h2{font-size:clamp(1.22rem,4vw,1.75rem);margin:0 0 .45rem}.ns-end p{margin:.35rem 0}
 .ns-buy{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.2rem 1.15rem;margin:.62rem 0 .25rem;border-radius:9px;box-sizing:border-box;background:#174f9b;color:#fff;font-weight:750;font-size:1rem;text-decoration:none}.ns-buy:hover{background:#123c76}.ns-buy:focus-visible{outline:3px solid #103d72;outline-offset:3px}.ns-login{font-size:.85rem;color:#3e5268}
+.ns-peek{position:relative;display:grid;place-items:center;min-height:clamp(105px,22vw,157px);overflow:hidden;isolation:isolate;border-radius:12px;margin:.8rem 0;background:#273950;border:1px solid #36516d}
+.ns-peek img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 43%;filter:blur(2px);transform:scale(1.07);z-index:-2}
+.ns-peek::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#18263867,#1427428e);z-index:-1}
+.ns-locked{display:inline-flex;align-items:center;justify-content:center;gap:.45em;padding:.32rem .73rem;background:#172d47;color:#fff;border:1px solid #cfdeee;border-radius:99px;font-weight:750;font-size:.9rem}
+.ns-locked svg{width:1em;height:1em;flex:none}
+.ns-question{font-weight:700}
 </style>
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
 <link rel="stylesheet" href="/assets/css/site-header.css?v=5">
@@ -58,8 +64,12 @@ body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-syst
 </section>
 <section class="ns-end" aria-labelledby="ns-pay">
 <h2 id="ns-pay">無料見本はここまで</h2>
-<p>小石は落ちるのに、どうして月は落ちてこないの？</p>
-<p>ここから先は有料です。本編10ページをWebで読めて、PDFもダウンロードできます。</p>
+<div class="ns-peek">
+<img src="/assets/images/books/newton-sample/next-peek.png" width="46" height="20" loading="lazy" alt="">
+<span class="ns-locked"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="8" width="12" height="9" rx="2"/><path d="M6.5 8V6a3.5 3.5 0 1 1 7 0v2M10 12v2" stroke-linecap="round"/></svg>ここから先は有料</span>
+</div>
+<p class="ns-question">同じ高さから、もっと速く小石を投げたら？</p>
+<p>本編10ページをWebで読めて、PDFもダウンロードできます。</p>
 <a class="ns-buy" href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book">続きを購入する（税込300円）</a>
 <p class="ns-login">買い切り。購入に進むときにGoogleログインが必要です。</p>
 </section>
