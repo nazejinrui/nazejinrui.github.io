@@ -101,8 +101,7 @@
   .section-head .rule{flex:1;height:3px;border-radius:99px;background:var(--line)}
   .section-head .hint{font-size:.86rem;color:var(--ink-soft);font-weight:500;white-space:nowrap}
 
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  @media (max-width:640px){.grid{grid-template-columns:1fr}}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
   .card{
     background:var(--card);border:2px solid var(--line);border-radius:22px;
     padding:20px 20px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;
@@ -170,20 +169,34 @@
   .catalogue-note p.small{margin:14px 0 0}
   a.plain{color:var(--sky-dark);font-weight:700}
 
-  /* First-panel previews use the published art; no external thumbnail requests. */
-  .card-summary{display:grid;grid-template-columns:minmax(0,45%) minmax(0,1fr);gap:14px;align-items:center}
-  .manga-thumb{position:relative;display:block;width:100%;aspect-ratio:4/3;border:0;padding:0;border-radius:14px;overflow:hidden;background:var(--badge-bg);cursor:pointer;box-shadow:0 2px 8px rgba(37,84,130,.12)}
+  /* Three-column gallery: the illustration is the primary entry point. */
+  .grid .card{position:relative;min-width:0;border:1px solid var(--line);border-radius:15px;padding:0;gap:0;overflow:visible;box-shadow:0 2px 8px rgba(37,84,130,.08)}
+  .card-summary{display:flex;flex-direction:column;gap:0;min-width:0}
+  .manga-thumb{display:block;width:100%;aspect-ratio:4/3;border:0;padding:0;border-radius:14px 14px 0 0;overflow:hidden;background:var(--badge-bg);cursor:pointer}
   .manga-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .18s ease}
   .manga-thumb:hover img{transform:scale(1.04)}
+  .gallery-ready .manga-thumb::after{content:"";position:absolute;inset:0;border-radius:15px}
   .manga-thumb:focus-visible,.read-manga:focus-visible,.watch:focus-visible{outline:3px solid var(--sky-dark);outline-offset:3px}
-  .card-info{min-width:0;display:flex;flex-direction:column;gap:7px}
-  .card-info .card-top{align-items:center;justify-content:flex-start;gap:7px}
-  .card-info .num{width:30px;height:30px;font-size:.95rem}
-  .card-info h3{font-size:1.12rem;line-height:1.45;overflow-wrap:anywhere}
-  .card-info .date{font-size:.76rem;line-height:1.5}
-  .card-info .date time{white-space:nowrap}
-  @media (min-width:641px){.card-summary{grid-template-columns:1fr;gap:12px}.manga-thumb{aspect-ratio:16/10}.card-info{gap:7px}.card-info h3{font-size:1.24rem}.card-info .date{font-size:.86rem}}
-  @media (max-width:400px){.card{padding:14px;gap:9px}.card-summary{gap:10px;grid-template-columns:minmax(0,42%) minmax(0,1fr)}.card-info h3{font-size:1rem}.card-info .date{font-size:.72rem}}
+  .gallery-ready .card:focus-within{outline:3px solid var(--sky-dark);outline-offset:3px}
+  .card-info{min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:4px 7px;padding:10px 10px 12px}
+  .card-info .card-top{align-items:center;justify-content:flex-start}
+  .card-info .num{width:22px;height:22px;font-size:.72rem}
+  .card-info h3{margin:0;font-size:1rem;line-height:1.5;overflow-wrap:anywhere}
+  .card-info .date{grid-column:2;line-height:1.5;font-size:.72rem}
+  .gallery-ready .card .spacer,.gallery-ready .card .read-manga,.gallery-ready .card .watch{display:none}
+  .reader-meta{margin:0 0 10px;color:var(--ink-soft);font-size:.82rem}
+  .gallery-hint{margin:-6px 2px 12px;color:var(--ink-soft);font-size:.84rem}
+  @media (max-width:640px){
+    .wrap{padding-left:10px;padding-right:10px}
+    .grid{gap:7px}
+    .grid .card{border-radius:9px}
+    .manga-thumb{border-radius:8px 8px 0 0}
+    .gallery-ready .manga-thumb::after{border-radius:9px}
+    .card-info{display:block;padding:6px 5px 8px}
+    .card-info .card-top,.card-info .date{display:none}
+    .card-info h3{font-size:clamp(.72rem,3.2vw,.88rem);line-height:1.45}
+    .gallery-hint{font-size:.78rem}
+  }
   @media (prefers-reduced-motion:reduce){.manga-thumb img{transition:none}.manga-thumb:hover img{transform:none}}
 
 </style>
@@ -221,6 +234,7 @@
     <span class="hint">古い順 ・ 1〜23</span>
   </div>
 
+  <p class="gallery-hint">気になる絵を タップして、まんがを 読もう！</p>
   <main class="grid" aria-label="公開ずみのおはなし一覧">
 
     <article class="card">
@@ -581,6 +595,7 @@
     <h2 id="reader-title"></h2>
     <form method="dialog"><button class="read-manga" autofocus>閉じる</button></form>
   </div>
+  <p class="reader-meta"></p>
   <iframe title="Instagram の まんが" allowfullscreen></iframe>
   <a class="plain" target="_blank" rel="noopener noreferrer">Instagram で 見る</a>
 </dialog>
@@ -589,12 +604,15 @@
   const readerTitle = reader.querySelector('h2');
   const mangaFrame = reader.querySelector('iframe');
   const instagramLink = reader.querySelector('a');
+  const readerMeta = reader.querySelector('.reader-meta');
+  if (typeof reader.showModal === 'function') document.querySelector('.grid').classList.add('gallery-ready');
 
   document.querySelectorAll('.card .read-manga, .card .manga-thumb').forEach(button => {
     button.addEventListener('click', () => {
       const card = button.closest('.card');
       const postUrl = card.querySelector('.watch').href;
       readerTitle.textContent = card.querySelector('h3').textContent;
+      readerMeta.textContent = card.querySelector('.date').textContent;
       instagramLink.href = postUrl;
       mangaFrame.src = new URL('embed/', postUrl).href;
       reader.showModal();
