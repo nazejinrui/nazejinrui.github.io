@@ -26,7 +26,7 @@ try {
       } catch { return route.fulfill({status:404,body:'Not found'}); }
     });
     const page = await context.newPage();
-    for (const path of ['/', '/?view=map', '/stories/story-98/', '/people.html', '/nande.html']) {
+    for (const path of ['/', '/?view=map', '/stories/story-98/', '/people.html', '/nande.html', '/element-dojo.html']) {
       const response = await page.goto(origin+path);
       assert.equal(response.status(),200);
       const nav = page.locator('nav.site-nav');
@@ -34,7 +34,10 @@ try {
       const link = nav.getByRole('link',{name:'\u3053\u3069\u3082\u306e\u306a\u305c',exact:true});
       assert.equal(await link.getAttribute('href'),'/nande.html');
       assert.equal(await link.getAttribute('aria-current'), path==='/nande.html'?'page':null);
-      assert.equal(await nav.locator(':scope > a').count(),6);
+      assert.equal(await nav.locator(':scope > a').count(),7);
+      const element = nav.getByRole('link',{name:'元素の暗記道場',exact:true});
+      assert.equal(await element.getAttribute('href'),'/element-dojo.html');
+      assert.equal(await element.getAttribute('aria-current'),path==='/element-dojo.html'?'page':null);
       const bought = nav.getByRole('link',{name:'購入した絵本',exact:true});
       assert.equal(await bought.count(),1);
       assert.equal(await bought.getAttribute('href'),'https://nazejinrui-newton-live.itzukan-official.workers.dev/book');

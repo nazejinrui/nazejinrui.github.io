@@ -58,29 +58,33 @@ html {
   text-underline-offset: .22em;
 }
 
-@media (max-width: 510px) {
+@media (max-width: 740px) {
   html { scroll-padding-block-start: 6.5rem; }
   .site-nav {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(12, minmax(0, 1fr));
     column-gap: .25rem;
     row-gap: 0;
     padding-inline: clamp(7px, 2vw, 12px);
     font-size: .81rem;
   }
-  .site-nav > a { justify-content: center; }
+  .site-nav > a { grid-column: span 3; justify-content: center; }
   .site-nav > .site-nav-home {
-    grid-column: span 2;
+    grid-column: span 4;
     justify-content: flex-start;
     justify-self: start;
     min-inline-size: 44px;
     padding-inline: .25rem;
   }
   .site-nav > .site-nav-purchases {
-    grid-column: span 2;
-    justify-self: end;
-    padding-inline: .55rem;
+    grid-column: span 4;
+    justify-self: center;
+    padding-inline: .1rem;
   }
+  .site-nav > .site-nav-element { grid-column: span 4; justify-self: end; padding-inline: .1rem; color: var(--nz-blue); font-weight: 700; }
+}
+@media (max-width: 360px) {
+  .site-nav { font-size: .75rem; column-gap: .12rem; }
 }
 .site-nav a:focus-visible { outline: 2px solid var(--nz-blue); outline-offset: -2px; }
 
