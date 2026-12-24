@@ -73,13 +73,52 @@ const terms={
 const dialog=document.getElementById('term-dialog'),title=document.getElementById('term-title'),content=document.getElementById('term-content'),related=document.getElementById('term-related'),back=document.getElementById('term-back');let trail=[],origin=null;
 const p=(cls,t)=>{const e=document.createElement('p');e.className=cls||'';e.textContent=t;return e};
 function particles(host,vals){const group=document.createElement('div');group.className='at-gloss-particles';for(const val of vals){const span=document.createElement('span');span.className=val==='+'?'at-p p':val==='−'?'at-p e':val==='0'?'at-p n':'at-charge-arrow';span.textContent=val;group.append(span)}host.append(group)}
-function visual(kind){if(!kind)return null;const el=document.createElement('div');el.className='at-gloss-visual'+(kind==='oxygen'?' oxygen':'');const configs={
+// Conceptual diagrams, not literal electron orbits; O₂ uses a Lewis-style valence diagram.
+function oxygenArt(mode){
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ svg.setAttribute('viewBox','0 0 160 140');svg.setAttribute('role','img');
+ svg.setAttribute('aria-label',mode==='molecule'?'酸素原子2個を二重結合で結んだ図。共有電子2組。':mode==='oxide'?'陽子8個、電子10個。第1殻2個、第2殻8個。増えた2個は橙色。':'陽子8個、電子8個。第1殻2個、第2殻6個。');
+ svg.classList.add('at-oxygen-art');
+ const add=(tag,attrs,txt)=>{const a=document.createElementNS(svg.namespaceURI,tag);for(const [k,v] of Object.entries(attrs))a.setAttribute(k,v);if(txt)a.textContent=txt;svg.append(a);return a};
+ const circle=(cx,cy,r,fill,stroke,cls)=>add('circle',{cx,cy,r,fill,stroke:stroke||'none',...(cls?{class:cls}:{})});
+ const label=(x,y,txt,size=14,fill='#243c56')=>add('text',{x,y,'text-anchor':'middle','dominant-baseline':'middle','font-size':size,'font-weight':'750',fill},txt);
+ if(mode==='molecule'){
+  for(const y of [65,75])add('line',{x1:61,y1:y,x2:99,y2:y,stroke:'#234d75','stroke-width':3,'stroke-linecap':'round'});
+  for(const x of [47,113]){circle(x,70,20,'#fde1d1','#d46a4b');label(x,70,'O',20,'#a83324');for(const y of [40,100])for(const dx of [-5,5])circle(x+dx,y,3.4,'#246eb3');}
+  label(80,124,'共有電子 2 組',13,'#174f9b');
+ }else{
+  for(const radius of [25,50])circle(80,68,radius,'none','#8faec8');
+  circle(80,68,19,'#fde1d1','#d46a4b');label(80,62,'陽子',11,'#a83324');label(80,75,'8個',12,'#a83324');
+  for(const x of [55,105])circle(x,68,4.3,'#246eb3');
+  // Six original electrons; preserve their positions when two are added.
+  for(const deg of [-90,-45,0,90,135,180]){const a=deg*Math.PI/180;circle(80+50*Math.cos(a),68+50*Math.sin(a),4.3,'#246eb3');}
+  if(mode==='oxide'){for(const deg of [45,225]){const a=deg*Math.PI/180;circle(80+50*Math.cos(a),68+50*Math.sin(a),5.2,'#e89728','#935315','at-added-electron');}}
+  label(80,132,mode==='oxide'?'電子 2 ＋ 8':'電子 2 ＋ 6',13,'#174f9b');
+ }
+ return svg;
+}
+function oxygenVisual(){
+ const wrap=document.createElement('div');wrap.className='at-oxygen-compare';
+ const grid=document.createElement('div');grid.className='at-gloss-visual oxygen';
+ const cards=[['酸素原子','O','atom','原子核1個・電子8個','+8 −8 ＝ 0'],['酸素分子','O₂','molecule','酸素原子2個・電子16個','+16 −16 ＝ 0'],['酸化物イオン','O²⁻','oxide','原子核1個・電子10個','+8 −10 ＝ −2']];
+ for(const [name,formula,mode,desc,charge] of cards){
+  const card=document.createElement('div'),title=document.createElement('strong'),symbol=document.createElement('span'),detail=document.createElement('small'),net=document.createElement('b');
+  title.textContent=name;symbol.className='at-oxygen-sign';symbol.textContent=formula;detail.textContent=desc;net.className='at-oxygen-net';net.textContent=charge;
+  card.append(title,symbol,oxygenArt(mode),detail,net);grid.append(card);
+ }
+ const legend=p('at-oxygen-legend','🔵 電子　🟠 増えた電子　／　酸素分子は外側の電子だけを表示');wrap.append(grid,legend);
+ const replay=document.createElement('button');replay.type='button';replay.className='at-oxygen-replay';replay.textContent='電子が2個増える様子を見る';
+ const status=p('at-oxygen-status','');status.setAttribute('role','status');
+ replay.addEventListener('click',()=>{const dots=grid.querySelectorAll('.at-added-electron');for(const dot of dots){dot.getAnimations().forEach(a=>a.cancel());if(!matchMedia('(prefers-reduced-motion: reduce)').matches)dot.animate([{opacity:0,transform:'translate(18px, -18px)'},{opacity:1,transform:'translate(0, 0)'}],{duration:850,easing:'ease-out'});}status.textContent='電子が8個から10個へ。陽子は8個のままなので、電荷は−2。';});
+ wrap.append(replay,status,p('at-oxygen-note','図はしくみを覚えるための模型。分子の二重線は共有電子2組を表す。酸化物イオンは金属との反応などで生じ、3つが順番に変化するわけではありません。'));
+ return wrap;
+}
+function visual(kind){if(!kind)return null;if(kind==='oxygen')return oxygenVisual();const el=document.createElement('div');el.className='at-gloss-visual'+(kind==='oxygen'?' oxygen':'');const configs={
  charge:[['同じ電荷は反発',['+','↔','+'],'+ と + は離れようとする'],['反対の電荷は引き合う',['+','→←','−'],'+ と − は引き合う']],
  neutral:[['電荷を持つ粒がある',['+','−'],'+1 −1 = 0'],['電荷0の粒そのもの',['0'],'中性子は最初から0']],
  ion:[['中性',['+','−'],'＋と−が同数'],['陰イオンの例',['+','−','−'],'電子が1個多いので−1']],
  salt:[['食塩の結晶',['+','−','+','−'],'Na⁺ と Cl⁻ が並ぶ'],['水に溶ける',['+','←','→','−'],'イオンが離れ、水中を移動']],
- body:[['細胞の外',['+','+','+'],'Na⁺などのイオン'],['膜を通過',['+','→','+'],'電圧が変化']],
- oxygen:[['酸素原子','O','陽子8個・中性なら電子8個'],['酸素分子','O₂','原子2個が結合・中性'],['酸化物イオン','O²⁻','酸素原子1個・電子10個']]
+ body:[['細胞の外',['+','+','+'],'Na⁺などのイオン'],['膜を通過',['+','→','+'],'電圧が変化']]
  };for(const [head,vals,tail] of configs[kind]||[]){const box=document.createElement('div'),b=document.createElement('strong'),s=document.createElement('small');b.textContent=head;s.textContent=tail;box.append(b);if(Array.isArray(vals))particles(box,vals);else{const sign=document.createElement('span');sign.className='at-oxygen-sign';sign.textContent=vals;box.append(sign)}box.append(s);el.append(box)}return el}
 function render(key){const t=terms[key];title.textContent=t.title;content.replaceChildren(p('at-meaning',t.meaning));const v=visual(t.visual);if(v)content.append(v);for(const [head,body] of [['なぜ？',t.why],['身近な例',t.example]]){const h=document.createElement('h3');h.textContent=head;content.append(h,p('',body))}const src=p('at-term-source','参考：');const a=document.createElement('a');a.href=sources[t.source][1];a.textContent=sources[t.source][0];a.target='_blank';a.rel='noopener noreferrer';src.append(a);if(key==='oxygen'){const extra=document.createElement('a');extra.href=sources.respiration[1];extra.textContent=sources.respiration[0];extra.target='_blank';extra.rel='noopener noreferrer';src.append(document.createTextNode(' ／ '),extra)}content.append(src);related.replaceChildren();const heading=document.createElement('strong');heading.textContent='つながる疑問';related.append(heading);for(const k of t.related.split(',')){const b=document.createElement('button');b.type='button';b.dataset.term=k;b.setAttribute('aria-haspopup','dialog');b.textContent=terms[k].title;related.append(b)}back.hidden=trail.length<2;dialog.scrollTop=0;}
 function open(key,trigger){if(!terms[key])return;if(!dialog.open){origin=trigger;trail=[key];render(key);dialog.showModal();document.getElementById('term-close').focus();}else if(trail[trail.length-1]!==key){trail.push(key);render(key);document.getElementById('term-close').focus();}}
