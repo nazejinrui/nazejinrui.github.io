@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 const script=readFileSync(new URL('../assets/js/element-dojo.js',import.meta.url),'utf8');
+const learning=readFileSync(new URL('../assets/js/element-learning.js',import.meta.url),'utf8');
 const html=readFileSync(new URL('../element-dojo.html',import.meta.url),'utf8');
 function setup(saved={}){
   class El{
@@ -18,15 +19,17 @@ function setup(saved={}){
   const tabs=['practice','table'].map(x=>Object.assign(new El(),{dataset:{tab:x}}));
   let confirmChoice=false,confirmCalls=[];
   const ctx={window:{confirm:(message)=>{confirmCalls.push(message);return confirmChoice;}},document:{getElementById:id=>nodes[id],querySelectorAll:()=>tabs,createElement:()=>new El()},localStorage:{getItem:k=>saved[k],setItem:(k,v)=>saved[k]=v},console};
-  vm.runInNewContext(script,ctx);
+  vm.createContext(ctx);vm.runInContext(learning,ctx);vm.runInContext(script,ctx);
   const state=()=>JSON.parse(saved['nz-element-dojo-v1']);
-  return {nodes,tabs,state,saved,confirmCalls,allowReplacement:()=>{confirmChoice=true;}};
+  return {nodes,tabs,state,saved,confirmCalls,learning:ctx.ElementLearning,allowReplacement:()=>{confirmChoice=true;}};
 }
 const d=setup(),n=d.nodes;
 const cells=n.periodic.children.filter(x=>x.dataset.z);
 assert.equal(cells.length,118);
 assert.equal(new Set(cells.map(x=>x.style.gridRow+':'+x.style.gridColumn)).size,118);
 assert.equal(new Set(cells.map(x=>x.children[1].textContent)).size,118);
+for(const cell of cells){const e={z:Number(cell.dataset.z),symbol:cell.children[1].textContent,name:cell.children[2].textContent};for(const mode of ['symbol','name','number'])assert.ok(d.learning.hint(e,mode).length>10);}
+assert.equal(Object.keys(d.learning.groups).length,7);assert.match(d.learning.groups.halogen.reason,/7個/);assert.equal(d.learning.groups.halogen.dots,7);assert.match(d.learning.hint({z:11,symbol:'Na',name:'ナトリウム'},'number'),/Ne＝10.*Na＝11/);
 const byZ=z=>cells[z-1];
 for(const [z,row,col,sym] of [[1,2,2,'H'],[2,2,19,'He'],[13,4,14,'Al'],[57,10,4,'La'],[71,10,18,'Lu'],[89,11,4,'Ac'],[103,11,18,'Lr'],[118,8,19,'Og']]){const c=byZ(z);assert.deepEqual([c.style.gridRow,c.style.gridColumn,c.children[1].textContent],[row,col,sym]);}
 n['hide-fields'].value='symbol';n['hide-fields'].onchange();assert.match(n.periodic.className,/hide-symbol/);n.periodic.children.find(x=>x.dataset.z===1).click();assert.match(n['element-detail'].children[0].textContent,/水素/);
