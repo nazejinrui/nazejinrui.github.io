@@ -22,3 +22,70 @@ const host=$('review-root');let answers=new Set(),correct=0;
 function build(){host.replaceChildren();answers.clear();correct=0;qs.forEach(([q,opts,key,why],i)=>{const card=document.createElement('section');card.className='at-q';const h=document.createElement('h3');h.textContent=(i+1)+'. '+q;const box=document.createElement('div');box.className='at-q-options';const fb=document.createElement('p');fb.hidden=true;fb.className='at-q-feedback';fb.setAttribute('role','status');const buttons=opts.map((opt,j)=>{const b=document.createElement('button');b.type='button';b.textContent=opt;b.onclick=()=>{if(answers.has(i))return;answers.add(i);if(j===key)correct++;buttons.forEach((v,n)=>{v.disabled=true;if(n===key)v.dataset.correct='true';if(n===j&&j!==key)v.dataset.wrong='true'});fb.hidden=false;fb.textContent=(j===key?'正解！ ':'惜しい！ ')+why;score.textContent=answers.size+' / '+qs.length+'問回答 ・ 正解 '+correct+'問';};box.append(b);return b});card.append(h,box,fb);host.append(card)});const summary=document.createElement('div');summary.className='at-controls';const reset=document.createElement('button');reset.type='button';reset.textContent='もう一度挑戦';reset.onclick=()=>{build();host.scrollIntoView({behavior:'auto'})};score=document.createElement('strong');score.setAttribute('aria-live','polite');score.textContent='0 / '+qs.length+'問回答';summary.append(score,reset);host.append(summary);}
 let score;build();
 })();
+
+/* Learn-on-demand glossary. Text, links and simple diagrams are authored here;
+   no external fetching, personal information or analytics events. */
+(function(){
+'use strict';
+const sources={
+ structure:['原子の構造（OpenStax）','https://openstax.org/books/chemistry-atoms-first-2e/pages/2-3-atomic-structure-and-symbolism?modal=MH'],
+ electron:['電子配置と周期性（OpenStax）','https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations'],
+ bonding:['イオン結合（OpenStax）','https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding'],
+ salt:['食塩と電解質（OpenStax）','https://openstax.org/books/anatomy-and-physiology-2e/pages/2-4-inorganic-compounds-essential-to-human-functioning'],
+ body:['神経の電気信号（OpenStax）','https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-3-principles-of-bioelectricity'],
+ oxygen:['酸素と化合物（OpenStax）','https://openstax.org/books/chemistry-2e/pages/18-9-occurrence-preparation-and-compounds-of-oxygen'],
+ respiration:['細胞呼吸の酸素と電子移動（生化学の教育論文）','https://pmc.ncbi.nlm.nih.gov/articles/PMC4348434/'],
+ molecule:['原子・イオン・分子（OpenStax）','https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks']
+};
+const item=(title,meaning,why,example,related,source,visual)=>({title,meaning,why,example,related,source,visual});
+const terms={
+ charge:item('電荷（でんか）','電気的に引き合ったり、反発したりする性質の大きさ。プラス・マイナス・0の3つの状態を考えるとわかりやすい。','同じ符号どうしは反発し、反対の符号どうしは引き合う。陽子1個は＋1、電子1個は−1と数える（単位は電気素量）。中性子は電荷0。','「電荷0」は全体にプラス・マイナスの偏りがないという意味。中性子は粒そのものの電荷が0。一方、酸素原子のように陽子8個と電子8個なら、電荷は0でも中に電荷を持つ粒はたくさんある。','neutral,ion,electron','structure','charge'),
+ neutral:item('中性（ちゅうせい）','全体の電荷が0になっている状態。何も入っていないという意味ではない。','陽子と電子は同じ大きさで符号が逆。8個ずつなら＋8−8＝0。中性子はそれ自体が電荷0の粒なので、何個あってもこの計算に加わらない。','普段の空気の酸素分子も電気的に中性。中性でも化学反応できるし、電気的な影響を一切受けないというわけではない。','charge,neutron,ion','structure','neutral'),
+ ion:item('イオンとは？','電子を受け取ったり失ったりして、原子や分子全体がプラスまたはマイナスの電荷を持ったもの。','電子が減ればプラス（陽イオン）、増えればマイナス（陰イオン）。陽子は変わらないので元素名は同じ。でも電荷や電子の配置が違い、引き合う相手や化学的な性質が変わる。','食塩のNa⁺とCl⁻、体液のK⁺やCa²⁺など、身の回りには普通にイオンがある。水に溶けたイオンは移動でき、電気を運ぶ。','formation,salt,body,oxygen,ion-not-element','bonding','ion'),
+ formation:item('自然にイオンになるの？','なるよ。イオンは人間が装置で意図的に作るものだけではない。','別の原子・分子との反応で電子をやり取りするとイオンになることがある。熱や光などで電子が外れることもある。反対に、電子を受け取って中性に戻ることもある。自然に起きるかは周囲の物質や条件で決まる。','食塩の結晶にはもともとNa⁺とCl⁻があり、水に入れると水分子が周囲を囲み、イオンが結晶から離れて動けるようになる。体内にも普通に溶けたイオンがある。','electron-transfer,salt,oxygen,ion','salt','salt'),
+ 'electron-transfer':item('電子はどこから来る？','陽子や中性子から電子が生まれてくる、と考える必要はない。ふつうの化学反応では、他の物質から電子を受け取るか、他の物質へ渡す。','電子を渡した側はプラス方向に、受け取った側はマイナス方向に変わる。合わせた系の電荷は保存される。電子を共有して結びつく場合もあり、すべてが完全な受け渡しになるわけではない。','金属と非金属が反応してイオン性の化合物ができることがある。例えば塩化ナトリウムではNa⁺とCl⁻が正負の電荷で引き合う。','ion,charge,salt,molecule','bonding','ion'),
+ oxygen:item('呼吸した酸素も酸素イオンになる？','普段吸う空気中の酸素は、主に電荷0の酸素分子 O₂。酸素原子 O が2個結びついたものだよ。','O²⁻ は酸素原子1個が電子2個分多く持つ酸化物イオンで、酸素分子O₂とは別物。空気中の酸素が普通に単独のO²⁻として漂っているわけではない。金属などと反応した化合物（例：酸化マグネシウムMgO）では、酸化物イオンが存在する。','呼吸では酸素分子が体内に運ばれ、細胞で電子や水素イオンを受け取って最終的に水になる。途中で酸素分子由来のイオン（例：スーパーオキシド O₂•⁻）が生じることもあるけれど、O²⁻がそのまま体中を流れるという意味ではない。','molecule,ion,formation,electron-transfer,superoxide','oxygen','oxygen'),
+ superoxide:item('スーパーオキシドとは？','酸素分子O₂が電子を1個受け取った分子イオン O₂•⁻。活性酸素の一種。','体内の細胞呼吸などで一部の酸素分子に電子が渡ると生じる。酸素原子1個のO²⁻とは別物で、体内では酵素によって他の物質に変えられる。','通常の呼吸で生じることもある。体はこれらの反応を調整する仕組みを持っている。','oxygen,ion,molecule','respiration'),
+ 'ion-not-element':item('元素が同じでも性質は違う？','何の元素かは陽子で決まり、どんな電気的・化学的なふるまいをするかには電子が大きく関わる。','同じ11個の陽子を持つNa原子とNa⁺はどちらもナトリウムだけど、電子数と電荷が違う。Na⁺はほかのイオンや水分子と違った引き合い方をする。','金属ナトリウムと、食塩中のナトリウムイオンは同じナトリウム元素を含むが同じ物質ではない。食塩の性質はNa⁺とCl⁻が集まった化合物によって決まる。','number,ion,salt','bonding','ion'),
+ salt:item('食塩とイオン','食塩（塩化ナトリウム）はNa⁺とCl⁻というイオンが集まった結晶。','結晶ではプラスとマイナスが引き合って並んでいる。水に溶けると、水分子がイオンを囲んで結晶から分かれ、移動できるようになる。イオン自体が初めて生まれるわけではない。','固体の食塩ではイオンが動きにくく電気を通しにくいが、食塩水はイオンが動くので電気を運べる。身の回りで起こるイオンの例だよ。','charge,ion,body,formation','salt','salt'),
+ body:item('神経や筋肉とイオン','体の中には水に溶けたNa⁺、K⁺、Ca²⁺、Cl⁻などのイオンがあり、電解質と呼ばれる。','細胞の膜にはイオンが通れる場所がある。その開閉や移動で細胞の内外の電圧が変わり、神経の信号が伝わる。カルシウムイオンは筋肉が収縮するときの合図にもなる。','指を曲げたり心臓が動いたりするときにも、イオンの移動が関わっている。スポーツ飲料で補う電解質も身近なイオンの例。','ion,charge,salt','body','body'),
+ atom:item('原子とは？','元素の種類を保つ基本的な粒。目で直接見えるような大きさではない。','中心の原子核には陽子と通常は中性子があり、その周囲には電子が広がる。陽子数で元素の名前が決まる。','水分子H₂Oは水素原子2個と酸素原子1個が結びついたもの。原子と分子は区別しよう。','nucleus,number,molecule','structure'),
+ molecule:item('原子と分子の違い','原子は元素の基本の粒。分子は2個以上の原子が結びついたひとまとまり（希ガスは単原子で存在する）。','Oは酸素原子1個を表し、O₂は酸素原子2個が結びついた酸素分子。H₂Oは水素2個と酸素1個が結びついた水分子。分子にも電荷を持つものがあり、分子イオンなどと呼ぶ。','空気の酸素は主にO₂、水はH₂O。食塩は独立したNaCl分子ではなく多数のイオンが並ぶ結晶として考える。','atom,oxygen,ion,salt','molecule','oxygen'),
+ nucleus:item('原子核（げんしかく）','原子の中心にある、とても小さくて重い部分。陽子と中性子が集まっている。','プラスの陽子が含まれるので原子核はプラスの電荷を持ち、電子と引き合う。原子の質量のほとんどは原子核にある。普通の水素の原子核は陽子1個だけ。','酸素16の原子核には陽子8個・中性子8個。酸素18なら陽子8個・中性子10個。どちらも元素は酸素。','proton,neutron,electron,isotope','structure'),
+ proton:item('陽子（ようし）','プラスの電荷を1つ分持つ、原子核をつくる粒。','陽子の個数＝原子番号。陽子の数が変わると別の元素になる。通常の化学反応で陽子数は変化しない。','水素は1個、酸素は8個、鉄は26個。','charge,number,nucleus','structure'),
+ neutron:item('中性子（ちゅうせいし）','原子核にある電荷0の粒。陽子とほぼ同じくらい重い。','中性子が増減しても陽子数は同じなので元素の種類は同じ。中性子数の違いは質量や原子核の安定性に関わる。','軽水素は中性子0個、重水素は1個、三重水素は2個。どれも水素だよ。','neutral,isotope,mass,nucleus','structure'),
+ electron:item('電子（でんし）','マイナスの電荷を1つ分持つ、原子核の周囲に広がって存在する粒。陽子よりずっと軽い。','プラスの原子核と引き合う。電子の数や配置は、原子がどんな相手と結びつくかや、電気的な性質に関係している。','別の物質へ電子が移ると、元の原子は陽イオンになることがある。金属の電線では動ける電子の移動が電流になる。','charge,ion,shell,orbital','structure'),
+ number:item('原子番号（げんしばんごう）','原子核に含まれる陽子の数。その元素の番号。','同じ元素なら陽子の数は同じ。中性の原子の場合だけ、電子の数も原子番号と一致する。イオンでは電子数が変わる。','酸素 O は8番。酸素原子でもO²⁻でも、陽子8個は変わらない。','proton,neutral,ion','structure'),
+ energy:item('電子のエネルギー','電子がどんな状態にあるかを表す量。高い・低い状態があり、原子に束縛された電子には取りうる状態が決まっている。','電子は低いエネルギーの状態の方が通常安定。光などからエネルギーを受け取って別の状態へ移ったり、低い状態に戻るときに光を出すことがある。','花火の色やネオンの光などにも、原子などの電子の状態が変化して光を出す現象が関係する。','shell,orbital,subshell','electron'),
+ shell:item('電子殻（でんしかく）','原子の電子の状態を、主なエネルギーの段階（第1殻・第2殻…）ごとにまとめたもの。','第1殻に入れる電子は最大2個、第2殻は8個。電子は決まった円を回っているわけではないが、段階を輪っかで表すと配置を数えやすい。','酸素は2・6で2段、カリウムは2・8・8・1で4段。','energy,capacity,orbital,subshell,period','electron'),
+ capacity:item('2n²（電子殻の最大数）','第n殻に入れる電子の最大数は2n²。nに1、2、3、4を入れると2、8、18、32になる。','電子殻には複数の種類の電子の状態（軌道）があり、それぞれ最大2個の電子が入る。第n殻にはn²個の軌道があるので、最大数は2n²。','第3殻には18個まで入るけれど、K（19番）では2・8・8・1。先に第4殻の4sに電子が入るので「最大数」と「入る順番」は別。','shell,subshell,orbital','electron'),
+ orbital:item('電子は本当に輪っかを回っている？','いいえ。輪っかは初心者が電子の数を数えるための模型。実際の電子は決まった円形の道を回り続ける粒ではない。','電子がどのあたりに見つかりやすいかを確率で表した「軌道（オービタル）」という考え方を使う。軌道には球に近い形や、左右にふくらんだ形などがある。','原子核の周りの「電子雲」として考えると現実に近い。まずは輪っかで数と段数を理解し、次に軌道の形や記号を学べば大丈夫。','shell,energy,subshell','electron'),
+ subshell:item('4s・3dって何？','電子殻の中にある電子の状態の分類。最初の数字は殻の段数、sやdは軌道の種類を表す。','sには最大2個、pには6個、dには10個の電子が入る。すべての殻が完全に埋まる順番ではなく、エネルギーの低い状態から占有される。KとCaでは3dより先に4sが占有される。','第3殻は3s・3p・3dを合わせて最大18個。第4殻の4sが先に入る場合があるのが、カリウムの配置2・8・8・1の理由。','capacity,shell,energy,orbital','electron'),
+ period:item('周期（しゅうき）','周期表の横一列。第1周期、第2周期……と数える。','主族元素では、周期と電子が入った最も外側の殻の段数が対応する。周期が進むと新しい段が使われる。','第2周期の酸素は2段、第3周期のナトリウムは3段。より重い元素や特殊な配置では、より詳しい電子配置のルールが必要。','group,shell','electron'),
+ group:item('族（ぞく）','周期表の縦一列。同じ族の元素は性質が似る傾向がある。','代表的な主族元素では外側の電子の数が似ているため、他の元素との結びつき方も似ることが多い。','LiとNaは1族のアルカリ金属で外側に1個。FとClは17族のハロゲンで外側に7個。','period,halogen,noble,transition','electron'),
+ halogen:item('ハロゲン','周期表17族の仲間。フッ素F、塩素Cl、臭素Brなど。','代表的なハロゲン原子は外側の電子が7個で、電子1個を受け取ると安定な陰イオンになりやすい。ただし実際の反応は相手や条件による。','塩素は食塩のCl⁻として身近にある。元素としての塩素を含んでいても、塩素ガスCl₂とは別の性質を持つ。','group,ion,salt','bonding'),
+ noble:item('希ガス（貴ガス）','周期表18族。ヘリウムHe、ネオンNe、アルゴンArなど。','外側の電子殻が安定な配置なので化学反応しにくい。Heは第1殻が2個で満たされ、NeやArは最外殻に8個ある。','ヘリウムは風船、アルゴンは溶接用の保護ガスなどに使われる。反応しにくいが全く反応しないわけではない。','group,shell','electron'),
+ transition:item('遷移元素（せんいげんそ）','周期表の中央付近にある金属の仲間。鉄、銅、ニッケルなど。','d軌道の電子も化学反応に関係するため、主族元素のように最外殻の電子数だけで説明するのは難しい。','鉄にはFe²⁺やFe³⁺など複数の電荷を持つイオンがある。','group,subshell,ion','electron'),
+ isotope:item('同位体（どういたい）','同じ元素で、中性子の数が異なる原子の仲間。','陽子数は同じなので元素は同じ。一方、中性子数の差で質量や原子核の安定性が変わる。','軽水素・重水素・三重水素はすべて陽子1個。','number,neutron,mass,radioactive','structure'),
+ mass:item('質量数（しつりょうすう）','陽子と中性子を合わせた個数。','質量数は粒の個数なので整数。周期表に小数で載る原子量とは違う。原子量は同位体の存在割合なども反映した量。','酸素16は陽子8＋中性子8＝16。酸素18は8＋10＝18。','isotope,neutron,number','structure'),
+ radioactive:item('放射性（ほうしゃせい）','不安定な原子核が自発的に変化して、粒子や電磁波などを出す性質。','化学反応による電子の移動とは違って、原子核そのものが変化する現象。','三重水素は放射性の同位体。普通の水素や重水素は安定な同位体。','isotope,nucleus','structure')
+};
+const dialog=document.getElementById('term-dialog'),title=document.getElementById('term-title'),content=document.getElementById('term-content'),related=document.getElementById('term-related'),back=document.getElementById('term-back');let trail=[],origin=null;
+const p=(cls,t)=>{const e=document.createElement('p');e.className=cls||'';e.textContent=t;return e};
+function particles(host,vals){const group=document.createElement('div');group.className='at-gloss-particles';for(const val of vals){const span=document.createElement('span');span.className=val==='+'?'at-p p':val==='−'?'at-p e':val==='0'?'at-p n':'at-charge-arrow';span.textContent=val;group.append(span)}host.append(group)}
+function visual(kind){if(!kind)return null;const el=document.createElement('div');el.className='at-gloss-visual'+(kind==='oxygen'?' oxygen':'');const configs={
+ charge:[['同じ電荷は反発',['+','↔','+'],'+ と + は離れようとする'],['反対の電荷は引き合う',['+','→←','−'],'+ と − は引き合う']],
+ neutral:[['電荷を持つ粒がある',['+','−'],'+1 −1 = 0'],['電荷0の粒そのもの',['0'],'中性子は最初から0']],
+ ion:[['中性',['+','−'],'＋と−が同数'],['陰イオンの例',['+','−','−'],'電子が1個多いので−1']],
+ salt:[['食塩の結晶',['+','−','+','−'],'Na⁺ と Cl⁻ が並ぶ'],['水に溶ける',['+','←','→','−'],'イオンが離れ、水中を移動']],
+ body:[['細胞の外',['+','+','+'],'Na⁺などのイオン'],['膜を通過',['+','→','+'],'電圧が変化']],
+ oxygen:[['酸素原子','O','陽子8個・中性なら電子8個'],['酸素分子','O₂','原子2個が結合・中性'],['酸化物イオン','O²⁻','酸素原子1個・電子10個']]
+ };for(const [head,vals,tail] of configs[kind]||[]){const box=document.createElement('div'),b=document.createElement('strong'),s=document.createElement('small');b.textContent=head;s.textContent=tail;box.append(b);if(Array.isArray(vals))particles(box,vals);else{const sign=document.createElement('span');sign.className='at-oxygen-sign';sign.textContent=vals;box.append(sign)}box.append(s);el.append(box)}return el}
+function render(key){const t=terms[key];title.textContent=t.title;content.replaceChildren(p('at-meaning',t.meaning));const v=visual(t.visual);if(v)content.append(v);for(const [head,body] of [['なぜ？',t.why],['身近な例',t.example]]){const h=document.createElement('h3');h.textContent=head;content.append(h,p('',body))}const src=p('at-term-source','参考：');const a=document.createElement('a');a.href=sources[t.source][1];a.textContent=sources[t.source][0];a.target='_blank';a.rel='noopener noreferrer';src.append(a);if(key==='oxygen'){const extra=document.createElement('a');extra.href=sources.respiration[1];extra.textContent=sources.respiration[0];extra.target='_blank';extra.rel='noopener noreferrer';src.append(document.createTextNode(' ／ '),extra)}content.append(src);related.replaceChildren();const heading=document.createElement('strong');heading.textContent='つながる疑問';related.append(heading);for(const k of t.related.split(',')){const b=document.createElement('button');b.type='button';b.dataset.term=k;b.setAttribute('aria-haspopup','dialog');b.textContent=terms[k].title;related.append(b)}back.hidden=trail.length<2;dialog.scrollTop=0;}
+function open(key,trigger){if(!terms[key])return;if(!dialog.open){origin=trigger;trail=[key];render(key);dialog.showModal();document.getElementById('term-close').focus();}else if(trail[trail.length-1]!==key){trail.push(key);render(key);document.getElementById('term-close').focus();}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-term]');if(b)open(b.dataset.term,b)});
+back.onclick=()=>{if(trail.length>1){trail.pop();render(trail[trail.length-1]);document.getElementById('term-close').focus();}};
+for(const id of ['term-close','term-done'])document.getElementById(id).onclick=()=>dialog.close();
+dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+dialog.addEventListener('close',()=>{trail=[];if(origin){origin.focus({preventScroll:true});origin=null;}});
+})();
