@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科学資格道場｜理科・宇宙・数学の練習問題｜なぜ人類</title>
+<meta name="description" content="理科検定、天文宇宙検定、数学検定・算数検定など科学に関する資格の学習に向けたオリジナル練習問題。解説と公式問題へのリンクで学ぼう。">
+<link rel="canonical" href="https://nazejinrui.github.io/science-dojo.html">
+<link rel="icon" href="/assets/images/brand/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/science-dojo.css?v=1">
+<script defer src="/assets/js/science-dojo-data.js?v=1"></script>
+<script defer src="/assets/js/science-dojo.js?v=2"></script>
+<script defer src="/assets/js/nz-ga4.js?v=20261219-consent" data-measurement-id="G-MH6P6HSPR2"></script>
+<link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
+<link rel="stylesheet" href="/assets/css/site-header.css?v=5">
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<nav class="site-nav" aria-label="サイト内リンク">
+  <a href="/" class="site-nav-home" aria-label="なぜ人類 トップ"><img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26"><span class="site-nav-brand">なぜ人類</span></a>
+  <a href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book" class="site-nav-purchases">購入した絵本</a>
+  <a href="/?view=map">歴史マップ</a>
+  <a href="/nande.html">こどものなぜ</a>
+  <a href="/people.html">人物図鑑</a>
+  <a href="/stories/">記事一覧</a>
+</nav>
+<main id="main" class="dojo-wrap">
+  <section id="catalog" aria-labelledby="catalog-title">
+    <header class="dojo-hero">
+      <div><span class="eyebrow">なぜ人類の学び場</span><h1 id="catalog-title" tabindex="-1">科学資格道場</h1><p>好きな科学を、知識から理解へ。<br>1問から少しずつ、なぜ？を深めよう。</p><span class="hero-count"><strong id="total">64</strong> 問の独自練習問題</span></div>
+      <svg class="hero-art" viewBox="0 0 240 180" role="img" aria-label="本、原子、惑星を表すイラスト"><circle cx="125" cy="89" r="71" fill="#deebfb"/><g fill="none" stroke="#527eb6" stroke-width="2.6"><ellipse cx="163" cy="45" rx="30" ry="12" transform="rotate(-20 163 45)"/><ellipse cx="163" cy="45" rx="30" ry="12" transform="rotate(60 163 45)"/><circle cx="163" cy="45" r="5" fill="#527eb6"/></g><g transform="rotate(18 59 57)"><circle cx="59" cy="57" r="27" fill="#e7a65c"/><ellipse cx="59" cy="57" rx="44" ry="10" fill="none" stroke="#ba7738" stroke-width="5"/></g><path d="M38 100 Q76 83 119 106 Q164 83 202 100 V153 Q160 140 119 158 Q76 140 38 153Z" fill="#fff" stroke="#4e7ea6" stroke-width="3" stroke-linejoin="round"/><path d="M119 106 V158 M54 114 Q82 105 106 117 M54 125 Q82 116 106 128 M133 117 Q160 105 186 114 M133 128 Q160 116 186 125" fill="none" stroke="#a6bed9" stroke-width="2.5" stroke-linecap="round"/><path d="M214 24 v15 m-7 -7 h14 M19 74 v12 m-6 -6 h12" stroke="#4e7ea6" stroke-width="2" stroke-linecap="round"/></svg>
+    </header>
+    <a class="element-entry" href="/element-dojo.html"><span class="element-icon" aria-hidden="true">H</span><span><strong>元素の暗記道場</strong><small>周期表を見ながら、元素記号・名前・原子番号を覚えよう。</small></span><span aria-hidden="true">→</span></a>
+    <div class="dojo-heading"><h2>資格を選ぶ</h2><span>まずは基礎から</span></div>
+    <p class="note disclaimer">各資格の学習範囲を参考にした、なぜ人類オリジナルの4択問題です。公式の過去問を転載したものではありません。公式の試験形式・級・採点基準とは異なり、合格を保証するものではありません。</p>
+    <div id="course-list" class="course-grid"></div>
+  </section>
+  <section id="settings" hidden aria-labelledby="settings-title">
+    <button type="button" class="back-link" id="catalog-back">← 資格一覧へ</button>
+    <div class="section-title"><div><span class="eyebrow">出題設定</span><h1 id="settings-title" tabindex="-1"></h1><p class="muted" id="settings-level"></p></div><button type="button" class="secondary" id="overview-open">資格の概要</button></div>
+    <p class="outcome" id="settings-outcome"></p>
+    <div id="resume-box" class="panel resume" hidden><div><span class="eyebrow">前回の続き</span><h2>練習の続き</h2><p class="muted" id="resume-status"></p></div><button type="button" id="resume">続きから再開</button></div>
+    <div id="review-box" class="panel resume" hidden><div><span class="eyebrow">復習</span><h2>間違えた問題に挑戦</h2><p id="review-status" class="muted"></p></div><button type="button" id="retry-saved">復習する</button></div>
+    <form id="settings-form" class="panel" aria-label="出題形式を選択">
+      <h2>出題形式を選ぶ</h2>
+      <p class="note">なぜ人類の独自問題。公式試験の級ごとの問題数・出題方式を再現したものではありません。</p>
+      <div class="settings-grid">
+        <label for="topic">分野<select id="topic"><option value="all">すべての分野</option></select></label>
+        <label for="count">出題数<select id="count"></select></label>
+      </div>
+      <label class="shuffle"><input type="checkbox" id="shuffle" checked> 問題の順番をまぜる（選択肢は常にランダム）</label>
+      <p class="muted" id="available" aria-live="polite"></p>
+      <p class="note" id="overwrite" hidden>新しい練習や誤答の復習を始めると、この資格の保存中の問題セットが置き換わります。開始前に確認します。</p>
+      <button type="submit" id="start" class="primary-wide">練習を始める</button>
+      <p class="note" id="settings-storage" role="status">練習の進み具合は同じブラウザに保存されます。</p>
+    </form>
+    <div class="panel official"><h2>公式の試験情報・問題</h2><p>公式の出題範囲、受検案内、公開問題・問題集は主催団体のサイトで確認できます。</p><div class="actions"><a id="scope-link" target="_blank" rel="noopener noreferrer">公式の出題情報 ↗</a><a id="official-link" target="_blank" rel="noopener noreferrer">公式の問題・教材情報 ↗</a></div></div>
+  </section>
+  <section id="exercise" hidden aria-labelledby="prompt">
+    <button type="button" id="exit" class="back-link">← 出題設定に戻る（途中保存）</button>
+    <div class="panel problem-panel">
+      <div class="question-head"><span id="question-course"></span><span id="step"></span></div>
+      <progress id="progress" aria-label="回答した問題数"></progress>
+      <p id="question-topic" class="topic-chip"></p>
+      <h2 id="prompt" tabindex="-1"></h2>
+      <form id="answer-form"><fieldset id="choices" aria-labelledby="prompt"></fieldset><button id="check" type="submit" class="primary-wide" disabled>答えを確認</button></form>
+      <div id="feedback" class="feedback" hidden>
+        <h3 id="verdict" tabindex="-1" role="status"></h3><p><strong>選択肢ごとの解説</strong></p>
+        <ul id="reasons"></ul><a id="lesson" hidden>関連する図解・人物を読む →</a>
+      </div>
+      <button type="button" id="next" class="primary-wide" hidden>次の問題 →</button>
+      <p class="note" id="exercise-storage" role="status"></p>
+    </div>
+  </section>
+  <section id="results" hidden aria-labelledby="result-title">
+    <button type="button" id="result-back" class="back-link">← 出題設定に戻る</button>
+    <div class="panel result-panel"><span class="eyebrow">練習結果</span><h1 id="result-title" tabindex="-1"></h1>
+      <div class="score-ring"><strong id="score">0%</strong><span id="score-detail"></span></div>
+      <p id="result-message"></p><h2>分野ごとの正解数</h2><ul class="result-topics" id="topics-result"></ul>
+      <p class="note">独自練習問題での成績です。実際の試験の合否とは異なります。</p>
+      <div class="actions"><button type="button" id="retry">間違えた問題だけ復習</button><button type="button" class="secondary" id="another">もう一度練習</button></div>
+      <details class="all-review"><summary>全問の答え合わせ</summary><ol id="all-review"></ol></details>
+    </div>
+  </section>
+  <dialog id="overview" aria-labelledby="overview-title"><h2 id="overview-title">資格の概要</h2><p id="overview-outcome"></p><p id="overview-level" class="note"></p><p class="note">この道場は基礎学習の入り口です。表記の級は目安であり、全範囲の試験対策や認定を意味しません。</p><form method="dialog"><button type="submit">閉じる</button></form></dialog>
+  <noscript><p>練習問題を解くにはJavaScriptを有効にしてください。</p></noscript>
+</main>
+<footer class="history-network">
+  <div class="hn-brand"><img src="/assets/images/brand/nazejinrui-avatar.jpg" width="42" height="42" alt=""><div class="hn-brand-name"><strong>なぜ人類</strong><small>人類の歴史マップ</small></div><p class="hn-tagline">昔と今をつなぐ、小さな歴史図鑑。</p></div>
+  <nav id="sister-site" aria-labelledby="sister-site-title">
+    <h2 id="sister-site-title">姉妹サイト</h2>
+    <div class="hn-links">
+      <a class="hn-card" href="https://nazesoccer.github.io/"><span><strong>なぜサッカー</strong><small>名勝負の「なぜ？」を、動く戦術図で。</small></span><span class="hn-arrow" aria-hidden="true">↗</span></a>
+      <a class="hn-card" href="https://free.itzukan.com/materials/"><span><strong>IT図鑑</strong><small>ITのしくみを、図解と無料教材で。</small></span><span class="hn-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+  <a class="hn-settings-link" href="/privacy.html">プライバシーポリシー</a>
+  <script src="/assets/js/nz-analytics-preferences.js?v=1" defer></script>
+  <script src="/assets/js/nz-cloudflare-analytics.js?v=3" defer></script>
+</footer>
+</body>
+</html>
