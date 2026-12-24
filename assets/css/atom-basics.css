@@ -17,3 +17,6 @@
 
 .at-resp-controls{margin:0 0 8px}.resp-blood{animation-duration:1.3s}.resp-bound{animation:resp-unbind 2.7s linear 1 both}.resp-release{animation-duration:2.7s}@keyframes resp-release{0%,50%{opacity:0;transform:translate(0,0)}53%{opacity:1;transform:translate(0,0)}100%{opacity:1;transform:translate(94px,0)}}@keyframes resp-unbind{0%,49%{opacity:1}52%,100%{opacity:0}}@keyframes resp-h{from{transform:translate(0,0);opacity:1}to{transform:translate(92px,0);opacity:.85}}@keyframes resp-e{from{transform:translate(0,0);opacity:1}to{transform:translate(-85px,0);opacity:.85}}
 @media(prefers-reduced-motion:reduce){.resp-blood{transform:translate(62px,0)}.resp-bound{opacity:0;animation:none!important}.resp-release{opacity:1;transform:translate(94px,0)}}
+
+/* Keep the lesson usable on small phones without consuming the dialog with title and padding. */
+@media(max-width:500px){.at-term-dialog{width:96vw;max-height:92vh;max-height:92dvh;padding:12px 9px;box-sizing:border-box}.at-dialog-top{top:-12px;padding-bottom:6px}.at-dialog-top h2{font-size:1.22rem}.at-dialog-actions{bottom:-12px}.at-respiration{padding:8px}.at-resp-stage{padding:2px}.at-resp-svg-label{font-size:17px}.at-resp-particle{font-size:16px}.at-resp-controls button:nth-child(2){font-size:.82rem;padding:6px 4px;white-space:nowrap}.at-resp-steps button{font-size:.82rem}}

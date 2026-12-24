@@ -131,8 +131,8 @@ function respirationVisual(){
  const stages=[
   ['肺に入る','息を吸うと、空気中の酸素分子 O₂ が肺に入る。肺の奥にある小さな袋（肺胞）から血液へ移るよ。'],
   ['血液で運ぶ','酸素は主に赤血球のヘモグロビンに結びつき、血液の流れで体中へ。必要な場所で細胞に渡される。'],
-  ['細胞の中で反応','細胞のミトコンドリアで、食べ物の分解から取り出した電子が順に運ばれ、酸素に渡る。水素イオン H⁺ も使うよ。'],
-  ['水が2分子できる','酸素分子1個に水素イオン4個と電子4個。酸素原子2個がそれぞれ水素原子2個と結びつき、水分子2個になる。']
+  ['細胞で反応','細胞のミトコンドリアで、食べ物の分解から取り出した電子が順に運ばれ、酸素に渡る。水素イオン H⁺ も使うよ。'],
+  ['水2分子へ','酸素分子1個に水素イオン4個と電子4個。酸素原子2個がそれぞれ水素原子2個と結びつき、水分子2個になる。']
  ];
  const nav=document.createElement('div');nav.className='at-resp-steps';nav.setAttribute('role','group');nav.setAttribute('aria-label','反応の段階');
  const buttons=stages.map(([name],i)=>{const b=document.createElement('button');b.type='button';b.textContent=(i+1)+' '+name;b.setAttribute('aria-pressed','false');nav.append(b);return b});el.append(nav);
