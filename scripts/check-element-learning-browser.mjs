@@ -28,7 +28,7 @@ try{
   await page.locator('#next').click();await page.getByRole('button',{name:'Ne',exact:true}).click();assert.equal(await page.locator('.ed-memory-tip').count(),0);
   await page.locator('[data-tab=table]').click();
   assert.equal(await page.locator('[data-family]').count(),7);
-  for(const [input,z] of [['さんそ',8],['ｻﾝｿ',8],['硼素',5],['すいそ',1],['プラチナ',78],['錫',50],['１１',11],['Og',118]]) {await page.locator('#element-search').fill(input);assert.equal(await page.locator('[data-z='+z+']').evaluate(x=>x.classList.contains('filtered')),false,input);}
+  for(const [input,z] of [['さんそ',8],['ｻﾝｿ',8],['硼素',5],['すいそ',1],['プラチナ',78],['錫',50],['１１',11],['Og',118]]) {await page.locator('#element-search').fill(input);assert.equal(await page.locator('[data-z="'+z+'"]').evaluate(x=>x.classList.contains('filtered')),false,input);}
   await page.locator('#element-search').fill('');
   for(const key of ['alkali','earth','d','main','halogen','noble','f']){
     const btn=page.locator('[data-family='+key+']');
