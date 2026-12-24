@@ -16,10 +16,11 @@ function setup(saved={}){
   }
   const nodes=Object.fromEntries([...html.matchAll(/ id="([^"]+)"/g)].map(x=>[x[1],new El()]));
   const tabs=['practice','table'].map(x=>Object.assign(new El(),{dataset:{tab:x}}));
-  const ctx={document:{getElementById:id=>nodes[id],querySelectorAll:()=>tabs,createElement:()=>new El()},localStorage:{getItem:k=>saved[k],setItem:(k,v)=>saved[k]=v},console};
+  let confirmChoice=false,confirmCalls=[];
+  const ctx={window:{confirm:(message)=>{confirmCalls.push(message);return confirmChoice;}},document:{getElementById:id=>nodes[id],querySelectorAll:()=>tabs,createElement:()=>new El()},localStorage:{getItem:k=>saved[k],setItem:(k,v)=>saved[k]=v},console};
   vm.runInNewContext(script,ctx);
   const state=()=>JSON.parse(saved['nz-element-dojo-v1']);
-  return {nodes,tabs,state,saved};
+  return {nodes,tabs,state,saved,confirmCalls,allowReplacement:()=>{confirmChoice=true;}};
 }
 const d=setup(),n=d.nodes;
 const cells=n.periodic.children.filter(x=>x.dataset.z);
@@ -37,5 +38,19 @@ n.choices.children.find(x=>x.dataset.answer===correct).click();assert.equal(d.st
 n.pause.click();const resumed=setup(d.saved);resumed.nodes.resume.click();assert.equal(resumed.state().round.questions[0].answer,correct);assert.equal(resumed.nodes.feedback.hidden,false);assert.equal(resumed.state().stats[q.z].seen,1);
 for(let i=0;i<10;i++){if(i>0){const cur=resumed.state().round.questions[i];resumed.nodes.choices.children.find(b=>b.dataset.answer===byZ(cur.z).children[1].textContent).click();}resumed.nodes.next.click();}
 assert.equal(resumed.nodes.result.hidden,false);assert.equal(resumed.nodes.score.textContent,'10 / 10 問正解');
-resumed.nodes.settings.click();resumed.nodes.typed.checked=true;resumed.nodes.mode.value='number';resumed.nodes.start.click();resumed.nodes.answer.value='999';resumed.nodes['type-form'].onsubmit({preventDefault(){}});assert.equal(resumed.state().round.questions[0].correct,false);const failed=resumed.state().round.questions[0].z;resumed.nodes.pause.click();assert.equal(resumed.nodes.review.disabled,false);resumed.nodes.review.click();assert.deepEqual(resumed.state().round.questions.map(x=>x.z),[failed]);assert.equal(resumed.state().round.questions[0].mode,'number');
-console.log('PASS: 118 unique elements and positions, 8 reference coordinates, hide/reveal/search, randomized unique options, correct scoring, persistence and resume without double-count, typed answer, targeted mistake review.');
+resumed.nodes.settings.click();resumed.nodes.typed.checked=true;resumed.nodes.mode.value='number';resumed.nodes.start.click();resumed.nodes.answer.value='999';resumed.nodes['type-form'].onsubmit({preventDefault(){}});assert.equal(resumed.state().round.questions[0].correct,false);const failed=resumed.state().round.questions[0].z;resumed.nodes.pause.click();assert.equal(resumed.nodes.review.disabled,false);const unfinished=resumed.state().round;
+assert.equal(resumed.nodes.resume.className,'ed-primary');
+assert.equal(resumed.nodes.resume.hidden,false);
+resumed.nodes.review.click();
+assert.deepEqual(resumed.state().round,unfinished);
+assert.match(resumed.confirmCalls.at(-1),/復習/);
+resumed.nodes.start.click();
+assert.deepEqual(resumed.state().round,unfinished);
+assert.match(resumed.confirmCalls.at(-1),/新しい練習/);
+resumed.nodes.resume.click();
+assert.equal(resumed.state().round.questions[0].answer,'999');
+resumed.nodes.pause.click();
+resumed.allowReplacement();
+resumed.nodes.review.click();
+assert.deepEqual(resumed.state().round.questions.map(x=>x.z),[failed]);assert.equal(resumed.state().round.questions[0].mode,'number');
+console.log('PASS: 118 unique elements and positions, 8 reference coordinates, hide/reveal/search, randomized unique options, correct scoring, persistence and resume without double-count, typed answer, targeted mistake review, cancel replacement preserves the exact unfinished round and explicit confirmation replaces it.');

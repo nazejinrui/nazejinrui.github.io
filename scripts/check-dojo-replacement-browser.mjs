@@ -1,0 +1,22 @@
+import {createRequire} from 'node:module';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+const require=createRequire(import.meta.url);
+const {chromium}=require(process.env.NZ_QA_PLAYWRIGHT||'playwright-core');
+const root=fileURLToPath(new URL('..',import.meta.url)).replace(/\/$/,''),types={html:'text/html',js:'text/javascript',css:'text/css',jpg:'image/jpeg',svg:'image/svg+xml'};
+(async()=>{const b=await chromium.launch(process.env.NZ_QA_CHROMIUM?{executablePath:process.env.NZ_QA_CHROMIUM,headless:true,args:['--no-sandbox','--disable-setuid-sandbox','--disable-gpu','--single-process','--no-zygote']}:{headless:true,channel:'chrome'});const page=await b.newPage({viewport:{width:390,height:844}});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',r=>{const u=new URL(r.request().url());if(u.origin!=='http://dojo.test')return r.abort();const p=root+u.pathname;try{return r.fulfill({body:fs.readFileSync(p),contentType:types[p.split('.').pop()]||'application/octet-stream'});}catch{return r.fulfill({status:404,body:'Not found'});}});
+const click=async (q,accept)=>{if(accept!==undefined){page.once('dialog',d=>accept?d.accept():d.dismiss())}await page.locator(q).click();};
+const state=key=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+await page.goto('http://dojo.test/element-dojo.html');if(await page.locator('[data-nz-choice=deny]').count())await click('[data-nz-choice=deny]');
+await page.locator('#mode').selectOption('number');await page.locator('#typed').check();await click('#start');await page.locator('#answer').fill('999');await click('#type-form button');await click('#pause');
+const ek='nz-element-dojo-v1',orig=(await state(ek)).round;
+await click('#start',false);assert.deepEqual((await state(ek)).round,orig);await click('#review',false);assert.deepEqual((await state(ek)).round,orig);await click('#resume');assert.match(await page.locator('#feedback').innerText(),/正解は/);
+await click('#pause');await click('#review',true);assert.equal((await state(ek)).round.questions.length,1);console.log('PASS element cancel both, resume, confirm review');
+await page.goto('http://dojo.test/science-dojo.html');await click('[data-course=science]');await click('#start');
+await page.locator('#choices input[value="1"]').check();await click('#check');await click('#exit');const sk='nazejinrui-science-dojo-v1',sr=(await state(sk)).science.run;
+await click('#start',false);assert.deepEqual((await state(sk)).science.run,sr);
+await click('#retry-saved',false);assert.deepEqual((await state(sk)).science.run,sr);
+await click('#resume');assert.equal(await page.locator('#feedback').isVisible(),true);
+await click('#exit');await click('#retry-saved',true);assert.equal((await state(sk)).science.run.items.length,1);assert.equal((await state(sk)).science.missed.length,1);
+assert.deepEqual(errors,[]);console.log('PASS qualification cancel both, resume, confirm review; no browser JS errors');await b.close()})().catch(e=>{console.error(e);process.exit(1)})

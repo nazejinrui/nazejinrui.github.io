@@ -103,9 +103,12 @@
     $("available").textContent="対象 "+n+"問";
     $("start").disabled=n===0;
   }
-  function startRun(qs,review=false) {
+  function startRun(qs,review=false,pref=null) {
     if(!qs.length)return;
+    const previous=rec(course).run;
+    if(previous&&!previous.complete&&!window.confirm("この資格の途中の練習を終了して、"+(review?"誤答の復習":"新しい練習")+"に切り替えますか？ 誤答の記録は残りますが、途中の問題セットは置き換わります。"))return;
     run={items:qs.map(q=>({id:q.id,order:shuffle([0,1,2,3]),answer:null})),at:0,complete:false,review};
+    if(pref)rec(course).pref=pref;
     rec(course).run=run;
     save(); renderQuestion();
   }
@@ -172,9 +175,8 @@
   $("settings-form").addEventListener("submit",e=>{
     e.preventDefault();
     const pref={topic:$("topic").value,count:$("count").value,shuffle:$("shuffle").checked};
-    rec(course).pref=pref;
     let chosen=pool(); if(pref.shuffle)chosen=shuffle(chosen);
-    startRun(pref.count==="all"?chosen:chosen.slice(0,Number(pref.count)));
+    startRun(pref.count==="all"?chosen:chosen.slice(0,Number(pref.count)),false,pref);
   });
   $("resume").addEventListener("click",()=>{run=rec(course).run; if(run)renderQuestion();});
   $("retry-saved").addEventListener("click",()=>{startRun(shuffle(rec(course).missed.map(id=>course.questions.find(q=>q.id===id)).filter(Boolean)),true);});
