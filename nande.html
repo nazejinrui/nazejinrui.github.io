@@ -115,10 +115,6 @@
   .c1{background:#ff7a6b}.c2{background:#5ab4f5}.c3{background:#2ec4a6}.c4{background:#8b7cf0}
   .c5{background:#f2a65e}.c6{background:#ff8a5c}.c7{background:#6a7bd8}.c8{background:#e08a3c}
   .c9{background:#4fb3d9}.c10{background:#3bb273}.c11{background:#ad6398}
-  .code{
-    font-size:.78rem;font-weight:800;letter-spacing:.08em;color:var(--ink-soft);
-    background:var(--badge-bg);border-radius:999px;padding:4px 11px;white-space:nowrap;
-  }
   .card h3{margin:2px 0 0;font-size:1.22rem;font-weight:800;line-height:1.5}
   .date{margin:0;color:var(--ink-soft);font-size:.9rem;font-weight:500}
   .date time{font-weight:700;color:var(--ink)}
@@ -173,6 +169,23 @@
   .catalogue-note .book-note strong{color:var(--ink)}
   .catalogue-note p.small{margin:14px 0 0}
   a.plain{color:var(--sky-dark);font-weight:700}
+
+  /* First-panel previews use the published art; no external thumbnail requests. */
+  .card-summary{display:grid;grid-template-columns:minmax(0,45%) minmax(0,1fr);gap:14px;align-items:center}
+  .manga-thumb{position:relative;display:block;width:100%;aspect-ratio:4/3;border:0;padding:0;border-radius:14px;overflow:hidden;background:var(--badge-bg);cursor:pointer;box-shadow:0 2px 8px rgba(37,84,130,.12)}
+  .manga-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .18s ease}
+  .manga-thumb:hover img{transform:scale(1.04)}
+  .manga-thumb:focus-visible,.read-manga:focus-visible,.watch:focus-visible{outline:3px solid var(--sky-dark);outline-offset:3px}
+  .card-info{min-width:0;display:flex;flex-direction:column;gap:7px}
+  .card-info .card-top{align-items:center;justify-content:flex-start;gap:7px}
+  .card-info .num{width:30px;height:30px;font-size:.95rem}
+  .card-info h3{font-size:1.12rem;line-height:1.45;overflow-wrap:anywhere}
+  .card-info .date{font-size:.76rem;line-height:1.5}
+  .card-info .date time{white-space:nowrap}
+  @media (min-width:641px){.card-summary{grid-template-columns:1fr;gap:12px}.manga-thumb{aspect-ratio:16/10}.card-info{gap:7px}.card-info h3{font-size:1.24rem}.card-info .date{font-size:.86rem}}
+  @media (max-width:400px){.card{padding:14px;gap:9px}.card-summary{gap:10px;grid-template-columns:minmax(0,42%) minmax(0,1fr)}.card-info h3{font-size:1rem}.card-info .date{font-size:.72rem}}
+  @media (prefers-reduced-motion:reduce){.manga-thumb img{transition:none}.manga-thumb:hover img{transform:none}}
+
 </style>
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
 <link rel="stylesheet" href="assets/css/reader-feedback.css">
@@ -197,7 +210,7 @@
 
     <div class="notice">
       <strong>📖 これは 本の 目録の 試作です</strong>
-      <p>Instagram で 公開した おはなし が、16本 たまりました。<br>いつか 1さつの 本に できるように、ここに 順番に ならべて おきます。</p>
+      <p>Instagram で 公開した おはなし が、23本 たまりました。<br>いつか 1さつの 本に できるように、ここに 順番に ならべて おきます。</p>
       <span class="count">公開ずみ <b>23</b> 本</span>
     </div>
   </header>
@@ -205,15 +218,18 @@
   <div class="section-head">
     <h2>もくじ</h2>
     <div class="rule"></div>
-    <span class="hint">古い順 ・ 1〜16</span>
+    <span class="hint">古い順 ・ 1〜23</span>
   </div>
 
   <main class="grid" aria-label="公開ずみのおはなし一覧">
 
     <article class="card">
-      <div class="card-top"><span class="num c1">1</span><span class="code">IF008</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="にじを つかまえにいったら？ を読む"><img src="/assets/images/nande-thumbs/if008.webp" alt="" width="480" height="360" loading="eager" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c1">1</span></div>
       <h3>にじを つかまえにいったら？</h3>
-      <p class="date">公開日：<time datetime="2026-11-29">2026年11月29日</time></p>
+      <p class="date">公開日：<time datetime="2026-11-29">2026年11月29日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DgUn_KrAniE/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -222,9 +238,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c2">2</span><span class="code">IF009</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="くもの 上でおひるね できる？ を読む"><img src="/assets/images/nande-thumbs/if009.webp" alt="" width="480" height="360" loading="eager" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c2">2</span></div>
       <h3>くもの 上でおひるね できる？</h3>
-      <p class="date">公開日：<time datetime="2026-11-30">2026年11月30日</time></p>
+      <p class="date">公開日：<time datetime="2026-11-30">2026年11月30日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DgXMU4TAnQt/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -233,9 +252,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c3">3</span><span class="code">IF010</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="いけが こおったら、さかなは どこへ？ を読む"><img src="/assets/images/nande-thumbs/if010.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c3">3</span></div>
       <h3>いけが こおったら、さかなは どこへ？</h3>
-      <p class="date">公開日：<time datetime="2026-12-01">2026年12月1日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-01">2026年12月1日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DgZxIWWAkSn/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -244,9 +266,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c4">4</span><span class="code">IF011</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="この 星、いまの星じゃ ないの？ を読む"><img src="/assets/images/nande-thumbs/if011.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c4">4</span></div>
       <h3>この 星、いまの星じゃ ないの？</h3>
-      <p class="date">公開日：<time datetime="2026-12-02">2026年12月2日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-02">2026年12月2日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DgcV3i-jvP4/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -255,9 +280,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c5">5</span><span class="code">IF012</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="アリの 大きさになったら？ を読む"><img src="/assets/images/nande-thumbs/if012.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c5">5</span></div>
       <h3>アリの 大きさになったら？</h3>
-      <p class="date">公開日：<time datetime="2026-12-03">2026年12月3日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-03">2026年12月3日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/Dge6txtjM0Y/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -266,9 +294,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c6">6</span><span class="code">IF016</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="ゆうがた、空が まっ赤に なるのは なぜ？ を読む"><img src="/assets/images/nande-thumbs/if016.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c6">6</span></div>
       <h3>ゆうがた、空が まっ赤に なるのは なぜ？</h3>
-      <p class="date">公開日：<time datetime="2026-12-04">2026年12月4日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-04">2026年12月4日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DghfnbyDzdj/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -277,9 +308,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c7">7</span><span class="code">IF015</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="お月さまが ついてくるのは なぜ？ を読む"><img src="/assets/images/nande-thumbs/if015.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c7">7</span></div>
       <h3>お月さまが ついてくるのは なぜ？</h3>
-      <p class="date">公開日：<time datetime="2026-12-05">2026年12月5日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-05">2026年12月5日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DgkEQ9-Dj3W/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -288,9 +322,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c8">8</span><span class="code">IF017</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="ゆうがた、かげが ながく なるのは なぜ？ を読む"><img src="/assets/images/nande-thumbs/if017.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c8">8</span></div>
       <h3>ゆうがた、かげが ながく なるのは なぜ？</h3>
-      <p class="date">公開日：<time datetime="2026-12-06">2026年12月6日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-06">2026年12月6日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DgmpITUgufq/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -299,9 +336,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c9">9</span><span class="code">IF018</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="さむい日に いきが 白く 見えるのは なぜ？ を読む"><img src="/assets/images/nande-thumbs/if018.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c9">9</span></div>
       <h3>さむい日に いきが 白く 見えるのは なぜ？</h3>
-      <p class="date">公開日：<time datetime="2026-12-07">2026年12月7日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-07">2026年12月7日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DgpN6Tyjm3O/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -310,9 +350,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c10">10</span><span class="code">IF019</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="水たまりの 水は どこへ いったの？ を読む"><img src="/assets/images/nande-thumbs/if019.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c10">10</span></div>
       <h3>水たまりの 水は どこへ いったの？</h3>
-      <p class="date">公開日：<time datetime="2026-12-08">2026年12月8日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-08">2026年12月8日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/Dgryz4ticP0/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -321,9 +364,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c11">11</span><span class="code">IF020</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="ゆきが ふっていないのに、はっぱが 白いのは なぜ？ を読む"><img src="/assets/images/nande-thumbs/if020.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c11">11</span></div>
       <h3>ゆきが ふっていないのに、はっぱが 白いのは なぜ？</h3>
-      <p class="date">公開日：<time datetime="2026-12-09">2026年12月9日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-09">2026年12月9日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DguXf6zjCBZ/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -333,9 +379,12 @@
 
 
     <article class="card">
-      <div class="card-top"><span class="num c11">12</span><span class="code">IF021</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="ながれ星って、星が おちてるの？ を読む"><img src="/assets/images/nande-thumbs/if021.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c11">12</span></div>
       <h3>ながれ星って、星が おちてるの？</h3>
-      <p class="date">公開日：<time datetime="2026-12-10">2026年12月10日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-10">2026年12月10日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/Dgw8SyyDOSE/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -344,9 +393,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c10">13</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="ドアの とってで、パチッ！ なんで？ を読む"><img src="/assets/images/nande-thumbs/if022.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c10">13</span></div>
       <h3>ドアの とってで、パチッ！ なんで？</h3>
-      <p class="date">公開日：<time datetime="2026-12-11">2026年12月11日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-11">2026年12月11日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DgzhDDGjHUE/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -355,9 +407,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c9">14</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="おふろの かがみ、どうして くもるの？ を読む"><img src="/assets/images/nande-thumbs/if023.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c9">14</span></div>
       <h3>おふろの かがみ、どうして くもるの？</h3>
-      <p class="date">公開日：<time datetime="2026-12-12">2026年12月12日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-12">2026年12月12日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/Dg2F0b3CZzo/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -366,9 +421,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c8">15</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="こおりに しおを かけたら、どっちが 先に とける？ を読む"><img src="/assets/images/nande-thumbs/if024.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c8">15</span></div>
       <h3>こおりに しおを かけたら、どっちが 先に とける？</h3>
-      <p class="date">公開日：<time datetime="2026-12-13">2026年12月13日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-13">2026年12月13日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/Dg4qoHKjBfs/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -377,9 +435,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c7">16</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="「やっほー」が かえってきた！ を読む"><img src="/assets/images/nande-thumbs/if025.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c7">16</span></div>
       <h3>「やっほー」が かえってきた！</h3>
-      <p class="date">公開日：<time datetime="2026-12-14">2026年12月14日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-14">2026年12月14日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/Dg7PdeSDEGe/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -388,9 +449,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c8">17</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="じしゃくに くっつくのは、どっち？ を読む"><img src="/assets/images/nande-thumbs/if026.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c8">17</span></div>
       <h3>じしゃくに くっつくのは、どっち？</h3>
-      <p class="date">公開日：<time datetime="2026-12-15">2026年12月15日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-15">2026年12月15日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/Dg90PhSD1lU/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -399,9 +463,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c9">18</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="水に 入れた おはし、おれた ように 見える？ を読む"><img src="/assets/images/nande-thumbs/if027.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c9">18</span></div>
       <h3>水に 入れた おはし、おれた ように 見える？</h3>
-      <p class="date">公開日：<time datetime="2026-12-16">2026年12月16日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-16">2026年12月16日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DhAZHL4D3Zd/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -410,9 +477,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c10">19</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="紙が 水を すい上げるの？ を読む"><img src="/assets/images/nande-thumbs/if028.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c10">19</span></div>
       <h3>紙が 水を すい上げるの？</h3>
-      <p class="date">公開日：<time datetime="2026-12-17">2026年12月17日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-17">2026年12月17日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DhC91UQjsXB/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -421,9 +491,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c11">20</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="どっちが つめたい？ を読む"><img src="/assets/images/nande-thumbs/if029.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c11">20</span></div>
       <h3>どっちが つめたい？</h3>
-      <p class="date">公開日：<time datetime="2026-12-18">2026年12月18日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-18">2026年12月18日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DhFioyqDxoa/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -432,9 +505,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c1">21</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="しゃぼんだまは、どうして にじいろに 見えるの？ を読む"><img src="/assets/images/nande-thumbs/if030.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c1">21</span></div>
       <h3>しゃぼんだまは、どうして にじいろに 見えるの？</h3>
-      <p class="date">公開日：<time datetime="2026-12-19">2026年12月19日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-19">2026年12月19日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DhIHiW5DoGp/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -443,9 +519,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c2">22</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="かみの はし、おると つよくなる？ を読む"><img src="/assets/images/nande-thumbs/if031.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c2">22</span></div>
       <h3>かみの はし、おると つよくなる？</h3>
-      <p class="date">公開日：<time datetime="2026-12-20">2026年12月20日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-20">2026年12月20日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DhKsX6niYYg/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -454,9 +533,12 @@
     </article>
 
     <article class="card">
-      <div class="card-top"><span class="num c3">23</span></div>
+      <div class="card-summary">
+        <button class="manga-thumb" type="button" aria-haspopup="dialog" aria-label="レーズンが ういた！ また しずむのは なぜ？ を読む"><img src="/assets/images/nande-thumbs/if033.webp" alt="" width="480" height="360" loading="lazy" decoding="async"></button>
+        <div class="card-info"><div class="card-top"><span class="num c3">23</span></div>
       <h3>レーズンが ういた！ また しずむのは なぜ？</h3>
-      <p class="date">公開日：<time datetime="2026-12-21">2026年12月21日</time></p>
+      <p class="date">公開日：<time datetime="2026-12-21">2026年12月21日</time></p></div>
+      </div>
       <div class="spacer"></div>
       <button class="read-manga" type="button" aria-haspopup="dialog">ここで まんがを 読む</button>
       <a class="watch" href="https://www.instagram.com/p/DhNRPB9DE0M/" target="_blank" rel="noopener noreferrer">Instagram で 見る
@@ -508,7 +590,7 @@
   const mangaFrame = reader.querySelector('iframe');
   const instagramLink = reader.querySelector('a');
 
-  document.querySelectorAll('.card .read-manga').forEach(button => {
+  document.querySelectorAll('.card .read-manga, .card .manga-thumb').forEach(button => {
     button.addEventListener('click', () => {
       const card = button.closest('.card');
       const postUrl = card.querySelector('.watch').href;
