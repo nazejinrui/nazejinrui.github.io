@@ -62,8 +62,8 @@ const uses={
 function shells(z){if(z<=2)return[z];if(z<=10)return[2,z-2];if(z<=18)return[2,8,z-10];return[2,8,8,z-18];}
 function atom(e){
  const rings=shells(e.z);
- const svg=makeSvg('0 0 240 224',e.name+'の中性原子の模式図。陽子'+e.z+'個、電子'+e.z+'個。電子殻の内側から'+rings.join('、')+'個。');
- const center=[120,110],radius=[34,57,80,103];
+ const center=[120,110],radius=[34,57,80,103],half=radius[rings.length-1]+22;
+ const svg=makeSvg((center[0]-half)+' '+(center[1]-half)+' '+(half*2)+' '+(half*2),e.name+'の中性原子の模式図。陽子'+e.z+'個、電子'+e.z+'個。電子殻の内側から'+rings.join('、')+'個。');
  rings.forEach((num,i)=>{
    const r=radius[i];svg.append(svgNode('circle',{cx:120,cy:110,r,fill:'none',stroke:'#9cb9d9','stroke-width':1.7}));
    for(let j=0;j<num;j++){
