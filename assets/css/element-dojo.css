@@ -39,3 +39,32 @@
 .ed-family-dialog p.ed-family-source{margin:12px 0;font-size:.78rem;color:#52647d}
 @media(max-width:600px){.ed-family-dialog{padding:16px}.ed-family-head h2{font-size:1.3rem}.ed-legend button{font-size:.75rem;padding:6px 8px}}
 .ed-memory-tip p.ed-memory-contrast{font-size:.84rem;color:#5c6170}
+
+/* Illustrated feedback: rendered only after answering. */
+#explanation{margin:0 0 16px}
+.ed-explanation{background:#fff;border:1px solid #cbd9eb;border-radius:16px;padding:18px;color:#172238;box-shadow:0 3px 10px #174f9b0a}
+.ed-explain-title{font-size:1.15rem;margin:0 0 12px;color:#174f9b;line-height:1.45}
+.ed-explain-overview{display:flex;align-items:center;gap:16px;padding:12px;background:#f5f8fc;border-radius:12px;margin-bottom:14px}
+.ed-explain-tile{flex:none;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:76px;max-width:110px;min-height:94px;border:1px solid #a6b8cd;border-radius:10px;padding:6px 8px}
+.ed-explain-tile small{font-size:.85rem;align-self:flex-start;font-weight:700}
+.ed-explain-tile b{font-size:2rem;line-height:1.1;color:#174f9b}
+.ed-explain-tile strong{font-size:.8rem;text-align:center;overflow-wrap:anywhere}
+.ed-explain-intro p{margin:0 0 5px;font-size:.95rem;line-height:1.6}
+.ed-explain-intro p:last-child{margin-bottom:0;color:#52647d}
+.ed-explain-figures{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.ed-explain-block{min-width:0;margin:0 0 10px;padding:12px;border:1px solid #d6e0ee;background:#f9fbfe;border-radius:12px}
+.ed-explain-block h4{color:#174f9b;font-size:1rem;margin:0 0 6px;line-height:1.45}
+.ed-explain-block p{font-size:.95rem;line-height:1.65;margin:0;color:#26364d;overflow-wrap:anywhere}
+.ed-explain-block p+p{margin-top:7px}
+.ed-explain-figure,.ed-explain-map{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}
+.ed-explain-svg{display:block;width:100%;max-width:264px;height:auto;overflow:hidden}
+.ed-explain-map .ed-explain-svg{max-width:340px;margin:10px 0}
+.ed-explain-key{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;font-size:.8rem;font-weight:700;margin:6px 0}
+.ed-explain-proton{color:#8b4928}.ed-explain-electron{color:#175fa5}
+.ed-explain-caption{width:100%;font-size:.82rem;color:#52647d;line-height:1.6;padding-top:6px;text-align:center}
+.ed-explain-water{margin:10px auto 0;background:#eff6ff;border:1px solid #cbdcf2;border-radius:12px;padding:9px;text-align:center;max-width:360px}
+.ed-explain-water .ed-explain-svg{max-width:210px;margin:auto}
+.ed-explain-water p{font-weight:700;font-size:.9rem}
+.ed-explain-sources{font-size:.77rem;color:#53667c;line-height:1.7;margin:10px 0 0;overflow-wrap:anywhere}
+.ed-explain-sources a{display:inline-block;white-space:normal}
+@media(max-width:600px){.ed-explanation{padding:12px}.ed-explain-overview{gap:9px;padding:9px}.ed-explain-tile{min-width:67px;max-width:83px;min-height:86px}.ed-explain-intro p{font-size:.88rem}.ed-explain-figures{grid-template-columns:1fr;gap:0}.ed-explain-block{padding:10px}.ed-explain-svg{max-width:218px}.ed-explain-map .ed-explain-svg{max-width:280px;margin:8px 0}}
