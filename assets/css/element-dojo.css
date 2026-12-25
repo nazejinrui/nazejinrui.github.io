@@ -68,3 +68,9 @@
 .ed-explain-sources{font-size:.77rem;color:#53667c;line-height:1.7;margin:10px 0 0;overflow-wrap:anywhere}
 .ed-explain-sources a{display:inline-block;white-space:normal}
 @media(max-width:600px){.ed-explanation{padding:12px}.ed-explain-overview{gap:9px;padding:9px}.ed-explain-tile{min-width:67px;max-width:83px;min-height:86px}.ed-explain-intro p{font-size:.88rem}.ed-explain-figures{grid-template-columns:1fr;gap:0}.ed-explain-block{padding:10px}.ed-explain-svg{max-width:218px}.ed-explain-map .ed-explain-svg{max-width:280px;margin:8px 0}}
+
+/* Original illustrative panels for daily-life examples. SVGs are responsive and self-contained. */
+.ed-example-figure{margin:10px auto 0;display:flex;flex-direction:column;align-items:center;max-width:480px;min-width:0;width:100%}
+.ed-example-figure .ed-explain-svg{max-width:420px;width:100%;height:auto}
+.ed-example-figure .ed-explain-caption{padding-top:3px}
+@media(max-width:600px){.ed-example-figure{margin-top:8px}.ed-example-figure .ed-explain-svg{max-width:none}}
