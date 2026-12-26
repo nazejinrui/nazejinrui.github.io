@@ -1,0 +1,831 @@
+[
+  {
+    "id": "pythagoras",
+    "title": "ピタゴラスと、ななめのひみつ",
+    "category": "person",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/pythagoras/cover.webp",
+    "description": "直角三角形の辺の長さを比べ、ピタゴラスの定理を見つけよう。",
+    "reader": "legacy",
+    "personSlug": "pythagoras"
+  },
+  {
+    "id": "galois",
+    "title": "ガロアと、未来にとどいた手紙",
+    "category": "person",
+    "access": "free",
+    "nPages": 9,
+    "image": "people/portrait-galois.jpg?v=2",
+    "description": "数学の決まりに夢中になった若きガロアの物語。",
+    "reader": "legacy",
+    "personSlug": "galois"
+  },
+  {
+    "id": "newton",
+    "title": "ニュートンと、月が落ちないわけ",
+    "category": "person",
+    "access": "paid",
+    "price": 300,
+    "nPages": 10,
+    "image": "books/newton-sample/cover.webp",
+    "description": "落ちる石と月の動きから、重力について考える。",
+    "reader": "legacy",
+    "personSlug": "newton"
+  },
+  {
+    "id": "eratosthenes",
+    "title": "エラトステネスと、影で測った地球",
+    "category": "person",
+    "access": "paid",
+    "price": 300,
+    "nPages": 10,
+    "image": "books/eratosthenes-sample/page-1.webp",
+    "description": "影と角度だけで地球一周を測る方法を図解。",
+    "reader": "legacy",
+    "personSlug": "eratosthenes"
+  },
+  {
+    "id": "hiraga-gennai",
+    "title": "平賀源内と、火花の出る箱",
+    "category": "person",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/hiraga-gennai/page-1.webp",
+    "description": "平賀源内がエレキテルを動かし、小さな火花から静電気と放電の仕組みに出会う物語。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "平賀源内と火花の出るエレキテル"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "長崎で壊れたエレキテルを知る源内"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "持ち帰った箱を調べ、動くエレキテルを作る"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "取っ手を回して静電気をため、火花を出す"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "摩擦による電荷の偏りと放電の仕組みの図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "セーターを脱ぐときの静電気"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "昔の道具と当時の人々の疑問"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "放電と身近な静電気のつながりを解説"
+      }
+    ],
+    "sources": [
+      "https://www.postalmuseum.jp/collection/genre/detail-133313.html"
+    ],
+    "personSlug": "hiraga-gennai"
+  },
+  {
+    "id": "ice",
+    "title": "氷だけ、ぷかり",
+    "category": "science",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/ice/page-1.webp",
+    "description": "ミオとゲンじいが水と氷を見比べ、氷が浮かぶ理由を分子の並び方から発見します。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "コップに浮かぶ氷とミオ、ゲンじい"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "コップの水に氷が浮かぶ様子"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "落ちた氷が水面へ浮き上がる図"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "同じ量の水を二つの容器に入れ、一方だけを凍らせる"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "凍った水が元の高さを越える図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "水と氷の分子の並び方を同じ個数で比べる図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "同じ体積なら水より氷のほうが軽い図"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "浮いた氷の大部分は水面より下にある図"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "水と氷の密度の解説と親子の観察"
+      }
+    ],
+    "sources": [
+      "https://www.usgs.gov/water-science-school/science/water-density"
+    ]
+  },
+  {
+    "id": "mary-anning",
+    "title": "メアリーと、石のなかの海",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/mary-anning/page-1.webp",
+    "description": "メアリー・アニングが化石の形とつながりを手がかりに、昔の海の生き物を解き明かす物語。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "化石を調べるメアリー・アニング"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "兄ジョセフが見つけた長い口の骨"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "メアリーが背骨やひれの化石を発見する"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "魚のような形をした海のはちゅう類イクチオサウルス"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "長い首と四つのひれをもつプレシオサウルスの骨"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "骨のつながりをスケッチするメアリー"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "プレシオサウルスの海での姿"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "海辺の岩に残る昔の海の手がかり"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "骨の首とひれを指でたどり、観察と推測を分ける"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "ロンドン自然史博物館の資料と化石スケッチ"
+      }
+    ],
+    "sources": [
+      "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html",
+      "https://www.nhm.ac.uk/discover/mary-anning-fossils.html"
+    ],
+    "personSlug": "mary-anning"
+  },
+  {
+    "id": "mirror",
+    "title": "かがみで、右手はどっち？",
+    "category": "science",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/mirror/page-1.webp",
+    "description": "ミオが右手の印と矢印を鏡で見比べ、鏡が反対に映す向きの仕組みに気づきます。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "鏡を見て右手を上げるミオ"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "右手の黄色い印が鏡にも映る"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "鏡像の手が左手に見える真上からの図"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "右手の黄色い印は鏡の手前と奥で同じ側にある図"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "右向きと上向きの矢印は鏡でも同じ向きの図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "鏡に向けた矢印は鏡像と先が向かい合う図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "鏡に垂直な向きだけが反対になる仕組みの図"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "鏡像を向かい合う人とみなすと反対の手に見えることに気づくミオ"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "鏡の平行方向と垂直方向の説明"
+      }
+    ],
+    "sources": [
+      "https://www.exploratorium.edu/snacks/mirror-reversal"
+    ]
+  },
+  {
+    "id": "shadow",
+    "title": "かげが ぐんと のびた！",
+    "category": "science",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/shadow/page-1.webp",
+    "description": "ミオとレンが同じ棒の影を朝・昼・夕方に比べ、光の高さと影の長さの関係を発見します。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "公園で影の長さを比べるミオとレン"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "朝の棒の影の先に印をつける"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "昼に短くなった影の先へ赤い印をつける"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "夕方に伸び、朝と異なる方向を向いた影"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "ライトの高さと影の長さを比べる実験"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "光が高いと影は短く、低いと長くなる図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "三つの影の印を見比べるミオ"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "太陽の高さと影の長さ・向きを振り返る"
+      }
+    ],
+    "sources": [
+      "https://spdf.gsfc.nasa.gov/pub/documents/archived_websites/pwg.gsfc.nasa.gov/stargaze/Sundial.htm"
+    ]
+  },
+  {
+    "id": "voice",
+    "title": "ちいさな声は、どこまでとどく？",
+    "category": "science",
+    "access": "free",
+    "nPages": 7,
+    "image": "books/voice/page-1.webp",
+    "description": "声は空気のふるえ。ミオとレンが小さな声を使って、音の広がりと聞こえ方を調べます。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "ミオとレンのひみつのことば"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "部屋の反対側に小声でプリンと言うミオ"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "同じ場所からいつもの声で言うと聞こえる"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "のどに手を当てて声のふるえを確かめる"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "音が広がるほど、同じ大きさの耳に届く音は弱くなる図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "レンがミオに近づいて小声を聞き取る"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "雨音にまぎれた声と、静かになった後の会話"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "dish-oil",
+    "title": "お皿のあぶらは、どこへいく？",
+    "category": "science",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/dish-oil/page-1.webp",
+    "description": "ミオとレンが油汚れを洗い、洗剤の界面活性剤が油と水をつなぎ、すすぎ水とともに油を運ぶ仕組みを学ぶ科学絵本。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "洗ったつもりのお皿に油が残っている不思議を問いかける表紙。"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "ミオが水だけで皿を洗っても油が残り、ぬるぬるしている。"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "レンがスポンジに少し食器用洗剤をつける。"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "水と油を入れたコップは、混ぜても時間がたつと二つに分かれることを示す図。"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "界面活性剤の分子は、水になじむ頭と油になじむしっぽを持つ。"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "分子のしっぽが皿の油にくっつき、丸い頭は水のほうへ向く。"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "洗剤の分子が皿から離れた小さな油の粒を取り囲み、水の中に散らばりやすくする。"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "すすぎ水と洗剤に包まれた小さな油の粒が一緒に流れていく。"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "ミオがつるつるのお皿を見て、石けんにも同じような小さな分子が働いていると気づく。"
+      }
+    ],
+    "sources": [
+      "https://sethna.lassp.cornell.edu/SimScience/membranes/advanced/page4.html",
+      "https://inchemistry.acs.org/atomic-news/cold-water-washing-chemistry.html"
+    ]
+  },
+  {
+    "id": "floating-ship",
+    "title": "おもい船が、しずまないわけ",
+    "category": "science",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/floating-ship/page-1.webp",
+    "description": "ミオとレンがアルミホイルで船を作り、水を押しのけることと浮力の関係を身近な実験から発見する科学絵本。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "ミオとレンが小さな船の実験をする表紙。"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "同じ重さのアルミホイルを二つ用意し、一つを玉に、もう一つを船の形にする。"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "かたく丸めたアルミの玉は沈み、同じ重さのアルミの船は浮く。"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "船の重さによる下向きの力と、水を押しのけることで生じる上向きの浮力の図。"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "ミオが船の中央に小さなおもりを乗せると、船は少し沈むが浮いたまま。"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "おもりを乗せた船は水に深く入り、より多くの水を押しのけ、増えた浮力と重さがつり合う。"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "船のふちまで沈むと水が入るので、二人はおもりの数を記録して船の形を変えてみる。"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1061,
+        "alt": "浮力と押しのけた水の重さの関係を、大人と一緒に深める解説。"
+      }
+    ],
+    "sources": [
+      "https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat"
+    ]
+  },
+  {
+    "id": "magnet",
+    "title": "磁石は、どうして砂鉄を集めるの？",
+    "category": "science",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/magnet/page-1.webp",
+    "description": "ミオとレンが磁石でクリップや砂鉄を観察し、鉄の磁化や目に見えない磁場の仕組みを学ぶ科学絵本。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "磁石を動かすと黒い砂鉄の粒がついてくる表紙。"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "ミオが磁石を近づけると鉄のクリップがつき、木の積み木は動かない。"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "N極とS極を持つ磁石を近づけると、触れていない鉄のクリップも引き寄せられる。"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "鉄の中の磁石のような小さな領域は、磁石を近づけると向きがそろいやすくなる。"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "レンが砂鉄の入った透明なケースに磁石を近づけると、黒い粒が弧を描く。"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "磁石の周りで砂鉄が磁場の向きに沿って並ぶ様子を示す図。"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "違う極は引き合い、同じ極は押し合う磁石の比較図。"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "磁石と鉄のクリップの距離を変え、近いと一般に引く力が強くなる様子を比べる。"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "ミオが冷蔵庫のメモを留める磁石を見つけ、家の中にも磁力が働いていると気づく。"
+      }
+    ],
+    "sources": [
+      "https://pirt.asu.edu/demos/5H10.30A",
+      "https://web.mit.edu/blossoms/sites/default/files/video/transcript/Magnetism-transcript_0.pdf"
+    ]
+  },
+  {
+    "id": "paper-plane",
+    "title": "紙ひこうきは、何に乗る？",
+    "category": "science",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/paper-plane/page-1.webp",
+    "description": "ミオが紙飛行機と紙の玉を飛ばして比べ、翼を支える揚力や空気の抵抗を学ぶ科学絵本。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "紙飛行機がエンジンなしで空をすべる不思議を問いかける表紙。"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "ミオが投げた紙飛行機が部屋の向こうへすーっと飛ぶ。"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "同じ大きさの紙二枚で、丸めた紙の玉と翼を持つ紙飛行機を作る。"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "同じ線から二つを投げて、紙飛行機のほうが遠くまで飛んだ結果を比べる。"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "飛行中の紙飛行機に働く重さ、翼を支える力、空気のブレーキを図で示す。"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "紙飛行機が飛び出してから徐々に低くなり、床に着地するまでの軌道。"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "翼の形を一つだけ変えて、もう一度飛ばす実験を提案する。"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1110,
+        "alt": "重力・揚力・抗力の向きや滑空について、大人と一緒に詳しく学ぶ解説。"
+      }
+    ],
+    "sources": [
+      "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/three-forces-on-a-glider/"
+    ]
+  },
+  {
+    "id": "soda",
+    "title": "しゅわしゅわは、どこにかくれていた？",
+    "category": "science",
+    "access": "free",
+    "nPages": 7,
+    "image": "books/soda/page-1.webp",
+    "description": "炭酸水を観察し、水に溶けた二酸化炭素が圧力の変化で泡になって現れる仕組みを学ぶ科学絵本。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1140,
+        "alt": "透明な炭酸水から泡が次々と出てくる表紙。"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1140,
+        "alt": "ボトルのふたを開けるとぷしゅっと音がして、泡が出てくる。"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1140,
+        "alt": "同じ形のコップに水と炭酸水を注ぎ、炭酸水だけ泡が出る様子を比べる。"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1140,
+        "alt": "ふたの閉じたボトルの水に気体の二酸化炭素が溶けていることを示す。"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1140,
+        "alt": "ふたを開けると水にかかる圧力が下がり、溶けていた気体が出てきやすくなる。"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1140,
+        "alt": "コップの小さなでこぼこから泡が何度も生じる様子を観察する。"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1140,
+        "alt": "しばらく待つと泡が減り、水に隠れていた気体が外に出たことを知る。"
+      }
+    ],
+    "sources": [
+      "https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson8.html"
+    ]
+  },
+  {
+    "id": "steam",
+    "title": "白いゆげは、なんだろう？",
+    "category": "science",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/steam/page-1.webp",
+    "description": "カップから立ち上る白い湯気を観察し、水蒸気と小さな水滴の違いから雲の仕組みまで学べる科学絵本。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1038,
+        "alt": "温かいカップの上に白い湯気が立ち上る表紙。"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1038,
+        "alt": "温かいカップから白いもやがふわりと出てくる。"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1038,
+        "alt": "目に見えない水蒸気と、白く見える湯気の違いを考える。"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1038,
+        "alt": "冷たい金属のスプーンをカップに近づけると、小さな水滴がつく。"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1038,
+        "alt": "水蒸気は透明で、白い湯気には小さな水滴があることを示す図。"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1038,
+        "alt": "水蒸気を含む空気が冷えると小さな水滴が生まれ、白い湯気になる。"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1038,
+        "alt": "スプーンについた大きな水滴と、空気中の湯気の小さな粒を比べる。"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1038,
+        "alt": "窓の外の雲を見つめ、空の小さな水滴にも思いを巡らせる。"
+      }
+    ],
+    "sources": [
+      "https://www.noaa.gov/jetstream/clouds/how-clouds-form"
+    ]
+  }
+]

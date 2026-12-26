@@ -1,0 +1,47 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {siteHeader,headerStylesheet,purchasedBooksURL} from './render-header.mjs';
+import {siteFooter,footerStylesheet} from './render-footer.mjs';
+const root=new URL('../',import.meta.url);
+const books=JSON.parse(readFileSync(new URL('data/books.json',root),'utf8'));
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const head=(path,title,desc,styles,script='')=>`<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}｜なぜ人類</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="https://nazejinrui.github.io${path}">
+<link rel="icon" href="/assets/images/brand/mark.svg" type="image/svg+xml">
+<script src="/assets/js/nz-ga4.js?v=20261219-consent" data-measurement-id="G-MH6P6HSPR2" defer></script>
+${footerStylesheet}
+${styles}
+${script}
+${headerStylesheet}
+</head>
+<body>
+${siteHeader(path)}
+`;
+const end='\n'+siteFooter+'\n</body>\n</html>\n';
+const write=(path,html)=>writeFileSync(new URL(path.slice(1),root),html);
+for(const book of books.filter(x=>x.reader==='pdf'&&x.access==='free')){
+const path='/book-'+book.id+'.html';
+const pages=book.pages.map((p,i)=>`<section class="ns-page" id="p${i+1}" aria-label="${i===0?'表紙':i+1+'ページ'}"><img src="/assets/images/books/${book.id}/${p.file}" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" ${i===0?'fetchpriority="high"':'loading="lazy"'}></section>`).join('\n');
+const sources=book.sources?.length?`<details><summary>参考資料</summary><ul>${book.sources.map(s=>`<li><a href="${esc(s)}">${esc(new URL(s).hostname)}</a></li>`).join('')}</ul></details>`:'';
+write(path,head(path,book.title+'｜無料絵本',book.description,'<link rel="stylesheet" href="/assets/css/book-reader.css?v=2">\n<link rel="stylesheet" href="/assets/css/pdf-book.css?v=1">','<script src="/assets/js/book-reader.js?v=2" defer></script>')+`<main class="book pdf-book" id="main">
+<p class="ns-crumb"><a href="/books.html">絵本一覧</a>${book.personSlug?` · <a href="/person-${book.personSlug}.html">人物図鑑</a>`:''}</p>
+<span class="ns-tag">全編無料・全${book.nPages}ページ</span><h1>${esc(book.title)}</h1><p class="ns-intro">${esc(book.description)}</p>
+<div class="book-reader-ui" role="group" aria-label="ページをめくる" hidden><button type="button" id="reader-prev" aria-controls="book-rail">← まえ</button><div class="book-reader-status"><span id="reader-status" aria-live="polite"></span><small>左右にスワイプ・← → キー</small></div><button type="button" id="reader-next" aria-controls="book-rail">読む →</button></div>
+<div class="book-rail" id="book-rail" role="region" aria-label="絵本のページ" tabindex="0" data-count-cover="true" data-last-label="おしまい">
+${pages}
+<section class="ns-end" id="afterword"><h2>おしまい</h2><a class="book-next-link" href="/books.html">ほかの絵本を探す</a>${sources}</section>
+</div>
+<!-- related-books:start --><!-- related-books:end -->
+</main>`+end);
+}
+const card=b=>`<a class="books-card" href="/book-${b.id}.html"><span class="books-cover"><img src="/assets/images/${esc(b.image)}" alt="" loading="lazy"></span><span class="books-copy"><span class="books-badge${b.access==='paid'?' is-paid':''}">${b.access==='paid'?'無料見本・税込'+b.price+'円':'全編無料'}</span><strong>${esc(b.title)}</strong><p>${esc(b.description)}</p></span></a>`;
+const section=(category,id,title)=>`<section id="${id}" class="books-section"><h2>${title}</h2><div class="books-grid">${books.filter(b=>b.category===category).map(card).join('\n')}</div></section>`;
+write('/books.html',head('/books.html','絵本一覧','科学のなぜ？と、発見をした人たちの物語。無料絵本と購入できる絵本を探そう。','<link rel="stylesheet" href="/assets/css/book-catalogue.css?v=1">')+`<main class="books-catalogue"><header class="books-hero"><span class="books-kicker">なぜ人類の絵本</span><h1>絵本を読む</h1><p class="intro">ふしぎな現象や、発見をした人たちの物語を、イラストと一緒に楽しもう。</p><nav class="books-controls" aria-label="絵本の種類"><a href="#people-books">人物の絵本</a><a href="#science-books">科学の絵本</a><a class="books-library" href="${purchasedBooksURL}">購入した絵本</a></nav></header>
+${section('person','people-books','人物の絵本')}
+${section('science','science-books','科学の絵本')}
+</main>`+end);
