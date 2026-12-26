@@ -4,6 +4,7 @@ const books = [
   { id: 'pythagoras', title: 'ピタゴラスと、ななめのひみつ', label: '全編無料', image: 'books/pythagoras/cover.webp' },
   { id: 'galois', title: 'ガロアと、未来にとどいた手紙', label: '全編無料', image: 'people/portrait-galois.jpg?v=2' },
   { id: 'newton', title: 'ニュートンと、月が落ちないわけ', label: '無料の見本', image: 'books/newton-sample/cover.webp' },
+  { id: 'eratosthenes', title: 'エラトステネスと、影で測った地球', label: '無料の見本', image: 'books/eratosthenes-sample/page-1.webp' },
 ];
 const pattern = /<!-- related-books:start -->[\s\S]*?<!-- related-books:end -->/g;
 const check = process.argv.includes('--check');
