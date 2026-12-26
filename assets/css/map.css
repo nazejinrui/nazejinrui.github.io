@@ -180,3 +180,6 @@ body{background:radial-gradient(ellipse at 18% -8%,#f3e4cd 0,transparent 530px),
 .search-scope-note{flex-basis:100%;font-size:.81rem;color:#69503d}
 
 .story-book-tag{margin:.65rem 0}.story-book-tag summary{width:fit-content;cursor:pointer;border:1px solid var(--stroke)}.story-book-tag ul{display:grid;gap:.55rem;list-style:none;padding:0;margin:.65rem 0}.story-book-tag small{display:block;margin-top:.2rem}.story-book-tag .linkcard{width:100%;overflow-wrap:anywhere}
+
+/* Titles share the story marker interaction via their transparent hit area. */
+.node-label-hit{cursor:pointer;touch-action:none}
