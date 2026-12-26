@@ -7,6 +7,8 @@
   const prev = document.getElementById('reader-prev');
   const next = document.getElementById('reader-next');
   const status = document.getElementById('reader-status');
+  // A numbered PDF-style cover is page 1; unnumbered HTML covers remain separate.
+  const countCover = rail.dataset.countCover === 'true';
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let index = 0, timer, pending = null;
   // Read events use physical snap position, not render()'s optimistic index.
@@ -47,7 +49,7 @@
     prev.disabled = i === 0;
     next.disabled = i === slides.length - 1;
     next.textContent = i === 0 ? '読む →' : 'つぎ →';
-    status.textContent = i === 0 ? '表紙' : i === slides.length - 1 ? (rail.dataset.lastLabel || 'おわりに') : i + ' / ' + (slides.length - 2);
+    status.textContent = i === slides.length - 1 ? (rail.dataset.lastLabel || 'おわりに') : countCover ? (i + 1) + ' / ' + (slides.length - 1) : i === 0 ? '表紙' : i + ' / ' + (slides.length - 2);
     size();
     const hash = '#' + slides[i].id;
     if (updateHash && location.hash !== hash) history.replaceState(history.state, '', hash);
