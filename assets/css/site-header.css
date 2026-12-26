@@ -193,3 +193,6 @@ body:has(> .person-page:not(:where(.book))) {
   }
 }
 @media print{.site-nav-menu,.site-nav-book-compact{display:none!important}.site-nav-book-full{display:inline!important}}
+
+@media(max-width:740px){.site-nav>.site-nav-catalogue{display:none}}
+@media(min-width:741px) and (max-width:1050px){.site-nav{gap:.55rem;padding-inline:10px}.site-nav>a{font-size:.82rem}}

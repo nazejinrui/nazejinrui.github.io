@@ -28,22 +28,24 @@
 <script src="assets/js/nz-ga4.js?v=20261219-consent" data-measurement-id="G-MH6P6HSPR2" defer></script>
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
 <link rel="stylesheet" href="/assets/css/preview-06.css">
-<link rel="stylesheet" href="/assets/css/site-header.css?v=7">
+<link rel="stylesheet" href="/assets/css/site-header.css?v=8">
 </head>
 <body>
 <nav class="site-nav" aria-label="サイト内リンク">
   <a href="/" class="site-nav-home" aria-label="なぜ人類 トップ"><img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26"><span class="site-nav-brand">なぜ人類</span></a>
   <a href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book" class="site-nav-purchases" aria-label="購入した絵本"><span class="site-nav-book-full">購入した絵本</span><span class="site-nav-book-compact" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 5v15M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/></svg><span>絵本</span></span></a>
   <a href="/element-dojo.html" class="site-nav-element">元素の暗記道場</a>
-  <details class="site-nav-menu"><summary aria-label="メニュー"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>メニュー</span></summary><div class="site-nav-menu-panel"><a href="/element-dojo.html">元素の暗記道場</a><a href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book">購入した絵本</a><a href="/?view=map">歴史マップ</a><a href="/nande.html">こどものなぜ</a><a href="/people.html">人物図鑑</a><a href="/stories/">記事一覧</a></div></details>
+  <details class="site-nav-menu"><summary aria-label="メニュー"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>メニュー</span></summary><div class="site-nav-menu-panel"><a href="/element-dojo.html">元素の暗記道場</a><a href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book">購入した絵本</a><a href="/?view=map">歴史マップ</a><a href="/nande.html">こどものなぜ</a><a href="/people.html">人物図鑑</a><a href="/stories/">記事一覧</a><a href="/books.html">絵本一覧</a></div></details>
   <a href="/?view=map">歴史マップ</a>
   <a href="/nande.html">こどものなぜ</a>
   <a href="/people.html" aria-current="page">人物図鑑</a>
   <a href="/stories/">記事一覧</a>
+  <a href="/books.html" class="site-nav-catalogue">絵本一覧</a>
 </nav>
 <main class="person-page">
 
 <header class="person-hero"><div><p class="person-eyebrow">人類の歴史マップ</p><h1>人物図鑑</h1><p>数のきまりや、紙に刷った本、遠くから届く声。どんな人がかかわっていたのか、見てみよう。</p></div><span class="person-symbol" aria-hidden="true">✦</span></header>
+<p><a href="/books.html" style="font-weight:700;color:inherit;text-underline-offset:.2em">絵本一覧を見る →</a></p>
 <div id="directory-sort" hidden>
   <div class="people-search">
     <label for="people-search">人物を探す</label>
@@ -53,7 +55,7 @@
     </div>
   </div>
   <label for="people-category"><strong>カテゴリ</strong></label>
-  <select id="people-category" style="max-width:100%;font:inherit;color:inherit;background:#fffaf2;border:1px solid #b79b7b;border-radius:8px;padding:.45em .65em;margin:0 1em .5em .45em"><option value="all">すべて</option><option value="math">数学の歴史</option><option value="alcohol">酒の歴史</option><option value="tools">道具の歴史</option><option value="communication">文字・情報・通信の歴史</option><option value="culture">暮らし・文化</option><option value="society">政治・社会</option></select>
+  <select id="people-category" style="max-width:100%;font:inherit;color:inherit;background:#fffaf2;border:1px solid #b79b7b;border-radius:8px;padding:.45em .65em;margin:0 1em .5em .45em"><option value="all">すべて</option><option value="math">数学の歴史</option><option value="alcohol">酒の歴史</option><option value="tools">道具の歴史</option><option value="science">科学・自然</option><option value="communication">文字・情報・通信の歴史</option><option value="culture">暮らし・文化</option><option value="society">政治・社会</option></select>
   <label for="people-order"><strong>並び順</strong></label>
   <select id="people-order" style="max-width:100%;font:inherit;color:inherit;background:#fffaf2;border:1px solid #b79b7b;border-radius:8px;padding:.45em .65em;margin-left:.45em">
     <option value="oldest">年代順（古い順）</option>
@@ -65,6 +67,8 @@
 <p style="font-size:.9rem">年代は生まれた時期が目安です。生年がわからない人物は、記録のある活動年や時代を目安に並べています。</p>
 <p id="people-count" role="status" aria-live="polite"></p>
 <ul class="person-cards person-directory" id="people-directory">
+  <li data-year="1728" data-categories="tools science" data-reading="ヒラガゲンナイ" data-has-book><a class="person-card guide-row" href="person-hiraga-gennai.html"><img class="person-thumb" src="/assets/images/books/hiraga-gennai/page-1.webp" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>平賀源内</strong><small>1728年生まれ・江戸時代</small><span>長崎で壊れたエレキテルを入手し、1776年に摩擦で静電気を起こす装置を作った。</span><span class="people-book-icon" aria-label="絵本あり"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 5v15M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/></svg><span class="people-book-sr">絵本あり</span></span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
+  <li data-year="1799" data-categories="science" data-reading="メアリーアニング" data-has-book><a class="person-card guide-row" href="person-mary-anning.html"><img class="person-thumb" src="/assets/images/books/mary-anning/page-1.webp" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>メアリー・アニング</strong><small>1799–1847年・イギリス</small><span>ライム・リージスで化石を探し、魚竜やプレシオサウルスの発見を通じて、昔の海に暮らした生き物の研究に貢献した。</span><span class="people-book-icon" aria-label="絵本あり"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 5v15M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/></svg><span class="people-book-sr">絵本あり</span></span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
   <li data-year="-550" data-categories="math" data-reading="タレス"><a class="person-card guide-row" href="person-thales.html"><img class="person-thumb" src="assets/images/people/portrait-thales.jpg" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>タレス</strong><small>紀元前6世紀ごろ · ミレトス</small><span>影の長さを比べてピラミッドを測った、と伝わる。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
   <li data-year="-550" data-categories="math" data-reading="ピタゴラス" data-has-book><a class="person-card guide-row" href="person-pythagoras.html"><img class="person-thumb" src="assets/images/people/portrait-pythagoras.jpg" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>ピタゴラス</strong><small>紀元前6世紀ごろ · 古代ギリシャ世界 <span class="people-book-icon" title="無料絵本あり"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C9.5 4.8 6 4.5 2.5 5.4v13.1c3.5-.9 7-.6 9.5 1.1 2.5-1.7 6-2 9.5-1.1V5.4C18 4.5 14.5 4.8 12 6.5Zm0 0v13.1"/></svg><span class="people-book-sr">無料絵本あり</span></span></small><span>直角三角形の定理に名前が残る、古代ギリシャの思想家。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
   <li data-year="-450" data-categories="math" data-reading="ヘロドトス"><a class="person-card guide-row" href="person-herodotus.html"><img class="person-thumb" src="assets/images/people/portrait-herodotus.webp" alt="" width="48" height="48" loading="lazy"><span class="person-card-copy guide-label"><strong>ヘロドトス</strong><small>紀元前5世紀 · 古代ギリシャ</small><span>小石を使った計算の習慣を『歴史』に記した。</span></span><span class="person-arrow guide-end" aria-hidden="true">→</span></a></li>
