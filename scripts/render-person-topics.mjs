@@ -9,7 +9,7 @@ const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">"
 const clean = s => String(s).replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/\s+/g,"");
 const sentences = s => (s.match(/[^。！？]+[。！？]?/gu)||[]).map(x=>x.trim()).filter(Boolean);
 const pathFor = n => "/stories/"+(n.page??("story-"+n.id))+"/";
-const mapFor = n => "/#story-"+n.id;
+const mapFor = () => "/?view=map";
 const hrefs = s => [...s.matchAll(/href=["']([^"']+)["']/g)].map(m=>m[1].replaceAll("&amp;","&"));
 const linkKey = href => {
  const m=href.match(/(?:youtube\.com\/(?:shorts\/|watch\?v=)|youtu\.be\/)([A-Za-z0-9_-]{11})/u);
