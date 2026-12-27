@@ -1021,5 +1021,75 @@
       "https://science.nasa.gov/mission/cassini/faq/",
       "https://science.nasa.gov/missions/hubble/hubble-views-saturn-ring-plane-crossing/"
     ]
+  },
+  {
+    "id": "moon-phases",
+    "title": "月は、だれの影で細くなる？",
+    "category": "science",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/moon-phases/page-1.webp",
+    "description": "ミオとレンがボールとライトを使って月の満ち欠けを実験し、満月と月食の違いまで図解します。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "ミオとレンが夕暮れに細い月を見上げる表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "窓から細く見える月を指すミオ"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "細く見える月と半分に見える月の比較図"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "レンが球を持ちミオがライトを当てる実験"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "同じ球を二つの方向から見たときの明るい部分の比較図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "上から見た太陽・地球・月の位置と三つの月の位置"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "地球から見た三日月・半月・満月の比較図"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "ミオとレンが丸く見える月を観察しノートに描く"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "横から見た通常の満月と月食の太陽・地球・月の位置の比較図"
+      }
+    ],
+    "sources": [
+      "https://science.nasa.gov/moon/moon-phases/",
+      "https://science.nasa.gov/moon/eclipses/"
+    ]
   }
 ]
