@@ -1,0 +1,16 @@
+/* Shared person profile topic layout. Only person pages opt into these rules. */
+.person-unified .person-section{padding:clamp(1rem,3vw,1.5rem)}
+.person-unified .person-topic-heading{font-size:1.1rem;margin:0 0 .2rem;color:var(--nz-ink,#172238)}
+.person-unified .topic-label{font-size:.76rem;margin:0 0 .3rem;color:#806048;font-weight:700;letter-spacing:.08em}
+.person-unified .topic-title{font-family:Georgia,"Yu Mincho",serif;font-size:clamp(1.14rem,3.2vw,1.45rem);line-height:1.5;margin:.2rem 0 .65rem;color:#58382a}
+.person-unified .topic-reading{display:grid;gap:.65rem;align-items:start;min-width:0}
+.person-unified .topic-reading .story-picture{margin:.1rem auto 0;width:100%;max-width:100%;box-sizing:border-box;min-width:0}
+.person-unified .topic-reading .story-picture h3{font-family:inherit;font-size:.92rem;color:#5a4335;margin:.25rem 0 .6rem}
+.person-unified .topic-body>p:first-child{margin-top:0}
+.person-unified .topic-body img,.person-unified .topic-body svg{max-width:100%;height:auto}
+.person-unified .topic-actions{margin:.4rem 0 0}
+.person-unified .topic-return{margin:.6rem 0 .2rem;font-size:.83rem}
+.person-unified .topic-return a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.2em;color:var(--nz-blue,#174f9b);font-weight:400}
+.person-unified .person-section .guide-grid:last-child{margin-bottom:0}
+.person-unified .topic-body{min-width:0;overflow-wrap:anywhere}
+@media(min-width:740px){.person-unified .topic-reading.has-diagram{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1rem}}
