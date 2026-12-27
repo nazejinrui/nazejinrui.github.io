@@ -1021,5 +1021,29 @@
       "https://science.nasa.gov/mission/cassini/faq/",
       "https://science.nasa.gov/missions/hubble/hubble-views-saturn-ring-plane-crossing/"
     ]
+  },
+  {
+    "id": "pasteur",
+    "title": "パスツールと、空気の中の小さな命",
+    "category": "person",
+    "access": "paid",
+    "price": 300,
+    "nPages": 10,
+    "image": "books/pasteur-sample/page-1.webp",
+    "description": "空気の中にいる小さな微生物を、実験で見つけたパスツールの物語。",
+    "reader": "legacy",
+    "personSlug": "pasteur"
+  },
+  {
+    "id": "mendel",
+    "title": "メンデルと、エンドウの色のひみつ",
+    "category": "person",
+    "access": "paid",
+    "price": 300,
+    "nPages": 10,
+    "image": "books/mendel-sample/page-1.webp",
+    "description": "エンドウの種の色から、親の特徴が子へ伝わる遺伝のしくみを学ぶ物語。",
+    "reader": "legacy",
+    "personSlug": "mendel"
   }
 ]
