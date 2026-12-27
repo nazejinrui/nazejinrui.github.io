@@ -1091,5 +1091,84 @@
       "https://science.nasa.gov/moon/moon-phases/",
       "https://science.nasa.gov/moon/eclipses/"
     ]
+  },
+  {
+    "id": "narmer",
+    "title": "ナルメルと、2つの王冠のなぞ",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/narmer/page-1.webp",
+    "description": "ナイル川と二つの王冠、石の板に残るしるしから、古代エジプトが一つの国になったころの歴史をたどろう。",
+    "reader": "pdf",
+    "personSlug": "narmer",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "白い王冠をかぶるナルメルとナイルの表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ナイル川のそばの暮らし"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ナイル川の流れと上・下エジプト"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "石の板で色の粉をすった古代の人々"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "白い王冠をかぶった王"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "赤い王冠をかぶった王"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "白い王冠と赤い王冠の形と色"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "長い首をからめた二頭の動物"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ナマズとのみで表された王の名前"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ナルメルのパレットの両面"
+      }
+    ],
+    "sources": [
+      "https://egymonuments.gov.eg/en/collections/narmer-palette-1",
+      "https://egymonuments.gov.eg/en/historical-periods/early-dynastic-period",
+      "https://discovery.ucl.ac.uk/id/eprint/1468795/4/The_Petrie_Museum_of_Egyptian_Archaeology.pdf#page=22",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/archaic.egypt.kings.html"
+    ]
   }
 ]
