@@ -3169,7 +3169,15 @@
       }
     ],
     "related": [],
-    "extraCards": [],
+    "extraCards": [
+      {
+        "href": "/book-narmer.html",
+        "title": "絵本：ナルメルと、2つの王冠のなぞ",
+        "description": "全編無料・イラストでナイル川と王冠のひみつを読む",
+        "kind": "book",
+        "external": false
+      }
+    ],
     "extraVideos": [
       {
         "href": "https://www.youtube.com/shorts/JDERarqBcXo",
