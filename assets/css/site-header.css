@@ -196,3 +196,19 @@ body:has(> .person-page:not(:where(.book))) {
 
 @media(max-width:740px){.site-nav>.site-nav-catalogue{display:none}}
 @media(min-width:741px) and (max-width:1050px){.site-nav{gap:.55rem;padding-inline:10px}.site-nav>a{font-size:.82rem}}
+
+/* Two-path bookshelf disclosure shared by desktop and mobile. */
+.site-nav{overflow:visible}
+.site-nav-books{position:relative;flex:none}
+.site-nav-books summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:.35rem;min-height:44px;color:var(--nz-blue);font-weight:700;cursor:pointer}
+.site-nav-books summary::-webkit-details-marker{display:none}
+.site-nav-books summary:focus-visible{outline:2px solid var(--nz-blue);outline-offset:2px}
+.site-nav-books-panel{position:absolute;left:0;top:calc(100% + 5px);z-index:35;min-width:174px;padding:6px;background:white;border:1px solid var(--nz-line);border-radius:13px;box-shadow:0 10px 28px #17223825}
+.site-nav-books-panel a{display:flex;align-items:center;padding:0 12px;min-height:44px;color:var(--nz-ink);text-decoration:none;border-radius:7px;font-size:.87rem;font-weight:650}
+.site-nav-books-panel a:hover,.site-nav-books-panel a[aria-current=page]{background:var(--nz-selected);color:var(--nz-blue)}
+@media(max-width:740px){
+.site-nav-books{grid-column:span 3;justify-self:end;align-self:center}
+.site-nav-books summary{width:56px;min-height:44px;display:grid;justify-items:center;align-content:center;gap:0;border:1px solid var(--nz-line);border-radius:10px;font-size:.68rem;line-height:1.16}
+.site-nav-books-panel{left:auto;right:0;width:174px}
+}
+@media print{.site-nav-books{display:none!important}}

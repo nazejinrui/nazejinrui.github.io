@@ -827,5 +827,199 @@
     "sources": [
       "https://www.noaa.gov/jetstream/clouds/how-clouds-form"
     ]
+  },
+  {
+    "id": "bat",
+    "title": "コウモリは、まっくらでも虫を見つけられる？",
+    "category": "science",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/bat/page-1.webp",
+    "description": "ミオとレンが夜の公園でコウモリを観察し、音の反響から虫や木の位置を知る仕組みを学びます。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1105,
+        "alt": "夜の公園と飛ぶコウモリ"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1105,
+        "alt": "公園でコウモリを見つけるミオとレン"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1105,
+        "alt": "暗いのに木にぶつからないことを不思議に思う"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1105,
+        "alt": "高い音が木や虫からはね返る図"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1105,
+        "alt": "近い枝と遠い木から音が帰る時間の違い"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1105,
+        "alt": "枝をよけて虫の方向に飛ぶコウモリ"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1105,
+        "alt": "反響定位と目の使い方を知る"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1105,
+        "alt": "反響定位の仕組みと種類による違いの解説"
+      }
+    ],
+    "sources": [
+      "https://www.nps.gov/subjects/bats/echolocation.htm",
+      "https://home.nps.gov/articles/bats-bear-gulch-cave.htm",
+      "https://doi.org/10.2307/1543071"
+    ]
+  },
+  {
+    "id": "xray",
+    "title": "レントゲンで、どうして骨は白いの？",
+    "category": "science",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/xray/page-1.webp",
+    "description": "ミオとアカリが科学館で手のレントゲンを見つけ、X線が届く量の違いから骨が白く見える理由を学びます。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "科学館で手の中のひみつを探すミオとアカリ"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "右手の甲とレントゲン写真を見比べる"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "右手と骨の模式図、五本の指をたどる"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "X線が手を通り受け取る板へ届く図"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "骨の下の板に届くX線の数が少ない図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "X線が多く届くと黒く少ないと白っぽく見える図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "影とレントゲン写真の仕組みを比べる"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "X線の吸収と画像表示の解説"
+      }
+    ],
+    "sources": [
+      "https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging",
+      "https://www.nibib.nih.gov/sites/default/files/2022-09/Fact-Sheet-X-Rays-June-2022.pdf"
+    ]
+  },
+  {
+    "id": "saturn",
+    "title": "土星の輪っか、見つけた！",
+    "category": "science",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/saturn/page-1.webp",
+    "description": "ミオとナギが夜の天文台で土星を観察し、輪の粒の正体と見え方が変わる理由を学びます。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "夜の天文台と土星の輪を見上げる表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "土星の輪を自分の目で見たいミオ"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "天文台の望遠鏡と星の地図"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "望遠鏡で土星の輪を見つけたミオ"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "土星の輪を拡大し氷の粒や岩石を見る図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "紙の輪を違う向きから見て広さが変わることを比べる"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "ノートに土星の輪を描きまた観察する約束"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1107,
+        "alt": "土星の輪の粒と見え方の角度を解説"
+      }
+    ],
+    "sources": [
+      "https://science.nasa.gov/saturn/facts/",
+      "https://science.nasa.gov/mission/cassini/faq/",
+      "https://science.nasa.gov/missions/hubble/hubble-views-saturn-ring-plane-crossing/"
+    ]
   }
 ]
