@@ -37,3 +37,5 @@
 .book.is-reader .ns-page img{max-height:56vh;max-height:56svh;object-fit:contain}
 .book.is-reader .ns-front{text-align:center}
 .book.is-reader .ns-end{border-radius:.85rem}
+
+.related-books-all{display:flex;align-items:center;justify-content:center;min-height:44px;margin:.85rem 0 0;width:100%;box-sizing:border-box;border:1px solid #bbcee3;border-radius:10px;background:#f1f6fc;color:#174f9b;text-decoration:none;font-weight:700}

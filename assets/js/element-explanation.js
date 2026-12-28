@@ -92,13 +92,83 @@ function countDiagram(e){
  const fig=el('figure','ed-explain-figure');fig.append(svg,el('figcaption','ed-explain-caption','個数の比較図。実際の原子の形や電子の配置を表すものではありません。'));
  return fig;
 }
+function groupInfo(e,all,position){
+ const [r,c]=position(e.z),below=r>=9;
+ const members=all.filter(n=>{const [nr,nc]=position(n.z);return below?nr===r:nr<=7&&nc===c;});
+ const period=below?r-3:r;
+ const title=below?(r===9?'ランタノイド':'アクチノイド'):'第'+c+'族';
+ return {r,c,below,members,period,title};
+}
 function miniMap(e,all,position){
- const svg=makeSvg('0 0 284 156',e.name+'の周期表での位置。ほかの元素の名前・記号は表示していません。');
- for(const n of all){const [r,c]=position(n.z);const selected=n.z===e.z;const x=5+(c-1)*15.3,y=5+(r<=7?r-1:r-1)*15.2;svg.append(svgNode('rect',{x:x.toFixed(1),y:y.toFixed(1),width:13.1,height:13.1,rx:1.7,fill:selected?'#174f9b':'#e2e9f4',stroke:selected?'#0c3268':'#bac9dc','stroke-width':selected?1.6:.5,class:selected?'ed-current-element':'ed-map-cell'}));if(selected)svg.append(svgNode('text',{x:(x+6.55).toFixed(1),y:(y+9.3).toFixed(1),'font-size':e.symbol.length===1?7.5:6.4,'font-weight':800,fill:'#fff','text-anchor':'middle'},e.symbol));}
- const [r,c]=position(e.z);
- const desc=r===9?'第6周期・ランタノイド（下段に表示）':r===10?'第7周期・アクチノイド（下段に表示）':'第'+r+'周期・第'+c+'族';
- const fig=el('figure','ed-explain-map');fig.append(svg,el('figcaption','ed-explain-caption',desc+'。青いマスが '+e.symbol+' です。'));
+ const {r,c,below,period,title,members}=groupInfo(e,all,position);
+ const groupLabel=below?title:'第'+c+'族（縦'+c+'列目）';
+ const svg=makeSvg('0 0 310 192',e.name+'は第'+period+'周期、'+groupLabel+'。濃い青は'+e.symbol+'、薄い青は'+title+'の元素。');
+ const cellX=col=>25+(col-1)*15.3,cellY=row=>30+(row-1)*15.2;
+ const activeColor='#174f9b',familyColor='#b9d6f5';
+ // Axis numbers identify every column; the selected column label is enlarged in a separate caption.
+ svg.append(svgNode('text',{x:160,y:10,'font-size':10,'font-weight':700,fill:'#42617f','text-anchor':'middle'},'族（縦の列）'));
+ svg.append(svgNode('text',{x:3,y:22,'font-size':8.5,'font-weight':700,fill:'#42617f'},'周期'));
+ for(let n=1;n<=18;n++){
+  const same=!below&&n===c,x=cellX(n);
+  if(same)svg.append(svgNode('rect',{x:x-1,y:13,width:15.1,height:13,rx:2.4,fill:activeColor}));
+  svg.append(svgNode('text',{x:x+6.55,y:23.7,'text-anchor':'middle','font-size':9.7,'font-weight':same?800:600,fill:same?'#fff':'#354c68',class:same?'ed-map-group-label ed-map-axis-active':'ed-map-group-label'},String(n)));
+ }
+ for(let n=1;n<=7;n++){
+  const same=n===period,y=cellY(n);
+  if(same)svg.append(svgNode('rect',{x:5,y:y,width:14,height:13.1,rx:2.3,fill:activeColor}));
+  svg.append(svgNode('text',{x:12,y:y+9.8,'text-anchor':'middle','font-size':10,'font-weight':same?800:600,fill:same?'#fff':'#354c68',class:same?'ed-map-axis-active':'ed-map-period-label'},String(n)));
+ }
+ if(!below){
+  const x=cellX(c);
+  svg.append(svgNode('rect',{x:x-1.3,y:28,width:15.7,height:107.5,rx:3,fill:'#e4f0ff',stroke:'#83a8d7','stroke-width':.7,class:'ed-map-column'}));
+ }else{
+  const y=cellY(r);
+  svg.append(svgNode('rect',{x:cellX(3)-1.3,y:y-1.3,width:229.6,height:15.7,rx:3,fill:'#e4f0ff',stroke:'#83a8d7','stroke-width':.7,class:'ed-map-family-row'}));
+ }
+ for(const n of all){
+  const [nr,nc]=position(n.z),selected=n.z===e.z,related=members.some(m=>m.z===n.z),x=cellX(nc),y=cellY(nr);
+  svg.append(svgNode('rect',{x:x.toFixed(1),y:y.toFixed(1),width:13.1,height:13.1,rx:1.7,fill:selected?activeColor:related?familyColor:'#e2e9f4',stroke:selected?'#0c3268':related?'#6395cb':'#bac9dc','stroke-width':selected?1.5:related?.8:.5,class:selected?'ed-current-element':related?'ed-map-cell ed-map-family-cell':'ed-map-cell'}));
+  if(selected||related)svg.append(svgNode('text',{x:(x+6.55).toFixed(1),y:(y+9.3).toFixed(1),'font-size':n.symbol.length===1?8.5:7.2,'font-weight':800,fill:selected?'#fff':'#25466c','text-anchor':'middle'},n.symbol));
+ }
+ const fig=el('figure','ed-explain-map');
+ const direction=el('div','ed-map-direction');
+ direction.append(el('strong','ed-map-badge',groupLabel),el('span','','第'+period+'周期（横'+period+'段目）'));
+ const legend=el('div','ed-map-legend');
+ legend.append(el('span','ed-map-current-key',e.symbol+'（今回）'),el('span','ed-map-family-key',below?'同じ系列':'同じ'+title));
+ fig.append(direction,svg,legend,el('figcaption','ed-explain-caption',below?'下の別枠は、第'+period+'周期の一部を見やすく並べたものです。':'族＝縦の列。周期＝横の段。番号を数えなくても、青い縦の列で仲間がわかります。'));
  return fig;
+}
+function groupExplanation(e,all,position,family,learning){
+ const {r,c,below,members,title}=groupInfo(e,all,position);
+ const block=el('div','ed-group-explanation');
+ const intro=el('p','',below?'周期表の下段に並ぶ'+title+'の仲間です。':'周期表の縦の列を「族」と呼びます。'+e.name+'（'+e.symbol+'）は'+title+'、上から下に並ぶ次の元素が同じ族です。');
+ block.append(intro);
+ // Show element names in readable cards independent of the small overview map.
+ const row=el('div','ed-group-members');row.setAttribute('aria-label',title+'の元素（周期表の順）');
+ for(const n of members){
+  const card=el('span','ed-group-member'+(n.z===e.z?' ed-group-selected':''));
+  card.append(el('b','',n.symbol),el('small','',n.name));
+  if(n.z===e.z)card.setAttribute('aria-current','true');
+  row.append(card);
+ }
+ block.append(row);
+ const g=family(e),group=learning.groups[g];
+ let reason;
+ if(below)reason=group.reason;
+ else if(e.z===1)reason='水素は外側の電子が1個なので1族の位置にあります。ただし、水素は気体の非金属で、リチウムやナトリウムなどのアルカリ金属とは性質が異なります。';
+ else if(e.z===2)reason='ヘリウムは最初の電子殻が2個で満たされ、ほかの希ガスと同様に反応しにくいので18族に並びます。';
+ else if(e.z>=104)reason='周期表の位置はこの列にあります。短寿命の原子では性質の研究が進行中のものもあり、同族の軽い元素と同じ反応をするとは限りません。';
+ else if(c>=13&&c<=16){
+  const examples={13:'ホウ素（B）とアルミニウム（Al）は、外側に電子が3個あります。ガリウム（Ga）も3個です。',14:'炭素（C）・ケイ素（Si）などは外側に電子が4個あります。',15:'窒素（N）・リン（P）などは外側に電子が5個あります。',16:'酸素（O）・硫黄（S）などは外側に電子が6個あります。'};
+  reason=examples[c]+' このような電子配置の共通点が、同じ族で性質が似る理由の一つです。元素ごとの性質には違いもあります。';
+  const dots=el('div','ed-group-dots');
+  dots.setAttribute('aria-label','外側の電子'+(c-10)+'個の模式図');
+  for(let i=0;i<c-10;i++)dots.append(el('span','','●'));
+  dots.append(el('b','','外側の電子 '+(c-10)+'個'));
+  block.append(dots);
+ }else reason=group.reason;
+ block.append(el('p','',reason));
+ return block;
 }
 function topicSection(title,body){const section=el('section','ed-explain-block');section.append(el('h4','',title));if(typeof body==='string')section.append(el('p','',body));else section.append(body);return section;}
 function waterFigure(){
@@ -199,9 +269,8 @@ function explain(e,mode,all,position,family,correct){
  overview.append(tile,intro);box.append(overview);
  const figures=el('div','ed-explain-figures');
  const structure=topicSection('原子のしくみ',e.z<=20?atom(e):countDiagram(e));const onTable=topicSection('周期表のどこ？',miniMap(e,all,position));figures.append(structure,onTable);box.append(figures);
- const g=family(e),group=learning.groups[g],rare=e.z>=104||[85,87,89,91,93,96,97,99,100,101,102,103].includes(e.z);
- const groupText=e.z===1?'水素は第1族に置かれますが、アルカリ金属ではありません。中性の水素は電子1個で、第1殻の残り1個分の空きがあります。':e.z===2?'希ガスの仲間。いちばん内側の電子殻は電子2個で満たされます。':e.z>=104?'周期表での位置は決まっています。ただし、短寿命の原子を研究する段階の元素もあり、同じ族の軽い元素と実際の性質が同じとは限りません。':g==='main'?'縦の '+position(e.z)[1]+' 族に位置します。この色には性質の異なる元素も含まれ、ひとつの共通した性質だけでまとめた分類ではありません。':group.reason;
- box.append(topicSection('なぜその仲間？',groupText));
+ const rare=e.z>=104||[85,87,89,91,93,96,97,99,100,101,102,103].includes(e.z);
+ box.append(topicSection('なぜその仲間？',groupExplanation(e,all,position,family,learning)));
  const example=uses[e.z];
  if(example){const ex=topicSection(example[0],example[1]);ex.append(exampleFigure(e,example));if(e.z===1||e.z===8){const water=el('div','ed-explain-water');water.append(waterFigure(),el('p','','H₂O = H が2個 ＋ O が1個'));ex.append(water);}box.append(ex);}
  else {const ex=topicSection('もっと知りたい',rare?'身近な日用品として説明しにくい元素です。下の元素別資料で発見や性質がどこまでわかっているか調べられます。':'この元素の性質や利用例は下の元素別資料で確認できます。単体と化合物は異なる性質を持つことがあります。');ex.append(exampleFigure(e,null));box.append(ex);}

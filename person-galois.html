@@ -13,13 +13,15 @@
 <script src="assets/js/guide-ui.js?v=1" defer></script>
 <link rel="stylesheet" href="assets/css/galois-guide.css?v=2">
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
-<link rel="stylesheet" href="/assets/css/site-header.css?v=6">
+<link rel="stylesheet" href="/assets/css/person-unified.css?v=1">
+<link rel="stylesheet" href="/assets/css/site-header.css?v=9">
 </head>
 <body>
 <nav class="site-nav" aria-label="サイト内リンク">
   <a href="/" class="site-nav-home" aria-label="なぜ人類 トップ"><img src="/assets/images/brand/nazejinrui-avatar.jpg" alt="" width="26" height="26"><span class="site-nav-brand">なぜ人類</span></a>
-  <a href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book" class="site-nav-purchases">購入した絵本</a>
+  <details class="site-nav-books" name="site-navigation"><summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v15M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/></svg><span>絵本</span></summary><div class="site-nav-books-panel"><a href="/books.html">無料絵本</a><a href="https://nazejinrui-newton-live.itzukan-official.workers.dev/book">購入した絵本</a></div></details>
   <a href="/element-dojo.html" class="site-nav-element">元素の暗記道場</a>
+  <details class="site-nav-menu" name="site-navigation"><summary aria-label="メニュー"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>メニュー</span></summary><div class="site-nav-menu-panel"><a href="/element-dojo.html">元素の暗記道場</a><a href="/?view=map">歴史マップ</a><a href="/nande.html">こどものなぜ</a><a href="/people.html">人物図鑑</a><a href="/stories/">記事一覧</a></div></details>
   <a href="/?view=map">歴史マップ</a>
   <a href="/nande.html">こどものなぜ</a>
   <a href="/people.html">人物図鑑</a>
@@ -28,19 +30,24 @@
 <main class="person-page g-page">
 
 <header class="person-hero with-portrait"><div><p class="person-eyebrow">人物図鑑 ／ 数学の歴史</p><h1>エヴァリスト・ガロア</h1><p>1811〜1832年 · フランス</p><p>方程式の答えにかくれた「入れ替えの決まり」を調べた数学者。</p></div><figure class="person-portrait"><img src="assets/images/people/portrait-galois.jpg" alt="エヴァリスト・ガロアを描いたイラスト" width="512" height="512"><figcaption>エヴァリスト・ガロアのイメージイラスト</figcaption></figure></header>
-<div class="guide-grid" aria-label="読みたい内容を選ぶ">
-<a class="guide-row" href="book-galois.html"><span class="guide-icon book" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#book"></use></svg></span><span class="guide-label"><strong>絵本を読む</strong><small>少年が、見つけた決まりを手紙に託すまで</small></span><span class="guide-end" aria-hidden="true">→</span></a>
-<a class="guide-row" href="galois-root-symmetry.html"><span class="guide-icon math" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#math"></use></svg></span><span class="guide-label"><strong>何を見つけたの？</strong><small>三角形を回して、図で確かめる</small></span><span class="guide-end" aria-hidden="true">→</span></a>
-<details class="guide-fold" id="life"><summary class="guide-row"><span class="guide-icon life" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#life"></use></svg></span><span class="guide-label"><strong>ガロアの人生</strong><small>20歳で残した手紙</small></span><span class="guide-end" aria-hidden="true"><span class="guide-plus"></span></span></summary><div class="guide-body"><p>ガロアは、方程式の答えを入れ替えても変わらない関係に注目し、それを手がかりに方程式の解き方を研究した。十代で数学にのめりこみ、研究の原稿を出した。</p><p>1832年5月29日、友人のオーギュスト・シュヴァリエに、数学で考えてきたことを書き送った。翌日、決闘で負傷し、5月31日に20歳で亡くなった。決闘に至った詳しい事情には諸説あり、はっきりとは分かっていない。</p><p>友人らが原稿を残し、数学者ジョゼフ・リウヴィルが1846年に主な論文を公刊した。前夜にまとめた手紙は、何年も考えてきた研究を人に託すものだった。理論のすべてを一晩で思いついたわけではない。</p></div></details>
-<a class="guide-row" href="./#story-49"><span class="guide-icon map" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#map"></use></svg></span><span class="guide-label"><strong>歴史マップで見る</strong><small>ほかの数学の発見とのつながり</small></span><span class="guide-end" aria-hidden="true">→</span></a>
+<!-- person-unified:begin -->
+<div class="person-sections person-unified"><section class="person-section" aria-labelledby="person-life"><h2 id="person-life">どんな人だった？</h2><p>フランスの若い数学者です。</p></section>
+<h2 class="person-topic-heading">何をした？</h2><section class="person-section person-topic" id="person-topic-49" aria-labelledby="topic-49"><p class="topic-label">1830年代初め・1832年の手紙 · フランス</p><h3 class="topic-title" id="topic-49">ガロアは、答えを入れかえても変わらない決まりを調べた</h3><div class="topic-reading has-diagram"><div class="topic-body"><p>ガロアは、方程式の答えを入れ替えても変わらない関係に注目し、それを手がかりに方程式の解き方を研究した。十代で数学にのめりこみ、研究の原稿を出した。</p>
+<p>1832年5月29日、友人のオーギュスト・シュヴァリエに、数学で考えてきたことを書き送った。翌日、決闘で負傷し、5月31日に20歳で亡くなった。決闘に至った詳しい事情には諸説あり、はっきりとは分かっていない。</p>
+<p>友人らが原稿を残し、数学者ジョゼフ・リウヴィルが1846年に主な論文を公刊した。前夜にまとめた手紙は、何年も考えてきた研究を人に託すものだった。理論のすべてを一晩で思いついたわけではない。</p>
+<p>ある数を入れると左右が等しくなる式）の解を、解どうしの関係を壊さずに入れ替えられる？ガロアは可能な入れ替えの集まりを調べ、どんな方程式なら足し算や平方根（へいほうこん。</p></div><figure class="story-picture"><h3>入れ替えても、決まりは同じ？</h3><img class="story-diagram" src="/assets/images/stories/math/story-49.svg" alt="ルート2とマイナスルート2を入れ替えても、足すと0、かけるとマイナス2。"><figcaption>√2と−√2。どちらを先にしても、和と積は変わりません。</figcaption></figure></div><p class="topic-return"><a href="/?view=map">← 歴史マップに戻る</a></p></section>
+<section class="person-section"><h2>もっと知りたい</h2><div class="guide-grid"><a class="guide-row" href="book-galois.html"><span class="guide-icon book" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/assets/icons/guide-icons.svg#book"></use></svg></span><span class="guide-label"><strong>絵本を読む</strong><small>少年が、見つけた決まりを手紙に託すまで</small></span><span class="guide-end" aria-hidden="true">→</span></a>
+<a class="guide-row" href="galois-root-symmetry.html"><span class="guide-icon math" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/assets/icons/guide-icons.svg#math"></use></svg></span><span class="guide-label"><strong>何を見つけたの？</strong><small>三角形を回して、図で確かめる</small></span><span class="guide-end" aria-hidden="true">→</span></a></div></section>
+<section class="person-section"><h2>関連する歴史の話</h2><div class="guide-grid"><a class="guide-row" href="/stories/story-48/"><span class="guide-icon book" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/assets/icons/guide-icons.svg#book"></use></svg></span><span class="guide-label"><strong>アーベルは、5乗をふくむ式の解き方を調べた</strong><small>1824年 ・ すべての5次に通用する根号の公式はない。それでも、どの式なら根号で解けるかはガロアの方法で調べられる。</small></span><span class="guide-end" aria-hidden="true">→</span></a>
+<a class="guide-row" href="/stories/story-50/"><span class="guide-icon book" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/assets/icons/guide-icons.svg#book"></use></svg></span><span class="guide-label"><strong>ワイルズは、別々の数学をつないで難問を解いた</strong><small>1994年に完成・1995年に刊行 ・ ワイルズ論文では、ガロア群の働きを行列で表す「ガロア表現」が使われている。</small></span><span class="guide-end" aria-hidden="true">→</span></a></div></section>
+<details class="guide-fold" id="sources"><summary class="guide-row"><span class="guide-icon source" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="/assets/icons/guide-icons.svg#source"></use></svg></span><span class="guide-label"><strong>出典を見る</strong></span><span class="guide-end" aria-hidden="true"><span class="guide-plus"></span></span></summary><div class="guide-body"><ul><li><a href="https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois">フランス学士院：ガロアの原稿と手紙</a></li><li><a href="https://www.numdam.org/article/ASENS_1896_3_13__197_0.pdf">ポール・デュピュイ『ガロアの生涯』</a></li><li><a href="https://fr.wikisource.org/wiki/%C5%92uvres_math%C3%A9matiques/7">ガロア『根号による方程式の可解条件について』</a></li></ul></div></details>
 </div>
-<details class="guide-fold" id="sources"><summary class="guide-row"><span class="guide-icon source" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icons/guide-icons.svg#source"></use></svg></span><span class="guide-label"><strong>出典</strong><small>原稿・手紙と伝記</small></span><span class="guide-end" aria-hidden="true"><span class="guide-plus"></span></span></summary><div class="guide-body"><ul><li><a href="https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois">フランス学士院：ガロアの原稿と手紙</a></li><li><a href="https://www.numdam.org/article/ASENS_1896_3_13__197_0.pdf">ポール・デュピュイ『ガロアの生涯』</a></li></ul></div></details>
+<!-- person-unified:end -->
 <footer class="history-network">
   <div class="hn-brand"><img src="/assets/images/brand/nazejinrui-avatar.jpg" width="42" height="42" alt=""><div class="hn-brand-name"><strong>なぜ人類</strong><small>人類の歴史マップ</small></div><p class="hn-tagline">昔と今をつなぐ、小さな歴史図鑑。</p></div>
   <nav id="sister-site" aria-labelledby="sister-site-title">
     <h2 id="sister-site-title">姉妹サイト</h2>
     <div class="hn-links">
-      <a class="hn-card" href="https://nazesoccer.github.io/"><span><strong>なぜサッカー</strong><small>名勝負の「なぜ？」を、動く戦術図で。</small></span><span class="hn-arrow" aria-hidden="true">↗</span></a>
       <a class="hn-card" href="https://free.itzukan.com/materials/"><span><strong>IT図鑑</strong><small>ITのしくみを、図解と無料教材で。</small></span><span class="hn-arrow" aria-hidden="true">↗</span></a>
     </div>
   </nav>

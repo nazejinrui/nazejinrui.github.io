@@ -1,0 +1,30 @@
+/* Shared reader for illustrated, numbered picture-book pages. */
+body{margin:0;background:#f6f2eb;color:#202c37;font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif}
+.pdf-book{box-sizing:border-box;max-width:760px;margin:0 auto;padding:clamp(12px,4vw,28px) clamp(8px,3.5vw,24px) 42px}
+.pdf-book.is-reader{max-width:760px}
+.pdf-book .book-reader-ui{top:49px;z-index:5}
+@media(max-width:740px){.pdf-book .book-reader-ui{top:97px}}
+.pdf-book .book-reader-ui{background:#fff8ef;box-shadow:0 2px 6px #2c21120c}
+.pdf-book h1{font-size:clamp(1.45rem,4.8vw,2.45rem);line-height:1.35;margin:.5rem 0 .45rem;text-wrap:balance}
+.pdf-book .ns-crumb{margin:0 0 .7rem;font-size:.87rem;color:#174f9b}
+.pdf-book .ns-crumb a{color:#174f9b;text-underline-offset:.16em}
+.pdf-book .ns-tag{display:inline-block;border-radius:999px;padding:.3rem .7rem;background:#e7f4eb;color:#285e3c;font-size:.85rem;font-weight:750}
+.pdf-book .ns-tag.paid{background:#e7effa;color:#17457d}
+.pdf-book .ns-intro{margin:0 0 .8rem;color:#405061;line-height:1.65}
+.pdf-book .ns-page{box-sizing:border-box;margin:0;background:#fff;border:1px solid #e2ded5;border-radius:13px;padding:clamp(5px,1.6vw,14px)}
+.pdf-book.is-reader .ns-page img,.pdf-book .ns-page img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:6px;background:#f8f4ed}
+.pdf-book .ns-end{background:#fff;border:1px solid #ded6cb;border-radius:14px;text-align:center;padding:clamp(18px,4vw,32px);line-height:1.65}
+.pdf-book .ns-end h2{margin:.25rem 0 .75rem;font-size:1.4rem}.pdf-book .ns-end p{margin:.5rem 0}
+.pdf-book .ns-buy,.pdf-book .book-next-link{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:.4rem 1rem;background:#174f9b;border:1px solid #174f9b;color:white;font-weight:750;border-radius:10px;text-decoration:none;box-sizing:border-box}
+.pdf-book .ns-buy:focus-visible,.pdf-book .book-next-link:focus-visible{outline:3px solid #0756ba;outline-offset:3px}
+.pdf-book .ns-end details{margin:1rem auto 0;text-align:left;max-width:32rem}
+.pdf-book .ns-end details summary{cursor:pointer;color:#315168;font-size:.9rem}
+.pdf-book .ns-end details ul{padding-inline-start:1.3rem}
+.pdf-book .ns-end details a{color:#174f9b;overflow-wrap:anywhere}
+.pdf-book .paid-end{background:#e9f1fb;border-color:#bdcee4}
+.pdf-book .ns-peek{position:relative;isolation:isolate;overflow:hidden;height:clamp(250px,65vw,350px);border-radius:12px;margin:.8rem 0;background:linear-gradient(140deg,#efe8dc,#e1eaf3);border:1px solid #c7d4e3}
+.pdf-book .ns-paper{position:absolute;inset-block:10px;left:50%;transform:translateX(-50%);aspect-ratio:78/111;background:#fff;border-radius:5px;overflow:hidden;box-shadow:0 5px 17px #122b4829}
+.pdf-book .ns-paper img{display:block;width:100%;height:100%;object-fit:contain;filter:blur(1.7px);opacity:.88}
+.pdf-book .ns-locked{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);white-space:nowrap;color:white;background:#172d47;padding:.4rem .85rem;border-radius:99px;font-weight:750}
+.pdf-book .ns-login{font-size:.85rem;color:#3e5268}
+.related-books-all{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:.85rem 0 0;width:100%;box-sizing:border-box;border:1px solid #bbcee3;border-radius:10px;background:#f1f6fc;color:#174f9b;text-decoration:none;font-weight:700}

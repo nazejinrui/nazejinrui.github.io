@@ -149,8 +149,9 @@ function buildGraph(graphStories){
     }
   }
   const axis=svg("g",{"aria-hidden":"true"}), edges=svg("g",{"aria-hidden":"true"}), nodes=svg("g");
+  const labelHits=svg("g",{"aria-hidden":"true"});
   const headings=svg("g",{"aria-label":"年代を選んで拡大"});
-  g.append(axis,edges,nodes,headings);
+  g.append(axis,edges,nodes,labelHits,headings);
   for(const [i,b] of bands.entries()){
     b.background=svg("rect",{fill:i%2?"#f7f9fa":"#fff"});
     b.sep=svg("line",{class:"era-separator"});b.text=svg("text",{class:"era-title","text-anchor":"middle",y:22});
@@ -180,9 +181,17 @@ function buildGraph(graphStories){
     const t=svg("text",{class:"node-label",x:11,y:4,"aria-hidden":"true"});t.textContent=n.title;
     const leader=svg("path",{fill:"none",stroke:"#907d6b","stroke-width":1,"pointer-events":"none","aria-hidden":"true"});
     node.style.setProperty("--tone",color(n));node.append(title,leader,halo,dot,t,hit);
-    node.addEventListener("click",ev=>{if(!suppressClick)openStory(n.id);ev.stopPropagation()});
+    // An actual transparent rectangle makes the full displayed title (even
+    // the space between glyphs) a touch target in Safari and Chrome.
+    const labelHit=svg("rect",{class:"node-label-hit","data-label-node":n.id,fill:"transparent",visibility:"hidden","pointer-events":"none","aria-hidden":"true",rx:3});
+    labelHit.addEventListener("click",ev=>{if(!suppressClick)openStory(n.id);ev.stopPropagation()});
+    labelHits.append(labelHit);
+    node.addEventListener("click",ev=>{
+      if(!suppressClick)openStory(w<660?nearestDot(ev,n.id):n.id);
+      ev.stopPropagation();
+    });
     node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openStory(n.id)}});
-    nodes.append(node);return {n,node,hit,halo,dot,t,leader};
+    nodes.append(node);return {n,node,hit,halo,dot,t,leader,labelHit};
   });
   art=points;
 }
@@ -204,6 +213,21 @@ function fitStoryLabel(title, width){
 }
 const sx=x=>w*(.5+(x-view.x)*view.k);
 const sy=y=>h*(.5+(y-view.y)*view.ky);
+// On a dense mobile map the larger hit circles may overlap. Resolve by the
+// closest visible marker rather than SVG painter order, so a tap at a dot
+// always selects the intended story.
+function nearestDot(event,fallback){
+  const box=g.getBoundingClientRect();
+  if(!box.width||!box.height)return fallback;
+  const x=(event.clientX-box.left)*w/box.width, y=(event.clientY-box.top)*h/box.height;
+  let nearest=fallback,best=16*16;
+  for(const p of art){
+    if(p.node.classList.contains("offscreen")||p.node.classList.contains("era-excluded"))continue;
+    const dist=(sx(p.n.x)-x)**2+(sy(p.n.y)-y)**2;
+    if(dist<best){best=dist;nearest=p.n.id}
+  }
+  return nearest;
+}
 function fitHeading(node,label,x,width,base){
   const chars=[...label].reduce((sum,c)=>sum+(/[\x20-\x7e]/.test(c)?.58:1),0);
   const visible=Boolean(label)&&width>=23;
@@ -274,8 +298,9 @@ function draw(){
     node.setAttribute("transform","translate("+x+" "+y+")");
     node.setAttribute("class",["node",selected?"selected":active&&!direct?"dim":"",!selected&&!direct&&!matches(n)?"filtered":"",visible?"":"offscreen",excluded?"era-excluded":""].join(" "));
     node.setAttribute("aria-pressed",String(selected));node.setAttribute("tabindex",visible&&!excluded?"0":"-1");
-    dot.setAttribute("r",selected?"7.5":mobile?"4.4":"5.7");hit.setAttribute("r",mobile?"12":"15");
+    dot.setAttribute("r",selected?"7.5":mobile?"4.4":"5.7");hit.setAttribute("r",mobile?"16":"15");
     t.classList.add("omit");p.leader.setAttribute("d","");
+    p.labelHit.setAttribute("visibility","hidden");p.labelHit.setAttribute("pointer-events","none");
     if(!visible||excluded)continue;
     visiblePoints.push({x,y,r: selected?10:8});
     if(selected||matches(n)||direct){
@@ -320,7 +345,14 @@ function draw(){
       if(offset)p.leader.setAttribute("d","M"+(direction*4)+" 0 L"+(direction*10)+" "+offset);
       p.t.setAttribute("text-anchor",useLeft?"end":"start");
       p.t.classList.remove("omit");
-      used.push({l:useLeft?end-width:start,r:useLeft?end:start+width,u:top,b:bottom});
+      const rect={l:useLeft?end-width:start,r:useLeft?end:start+width,u:top,b:bottom};
+      used.push(rect);
+      p.labelHit.setAttribute("x",rect.l);
+      p.labelHit.setAttribute("y",rect.u);
+      p.labelHit.setAttribute("width",rect.r-rect.l);
+      p.labelHit.setAttribute("height",rect.b-rect.u);
+      p.labelHit.setAttribute("visibility","visible");
+      p.labelHit.setAttribute("pointer-events","all");
       break;
     }
   }
