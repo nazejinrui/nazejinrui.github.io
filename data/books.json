@@ -1170,5 +1170,17 @@
       "https://discovery.ucl.ac.uk/id/eprint/1468795/4/The_Petrie_Museum_of_Egyptian_Archaeology.pdf#page=22",
       "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/archaic.egypt.kings.html"
     ]
+  },
+  {
+    "id": "narmer-king",
+    "title": "ナルメルと、神になった王のなぞ",
+    "category": "person",
+    "access": "paid",
+    "price": 300,
+    "nPages": 13,
+    "image": "books/narmer-king-sample/page-1.webp",
+    "description": "古代エジプトの石の板に刻まれた絵から、王が権力を広げ、神と結びついた王権で国をまとめた過程をひもとく歴史絵本。",
+    "reader": "legacy",
+    "personSlug": "narmer"
   }
 ]
