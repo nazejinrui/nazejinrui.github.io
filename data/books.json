@@ -1257,5 +1257,420 @@
     "description": "エンドウの種の色から、親の特徴が子へ伝わる遺伝のしくみを学ぶ物語。",
     "reader": "legacy",
     "personSlug": "mendel"
+  },
+  {
+    "id": "galileo",
+    "title": "ガリレオと、木星の4つの月",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/galileo/page-1.webp",
+    "description": "望遠鏡で木星のそばの光を何晩も観察し、4つの月を見つけたガリレオの物語。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ガリレオが夜のパドバで望遠鏡を構える表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1月7日に木星のそばに三つの光を発見"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "翌晩の三つの光はすべて木星の同じ側"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "観察記録の比較で光の並び方を調べる"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "雲に覆われ観察できなかった夜"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1月10日に反対側に並んだ二つの光"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1月13日に四つの光を確認"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "四つの光が木星の周りを回る模式図"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "点の並びを変えて月が見える位置を考える"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "木星の四つの月、イオ・エウロパ・ガニメデ・カリストと命名の歴史"
+      }
+    ],
+    "sources": [
+      "https://library.si.edu/digital-library/book/sidereusnuncius00gali",
+      "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50431",
+      "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/exploration/"
+    ],
+    "personSlug": "galileo",
+    "afterwordLink": {
+      "href": "/books.html#mythology-books",
+      "label": "ギリシャ神話の絵本（準備中）"
+    }
+  },
+  {
+    "id": "makino",
+    "title": "牧野富太郎と、黄色い花のひみつ",
+    "category": "person",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/makino/page-1.webp",
+    "description": "同じ黄色に見えるカタバミとタンポポを見比べ、花と葉で植物の違いを発見する。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "黄色い花が咲く野原の表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "カタバミとタンポポが並んだ野原"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "花びら五枚のカタバミと小花が集まるタンポポの比較"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "三つのハート形のカタバミの葉とタンポポの葉"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "花と葉を合わせた比較図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "葉を観察して記録する牧野富太郎"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "植物の絵と説明を並べる図鑑"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "野原の花を描いた観察ノート"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "タンポポの頭状花序と植物を見分ける手がかり"
+      }
+    ],
+    "sources": [
+      "https://www.makino.or.jp/fixed/?page_key=dr_makino-book",
+      "https://plants.ces.ncsu.edu/plants/oxalis-corniculata/",
+      "https://www.pharm.or.jp/flowers/post_38.html"
+    ]
+  },
+  {
+    "id": "ino-tadataka",
+    "title": "伊能忠敬と、歩いてつくった地図",
+    "category": "person",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/ino-tadataka/page-1.webp",
+    "description": "海岸線の長さと向きを測り、記録した点をつないで地図を作る伊能忠敬の物語。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "海岸を歩いて測る伊能忠敬の表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "海岸線の曲がりと点を示す模式図"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "星と地図を学ぶ伊能忠敬"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "海のそばで測量をする人々"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "長さ・向き・星の高さを測る図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "測った点を順番につないで地図を作る図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "伊能図の実物図版"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "地図をみんなで完成させた歴史の振り返り"
+      }
+    ],
+    "sources": [
+      "https://service.gsi.go.jp/kochizu/app/about/inoutaizu_saisyokuzu",
+      "https://www.gsi.go.jp/KIDS/MEMORI/inou.htm"
+    ]
+  },
+  {
+    "id": "fabre",
+    "title": "ファーブルと、土の中の宝物",
+    "category": "person",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/fabre/page-1.webp",
+    "description": "フンコロガシの洋なし形の巣を観察し、幼虫の食べ物と卵の部屋のひみつを探る。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1310,
+        "alt": "野原で虫を観察するファーブル"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1310,
+        "alt": "黒い虫がふんの玉を後ろ向きに運ぶ図"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1310,
+        "alt": "土の中の洋なし形の巣"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1310,
+        "alt": "巣と母虫がいる野原の土の中の模式図"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1310,
+        "alt": "土を入れたガラス瓶で巣づくりを観察"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1310,
+        "alt": "洋なし形の巣の卵の部屋・食べ物・硬い外側の断面図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1310,
+        "alt": "虫の観察を昆虫記にまとめるファーブル"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1310,
+        "alt": "野原で小さな虫の姿を記録する子ども"
+      }
+    ],
+    "sources": [
+      "https://www.gutenberg.org/cache/epub/67000/pg67000-images.html"
+    ]
+  },
+  {
+    "id": "soap-bubble",
+    "title": "シャボン玉の色は、どこから来る？",
+    "category": "science",
+    "access": "free",
+    "nPages": 7,
+    "image": "books/soap-bubble/page-1.webp",
+    "description": "色を混ぜていないシャボン玉が光る理由を、膜の厚さと光の干渉から考えよう。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1345,
+        "alt": "虹色のシャボン玉の表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1345,
+        "alt": "透明な液から色のあるシャボン玉が生まれる"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1345,
+        "alt": "黒い紙を後ろに置いた薄い膜の色"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1345,
+        "alt": "膜の色のしまが時間とともに移動する"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1345,
+        "alt": "膜の表と裏で反射する二本の光の道"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1345,
+        "alt": "薄い膜と厚い膜で色が変わる比較図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1345,
+        "alt": "夕方の光に色づくシャボン玉"
+      }
+    ],
+    "sources": [
+      "https://www.exploratorium.edu/snacks/bubble-tray"
+    ]
+  },
+  {
+    "id": "imhotep",
+    "title": "イムホテプと、はじめてのピラミッド",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/imhotep/page-1.webp",
+    "description": "平らな墓から階段ピラミッドへ。古代エジプトの建築の工夫を石と重心の図で学ぶ。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "古代エジプトの建築家イムホテプの表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "低く平らな墓マスタバ"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "日干しレンガと切り出した石の比較"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "石の建築を計画するイムホテプ"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "低いマスタバから階段形へ発展する図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "底の広さと重心を比べる積み木の図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "約60メートル・6段の階段ピラミッド"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "人々が完成した階段ピラミッドを見上げる"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "階段ピラミッドからのちのピラミッドへの発展"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "古代のピラミッドの形が現代まで残る図"
+      }
+    ],
+    "sources": [
+      "https://egymonuments.gov.eg/monuments/the-step-pyramid-complex-of-djoser/",
+      "https://www.metmuseum.org/art/collection/search/570689",
+      "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Egyptian_Art_in_the_Age_of_the_Pyramids.pdf#page=40"
+    ]
   }
 ]
