@@ -62,3 +62,10 @@
 
 ## Cloudflare Web Analytics（公開閲覧の集計）
 Cloudflare Web Analytics と既存の同意式 GA4 は別々に集計します。両者の数値は足し合わせません。共通フッターが自サイトの計測コードを参照します。計測コードは本番ホストの公開トップ・歴史マップ・人物・記事などの通常の閲覧に限り、Cloudflare の非プロキシ用公式ビーコンを読み込みます（DNS 変更なし）。絵本・購入・プレビュー、未知の URL パラメーター、外部の詳細参照 URL、拒否済み、Do Not Track・Global Privacy Control のときは読み込みません。Cookie は使用しません。Cloudflare による URL の query/hash 除去と1ページロードにつきPV1件は、公式ビーコンを差し替えず送信だけを遮断して検証します。
+
+
+## 人物ページの共通本文
+
+`data/person-profiles.json` に人物ごとの短い概要、本人の主な話ID、記事と重複しない補足本文、図解・学習問題、関連話ID、追加出典を管理します。記事本文・図解・出典・動画は `data/data.json` の同じ話IDを参照します。別の話は関連話へ分け、同じ話への「歴史マップに戻る」は補助的なテキストリンクに統一します。個別記事URLや検索用メタ情報は維持します。
+
+人物ページ本文を更新するときは `node scripts/render-person-topics.mjs` を実行して生成済み123ページを更新します。直接HTMLの共通本文を編集せず、生成元を更新してください。`node scripts/render-person-topics.mjs --check` をCIで検査します。

@@ -1023,6 +1023,218 @@
     ]
   },
   {
+    "id": "moon-phases",
+    "title": "月は、だれの影で細くなる？",
+    "category": "science",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/moon-phases/page-1.webp",
+    "description": "ミオとレンがボールとライトを使って月の満ち欠けを実験し、満月と月食の違いまで図解します。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "ミオとレンが夕暮れに細い月を見上げる表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "窓から細く見える月を指すミオ"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "細く見える月と半分に見える月の比較図"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "レンが球を持ちミオがライトを当てる実験"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "同じ球を二つの方向から見たときの明るい部分の比較図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "上から見た太陽・地球・月の位置と三つの月の位置"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "地球から見た三日月・半月・満月の比較図"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "ミオとレンが丸く見える月を観察しノートに描く"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 780,
+        "height": 1062,
+        "alt": "横から見た通常の満月と月食の太陽・地球・月の位置の比較図"
+      }
+    ],
+    "sources": [
+      "https://science.nasa.gov/moon/moon-phases/",
+      "https://science.nasa.gov/moon/eclipses/"
+    ]
+  },
+  {
+    "id": "narmer",
+    "title": "ナルメルと、2つの王冠のなぞ",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/narmer/page-1.webp",
+    "description": "ナイル川と二つの王冠、石の板に残るしるしから、古代エジプトが一つの国になったころの歴史をたどろう。",
+    "reader": "pdf",
+    "personSlug": "narmer",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "白い王冠をかぶるナルメルとナイルの表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ナイル川のそばの暮らし"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ナイル川の流れと上・下エジプト"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "石の板で色の粉をすった古代の人々"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "白い王冠をかぶった王"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "赤い王冠をかぶった王"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "白い王冠と赤い王冠の形と色"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "長い首をからめた二頭の動物"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ナマズとのみで表された王の名前"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "ナルメルのパレットの両面"
+      }
+    ],
+    "sources": [
+      "https://egymonuments.gov.eg/en/collections/narmer-palette-1",
+      "https://egymonuments.gov.eg/en/historical-periods/early-dynastic-period",
+      "https://discovery.ucl.ac.uk/id/eprint/1468795/4/The_Petrie_Museum_of_Egyptian_Archaeology.pdf#page=22",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/archaic.egypt.kings.html"
+    ]
+  },
+  {
+    "id": "rachel-carson",
+    "title": "レイチェル・カーソンと、海が置いていった小さな窓",
+    "category": "person",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/rachel-carson/page-1.webp",
+    "description": "波が引いた岩のくぼみに残る小さな海。カーソンの観察を手がかりに、潮だまりと生き物のすみかを見つけよう。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "岩の潮だまりにカーソンの姿が映る表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "波が打ち寄せる岩場と白い目印"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "潮が引いた同じ岩場に残る潮だまり"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "水面の下の貝とカニの位置を示す断面図"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "同じ岩の水の中と外を比べる潮だまりの断面図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "満潮と干潮の水面の高さを同じ岩の形で比べる図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "海辺を観察したことを本にまとめるカーソン"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "白い岩の目印を手がかりに水位の違いを振り返る図"
+      }
+    ],
+    "sources": [
+      "https://www.fws.gov/refuge/rachel-carson/about-us"
+    ]
+  },
+  {
     "id": "pasteur",
     "title": "パスツールと、空気の中の小さな命",
     "category": "person",

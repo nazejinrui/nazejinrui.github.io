@@ -1,0 +1,4722 @@
+{
+  "abel": {
+    "overview": "ノルウェーの数学者です。",
+    "topics": [
+      {
+        "id": 48,
+        "bodyHTML": [
+          "<p>2次方程式には、数字を入れると答えが求まる公式がある。アーベルは、5次方程式には、足し算・引き算・かけ算・割り算と根号だけで、どんな式にも通用する公式はないと示した。</p>",
+          "<p>「すべてに使える公式がない」は、「どの式も解けない」という意味ではない。たとえば x⁵＝32 なら、2を5回かけると32になるから、x＝2は答えの一つだよ。</p>",
+          "<p>根号（こんごう）は、平方根などを書くときの√のような記号だよ。</p>"
+        ],
+        "summaryOmit": [
+          "2次方程式（ほうていしき。",
+          "ある数を入れると左右が等しくなる式）には、係数（けいすう。",
+          "式で文字にかける数）を入れると答えが出る解の公式がある。",
+          "アーベルは、5次方程式のすべてに通用する、四則演算（しそくえんざん。",
+          "足す・引く・かける・割るの四つの計算）と根号（こんごう。",
+          "平方根などを書くときの√のような記号）だけの解の公式はないと証明した。",
+          "個別の5次方程式が解けない、という意味ではない。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 49,
+        "title": "ガロアと解の入れ替え",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.nb.no/items/3b1b8dc617f27b91783271a0da5e0f30",
+        "label": "アーベルの1824年論文（ノルウェー国立図書館所蔵）"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>x⁵＝1 に、x＝1 を入れると成り立つ？</p><details class=\"guide-answer\"><summary>こたえを見る</summary><p>成り立つよ。1を何回かけても1。5次方程式でも、答えがすぐ分かるものはある。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "al-khwarizmi": {
+    "overview": "9世紀のバグダードで活動した学者です。",
+    "topics": [
+      {
+        "id": 55,
+        "bodyHTML": [
+          "<p>9世紀にバグダードで活動した学者。数や土地の広さを求める問題を、決まった手順で解く方法を本にまとめた。その本の題名にある「アル・ジャブル」が、英語の algebra（代数学）のもとになった。</p>",
+          "<p>長さがわからない辺をもつ図に、小さな正方形を足して大きな正方形をつくる。文章で書かれた問題が、図形を組み立てる問題に変わる。</p>",
+          "<figure class=\"person-figure\"><svg aria-label=\"左上に元の正方形。右と下に幅5の長方形を置き、右下に5かける5の角を足す。\" role=\"img\" viewbox=\"0 0 380 164\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#faf0e2\" height=\"164\" rx=\"12\" width=\"380\"></rect><g stroke=\"#694834\" stroke-width=\"1.5\"><path d=\"M24 21h42v42H24z\" fill=\"#a9b899\"></path><path d=\"M66 21h70v42H66zm-42 42h42v70H24z\" fill=\"#dbb891\"></path><path d=\"M66 63h70v70H66z\" fill=\"#fae8d1\" stroke-dasharray=\"4 4\"></path><path d=\"M238 21h42v42h-42z\" fill=\"#a9b899\"></path><path d=\"M280 21h70v42h-70zm-42 42h42v70h-42z\" fill=\"#dbb891\"></path><path d=\"M280 63h70v70h-70z\" fill=\"#bd7254\"></path></g><g fill=\"#56352c\" font-size=\"14\" text-anchor=\"middle\"><text x=\"176\" y=\"46\">＋25</text><text font-size=\"23\" x=\"186\" y=\"86\">→</text><text x=\"80\" y=\"153\">面積39</text><text x=\"295\" y=\"153\">面積64</text></g><text fill=\"#fff9ed\" font-size=\"16\" text-anchor=\"middle\" x=\"314\" y=\"103\">5×5</text></svg><figcaption>面積は39＋25＝64。1辺は8なので、もとの1辺は8−5＝3。</figcaption></figure>"
+        ],
+        "summaryOmit": [
+          "1辺がわからない正方形に、細長い長方形をつけたら面積が39。",
+          "元の正方形の1辺は？",
+          "フワーリズミーは残った角に25の面積を足し、面積64の大きな正方形にして考えた。",
+          "1辺が8とわかれば、足した幅5を引いて答えは3。",
+          "図は解き方を現代向けに描き直したもの。"
+        ]
+      },
+      {
+        "id": 2,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/QZ2355m11o0",
+        "title": "フワーリズミーと代数学のはじまり",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      },
+      {
+        "href": "https://www.youtube.com/shorts/GXD0xtM1444",
+        "title": "フワーリズミーと方程式の移項",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      },
+      {
+        "href": "https://www.youtube.com/shorts/IWs62vV9C10",
+        "title": "フワーリズミーの名前とアルゴリズム",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://en.wikisource.org/wiki/Page:The_Algebra_of_Mohammed_Ben_Musa_(1831).djvu/29",
+        "label": "『アル・ジャブル』Rosen 英訳・図で示した解き方"
+      },
+      {
+        "url": "https://www.cambridge.org/core/books/algebra-of-mohammed-ben-musa/1AE0120BAC9F69EA1A089A60C261AC02",
+        "label": "Rosen 英訳（ケンブリッジ大学出版局）"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>大きな正方形は1辺が8。となりの幅5を引くと、元の正方形の1辺はいくつ？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>3。元の問題に戻しても、3×3＋10×3＝39になる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "al-tusi": {
+    "overview": "ペルシアの数学者・天文学者です。",
+    "topics": [
+      {
+        "id": 77,
+        "bodyHTML": [
+          "<p>トゥースィーは、ユークリッドが図形の考え方をまとめた『原論』を、アラビア語で編み直しました。その本は写本として残り、数学の知識が別の言葉で読み継がれたことを伝えています。</p>"
+        ],
+        "summaryOmit": [
+          "ユークリッドが図形などの証明を順にまとめた本）』は、別の言葉でも読まれるようになった。",
+          "現存する写本には、アラビア語の文章と図形が並ぶ。",
+          "翻訳や書き写しを重ねながら、考え方が別の時代へ伝わった例だ。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://qdl.qa/en/archive/81055/vdc_100066866505.0x000003",
+        "label": "カタール・デジタル図書館：『原論』アラビア語版"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "alexander-bell": {
+    "overview": "音や通信を研究した発明家です。",
+    "topics": [
+      {
+        "id": 84,
+        "title": "電話：遠くの人の声が聞こえた",
+        "bodyHTML": [
+          "<p>電信は文字を合図に変える通信ですが、電話は声のふるえを電気の変化にし、受け取った側でもう一度音にします。1876年3月10日の実験で、ベルの声が別室のワトソンに届きました。</p>",
+          "<p>電話の開発にはベルのほかにもいろいろな人が関わりました。</p>"
+        ],
+        "summaryOmit": [
+          "電信（でんしん。",
+          "文字を電気の合図に変えて送る通信）が送るのは、文字に読み替える合図。",
+          "電話は声のふるえを電気の変化にし、受け取った側でもう一度、音にする。",
+          "1876年3月10日、ベルが実験装置に話しかけると、別の部屋にいたワトソンに声が届いた。",
+          "電話の開発には、ベル以外にもいろいろな人が関わった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/V4D1LDxvs2I",
+        "title": "ベルの電話で遠くまで声が届いた日",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone",
+        "label": "米国議会図書館：電話の開発に関わった人々"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "alexander-the-great": {
+    "overview": "古代マケドニアの王です。",
+    "topics": [
+      {
+        "id": 173,
+        "bodyHTML": [
+          "<p>古代のマケドニアの王です。紀元前331年ごろ、エジプトの地中海沿岸に、自分の名をつけた都市アレクサンドリアの建設を始めました。</p>",
+          "<p>大王が亡くなった後、エジプトではプトレマイオスの一族が国を治めました。その時代にアレクサンドリアは都になり、船が行き交う港や学問の中心地として発展しました。</p>"
+        ],
+        "summaryOmit": [
+          "アレクサンドロスはエジプトの地中海沿岸に、自分の名をつけた都市アレクサンドリアを築いた。",
+          "彼の死後、プトレマイオス朝の都となり、船が行き交う港や学問の中心地として発展した。",
+          "町が発展した時期には、建設を始めたときとは違う王たちが治めていた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/dpo2lV34cew",
+        "title": "アレクサンドロスが築いた都市",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://egymonuments.gov.eg/en/archaeological-sites/alexandria",
+        "label": "エジプト観光考古省「アレクサンドリア」"
+      },
+      {
+        "url": "https://antiquities.bibalex.org/Collection/Index.aspx?collection=40&lang=en",
+        "label": "アレクサンドリア図書館の博物館「ギリシャ・ローマ時代」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "alfred-nobel": {
+    "overview": "スウェーデンの発明家・実業家です。",
+    "topics": [
+      {
+        "id": 108,
+        "bodyHTML": [
+          "<p>ノーベルは1895年、研究や事業で得た財産の大部分を、人類に役立つ仕事をした人への賞に回すよう遺言に書きました。その遺言をもとに賞のしくみが作られ、1901年に初めて授賞されました。</p>"
+        ],
+        "summaryOmit": [
+          "働いて得たお金を、自分が死んだ後は何に使ってほしい？",
+          "1895年、発明家で実業家のノーベルは、財産の大部分を、人類に役立つ仕事をした人に贈る賞に使うと遺言（ゆいごん。",
+          "死んだ後にどうしてほしいかを伝える言葉や文書）に書いた。",
+          "本人の死後、その遺言をもとにしくみが作られ、1901年に最初の授賞が行われた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/watch?v=ywz-qYp_yR8",
+        "title": "なぜ人類：ノーベルの遺言と賞の誕生",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-will/",
+        "label": "ノーベル賞公式：ノーベルの遺言"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/1901/summary/",
+        "label": "ノーベル賞公式：最初の物理学賞（1901年）"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "alfred-vail": {
+    "overview": "アメリカの電信技術者です。",
+    "topics": [
+      {
+        "id": 82,
+        "bodyHTML": [
+          "<p>ヴェイルはモールスと電信の装置を開発し、1844年の公開実演ではボルティモア側を担当しました。電線を通じて、短い合図と長い合図の組み合わせで文字を送りました。</p>"
+        ],
+        "summaryOmit": [
+          "手紙そのものを運ばなくても、文字を短い合図と長い合図の組み合わせにすれば、電線で送れる。",
+          "残された紙テープには、モールスが書いた彼女の名前も見える。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/w2uS4I0QCcE",
+        "title": "モールスが進めた電信の実用化",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/collection-highlights/invention-of-the-telegraph/",
+        "label": "米国議会図書館：信号の成り立ち"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "alpoge": {
+    "overview": "数学の証明を研究している数学者です。",
+    "topics": [
+      {
+        "id": 37,
+        "bodyHTML": [
+          "<p>アルポゲは、生成AIと取り組んだリーマン予想について、証明ができたと発表し、その内容をプログラムとして公開しました。プログラムによる検証と、数学の賞の認定は別の手続きです。</p>"
+        ],
+        "summaryOmit": [
+          "数学者レヴェント・アルポゲは、AIのClaudeと取り組んだリーマン予想の証明を発表した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://alpo.ge/remark.pdf",
+        "label": "アルポゲ本人の発表"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "annie-ellsworth": {
+    "overview": "アメリカの初期の電信の歴史に登場する人物です。",
+    "topics": [
+      {
+        "id": 82,
+        "bodyHTML": [
+          "<p>アニーは、1844年の公開電信でワシントンからボルティモアへ送る一節を選びました。実演で使われた電信の記録には、彼女の名前が残っています。</p>"
+        ],
+        "summaryOmit": [
+          "1844年、モールスやヴェイルたちの電信の仕組み（でんしん。",
+          "届いた合図を読み解くと、また文字になる。",
+          "1844年の公開実演で送る言葉を選んだのは、アニー・エルズワース。",
+          "残された紙テープには、モールスが書いた彼女の名前も見える。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.senate.gov/about/resources/pdf/telegraph-message-1844-loc.pdf#page=1",
+        "label": "実物を見る：アニーの名前が残る電信の紙テープ（米国上院）"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "aoki-konyo": {
+    "overview": "江戸時代の学者です。",
+    "topics": [
+      {
+        "id": 372,
+        "bodyHTML": [
+          "<p>江戸の日本橋に生まれました。米などがとれず食べ物が足りなくなったときに備え、さつまいもの育て方や使い方を調べました。『蕃薯考（ばんしょこう）』という本に、その内容をまとめました。</p>",
+          "<p>1735年には、今の千葉市の幕張（まくはり）などで試しにさつまいもを育てました。甘藷（かんしょ）は、さつまいもの別の呼び方です。昆陽は「甘藷先生」とも呼ばれました。</p>"
+        ],
+        "summaryOmit": [
+          "米などがうまく育たない年に、何を食べられるだろう。",
+          "江戸時代の青木昆陽（あおき こんよう）は、さつまいもを食べ物が足りないときの備えにできると考え、育て方や役立て方を調べて本にまとめた。",
+          "本の名は『蕃薯考（ばんしょこう。",
+          "今の千葉市の幕張には、昆陽が育ててみた場所を伝える石碑が残っている。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032726566",
+        "label": "国立国会図書館「甘藷先生の置き土産」書誌"
+      },
+      {
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/p411-017.html",
+        "label": "千葉県「青木昆陽甘薯試作地」"
+      },
+      {
+        "url": "https://www.city.chiba.jp/kyodo/katsudo/kenkyuin3.html",
+        "label": "千葉市立郷土博物館「青木昆陽と千葉のさつまいも」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "appert": {
+    "overview": "フランスで食べ物の保存方法を研究した人物です。",
+    "topics": [
+      {
+        "id": 21,
+        "title": "食べ物をびんに入れ、熱を加えて長持ちさせる",
+        "bodyHTML": [
+          "<p>食べ物を密封したガラス容器に入れ、加熱して保存する方法を開発しました。試した方法を1810年に本で公開しました。</p>"
+        ],
+        "summaryOmit": [
+          "ニコラ・アペールは、食品を密封したガラス容器に入れ、加熱して保存する方法を開発した。",
+          "その方法を1810年に本で公開した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.archives.gov/publications/prologue/2013/fall-winter/tin-cans-and-patents",
+        "label": "米国国立公文書館：瓶詰めと缶詰の歴史"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "archimedes": {
+    "overview": "古代ギリシャの数学者・技術者です。",
+    "topics": [
+      {
+        "id": 64,
+        "bodyHTML": [
+          "<p>アルキメデスは、円の内側と外側に多角形を描き、円周がどのくらいの長さかを両側からしぼった。円周を直径で割った数が、円周率だ。</p>",
+          "<p>辺を増やし、96角形まで計算した。円周率が3＋10/71より大きく、3＋1/7より小さいことを示した。ぴったりの値ではなく、値が入る範囲を求めた。</p>"
+        ],
+        "summaryOmit": [
+          "丸い円の周りを、どうやって測る？",
+          "アルキメデスは円の内側と外側から、多角形で円周をはさんだ。",
+          "辺を増やして96角形まで計算すると、円周率（えんしゅうりつ。",
+          "円のまわりの長さを直径で割った数）がどのくらいの範囲に入るかをしぼれた。"
+        ]
+      },
+      {
+        "id": 78,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [
+      {
+        "id": 60,
+        "title": "分数を足したら、円周率が出た",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/N0ILtp5Y3KU",
+        "title": "アルキメデスの別の話：シラクサ防衛",
+        "description": "YouTubeで動画を見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://geometor.github.io/archimedes/measurement_of_a_circle/index.html",
+        "label": "アルキメデス『円の計測』命題3（Heath訳）"
+      },
+      {
+        "url": "https://www.cambridge.org/core/books/abs/works-of-archimedes/measurement-of-a-circle/90435ADCB58698B9227B79D4FB58D0A4",
+        "label": "ケンブリッジ大学出版局：『円の計測』"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>六角形の辺を増やすと、形は円に近づく？ それとも離れる？</p><figure class=\"person-figure\"><svg aria-label=\"円を内接する六角形と外接する六角形ではさむ\" role=\"img\" viewbox=\"0 0 380 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fbf2e4\" height=\"160\" rx=\"16\" width=\"380\"></rect><g fill=\"#463528\" font-family=\"system-ui, sans-serif\" text-anchor=\"middle\"><polygon fill=\"none\" points=\"176,20 228,50 228,110 176,140 124,110 124,50\" stroke=\"#ad7559\" stroke-width=\"3\"></polygon><circle cx=\"176\" cy=\"80\" fill=\"none\" r=\"52\" stroke=\"#51476f\" stroke-width=\"3\"></circle><polygon fill=\"none\" points=\"176,28 221,54 221,106 176,132 131,106 131,54\" stroke=\"#388174\" stroke-width=\"2\"></polygon><path d=\"M102 48h25m130 61h-39\" stroke=\"#97775e\" stroke-width=\"2\"></path><text font-size=\"14\" x=\"77\" y=\"45\">外側</text><text font-size=\"14\" x=\"280\" y=\"108\">内側</text><text font-size=\"12\" x=\"65\" y=\"142\">図は六角形</text></g></svg><figcaption>円周の長さは、内側の六角形の周りより長く、外側の六角形の周りより短い。アルキメデスは96角形まで計算しました。</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>近づく。同じ円をはさみながら辺を増やすと、内側と外側の多角形の周りの長さも、円周に近づく。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "babbage": {
+    "overview": "イギリスの数学者です。",
+    "topics": [
+      {
+        "id": 70,
+        "bodyHTML": [
+          "<p>手計算を減らす機械を研究し、数表を作る「階差機関」とは別に、操作の指示を変えられる「解析機関」を構想した。計算する場所と数を置く場所を分けたが、機械全体が生前に完成することはなかった。</p>",
+          "<p>操作は穴のあいたカードで指示する設計だった。試作の一部とカードが今も残っている。</p>"
+        ],
+        "summaryOmit": [
+          "同じ機械で、足し算だけでなく、指示を入れ替えて別の計算もできないだろうか。",
+          "チャールズ・バベッジは、数を置く場所と計算する場所を分け、穴のあいたカードで操作を指示する「解析機関」を設計した。",
+          "生前に機械全体は完成しなかったが、試作の一部とカードが残っている。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 71,
+        "title": "エイダが書いた計算の手順",
+        "description": "この機械の手順を書いた人"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/Ue3XSRcgn2M",
+        "title": "バベッジが考えた歯車の計算機",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model-analytical-engine-mill",
+        "label": "英国科学博物館グループ：解析機関の試作部分"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "bede": {
+    "overview": "イングランドで活動した学者・修道士です。",
+    "topics": [
+      {
+        "id": 38,
+        "bodyHTML": [
+          "<p>ベーダは、指の曲げ方を変えて十や百も表す方法を、725年ごろの本に書き残しました。この本から、当時の人が指でどう数を表したかが分かります。</p>"
+        ],
+        "summaryOmit": [
+          "8世紀のベーダが記した方法では、指の曲げ方や当てる場所で十や百も表した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.gla.ac.uk/myglasgow/library/files/special/teach/manuscripts/pragmatic.html",
+        "label": "グラスゴー大学：写本と指の数え方"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "brahmagupta": {
+    "overview": "古代インドの数学者です。",
+    "topics": [
+      {
+        "id": 1,
+        "bodyHTML": [
+          "<p>0を「空いている位」の印としてだけでなく、計算で扱う数として考えた学者です。今の計算と同じところもあれば、0で割る場合など違うところもありました。</p>"
+        ],
+        "summaryOmit": [
+          "インドの数学者たちは「何もない」ことを一つの数として扱い、位取り記数法を完成させた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/D1diYxlvvkw",
+        "title": "インドでゼロが数として使われるまで",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+        "label": "セント・アンドルーズ大学：ブラフマグプタ"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "buzz-aldrin": {
+    "overview": "アポロ11号の宇宙飛行士です。",
+    "topics": [
+      {
+        "id": 123,
+        "bodyHTML": [
+          "<p>着陸のとき、オルドリンは計器を読み上げて<a href=\"person-neil-armstrong.html\">アームストロング</a>を支えました。月面では、月の揺れを調べる地震計などを置き、岩や砂を集めて地球へ持ち帰りました。</p>"
+        ],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.instagram.com/reel/Df5FYERjDjY/",
+        "title": "なぜ人類：月面着陸の直前に、コンピューターが警報",
+        "description": "Instagramでリールを見る",
+        "kind": "instagram",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+        "label": "NASA：アポロ11号のミッション概要"
+      },
+      {
+        "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/astrobios.htm",
+        "label": "NASA：アポロ11号搭乗員の略歴"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "cai-lun": {
+    "overview": "中国の後漢時代の役人です。",
+    "topics": [
+      {
+        "id": 80,
+        "bodyHTML": [
+          "<p><ruby>蔡倫<rt>さいりん</rt></ruby>は、木の皮や古い布、魚をとる網などを使って紙を作り、105年に皇帝に差し出したと『<ruby>後漢書<rt>ごかんじょ</rt></ruby>』に記されています。</p>",
+          "<p>これより古い紙も見つかっています。</p>"
+        ],
+        "summaryOmit": [
+          "中国には紀元前2世紀ごろの紙片が残る。",
+          "105年に製紙法を朝廷（ちょうてい。",
+          "天皇を中心に政治を行うところ）に報告したと伝わる蔡倫（さいりん）より前から、紙はあった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/SscGUDwGV8k",
+        "title": "蔡倫と紙づくりの歴史",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.cabinet.ox.ac.uk/origins-paper",
+        "label": "オックスフォード大学：紙の起源"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "caracalla": {
+    "overview": "ローマ帝国を治めた皇帝です。",
+    "topics": [
+      {
+        "id": 172,
+        "bodyHTML": [
+          "<p>ローマ帝国を治めた皇帝です。212年ごろ、帝国内で奴隷の身分にあたらない人びとの大半に、ローマの市民権（しみんけん。ローマの法律で市民と認められる身分）を与えると知らせました。</p>",
+          "<p>当時の知らせをギリシャ語で書き写したパピルス（草の茎を使った紙のようなもの）が残っています。現存する写しは215年ごろのものです。</p>"
+        ],
+        "summaryOmit": [
+          "212年、皇帝カラカラの布告（ふこく。",
+          "政府などが決まりを広く知らせること）によって、ローマ帝国に暮らす自由身分の人びとの大半がローマ市民になった。",
+          "市民権（しみんけん。",
+          "市民として法律のもとで認められる権利や身分）は、ローマの法律のもとで認められる権利や身分に関わる。",
+          "布告をギリシャ語で記したパピルスの一部が残っている。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/0FkLx_8mzXo",
+        "title": "カラカラ帝とローマの市民権",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.unesco.org/en/memory-world/constitutio-antoniniana",
+        "label": "ユネスコ「カラカラ帝の布告」"
+      },
+      {
+        "url": "https://www.constitutio.de/en/constitutio-antoniniana/introduction",
+        "label": "ギーセン大学図書館のパピルス解説"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "carl-von-linde": {
+    "overview": "ドイツの技術者です。",
+    "topics": [
+      {
+        "id": 116,
+        "bodyHTML": [
+          "<p>ドイツの技術者です。ビールを作る場所を冷やし続けるため、冷却機（れいきゃくき。物や場所を冷やす機械）を設計しました。</p>",
+          "<p>1877年、トリエステの醸造所（じょうぞうじょ。ビールなどを作る場所）で、その機械が使われ始めました。機械で温度を低く保てるようになり、暑い時期にも低い温度でビールを仕込めるようになりました。</p>"
+        ],
+        "summaryOmit": [
+          "酵母などの小さな生き物の働きで、食べ物や飲み物の成分が変わること）させるビールを造るため、醸造所（じょうぞうじょ。",
+          "ビールなどの酒を作る場所）では冷たい地下室や天然の氷を使っていた。",
+          "1877年、トリエステの醸造所で、カール・フォン・リンデが設計した冷却機が動き始めた。",
+          "機械で冷やし続けられるようになり、季節を問わず低い温度で仕込めるようになった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.dhm.de/archiv/ausstellungen/gruenderzeit/biografien/linde_carl.html",
+        "label": "ドイツ歴史博物館「カール・リンデ」"
+      },
+      {
+        "url": "https://hdbg.eu/presseportal/detail/erfolgsgeschichte-fuer-bayerisches-bier-original-linde-kaeltemaschine-zieht-ins-museum-ein/2399",
+        "label": "バイエルン歴史館「リンデの冷却機」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "cerf": {
+    "overview": "コンピューター通信を研究した技術者です。",
+    "topics": [
+      {
+        "id": 97,
+        "bodyHTML": [
+          "<p>違う網にも宛先を示し、データを小さなまとまりにして届くようにしました。現代のインターネットは、その後も多くの人の仕事で形づくられています。</p>"
+        ],
+        "summaryOmit": [
+          "違う種類のネットワークでも、宛先の書き方とデータの運び方がそろえば通信できる。",
+          "離れた研究施設のコンピューターを結んだ初期の通信網）の標準へ。",
+          "データを小さな荷物のように送るネットが、別々の網をつなげる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+        "label": "Internet Society：開発関係者によるインターネット史"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "chinggis-khan": {
+    "overview": "モンゴル帝国を築いた指導者です。",
+    "topics": [
+      {
+        "id": 188,
+        "bodyHTML": [
+          "<p>もとの名はテムジンです。1206年の集会でチンギス・カンと認められました。征服によって支配する地域は広がり、各地の人びとの暮らしに大きな影響が出ました。生まれた年には諸説があり、1162年はよく使われる目安です。</p>"
+        ],
+        "summaryOmit": [
+          "1206年、モンゴル高原の有力者たちが集まり、テムジンをチンギス・カンとして認めた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/BDRzMfAEUwI",
+        "title": "なぜ人類の動画：チンギス・カン",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_IVa%20silk%20road_the%20mongols%20and%20their%20state%20in%20the%20twelfth%20to%20the%20thirteenth%20century.pdf#page=5",
+        "label": "ユネスコ：チンギス・カンとモンゴル国家"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "chiri-yukie": {
+    "overview": "北海道に生まれ、アイヌの物語を伝えた人物です。",
+    "topics": [
+      {
+        "id": 285,
+        "bodyHTML": [
+          "<p>北海道に生まれ、祖母や伯母からアイヌ語の物語を聞いて育ちました。聞き覚えた言葉をローマ字でノートに書き、自分で日本語の訳を付けました。</p>",
+          "<p>神謡（しんよう）は、神や動物などが自分のことを語る形の物語です。幸恵が選んだ神謡13編は、亡くなった翌年の1923年に『アイヌ神謡集』として出版されました。北海道立図書館のサイトでは、実際に書いたノートを見られます。</p>"
+        ],
+        "summaryOmit": [
+          "知里幸恵（ちり ゆきえ）は、祖母や伯母から聞き覚えたアイヌの口承文芸（こうしょうぶんげい。",
+          "声で語りついできた物語や歌など）を、ローマ字でノートに書き留めた。",
+          "そのうち、カムイユーカラと呼ばれる神謡（しんよう。",
+          "『アイヌ神謡集』は幸恵が亡くなった翌年の1923年に刊行された。",
+          "アイヌ語の本文と日本語訳の両方が収められ、語り継がれてきた物語をそれぞれの言葉でたどることができる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www3.library.pref.hokkaido.jp/public0/collection/4",
+        "label": "北海道立図書館所蔵の知里幸恵ノート"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/163758",
+        "label": "文化遺産オンライン「知里幸恵ノート」"
+      },
+      {
+        "url": "https://hokkaido-digital-museum.jp/facility/chiri-yukie-memorial-museum/",
+        "label": "北海道デジタルミュージアム「知里幸恵銀のしずく記念館」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "chladni": {
+    "overview": "音と振動を研究した学者です。",
+    "topics": [
+      {
+        "id": 59,
+        "bodyHTML": [
+          "<p>板のよく動く場所では砂が跳ね、ゆれの小さい線に砂が集まります。この実験は、ジェルマンが板の振動を数式で考えるきっかけの一つになりました。</p>"
+        ],
+        "summaryOmit": [
+          "細かい砂をまいた板をゆらすと、砂はよく動く場所からはじかれ、ゆれの小さいところに集まって模様をつくる。",
+          "ソフィー・ジェルマンはクラドニの実験に触発され、板のゆれを数式で説明しようとした。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1421131",
+        "label": "スミソニアン協会：クラドニの図形"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "confucius": {
+    "overview": "古代中国で人の生き方や学びを考えた思想家です。",
+    "topics": [
+      {
+        "id": 175,
+        "bodyHTML": [
+          "<p>古代中国で、どう学び、どう人と関わるかについて考えた人です。弟子たちとのやり取りには、孔子が何を大切にしたかが表れています。</p>",
+          "<p>孔子が亡くなった後、伝わった言葉や弟子とのやり取りが『論語（ろんご）』という本にまとめられたと考えられています。後の時代には、その言葉を説明する本も作られ、日本でも読み継がれました。</p>"
+        ],
+        "summaryOmit": [
+          "孔子は、人をどう思いやり、どう学ぶかを弟子たちと話し合った。",
+          "そうしたことばや会話は、後の人びとによって『論語（ろんご。",
+          "短い会話が多く、同じ問いでも相手によって答えが違うことがある。",
+          "ことばが本に残ったことで、時代や土地を越えて読まれるようになった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/E_9sYkwbCuw",
+        "title": "孔子のことばと教え",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://dcollections.lib.keio.ac.jp/ja/rongoso/explanation",
+        "label": "慶應義塾大学「論語疏」の解説"
+      },
+      {
+        "url": "https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00007936/explanation/rongo",
+        "label": "京都大学所蔵『論語』の解説"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "copernicus": {
+    "overview": "ポーランドの天文学者です。",
+    "topics": [
+      {
+        "id": 130,
+        "title": "コペルニクス：地球も太陽のまわりを回る",
+        "bodyHTML": [
+          "<p>地上から見ると、太陽や星が空を動くように見えます。コペルニクスは地球が自分で回りながら、ほかの惑星と一緒に太陽のまわりを回ると考えました。</p>",
+          "<p>1543年の『天球の回転について』では、この考えで惑星の動きを説明しました。惑星の通り道は円を組み合わせて表し、後にケプラーが観測記録からだ円で表しました。</p>"
+        ],
+        "summaryOmit": [
+          "空を見上げると、太陽が地球のまわりを動いているように見える。",
+          "コペルニクスは、地球が自分で回りながら、ほかの惑星と同じように太陽のまわりを回ると考えた。",
+          "1543年に刊行された本では、この考えで惑星の動きを説明した。",
+          "コペルニクスが使った軌道は円を組み合わせた形で、のちにケプラーが観測記録を調べて、惑星の軌道をだ円で表した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/DSz3uSFDgLQ",
+        "title": "コペルニクスと地動説",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/item/92516339/",
+        "label": "米国議会図書館所蔵の1543年版"
+      },
+      {
+        "url": "https://ruj.uj.edu.pl/handle/item/292284",
+        "label": "ヤギェウォ大学の自筆原稿に関する解説"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "cyrus-field": {
+    "overview": "アメリカの実業家です。",
+    "topics": [
+      {
+        "id": 83,
+        "bodyHTML": [
+          "<p>1858年のケーブルは短期間で使えなくなりました。失敗を経て、1866年に長く使える大西洋横断電信が実現しました。</p>"
+        ],
+        "summaryOmit": [
+          "フィールドらが計画を進め、1858年、大西洋の海底に敷いたケーブルで電信（でんしん。",
+          "文字を電気の合図に変えて送る通信）が届いたが、ほどなく使えなくなった。",
+          "1866年に長く使える接続が実現して、電気の合図で大西洋の両岸がつながった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/P11saLag7dE",
+        "title": "フィールドたちが敷いた大西洋の海底ケーブル",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.si.edu/newsdesk/releases/smithsonian-commemorates-150th-anniversary-transatlantic-cable",
+        "label": "スミソニアン協会：海底ケーブルの計画"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "darwin": {
+    "overview": "イギリスの博物学者です。",
+    "topics": [
+      {
+        "id": 191,
+        "bodyHTML": [
+          "<p>ビーグル号で旅をし、地域ごとに異なる生き物や化石を観察しました。アルフレッド・ラッセル・ウォレスも自然選択の考えにたどり着き、二人の研究は1858年に同じ会で発表されました。ダーウィンは翌年に『種の起源』を出版しました。</p>"
+        ],
+        "summaryOmit": [
+          "ダーウィンとウォレスの考えは1858年に同じ会で発表され、ダーウィンは翌年に『種の起源』を出版した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/gUIiavNL-JQ",
+        "title": "なぜ人類の動画：チャールズ・ダーウィン",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.linnean.org/the-society/history-of-science/charles-darwin",
+        "label": "リンネ協会：チャールズ・ダーウィン"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "descartes": {
+    "overview": "フランスの哲学者・数学者です。",
+    "topics": [
+      {
+        "id": 32,
+        "bodyHTML": [
+          "<p>1637年の『幾何学』で、デカルトは線の長さを文字で表し、図形や曲線の問題を式で扱った。絵を眺めるだけでなく、式を変えて考えられる。</p>",
+          "<p>図にある「y＝2x」は、式と図を行き来するための現代の例。デカルトがこの座標の形をそのまま使ったという意味ではない。</p>",
+          "<p>分からない数を文字で表して計算する代数学を、図形の問題に使った考え方は、今の座標やグラフにつながっている。</p>"
+        ],
+        "summaryOmit": [
+          "曲線を、図として眺めるだけでなく式で扱えたら？",
+          "デカルトは『幾何学』で図形の問題に代数学（だいすうがく。",
+          "分からない数を文字などに置きかえて計算する数学）を使った。",
+          "いま座標のグラフで式と図を行き来できるのは、その考え方の延長にある。"
+        ]
+      },
+      {
+        "id": 350,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [
+      {
+        "id": 65,
+        "title": "わからない数を、目印で書く",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/Acij4KgsSnI",
+        "title": "デカルトが数字と図形を結びつけた話",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/item/32034972/",
+        "label": "米国議会図書館：1637年版『方法序説』と付録『幾何学』"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/descartes-mathematics/",
+        "label": "スタンフォード哲学百科事典：デカルトの数学"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>y＝2xで、横の数 x が3なら、縦の数 y はいくつ？</p><figure class=\"person-figure\"><svg aria-label=\"座標の図。原点と右1上2、右2上4を結ぶ直線。現代の例は y=2x。\" role=\"img\" viewbox=\"0 0 380 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#faf0e2\" height=\"160\" rx=\"8\" width=\"380\" x=\"0\" y=\"0\"></rect><g stroke=\"#ddc5a6\" stroke-width=\"1\"><path d=\"M50 27v105M50 27h126\"></path><path d=\"M71 27v105M50 48h126\"></path><path d=\"M92 27v105M50 69h126\"></path><path d=\"M113 27v105M50 90h126\"></path><path d=\"M134 27v105M50 111h126\"></path></g><path d=\"M176 132H50V19\" fill=\"none\" stroke=\"#795946\" stroke-width=\"2\"></path><path d=\"M50 132l56-112\" stroke=\"#a75c46\" stroke-width=\"3\"></path><g fill=\"#5b7659\"><circle cx=\"71\" cy=\"90\" r=\"4\"></circle><circle cx=\"92\" cy=\"48\" r=\"4\"></circle></g><text fill=\"#54372b\" font-family=\"system-ui,sans-serif\" font-size=\"18\" text-anchor=\"middle\" x=\"236\" y=\"60\">右に1 → 上に2</text><text fill=\"#54372b\" font-family=\"system-ui,sans-serif\" font-size=\"18\" text-anchor=\"middle\" x=\"236\" y=\"94\">右に2 → 上に4</text><text fill=\"#54372b\" font-family=\"system-ui,sans-serif\" font-size=\"17\" text-anchor=\"middle\" x=\"236\" y=\"132\">式で書くと y＝2x</text></svg><figcaption>場所を2つの数で表すと、点の並びを1つの式で表せる。図は現代の書き方。</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>6。横が3なら縦はその2倍。そうした点をつなぐと、図のような直線になる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "durand": {
+    "overview": "イギリスで保存容器の特許を取得した人物です。",
+    "topics": [
+      {
+        "id": 22,
+        "bodyHTML": [
+          "<p>1810年の特許の容器には、ガラス製だけでなく金属製も含まれました。「保存する容器」と「開ける道具」は別の技術です。</p>",
+          "<p>この特許は、密封した容器で食品を保存する方法についてのものだった。</p>"
+        ],
+        "summaryOmit": [
+          "ピーター・デュランドは、金属缶を含む密封容器で食品を保存する方法の特許を取った。",
+          "食べ物を運ぶ技術が進んでも、専用の開け方がすぐに発明されたわけではなかった。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 18,
+        "title": "缶切りは缶詰より何年あと？",
+        "description": "歴史マップの解説を読む"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.archives.gov/publications/prologue/2013/fall-winter/tin-cans-and-patents",
+        "label": "米国国立公文書館：保存容器の特許"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "earle-dickson": {
+    "overview": "絆創膏の工夫を考えた人物です。",
+    "topics": [
+      {
+        "id": 17,
+        "bodyHTML": [
+          "<p>ディクソンは、妻のジョセフィンが小さなけがをしたとき、すぐ手当てできるように、テープにガーゼを先に貼っておきました。ガーゼとテープを別々に用意しなくてよい、今の絆創膏につながる工夫です。</p>"
+        ],
+        "summaryOmit": [
+          "アール・ディクソンが、料理のたびに小さなけがをする妻ジョセフィンのために考案した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.invent.org/inductees/earle-dickson",
+        "label": "米国発明家殿堂：アール・ディクソン"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "edward-morse": {
+    "overview": "アメリカに生まれた動物学者です。",
+    "topics": [
+      {
+        "id": 338,
+        "bodyHTML": [
+          "<p>アメリカに生まれた動物学者です。1877年に来日し、横浜から東京へ向かう汽車の窓から貝の層に気づきました。人が捨てた貝がらや骨などが積み重なった場所を、貝塚（かいづか）といいます。</p>",
+          "<p>モースは助手や学生と大森貝塚を調べ、縄文時代の土器などを見つけました。1879年に発表した報告書には、見つけた品の形を伝える図が載っています。</p>"
+        ],
+        "summaryOmit": [
+          "1877年、動物学者のエドワード・モースは、横浜から東京へ向かう汽車の窓から貝の層を見つけた。",
+          "後に大森貝塚（かいづか。",
+          "人が捨てた貝がらや骨などが積み重なった場所）と呼ばれる場所で、発掘によって土器などが見つかった。",
+          "発見したものを図と文章で記録し、他の人が調べられる形で残したことも、この発掘の大切な成果だ。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.archives.go.jp/exhibition/digital/rekishihouko/h27contents/27_5240.html",
+        "label": "国立公文書館「モースと大森貝塚」"
+      },
+      {
+        "url": "https://www.um.u-tokyo.ac.jp/UMUTopenlab/library/a_30.html",
+        "label": "東京大学総合研究博物館所蔵の大森貝塚の土器"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "einstein": {
+    "overview": "物理学者です。",
+    "topics": [
+      {
+        "id": 104,
+        "bodyHTML": [
+          "<p>アインシュタインは、どんな速さで動いている人が測っても、真空の中の光の速さは同じだと考えました。1905年の論文では、そこから、動き方が違うと二つの出来事を「同時」と判断するかも変わることを示しました。</p>"
+        ],
+        "summaryOmit": [
+          "1905年、アインシュタインは、光の速さを手がかりに、動き方が違えば「同時」の判断も変わることを示した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/watch?v=m5oBsobwr2I",
+        "title": "なぜ人類：26歳のアインシュタインと相対性理論",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf#page=2",
+        "label": "アインシュタイン：1905年の論文（ピッツバーグ大学掲載の英訳）"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
+        "label": "ノーベル賞：アインシュタインの略歴"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "elon-musk": {
+    "overview": "宇宙開発などの事業を進める実業家です。",
+    "topics": [
+      {
+        "id": 106,
+        "bodyHTML": [
+          "<p>マスクはSpaceXを立ち上げ、チームで宇宙へ荷物を運ぶロケットの開発を進めました。チームは2015年にファルコン9の一部を地上に戻し、2017年に飛行済みの部分をもう一度打ち上げました。マスクは人や荷物を火星に運ぶ構想も公表しました。</p>",
+          "<p>再利用したのはロケット全体ではなく、主にファルコン9の下の部分だった。</p>"
+        ],
+        "summaryOmit": [
+          "荷物を宇宙へ運んだあと、使ったロケットの一部を持ち帰れたら？",
+          "2015年、イーロン・マスクが設立したSpaceXのチームは、ファルコン9の下の部分を地上へ着陸させた。",
+          "2017年には一度飛んだ部分を再び打ち上げた。",
+          "ロケット全体をそのまま使い直したわけではない。"
+        ]
+      },
+      {
+        "id": 107,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/watch?v=-MnGFn8Wk70",
+        "title": "なぜ人類：イーロン・マスクはなぜ火星を目指す？",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.spacex.com/mission/",
+        "label": "SpaceX：2015年の着陸と2017年の再飛行"
+      },
+      {
+        "url": "https://www.nasa.gov/blogs/spacestation/2023/11/09/spacex-falcon-9-first-stage-lands/",
+        "label": "NASA：戻ってきたファルコン9第1段（別の飛行の写真）"
+      },
+      {
+        "url": "https://doi.org/10.1089/space.2017.29009.emu",
+        "label": "マスク本人による発表内容（2017年刊行）"
+      },
+      {
+        "url": "https://science.nasa.gov/mars/facts/",
+        "label": "NASA：火星の環境"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "eratosthenes": {
+    "overview": "古代ギリシャの学者です。",
+    "topics": [
+      {
+        "id": 76,
+        "bodyHTML": [
+          "<p>エラトステネスは、離れた町での影の違いを手がかりに、地球を一周するとどれくらいの長さになるかを見積もったと伝わります。その測り方は、後の時代にクレオメデスが書き残しました。</p>"
+        ],
+        "summaryOmit": [
+          "地球を歩いて一周せずに、大きさが分かる？",
+          "エラトステネスは、2つの町で同じころの太陽の角度を比べて地球の一周を見積もったと伝わる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "book-eratosthenes.html",
+        "title": "絵本：エラトステネスと、影で測った地球",
+        "description": "無料見本を読む",
+        "kind": "life",
+        "external": false
+      }
+    ],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/4fm8qPyPWyk",
+        "title": "エラトステネスは棒の影で地球の大きさを測った",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/",
+        "label": "セント・アンドルーズ大学：エラトステネス"
+      },
+      {
+        "url": "https://msp.org/memocs/2013/1-1/memocs-v1-n1-p04-p.pdf#page=6",
+        "label": "クレオメデスの記述を検討した論文"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "euclid": {
+    "overview": "古代ギリシャの数学者です。",
+    "topics": [
+      {
+        "id": 30,
+        "bodyHTML": [
+          "<p>ユークリッドは『原論』に、図形の決まりと、それがなぜ正しいのかをまとめた。決められた約束から出発して、結論までの理由を一つずつたどれる。本人のくわしい生涯は分かっていない。</p>",
+          "<p>第1巻の最初の問題は、1本の線から正三角形を作ること。線の両端を中心に同じ大きさの円を描くと、交点から両端までの長さは、どちらも円の半径と同じになる。</p>"
+        ],
+        "summaryOmit": [
+          "定規とコンパスで正三角形を作るには？",
+          "『原論（げんろん。",
+          "ユークリッドが図形などの証明を順にまとめた本）』は、言葉の定義や出発点となる約束から、一つずつ図形の性質を証明していく。",
+          "答えだけでなく、なぜ正しいかをたどれる本だ。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 43,
+        "title": "ピタゴラスの定理",
+        "description": "歴史マップで、関連する話もたどる"
+      },
+      {
+        "id": 63,
+        "title": "ピラミッドを、影で測る？",
+        "description": "歴史マップで、関連する話もたどる"
+      },
+      {
+        "id": 77,
+        "title": "図形の本は、言葉をこえて届いた",
+        "description": "『原論』のアラビア語版"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/6D8Xw07aJis",
+        "title": "ユークリッドと、証明の始まり",
+        "description": "YouTubeで動画を見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.maths.tcd.ie/~dwilkins/Euclid/Elements_Heath1908/bk01_BookI/EuclidElementsBk01Prop01_Heath1908.php",
+        "label": "『原論』第1巻・命題1（Heath訳）"
+      },
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+        "label": "セント・アンドルーズ大学：ユークリッド"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>図の三角形では、なぜ3つの辺の長さが同じ？</p><figure class=\"person-figure\"><svg aria-label=\"線の両端を中心に同じ半径の円を描き、交点を結ぶと正三角形になる\" role=\"img\" viewbox=\"0 0 380 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fbf2e4\" height=\"160\" rx=\"16\" width=\"380\"></rect><g fill=\"#463528\" font-family=\"system-ui, sans-serif\" text-anchor=\"middle\"><circle cx=\"154\" cy=\"96\" fill=\"none\" r=\"60\" stroke=\"#c57751\" stroke-dasharray=\"4 4\" stroke-width=\"2\"></circle><circle cx=\"214\" cy=\"96\" fill=\"none\" r=\"60\" stroke=\"#64968d\" stroke-dasharray=\"4 4\" stroke-width=\"2\"></circle><path d=\"M154 96L184 44.04L214 96Z\" fill=\"#ffe1a290\" stroke=\"#695243\" stroke-width=\"3\"></path><path d=\"M164 67l8 5m23 0 8-5m-19 25v8\" stroke=\"#695243\" stroke-width=\"2\"></path><g fill=\"#695243\"><circle cx=\"154\" cy=\"96\" r=\"4\"></circle><circle cx=\"214\" cy=\"96\" r=\"4\"></circle><circle cx=\"184\" cy=\"44.04\" r=\"4\"></circle></g><text font-size=\"13\" x=\"303\" y=\"69\">3つの辺が</text><text font-size=\"13\" x=\"303\" y=\"89\">同じ長さ！</text></g></svg><figcaption>線の両端にコンパスの針を置き、線の長さを半径にした円を描きます。上の交点と両端を結ぶと、3辺がどれも円の半径と同じになります。</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>もとの線の長さでコンパスを開いたので、もとの辺も、交点から両端までの辺も、同じ長さになる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "euler": {
+    "overview": "スイス生まれの数学者です。",
+    "topics": [
+      {
+        "id": 34,
+        "bodyHTML": [
+          "<p>オイラーは、橋の行き来を表す地図から、陸地と橋のつながりだけを取り出して考えた。立体についても、角・辺・面を数えると共通点が見えることを論文で示した。</p>",
+          "<p>サイコロは角8、辺12、面6。三角形の面が4枚ある立体は、角4、辺6、面4。形は違うのに、角−辺＋面を計算すると、どちらも2になる。</p>",
+          "<figure class=\"person-figure\"><svg aria-label=\"サイコロの図。角8、辺12、面6なので、角引く辺足す面は2。\" role=\"img\" viewbox=\"0 0 380 164\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#faf0e2\" height=\"164\" rx=\"12\" width=\"380\"></rect><g stroke=\"#805840\" stroke-linejoin=\"round\" stroke-width=\"2.5\"><path d=\"M48 52l37-24h73l-38 24z\" fill=\"#ecc78d\"></path><path d=\"M120 52l38-24v73l-38 25z\" fill=\"#bc765b\"></path><path d=\"M48 52h72v74H48z\" fill=\"#f4dbb5\"></path></g><path d=\"M85 28v73m0 0-37 25m37-25h73\" fill=\"none\" opacity=\".58\" stroke=\"#805840\" stroke-dasharray=\"4 4\"></path><g fill=\"#526847\"><circle cx=\"85\" cy=\"101\" opacity=\".6\" r=\"3\"></circle><circle cx=\"48\" cy=\"52\" r=\"4\"></circle><circle cx=\"120\" cy=\"52\" r=\"4\"></circle><circle cx=\"48\" cy=\"126\" r=\"4\"></circle><circle cx=\"120\" cy=\"126\" r=\"4\"></circle><circle cx=\"85\" cy=\"28\" r=\"4\"></circle><circle cx=\"158\" cy=\"28\" r=\"4\"></circle><circle cx=\"158\" cy=\"101\" r=\"4\"></circle></g><g fill=\"#56352c\" font-size=\"18\"><text x=\"200\" y=\"46\">角 8</text><text x=\"245\" y=\"46\">辺 12</text><text x=\"311\" y=\"46\">面 6</text><text font-size=\"23\" x=\"201\" y=\"98\">8 − 12 ＋ 6 ＝ 2</text></g></svg><figcaption>奥に隠れている角や辺も数えると、角8・辺12・面6。</figcaption></figure>"
+        ],
+        "summaryOmit": []
+      },
+      {
+        "id": 57,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 69,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 72,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 60,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 344,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [
+      {
+        "id": 36,
+        "title": "リーマン予想と素数",
+        "description": "オイラーの式が、素数の研究につながった"
+      },
+      {
+        "id": 58,
+        "title": "素数をかけて、数をつくる",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/2birhNTXT58",
+        "title": "なぜ人類の動画：オイラーの生涯",
+        "description": "目が見えにくくなってからも続けた研究",
+        "kind": "video",
+        "external": false
+      },
+      {
+        "href": "https://www.youtube.com/shorts/2birhNTXT58",
+        "title": "オイラーの生涯",
+        "description": "YouTubeで動画を見る",
+        "kind": "video",
+        "external": true
+      },
+      {
+        "href": "https://www.youtube.com/shorts/qsjb547lMh0",
+        "title": "オイラーの等式",
+        "description": "YouTubeで動画を見る",
+        "kind": "video",
+        "external": true
+      },
+      {
+        "href": "https://www.youtube.com/shorts/_lWoju0zCOM",
+        "title": "オイラーとフェルマーの最終定理",
+        "description": "YouTubeで動画を見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://scholarlycommons.pacific.edu/euler-works/230/",
+        "label": "オイラー・アーカイブ：立体についての原論文"
+      },
+      {
+        "url": "https://scholarlycommons.pacific.edu/euler-works/53/",
+        "label": "オイラー・アーカイブ：7つの橋の原論文"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>底が四角いピラミッドは角5、辺8、面5。角−辺＋面はいくつ？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>5−8＋5＝2。サイコロと同じだね。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "ezra-warner": {
+    "overview": "アメリカで缶切りの特許を取得した人物です。",
+    "topics": [
+      {
+        "id": 18,
+        "bodyHTML": [
+          "<p>食べ物を入れるための缶が広まった後、専用の道具を考案した人物の一人です。地域によって特許の年は異なります。</p>"
+        ],
+        "summaryOmit": [
+          "イギリスでは1855年に缶切りの特許があるため、どの特許を比べるかで年数は変わる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://patents.google.com/patent/US19063A/en",
+        "label": "1858年の米国特許原文"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "faraday": {
+    "overview": "イギリスの実験科学者です。",
+    "topics": [
+      {
+        "id": 89,
+        "title": "ファラデー：磁石を動かすと電気の合図が出た",
+        "bodyHTML": [
+          "<p>磁石やコイルの置き方を変え、どんなときに針が振れるかを実験しました。磁石を止めている間は針が動かず、出し入れすると針が振れます。</p>",
+          "<p>コイルを通る磁気の状態が変わると電気が生まれることを示しました。後の発電機につながる仕事です。</p>"
+        ],
+        "summaryOmit": [
+          "コイルに磁石を出し入れしてみる。",
+          "磁石を止めている間は針が動かないのに、出し入れすると針が振れる。",
+          "ファラデーは、コイルを通る磁気の状態が変わると電気が生まれることを実験で示した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/fJv832w6lpU",
+        "title": "ファラデーが見つけた電磁誘導",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator",
+        "label": "Royal Institution：ファラデーの装置"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "fermat": {
+    "overview": "フランスの法律家・数学者です。",
+    "topics": [
+      {
+        "id": 44,
+        "bodyHTML": [
+          "<p>フランスで法律の仕事をしながら、数の性質を研究していた。古い算数の本を読み、思いついたことを余白に書き残した。</p>",
+          "<p>3²＋4²＝5²のように、3乗や4乗でも正の整数を見つけられる？ フェルマーは「見つからない」と書いた。証明も見つけたと書いたけれど、その証明は残っていない。</p>"
+        ],
+        "summaryOmit": [
+          "その証明は残っていない。"
+        ]
+      },
+      {
+        "id": 4,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [
+      {
+        "id": 47,
+        "title": "ジェルマンは、解けない数の問題に条件をつけて考えた",
+        "description": "歴史マップの解説を読む"
+      },
+      {
+        "id": 50,
+        "title": "ワイルズは、別々の数学をつないで難問を解いた",
+        "description": "歴史マップの解説を読む"
+      },
+      {
+        "id": 72,
+        "title": "オイラーは、3乗の場合にしぼって難問を考えた",
+        "description": "歴史マップの解説を読む"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/G7IDGW5xtbA",
+        "title": "フェルマーが本の余白に残した問題",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      },
+      {
+        "href": "https://www.youtube.com/shorts/ZJill9W76go",
+        "title": "フェルマーの最終定理と谷山・志村予想",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      },
+      {
+        "href": "https://www.youtube.com/shorts/xmHdOAJ-_5s",
+        "title": "ワイルズがたどり着いた証明",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://wiki.socr.umich.edu/images/b/bc/Probability_Expectation_Formulation_Pascal_Fermat_1654.pdf#page=2",
+        "label": "パスカルとフェルマーの往復書簡（1654年・英訳）"
+      },
+      {
+        "url": "https://www.e-rara.ch/doi/10.3931/e-rara-9423",
+        "label": "スイス連邦工科大学図書館：余白の注記を収めた1670年版"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>3²は3×3。では、3³はいくつ？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>27。3を3回かけるので、3×3×3＝27。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "fibonacci": {
+    "overview": "イタリアのピサ出身の数学者です。",
+    "topics": [
+      {
+        "id": 56,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 3,
+        "bodyHTML": [
+          "<p>イタリアのピサ出身の数学者。地中海の港町ブジャヤで、今の私たちが使う数字につながる計算法を学んだ。1202年の『算盤の書』では、商売や両替に使える計算を数多く紹介した。</p>",
+          "<p>本に出てくるうさぎは、決まったきまりで増える。現実のうさぎを観察した記録ではなく、数の増え方を考えるための作り話だよ。</p>",
+          "<figure class=\"person-figure\"><svg aria-label=\"1、1、2、3、5、8、13。5と8を足すと13。\" role=\"img\" viewbox=\"0 0 380 164\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#faf0e2\" height=\"164\" rx=\"12\" width=\"380\"></rect><g fill=\"#eed5af\"><rect height=\"44\" rx=\"8\" width=\"43\" x=\"12\" y=\"45\"></rect><rect height=\"44\" rx=\"8\" width=\"43\" x=\"63\" y=\"45\"></rect><rect height=\"44\" rx=\"8\" width=\"43\" x=\"114\" y=\"45\"></rect><rect height=\"44\" rx=\"8\" width=\"43\" x=\"165\" y=\"45\"></rect></g><g fill=\"#d9e1cb\"><rect height=\"44\" rx=\"8\" width=\"43\" x=\"216\" y=\"45\"></rect><rect height=\"44\" rx=\"8\" width=\"43\" x=\"267\" y=\"45\"></rect></g><rect fill=\"#ba7354\" height=\"44\" rx=\"8\" width=\"49\" x=\"318\" y=\"45\"></rect><g fill=\"#51372c\" font-size=\"19\" text-anchor=\"middle\"><text x=\"33\" y=\"73\">1</text><text x=\"84\" y=\"73\">1</text><text x=\"135\" y=\"73\">2</text><text x=\"186\" y=\"73\">3</text><text x=\"237\" y=\"73\">5</text><text x=\"288\" y=\"73\">8</text><text fill=\"#fff9ed\" x=\"342\" y=\"73\">13</text><text x=\"290\" y=\"124\">5 ＋ 8 ＝ 13</text></g></svg><figcaption>5＋8＝13。その次は8＋13で21。</figcaption></figure>",
+          "<p>インド・アラビア数字は、数字の位置で一の位・十の位などの桁が分かる。掛け算や割り算を筆算で行いやすくなる。</p>"
+        ],
+        "summaryOmit": [
+          "ピサの数学者フィボナッチが『算盤の書（そろばんのしょ。",
+          "フィボナッチが数字を使う計算をまとめた本）』でインド・アラビア数字を使う計算法を紹介した。",
+          "数字の位置で桁（けた。",
+          "一の位や十の位など）が分かるため、紙に数字を書いて進める筆算（ひっさん）で、掛け算や割り算がしやすい。",
+          "本には、商人が使う両替や利益の計算も載っている。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://archive.org/details/bub_gb_CrdUBgtAZFoC",
+        "label": "『算盤の書』1857年ラテン語版、第12章 283〜284頁"
+      },
+      {
+        "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-fibonacci-s-liber-abaci",
+        "label": "原典の所蔵資料とウサギの問題（米国数学協会）"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>1、1、2、3、5、8。すぐ前の2つを足して次の数を作るなら、8の次は？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>13。5＋8＝13。次は8＋13で21になる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "francis-guthrie": {
+    "overview": "地図の色分けの問題を考えた数学者です。",
+    "topics": [
+      {
+        "id": 117,
+        "bodyHTML": [
+          "<p>イギリスで学び、のちに南アフリカで数学を教えました。</p>",
+          "<p>1852年、境目の線でとなり合う場所をちがう色でぬるなら、どんな地図でも四色で足りるのかと考えました。この問いは、100年以上たってアッペルとハーケンが証明を発表した四色定理（よんしょくていり）につながりました。</p>"
+        ],
+        "summaryOmit": [
+          "1852年、フランシス・ガスリーは「どんな平面の地図でも、四つの色があれば塗り分けられるだろうか？",
+          "1976年、ケネス・アッペルとヴォルフガング・ハーケンは、コンピューターで多くの形を調べる方法を使い、どんな地図でも四色で足りると証明した。",
+          "四つの色で足りるという決まりを、四色定理（よんしょくていり）という。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/",
+        "label": "セント・アンドルーズ大学「四色定理」の歴史"
+      },
+      {
+        "url": "https://math.illinois.edu/four-color-fest",
+        "label": "イリノイ大学数学科「四色定理」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "galileo": {
+    "overview": "イタリアの天文学者・物理学者です。",
+    "topics": [
+      {
+        "id": 109,
+        "title": "ガリレオの望遠鏡：木星にも月があった",
+        "bodyHTML": [
+          "<p>ガリレオは自分で改良した望遠鏡を木星に向けました。小さな光の位置が何夜も変わることを記録し、そのうち四つが木星のまわりを回る月だと見抜きました。</p>",
+          "<p>1610年に本にして発表しました。地球のまわりだけを天体が回るという考えを見直す材料になった発見です。</p>"
+        ],
+        "summaryOmit": [
+          "望遠鏡で木星を見ると、小さな光がいくつか並んでいた。",
+          "ガリレオは夜ごとに位置を記録して、そのうち四つが木星のまわりを回る月だと見抜いた。",
+          "地球のまわりだけを天体が回っている、という考えを見直す材料になった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/watch?v=nYPUgzUzHX0",
+        "title": "なぜ人類：ガリレオと望遠鏡",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://library.si.edu/digital-library/book/sidereusnuncius00gali",
+        "label": "ガリレオ『星界の報告』（スミソニアン所蔵）"
+      },
+      {
+        "url": "https://catalogue.museogalileo.it/object/GalileosObjectiveLens.html",
+        "label": "ガリレオ博物館：望遠鏡のレンズ"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "galois": {
+    "overview": "フランスの若い数学者です。",
+    "topics": [
+      {
+        "id": 49,
+        "bodyHTML": [
+          "<p>ガロアは、方程式の答えを入れ替えても変わらない関係に注目し、それを手がかりに方程式の解き方を研究した。十代で数学にのめりこみ、研究の原稿を出した。</p>",
+          "<p>1832年5月29日、友人のオーギュスト・シュヴァリエに、数学で考えてきたことを書き送った。翌日、決闘で負傷し、5月31日に20歳で亡くなった。決闘に至った詳しい事情には諸説あり、はっきりとは分かっていない。</p>",
+          "<p>友人らが原稿を残し、数学者ジョゼフ・リウヴィルが1846年に主な論文を公刊した。前夜にまとめた手紙は、何年も考えてきた研究を人に託すものだった。理論のすべてを一晩で思いついたわけではない。</p>"
+        ],
+        "summaryOmit": [
+          "方程式（ほうていしき。",
+          "同じ数を2回かけると元の数になる、その数）などを組み合わせて解けるかを判定した。",
+          "この考え方は、いまの「群論（ぐんろん。",
+          "入れ替えなどの操作を組み合わせたときの決まりを調べる数学）」につながる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "book-galois.html",
+        "title": "絵本を読む",
+        "description": "少年が、見つけた決まりを手紙に託すまで",
+        "kind": "book",
+        "external": false
+      },
+      {
+        "href": "galois-root-symmetry.html",
+        "title": "何を見つけたの？",
+        "description": "三角形を回して、図で確かめる",
+        "kind": "math",
+        "external": false
+      }
+    ],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois",
+        "label": "フランス学士院：ガロアの原稿と手紙"
+      },
+      {
+        "url": "https://www.numdam.org/article/ASENS_1896_3_13__197_0.pdf",
+        "label": "ポール・デュピュイ『ガロアの生涯』"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "gauss": {
+    "overview": "ドイツの数学者です。",
+    "topics": [
+      {
+        "id": 62,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 45,
+        "bodyHTML": [
+          "<p>18歳のガウスは、目盛りのない定規とコンパスだけで、辺も角もそろった正17角形を描けると示した。図形の問題を、数の性質につなげて考えたんだ。</p>",
+          "<p>『整数論』では、割ったときの余りが同じ数を仲間にする方法も整理した。たとえば時計が12時間で一周するなら、午前3時と午後3時は短い針が同じ場所を指す。</p>"
+        ],
+        "summaryOmit": [
+          "目盛りのない定規とコンパスだけで正17角形（せいじゅうななかっけい。",
+          "辺の長さと角の大きさがすべて同じ17角形）を描ける？",
+          "18歳のガウスは描けることを示した。",
+          "円を等分する図形の問題を、整数や方程式（ほうていしき。",
+          "ある数を入れると左右が等しくなる式）の性質とつないだ。"
+        ]
+      },
+      {
+        "id": 46,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0057/LOG_0009.pdf#page=7",
+        "label": "ゲッティンゲン大学図書館：ガウスの数学日記"
+      },
+      {
+        "url": "https://library.si.edu/digital-library/book/disquisitionesa00gaus",
+        "label": "スミソニアン図書館：『整数論』1801年初版"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>いま3時。15時間たつと、時計の短い針はどの数字を指す？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>6。12時間で3に戻り、あと3時間で6になる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "germain": {
+    "overview": "フランスの数学者です。",
+    "topics": [
+      {
+        "id": 47,
+        "bodyHTML": [
+          "<p>ジェルマンは、フェルマーの問題に出てくる数を一つずつ試す代わりに、ある条件を満たす素数についてまとめて考える方法を探した。</p>",
+          "<p>こうすれば、どんな条件なら解がないかを、たくさんの数について一度に調べられる。</p>",
+          "<p>クラドニの実験で知られる砂のもようは、板のゆれ方を見せてくれる。ジェルマンはこの現象を数式で説明する研究にも取り組んだ。</p>",
+          "<figure class=\"person-figure\"><svg aria-label=\"左は砂がばらばら。右はゆれの小さい線に沿って砂が集まる。\" role=\"img\" viewbox=\"0 0 380 166\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#faf0e2\" height=\"166\" rx=\"14\" width=\"380\"></rect><rect fill=\"#6b7883\" height=\"100\" rx=\"7\" width=\"100\" x=\"38\" y=\"22\"></rect><rect fill=\"#6b7883\" height=\"100\" rx=\"7\" width=\"100\" x=\"241\" y=\"22\"></rect><circle cx=\"44\" cy=\"28\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"87\" cy=\"57\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"130\" cy=\"86\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"84\" cy=\"115\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"127\" cy=\"55\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"81\" cy=\"84\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"124\" cy=\"113\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"78\" cy=\"53\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"121\" cy=\"82\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"75\" cy=\"111\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"118\" cy=\"51\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"72\" cy=\"80\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"115\" cy=\"109\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"69\" cy=\"49\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"112\" cy=\"78\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"66\" cy=\"107\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"109\" cy=\"47\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"63\" cy=\"76\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"106\" cy=\"105\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"60\" cy=\"45\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"103\" cy=\"74\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"57\" cy=\"103\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"100\" cy=\"43\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"54\" cy=\"72\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"97\" cy=\"101\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"51\" cy=\"41\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"94\" cy=\"70\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"48\" cy=\"99\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"91\" cy=\"39\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"45\" cy=\"68\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"88\" cy=\"97\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"131\" cy=\"37\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"85\" cy=\"66\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"128\" cy=\"95\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"82\" cy=\"35\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"125\" cy=\"64\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"79\" cy=\"93\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"122\" cy=\"33\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"76\" cy=\"62\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"119\" cy=\"91\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"73\" cy=\"31\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"116\" cy=\"60\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"70\" cy=\"89\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"113\" cy=\"29\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"67\" cy=\"58\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"110\" cy=\"87\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"251\" cy=\"32\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"331\" cy=\"32\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"255.3\" cy=\"36.3\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"326.7\" cy=\"36.3\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"259.6\" cy=\"40.6\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"322.4\" cy=\"40.6\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"263.9\" cy=\"44.9\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"318.1\" cy=\"44.9\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"268.2\" cy=\"49.2\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"313.8\" cy=\"49.2\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"272.5\" cy=\"53.5\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"309.5\" cy=\"53.5\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"276.8\" cy=\"57.8\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"305.2\" cy=\"57.8\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"281.1\" cy=\"62.099999999999994\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"300.9\" cy=\"62.099999999999994\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"285.4\" cy=\"66.4\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"296.6\" cy=\"66.4\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"289.7\" cy=\"70.69999999999999\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"292.3\" cy=\"70.69999999999999\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"294\" cy=\"75\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"288\" cy=\"75\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"298.3\" cy=\"79.3\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"283.7\" cy=\"79.3\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"302.6\" cy=\"83.6\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"279.4\" cy=\"83.6\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"306.9\" cy=\"87.9\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"275.1\" cy=\"87.9\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"311.2\" cy=\"92.19999999999999\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"270.8\" cy=\"92.19999999999999\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"315.5\" cy=\"96.5\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"266.5\" cy=\"96.5\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"319.8\" cy=\"100.8\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"262.2\" cy=\"100.8\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"324.1\" cy=\"105.1\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"257.9\" cy=\"105.1\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"328.4\" cy=\"109.39999999999999\" fill=\"#f9dca8\" r=\"1.65\"></circle><circle cx=\"253.60000000000002\" cy=\"109.39999999999999\" fill=\"#f9dca8\" r=\"1.65\"></circle><text fill=\"#54372b\" font-family=\"system-ui,sans-serif\" font-size=\"25\" text-anchor=\"middle\" x=\"190\" y=\"74\">→</text><text fill=\"#54372b\" font-family=\"system-ui,sans-serif\" font-size=\"15\" text-anchor=\"middle\" x=\"89\" y=\"146\">ゆらす前</text><text fill=\"#54372b\" font-family=\"system-ui,sans-serif\" font-size=\"15\" text-anchor=\"middle\" x=\"291\" y=\"146\">ゆらした後</text></svg><figcaption>砂はゆれの小さな場所に集まる。模様はゆらし方で変わる（模式図）。</figcaption></figure>",
+          "<p>素数は、1とその数自身でしか割り切れない、1より大きな整数だよ。</p>"
+        ],
+        "summaryOmit": [
+          "全部を一気に証明できなくても、「この条件のときは解がない」とまとめられないか。",
+          "ソフィー・ジェルマンは、素数（そすう。",
+          "1とその数自身でしか割り切れない、1より大きな整数）の性質を使ってフェルマーの問題を攻めた。",
+          "指数（しすう。",
+          "同じ数を何回かけるかなどを表す数）を一つずつ調べるだけとは違う道を開いた。"
+        ]
+      },
+      {
+        "id": 59,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [
+      {
+        "id": 44,
+        "title": "フェルマーの最終定理",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.bnf.fr/fr/mediatheque/sophie-germain-et-lhistoire-secrete-du-dernier-theoreme-de-fermat",
+        "label": "フランス国立図書館：ジェルマンとフェルマーの最終定理"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0315086009001347",
+        "label": "Historia Mathematica：ジェルマンの原稿に基づく研究"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>5と6、1と自分自身でしか割り切れない数はどっち？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>5。6は2や3でも割り切れる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "gutenberg": {
+    "overview": "ドイツの印刷技術者です。",
+    "topics": [
+      {
+        "id": 81,
+        "bodyHTML": [
+          "<p>グーテンベルクの工房では、金属の文字を一つずつ組み合わせて版を作り、同じページを繰り返し刷りました。1455年ごろに刷った聖書が残っています。</p>",
+          "<p>東アジアでは、それよりも早く活字を使った印刷が行われていました。</p>"
+        ],
+        "summaryOmit": [
+          "手で本を1冊ずつ写す代わりに、文字の部品「活字（かつじ。",
+          "朝鮮半島ではそれより前の1377年、金属活字で刷った『直指』が残っている。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/6SbAxQd-8d8",
+        "title": "グーテンベルクと活版印刷",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://guides.loc.gov/gutenberg/the-printer",
+        "label": "米国議会図書館：グーテンベルクと工房"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "hasegawa-rinkan": {
+    "overview": "江戸時代に数学を学んだ人物です。",
+    "topics": [
+      {
+        "id": 33,
+        "bodyHTML": [
+          "<p>算額は、数学の問題や答えを書いた額です。長谷川の事例では、別の神社の問題を解いた答えも、次の人に見える場所に残されました。</p>"
+        ],
+        "summaryOmit": [
+          "神社やお寺に、色のついた図形と数学の問題を描いた額を奉納した。",
+          "これが「算額」。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://crd.ndl.go.jp/reference/entry/reference/show?id=1000151740",
+        "label": "国立国会図書館レファレンス協同DB：八坂神社の算額"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "herodotus": {
+    "overview": "古代ギリシャの歴史家です。",
+    "topics": [
+      {
+        "id": 39,
+        "bodyHTML": [
+          "<p>ヘロドトスは『歴史』に、古代の人々が小石を動かして計算していたことを書き残しました。小石で数える習慣を今に伝える記録の一つです。</p>"
+        ],
+        "summaryOmit": [
+          "ヘロドトスはギリシャとエジプトで小石を使って計算したと記している。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.clarehall.cam.ac.uk/wp-content/uploads/2024/02/Herodotus-Histories-selection.pdf#page=6",
+        "label": "ケンブリッジ大学公開資料：『歴史』英訳"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "hertz": {
+    "overview": "ドイツの物理学者です。",
+    "topics": [
+      {
+        "id": 90,
+        "bodyHTML": [
+          "<p>見えない波が届いたしるしを、小さな火花で見つけました。周波数の単位ヘルツには、その名前が残っています。</p>"
+        ],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.100objekte.kit.edu/en/object/022/",
+        "label": "カールスルーエ工科大学：ヘルツの実験装置"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "hiraga-gennai": {
+    "overview": "江戸時代の学者・発明家です。",
+    "topics": [],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "/book-hiraga-gennai.html",
+        "title": "絵本：平賀源内と、火花の出る箱",
+        "description": "全編無料で読む",
+        "kind": "life",
+        "external": false
+      }
+    ],
+    "extraVideos": [],
+    "sourceExtras": [],
+    "lessons": [],
+    "extras": [],
+    "afterHTML": "<p><a href=\"https://www.postalmuseum.jp/collection/genre/detail-133313.html\">参考資料</a></p>\n<p><a href=\"/people.html\">人物図鑑に戻る</a> · <a href=\"/books.html\">絵本一覧</a></p>",
+    "noTopicBody": "長崎で壊れたエレキテルを入手し、1776年に摩擦で静電気を起こす装置を作った。"
+  },
+  "hojo-sanetoki": {
+    "overview": "鎌倉時代に幕府の仕事に携わった人物です。",
+    "topics": [
+      {
+        "id": 307,
+        "bodyHTML": [
+          "<p>鎌倉時代、北条氏の一族として幕府の仕事をしました。学ぶために集めた本を、いまの横浜市金沢区にあった屋敷の文庫（ぶんこ。本をしまう場所）に残しました。これが金沢文庫（かなざわぶんこ）の始まりです。</p>",
+          "<p>文庫ができた年ははっきりしていませんが、1275年ごろと考えられています。のちに隣の称名寺（しょうみょうじ）が書物を受け継ぎました。</p>"
+        ],
+        "summaryOmit": [
+          "鎌倉時代、北条実時は現在の横浜市金沢区に書物を集め、金沢文庫を開いた。",
+          "創設の年ははっきりしないが、1275年ごろと考えられている。",
+          "鎌倉幕府が滅びた後、蔵書は隣の称名寺が管理した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.u-tokyo.ac.jp/focus/ja/press/z0206_00002.html",
+        "label": "東京大学史料編纂所・神奈川県立金沢文庫の資料公開案内"
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/kanazawa/shokai/rekishi/ikizuku/shisan/shomyo-kanazawa.html",
+        "label": "横浜市金沢区「称名寺と金沢文庫」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "ibn-al-haytham": {
+    "overview": "光を研究した学者です。",
+    "topics": [
+      {
+        "id": 137,
+        "bodyHTML": [
+          "<p>今のイラクのバスラに生まれ、エジプトでも研究した学者です。物が見えるのは、外から来る光が目に入るためだと考えました。</p>",
+          "<p>暗い部屋に小さな穴を開け、穴を通った光が反対側の壁のどこに届くかを観察しました。こうした実験と考えを『光学の書』などにまとめました。</p>"
+        ],
+        "summaryOmit": [
+          "11世紀初めごろ、イブン・アル＝ハイサムは、物が見えるのは外から来る光が目に入るからだと考えた。",
+          "暗い部屋に小さな穴を開け、外の光が反対側の壁のどこに届くかを観察した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/8PwcPSuU-bA",
+        "title": "イブン・アル＝ハイサムが調べた光の進み方",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074172/",
+        "label": "光と視覚の研究についての解説論文"
+      },
+      {
+        "url": "https://www.un.org/en/ecosoc/youth2016/pdf/1001i_IAH_A4_uk.pdf#page=2",
+        "label": "国際光年「イブン・アル＝ハイサム」の資料"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "ishikawa-kuraji": {
+    "overview": "日本の教育者です。",
+    "topics": [
+      {
+        "id": 359,
+        "bodyHTML": [
+          "<p>浜松で生まれ、小学校の先生を経て、目や耳に障害のある子どもが学ぶ東京の学校で教えました。小西信八（こにし のぶはち）からの依頼で、ブライユの点字（てんじ。指先で出っぱった点をたどって読む文字）を日本語に合わせる方法を考えました。</p>",
+          "<p>学校では先生や生徒がいくつもの案を検討しました。1890年11月1日に、石川の案が選ばれました。その後、点字を使う人たちが表し方を広げていきました。</p>"
+        ],
+        "summaryOmit": [
+          "指先で出っぱった点をたどると、文字が読める。",
+          "そんな文字を点字（てんじ）という。",
+          "東京の学校では、ブライユが考えた6点のしくみを日本語に合わせるため、先生や生徒が案を出した。",
+          "その中から1890年11月1日に、先生の石川倉次（いしかわ くらじ）が考えた案が選ばれた。",
+          "その後、点字を使う人たちが表し方を広げていった。",
+          "国の知らせを載せる紙面）に発表された。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.nsfb.tsukuba.ac.jp/enkaku/ishikawa.html",
+        "label": "筑波大学附属視覚特別支援学校「石川倉次」"
+      },
+      {
+        "url": "https://www.archives.go.jp/exhibition/digital/ayumi/contents2_03/03/",
+        "label": "国立公文書館所蔵の石川倉次の叙勲資料"
+      },
+      {
+        "url": "https://www.nittento.or.jp/about/scene/braille.html",
+        "label": "日本点字図書館「点字の歴史としくみ」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "izumo-no-okuni": {
+    "overview": "安土桃山から江戸時代初期の芸人です。",
+    "topics": [
+      {
+        "id": 240,
+        "bodyHTML": [
+          "<p>1603年、京都でかぶき踊りを演じたと伝わる芸人です。「かぶき」は、当時の人が目を引かれるような風変わりな服装やふるまいと結びついた言葉です。阿国は男の姿に扮して演じ、評判になりました。</p>",
+          "<p>京都国立博物館の『阿国歌舞伎図屏風（おくにかぶきずびょうぶ）』には、舞台で演じる人や見物する人たちが描かれています。その後、演じ手や舞台の形は変わり、今の歌舞伎につながりました。</p>"
+        ],
+        "summaryOmit": [
+          "1603年、出雲の阿国（おくに）と呼ばれた芸人が、京都で「かぶき踊り」を演じたと伝わる。",
+          "当時の風変わりな若者の装いなどを取り入れた踊りだった。",
+          "阿国のような女性の芸人が演じる踊りから女歌舞伎が生まれ、後に演じ手や舞台の形を変えながら、今の歌舞伎につながった。",
+          "いま芝居として見られる歌舞伎の始まりには、踊りの舞台があった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic/entry.php?entryid=1013",
+        "label": "国立劇場の歌舞伎事典「出雲の阿国」"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/collection/meihin/kinsei/item05/",
+        "label": "京都国立博物館所蔵『阿国歌舞伎図屏風』"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "james-watt": {
+    "overview": "蒸気機関の改良に取り組んだ技術者です。",
+    "topics": [
+      {
+        "id": 112,
+        "bodyHTML": [
+          "<p>ワットは、機関の中で蒸気を冷やすたび、次にまた同じ部屋を温めるのはむだだと考えました。そこで蒸気を冷やす場所を別にし、機関を温かいまま使えるようにしました。この工夫の特許を1769年に取りました。</p>"
+        ],
+        "summaryOmit": [
+          "蒸気を冷やすたびに、機関の同じ部屋も冷えてしまう。",
+          "次に動かすときは、また温め直さなければならない。",
+          "ワットは蒸気を冷やす場所を別にして、主な部屋は温かいまま使えるようにした。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/watch?v=Xm0Lkt7-JGo",
+        "title": "なぜ人類：ワットの蒸気機関",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+        "label": "科学博物館：ワットの分離凝縮器と1769年の特許"
+      },
+      {
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765-condensers",
+        "label": "科学博物館所蔵：ワットの試作機"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "johann-fust": {
+    "overview": "印刷事業を支えた実業家です。",
+    "topics": [
+      {
+        "id": 81,
+        "bodyHTML": [
+          "<p>フストは、グーテンベルクの印刷事業にお金を出しました。その後はペーター・シェーファーと組み、本の印刷を続けました。</p>"
+        ],
+        "summaryOmit": [
+          "朝鮮半島ではそれより前の1377年、金属活字で刷った『直指』が残っている。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://guides.loc.gov/gutenberg/the-printer",
+        "label": "米国議会図書館：グーテンベルクの協力者"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "josephine-dickson": {
+    "overview": "アール・ディクソンの妻で、絆創膏の誕生に関わった人物です。",
+    "topics": [
+      {
+        "id": 17,
+        "bodyHTML": [
+          "<p>アールが片手でも貼りやすい方法を考えたのは、ジョセフィンの小さなけがを手当てするためだったと伝わります。</p>"
+        ],
+        "summaryOmit": [
+          "アール・ディクソンが、料理のたびに小さなけがをする妻ジョセフィンのために考案した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://lemelson.mit.edu/resources/earle-dickson",
+        "label": "MITレメルソン・プログラム：絆創膏が生まれた背景"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "kahn": {
+    "overview": "コンピューター通信の研究者です。",
+    "topics": [
+      {
+        "id": 97,
+        "bodyHTML": [
+          "<p>網をすべて同じ装置に取り替えるのではなく、網と網の間で共通の約束を使う考え方です。</p>"
+        ],
+        "summaryOmit": [
+          "違う種類のネットワークでも、宛先の書き方とデータの運び方がそろえば通信できる。",
+          "データを小さな荷物のように送るネットが、別々の網をつなげる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+        "label": "Internet Society：開発関係者によるインターネット史"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "kaigen": {
+    "overview": "室町時代の僧です。",
+    "topics": [
+      {
+        "id": 323,
+        "bodyHTML": [
+          "<p>室町時代の僧（そう。仏教を学び、教えを伝える人）です。上杉憲実に招かれ、足利学校の初代の庠主（しょうしゅ。今の校長にあたる役目）を務めました。</p>",
+          "<p>憲実が書物や土地を寄せたころ、快元は学校の運営を担いました。</p>"
+        ],
+        "summaryOmit": [
+          "今の栃木県足利市にあった学びの場）に中国の古典を学ぶための書物と、学校を支える土地を寄進した。",
+          "寄進された書物からは、室町時代にどのような本が学びに使われたかが分かる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.city.ashikaga.tochigi.jp/education/000031/",
+        "label": "足利市「史跡足利学校」"
+      },
+      {
+        "url": "https://www.city.ashikaga.tochigi.jp/education/000031/000181/p001408.html",
+        "label": "足利市「足利学校歴代庠主一覧」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "kao": {
+    "overview": "ガラスを使った通信を研究した技術者です。",
+    "topics": [
+      {
+        "id": 103,
+        "bodyHTML": [
+          "<p>ジョージ・ホッカムとの研究では、光がすぐ弱まる理由の一つをガラスの不純物に求めました。ガラスをきれいに作れば、もっと遠くまで届けられると考えました。</p>"
+        ],
+        "summaryOmit": [
+          "1966年、チャールズ・カオとジョージ・ホッカムは、ガラスをきれいにすれば、途中で光が弱まりにくい通信路を作れると示した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2009.pdf",
+        "label": "ノーベル賞：光通信技術とカオの研究"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "kenneth-appel": {
+    "overview": "アメリカの数学者です。",
+    "topics": [
+      {
+        "id": 117,
+        "bodyHTML": [
+          "<p>イリノイ大学で数学を教え、ハーケンとともに地図を四色で塗り分けられるかを調べました。</p>",
+          "<p>1976年、二人は四色定理（よんしょくていり。となり合う場所を違う色で塗るとき、四つの色で足りるという決まり）の証明を発表しました。人が立てた考えをもとに、多くの形をコンピューターで調べました。</p>"
+        ],
+        "summaryOmit": [
+          "」と考えた。",
+          "1976年、ケネス・アッペルとヴォルフガング・ハーケンは、コンピューターで多くの形を調べる方法を使い、どんな地図でも四色で足りると証明した。",
+          "四つの色で足りるという決まりを、四色定理（よんしょくていり）という。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://archon.library.illinois.edu/archives/?id=11545&p=collections%2Ffindingaid",
+        "label": "イリノイ大学所蔵のアッペルの資料"
+      },
+      {
+        "url": "https://math.illinois.edu/four-color-fest",
+        "label": "イリノイ大学数学科「四色定理」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "kepler": {
+    "overview": "ドイツの天文学者です。",
+    "topics": [
+      {
+        "id": 122,
+        "bodyHTML": [
+          "<p>ケプラーは、ティコ・ブラーエが記録した火星の位置と、自分の計算を何度も比べました。円の軌道では説明しきれなかった小さなずれから、だ円の軌道にたどり着きました。1609年に『新天文学』で、その結果を発表しました。</p>",
+          "<p>だ円では太陽は真ん中から少しずれた位置にあるので、火星との距離は一周の間に変わる。</p>"
+        ],
+        "summaryOmit": [
+          "火星は太陽のまわりを、どんな道で回るのだろう？",
+          "ケプラーはティコ・ブラーエが残した精密な観測記録を使い、火星の位置を計算した。",
+          "円を使った計算では、観測と小さなずれが残る。",
+          "ケプラーがたどり着いた道は、円を少し押しつぶしたような「だ円」だった。",
+          "太陽は真ん中から少しずれた位置にあり、火星との距離は一周のあいだに変わる。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 130,
+        "title": "コペルニクス：地球も太陽のまわりを回る",
+        "description": "歴史マップの解説を読む"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.instagram.com/reel/DfLTYocjrxO/",
+        "title": "なぜ人類：火星の軌道は、まん丸じゃなかった",
+        "description": "Instagramでリールを見る",
+        "kind": "instagram",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+        "label": "NASA：軌道とケプラーの法則"
+      },
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Keplers_laws/",
+        "label": "セント・アンドルーズ大学：ケプラーの法則"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "khufu": {
+    "overview": "古代エジプトの王です。",
+    "topics": [
+      {
+        "id": 148,
+        "bodyHTML": [
+          "<p>古代エジプトの王です。ギザの大ピラミッドは、クフ王の墓として造られました。</p>",
+          "<p>当時の作業班のまとめ役メレルは、工事に使う石を船で運んだことを記録しました。この記録から、ピラミッドを造るために遠くから石が運ばれたことが分かります。</p>"
+        ],
+        "summaryOmit": [
+          "重い石を遠くの工事現場へどう運んだのだろう？",
+          "パピルスに残った記録から、重い石を川や水路で運ぶ仕事があったことが分かる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/5ex5v9DCxi0",
+        "title": "ギザのピラミッドを造った人たち",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+        "label": "エジプト観光・考古省「ギザの大ピラミッド」"
+      },
+      {
+        "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/",
+        "label": "フランス東方考古学研究所の発掘報告"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "kleinrock": {
+    "overview": "コンピューター通信の研究者です。",
+    "topics": [
+      {
+        "id": 96,
+        "bodyHTML": [
+          "<p>クラインロックは、1969年にARPANETで最初の通信を試したカリフォルニア大学ロサンゼルス校のチームを率いました。実験では学生のチャーリー・クラインが「LOGIN」と打ち始め、最初の2文字「LO」が相手に届きました。</p>"
+        ],
+        "summaryOmit": [
+          "UCLAから離れた研究所へ、コンピューターでLOGINと送ろうとした。",
+          "離れた研究施設のコンピューターを結んだ初期の通信網）の初期の実験だった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.lk.cs.ucla.edu/internet_first_words.html",
+        "label": "UCLA：最初の通信を記録した資料"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "leeuwenhoek": {
+    "overview": "オランダで小さな生き物を観察した人物です。",
+    "topics": [
+      {
+        "id": 114,
+        "bodyHTML": [
+          "<p>レーウェンフックは、手のひらにおさまるほど小さな顕微鏡で、水の中の生き物を観察しました。小さな板についた一枚のレンズを目に近づけてのぞく道具です。1676年には、見えた生き物についてデルフトから王立協会へ手紙を送りました。</p>"
+        ],
+        "summaryOmit": [
+          "レーウェンフックは、一枚のレンズの顕微鏡（けんびきょう。",
+          "こうした小さな生き物を微生物という。",
+          "フックがコルクに見たのは、小さな部屋のように並んだ細胞の壁。",
+          "レーウェンフックが水の中で見たのは、動き回る生き物だった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/m7HmRmCfgJ0",
+        "title": "なぜ人類：レーウェンフックと微生物",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://makingscience.royalsociety.org/items/el_l1_22",
+        "label": "王立協会所蔵：レーウェンフックの1676年の手紙"
+      },
+      {
+        "url": "https://pictures.royalsociety.org/image-rs-8491",
+        "label": "王立協会：レーウェンフックの顕微鏡（複製）"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "legendre": {
+    "overview": "フランスの数学者です。",
+    "topics": [
+      {
+        "id": 62,
+        "bodyHTML": [
+          "<p>彗星の軌道を扱った本の中で発表しました。ガウスも1809年に、天体の軌道についての本で説明しています。</p>"
+        ],
+        "summaryOmit": [
+          "彗星の軌道を求める本でルジャンドルが1805年に先に発表し、ガウスも1809年に天体の軌道を扱う本で説明した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.york.ac.uk/depts/maths/histstat/legendre.htm",
+        "label": "ヨーク大学：ルジャンドルの最小二乗法"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "leibniz": {
+    "overview": "ドイツの哲学者・数学者です。",
+    "topics": [
+      {
+        "id": 5,
+        "bodyHTML": [
+          "<p>ライプニッツが考えた問題のひとつは、曲がった線が「この一点ではどちらに向いているか」。1684年、曲線に接する直線の傾きなどを計算する方法を論文にまとめた。</p>",
+          "<p>同じころ、イングランドのニュートンも別に微積分を発展させた。考え方や記号の書き方には違いがあり、今よく使う <i>dx</i> や積分の記号「∫」には、ライプニッツの表し方が残っている。</p>",
+          "<p>自転車が10秒で何メートル進んだかを測ると、その間の平均の速さが分かる。でも、坂の途中でどんどん加速したら、最初と最後の速さは同じではないよね。</p>",
+          "<p>距離のグラフに近くの2点を取り、その傾きを比べる。観察する間隔をどんどん短くすると、ある瞬間の変化の速さに近づいていく。これは微分の考え方を今の言葉で説明した例。</p>"
+        ],
+        "summaryOmit": [
+          "自転車が今この瞬間、どれくらい速いかを知りたい。",
+          "ニュートンは、時間とともに変わる量について、ある瞬間の変化の速さを調べる方法を考えた。",
+          "ライプニッツも独立に微積分（びせきぶん。",
+          "変化の速さや、小さな量を足し合わせた全体を調べる数学）を発展させた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "person-newton.html",
+        "title": "アイザック・ニュートン",
+        "description": "別の道から微積分を考えた人",
+        "kind": "person",
+        "external": false
+      }
+    ],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.si.edu/object/siris_sil_698366",
+        "label": "スミソニアン協会：ライプニッツの微分論文（1684年）"
+      },
+      {
+        "url": "https://www.newtonproject.ox.ac.uk/catalogue/record/NATP00100",
+        "label": "オックスフォード大学 Newton Project：ニュートンの1666年の草稿"
+      },
+      {
+        "url": "https://repository.si.edu/server/api/core/bitstreams/a2ee641b-8f50-4576-a7ae-08a242431ce0/content#page=3",
+        "label": "スミソニアン図書館：微積分の初期の刊行物"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>図を見て、考えてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>AとBは、どちらも1秒間。グラフのどちらの区間で、自転車がより遠くまで進んだ？</p><figure class=\"person-figure\"><svg aria-label=\"時間と進んだ距離のグラフ。AとBは横幅が同じで、Bの方が縦に大きく上がる。\" role=\"img\" viewbox=\"0 0 380 188\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fbf2e4\" height=\"188\" rx=\"16\" width=\"380\"></rect><g fill=\"none\" stroke-width=\"2\"><path d=\"M60 29v116h263m-5-4 5 4-5 4M56 34l4-5 4 5\" stroke=\"#77563e\"></path><path d=\"M60 140Q180 140 300 40\" stroke=\"#326b68\" stroke-width=\"3\"></path><path d=\"M90 138.4h48v-9m90-38.4h48V59\" stroke=\"#b2573a\" stroke-dasharray=\"4 4\"></path></g><g fill=\"#493325\" font-family=\"system-ui,sans-serif\" font-size=\"15\"><text x=\"19\" y=\"22\">進んだ距離</text><text x=\"280\" y=\"169\">時間</text><text x=\"108\" y=\"116\">A</text><text x=\"240\" y=\"70\">B</text></g></svg><figcaption>横は時間、縦は進んだ距離。AとBの横幅は同じです。</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>B。同じ時間に、縦方向へより大きく進んだから。グラフがより急なところでは、進む速さが大きいよ。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "leonardo-da-vinci": {
+    "overview": "イタリアに生まれた画家・発明家です。ものの見え方や自然の仕組みをよく観察し、絵や機械の発想につなげました。",
+    "topics": [
+      {
+        "id": 167,
+        "title": "『モナ・リザ』を包む、やわらかな影",
+        "bodyHTML": [
+          "<p>ごく薄い絵の具を重ね、明るいところから暗いところへ色がゆっくり変わるように描きました。この技法をスフマートと呼びます。</p>",
+          "<p>口もとやほおをよく見ると、くっきりした線を引かなくても、色の変化だけで顔の丸みを表せることがわかります。</p>"
+        ],
+        "summaryOmit": [
+          "レオナルド・ダ・ヴィンチが描いた『モナ・リザ』では、明るいところから暗いところへ、色がゆっくり変わる。",
+          "ごく薄い絵の具を重ね、輪郭を煙がかかったようにやわらげる技法は「スフマート」と呼ばれる。",
+          "口もとやほおをよく見ると、くっきりした線を引かなくても、色の変化だけで顔の丸みを表せることがわかる。"
+        ]
+      },
+      {
+        "id": 140,
+        "title": "鳥の翼から、飛ぶ機械を描いた",
+        "bodyHTML": [
+          "<p>鳥のように翼を動かせば、人も空を飛べるだろうか？ レオナルドは、人が手足を動かすと大きな翼がはばたく機械を描きました。</p>",
+          "<p>1505年ごろに書き始めた手稿には、鳥が風を受けて進む様子や、飛びながら体の向きを変える様子も記録されています。</p>"
+        ],
+        "summaryOmit": [
+          "鳥のように翼を動かせば、人も空を飛べるだろうか？",
+          "レオナルド・ダ・ヴィンチは、人が手足を動かすと大きな翼がはばたく機械を描いた。",
+          "1505年ごろに書き始めた手稿では、鳥が風を受けて進む様子や、飛びながら体の向きを変える様子を記録した。",
+          "飛ぶ機械の絵と、実際の鳥の観察が残っている。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/_bG5gbOv95c",
+        "title": "レオナルド・ダ・ヴィンチとモナ・リザ",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      },
+      {
+        "href": "https://www.youtube.com/shorts/xypjDua6xvs",
+        "title": "レオナルドと未完成の作品",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      },
+      {
+        "href": "https://www.youtube.com/shorts/dUiz8cowl50",
+        "title": "レオナルドが描いた飛行機械",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://collections.louvre.fr/ark%3A/53355/cl010062370",
+        "label": "ルーヴル美術館所蔵『モナ・リザ』"
+      },
+      {
+        "url": "https://www.si.edu/exhibitions/leonardo-da-vincis-codex-flight-birds%3Aevent-exhib-4987",
+        "label": "スミソニアン協会「鳥の飛び方を記した手稿」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "liu-hui": {
+    "overview": "古代中国の数学者です。",
+    "topics": [
+      {
+        "id": 54,
+        "bodyHTML": [
+          "<p>劉徽は、田畑の広さや穀物の分け方などを扱う『九章算術』に、263年に注釈を書いた。それまでの解き方を残すだけでなく、なぜその答えになるのかを説明した。</p>",
+          "<p>注釈の一つに、正の数に赤い棒、負の数に黒い棒を使うという説明がある。色が同じなら、棒の向きを変えても区別できると書いた。</p>",
+          "<figure class=\"person-figure\"><svg aria-label=\"赤い棒が2本と黒い棒が3本。赤と黒を1本ずつ取り除くと、黒が1本残る。\" role=\"img\" viewbox=\"0 0 380 164\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#faf0e2\" height=\"164\" rx=\"12\" width=\"380\"></rect><g stroke-linecap=\"round\" stroke-width=\"9\"><path d=\"M58 35v58m25-58v58\" stroke=\"#a34031\"></path><path d=\"M149 35v58m24-58v58m24-58v58m112-58v58\" stroke=\"#493a36\"></path></g><g fill=\"#56352c\" font-size=\"15\" text-anchor=\"middle\"><text x=\"70\" y=\"126\">＋2</text><text x=\"174\" y=\"126\">−3</text><text font-size=\"22\" x=\"252\" y=\"72\">→</text><text x=\"309\" y=\"126\">−1</text></g></svg><figcaption>赤と黒を1本ずつ取ると、黒が1本残る。</figcaption></figure>",
+          "<p>数を表したり計算したりする小さな棒を算木（さんぎ）と呼ぶ。</p>"
+        ],
+        "summaryOmit": [
+          "0より小さい数を、紙に「−」と書かずにどう表す？",
+          "『九章算術（きゅうしょうさんじゅつ。",
+          "田畑の広さなどの問題を集めた中国の計算の本）』に説明を書き加えた劉徽（りゅうき）は、算木（さんぎ。",
+          "並べて数を表したり計算したりする小さな棒）を、0より大きな数には赤、0より小さな数には黒にすると説明した。",
+          "色で見分けるほか、棒の向きで区別する方法も記している。"
+        ]
+      },
+      {
+        "id": 31,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://academic.oup.com/book/52966",
+        "label": "『九章算術』と劉徽の注釈の翻訳（オックスフォード大学出版局）"
+      },
+      {
+        "url": "https://www.cambridge.org/core/journals/science-in-context/article/interplay-between-textual-procedures-and-material-operations-from-the-viewpoint-of-chinese-mathematical-texts/06C147E9B095BCE649EB888DB93D5AC9",
+        "label": "劉徽の原文を引用した算木の研究（Science in Context）"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>赤い棒を2本、黒い棒を3本置いたよ。赤と黒を1本ずつ取っていくと、何が残る？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>黒い棒が1本。＋2と−3を合わせると、−1になる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "louis-braille": {
+    "overview": "フランスの教育者です。",
+    "topics": [
+      {
+        "id": 359,
+        "bodyHTML": [
+          "<p>フランスに生まれ、幼いころに目が見えなくなりました。パリの学校で、出っぱった点を指先で読む方法を学び、6つの点の組み合わせで文字を表すしくみを考えました。</p>",
+          "<p>1829年に、このしくみを説明する本を出しました。文字だけでなく、楽譜を点で表す方法も載っています。のちに日本では、石川倉次（いしかわ くらじ）らが、この6点のしくみを日本語に使う方法を考えました。</p>"
+        ],
+        "summaryOmit": [
+          "指先で出っぱった点をたどると、文字が読める。",
+          "そんな文字を点字（てんじ）という。",
+          "東京の学校では、ブライユが考えた6点のしくみを日本語に合わせるため、先生や生徒が案を出した。",
+          "その後、点字を使う人たちが表し方を広げていった。",
+          "国の知らせを載せる紙面）に発表された。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/",
+        "label": "米国議会図書館「点字について」"
+      },
+      {
+        "url": "https://www.perkins.org/finding-aid/french-embossed-books-collection/",
+        "label": "パーキンス盲学校の所蔵資料（1829年刊行物）"
+      },
+      {
+        "url": "https://www.nittento.or.jp/about/scene/braille.html",
+        "label": "日本点字図書館「点字の歴史としくみ」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "lovelace": {
+    "overview": "イギリスで計算機について考えた数学者です。",
+    "topics": [
+      {
+        "id": 71,
+        "bodyHTML": [
+          "<p>1843年、解析機関を紹介する記事を英訳し、元の記事より長い注釈を公表した。注釈Gでは、ベルヌーイ数を求めるために、どんな操作をどの順で行うかを表にした。機械が数字で表せる記号にも使える可能性に目を向けた。</p>",
+          "<p>これは実機で動いた記録ではないものの、機械に渡す計算手順を説明した早い例だった。</p>"
+        ],
+        "summaryOmit": [
+          "答えだけでなく、機械がどんな順に計算すればいいかを書く。",
+          "エイダ・ラブレスはバベッジの解析機関の記事を英訳し、長い注釈を添えた。",
+          "注釈Gには、ベルヌーイ数を求める操作の表がある。",
+          "実機で動いた記録ではないが、機械に与える計算の手順を説明した早い例だ。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 70,
+        "title": "バベッジの解析機関",
+        "description": "手順を書く相手はどんな機械？"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/v6HnIwOwRuU",
+        "title": "エイダ・ラブレスが書いた計算の手順",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.fourmilab.ch/babbage/sketch.html",
+        "label": "エイダの英訳と注釈（1843年、翻刻）"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "marco-polo": {
+    "overview": "ヴェネツィアの商人・旅行家です。",
+    "topics": [
+      {
+        "id": 164,
+        "bodyHTML": [
+          "<p>ヴェネツィアの商人で、13世紀の後半にアジアを旅しました。旅から戻った後、見たり聞いたりした話を語り、ルスティケッロという別の人がそれを書きとめたと伝わります。</p>",
+          "<p>この本は『東方見聞録（とうほうけんぶんろく）』などの名前で知られます。当時は本を書き写して伝えたため、同じ旅の話にも、使われた言葉や書き方が違う本が残っています。</p>"
+        ],
+        "summaryOmit": [
+          "ヴェネツィアの商人マルコ・ポーロがアジアで見聞きした話は、作家ルスティケッロとともに本にまとめられた。",
+          "後の人びとは本を書き写し、いくつもの言葉に訳した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/V9omVRJyIuA",
+        "title": "マルコ・ポーロの旅の話が本になるまで",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/item/2021668052/",
+        "label": "米国議会図書館の公開写本『マルコ・ポーロの旅』"
+      },
+      {
+        "url": "https://salleovale.bnf.fr/fr/selections-thematiques/marco-polo-le-livre-des-merveilles-extrait-du-livre-des-merveilles-du-monde",
+        "label": "フランス国立図書館「驚異の書」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "marconi": {
+    "overview": "無線通信の技術を開発した発明家です。",
+    "topics": [
+      {
+        "id": 91,
+        "bodyHTML": [
+          "<p>マルコーニは、電波で短い合図や長い合図を送り、離れた場所に文字を伝える装置を改良しました。先行する電波の研究をもとに、電線を引けない場所でも通信を使えるようにしていきました。</p>"
+        ],
+        "summaryOmit": [
+          "電信（でんしん。",
+          "文字を電気の合図に変えて送る通信）の短い合図を、電線ではなく電波に乗せて送る。",
+          "電線を使わないこの通信を、無線電信（むせんでんしん）という。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.mhs.ox.ac.uk/marconi/collection/history.html",
+        "label": "オックスフォード科学史博物館：マルコーニ資料"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "martin-cooper": {
+    "overview": "アメリカの通信技術者です。",
+    "topics": [
+      {
+        "id": 99,
+        "bodyHTML": [
+          "<p>モトローラのチームで、車に積む電話ではなく、手で持ち運べる電話の開発を進めました。実験の電話がすぐに家庭に広まったわけではありません。</p>"
+        ],
+        "summaryOmit": [
+          "すぐに小さく安い携帯電話が普及したわけではない。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://americanhistory.si.edu/explore/stories/true-magic-dialing-cell-phone-history-marty-cooper",
+        "label": "スミソニアン：マーティン・クーパーと携帯電話"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "mary-anning": {
+    "overview": "イギリスで化石を探した研究者です。",
+    "topics": [],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "/book-mary-anning.html",
+        "title": "絵本：メアリーと、石のなかの海",
+        "description": "全編無料で読む",
+        "kind": "life",
+        "external": false
+      }
+    ],
+    "extraVideos": [],
+    "sourceExtras": [],
+    "lessons": [],
+    "extras": [],
+    "afterHTML": "<p><a href=\"https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html\">参考資料</a></p>\n<p><a href=\"/people.html\">人物図鑑に戻る</a> · <a href=\"/books.html\">絵本一覧</a></p>",
+    "noTopicBody": "ライム・リージスで化石を探し、魚竜やプレシオサウルスの発見を通じて、昔の海に暮らした生き物の研究に貢献した。"
+  },
+  "matthew-perry": {
+    "overview": "アメリカ海軍の指揮官です。",
+    "topics": [
+      {
+        "id": 165,
+        "bodyHTML": [
+          "<p>アメリカ海軍の指揮官です。1853年に4隻を率いて浦賀（うらが）の沖に来ました。久里浜（くりはま）で幕府の役人に、アメリカ大統領からの手紙を渡しました。手紙には、日本と関係を結び、品物を売り買いしたいという要望などが書かれていました。</p>",
+          "<p>翌年に再び来日し、幕府の代表と話し合いました。1854年、その交渉を経て日米和親条約（にちべいわしんじょうやく）が結ばれ、下田と箱館（今の函館）を開くことなどが決まりました。</p>"
+        ],
+        "summaryOmit": [
+          "1853年、アメリカのペリーが率いる4隻が浦賀沖に現れた。",
+          "ペリーはアメリカ大統領の手紙を幕府に渡した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/rqmsePrOXP0",
+        "title": "ペリーの黒船が日本に来た日",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.archives.go.jp/exhibition/digital/bakumatsu/contents/category03.html",
+        "label": "国立公文書館「黒船と開国」"
+      },
+      {
+        "url": "https://www.ndl.go.jp/modern/cha1/description01.html",
+        "label": "国立国会図書館「開国―近代の幕開け」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "maxwell": {
+    "overview": "イギリスの物理学者です。",
+    "topics": [
+      {
+        "id": 87,
+        "bodyHTML": [
+          "<p>ファラデーが実験で調べた電気と磁気の関係を、数式で扱いました。計算で得られた波の速さが、当時測られた光の速さに近いことに注目しました。</p>"
+        ],
+        "summaryOmit": [
+          "マクスウェルは、その速さが光の速さとほぼ一致することから、光も同じ種類の波ではないかと考えた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/rJebxGz8iIk",
+        "title": "マクスウェルが予言した電磁波",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://doi.org/10.1098/rstl.1865.0008",
+        "label": "王立協会：マクスウェルの1865年論文"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "mccarthy": {
+    "overview": "人工知能を研究した計算機科学者です。",
+    "topics": [
+      {
+        "id": 95,
+        "bodyHTML": [
+          "<p>1955年にマービン・ミンスキー、ナサニエル・ロチェスター、クロード・シャノンと研究会を提案しました。翌年の会合は、人工知能が研究分野として知られるきっかけの一つです。</p>"
+        ],
+        "summaryOmit": [
+          "マッカーシーらは1955年の提案で「人工知能」という名を使い、翌年ダートマス大学で研究会を開いた。",
+          "学んだデータをもとに文章や画像などを作るコンピューターの仕組み）がこの年に作られたわけではない。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html",
+        "label": "1955年の研究計画（マッカーシーのアーカイブ）"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "mendel": {
+    "overview": "修道院で植物を研究した学者です。",
+    "topics": [
+      {
+        "id": 190,
+        "title": "メンデルは、エンドウの種を数えて親子の共通点を調べた",
+        "bodyHTML": [
+          "<p>ブルノの修道院で暮らしながら、丸い種としわのある種、色の違いなどを調べました。親と子、その次の世代で特徴がいくつ現れるかを数えました。</p>",
+          "<p>ある世代で見えなかった特徴が次の世代で再び現れることに注目し、数から親子で特徴が伝わるしくみを考えました。研究をまとめた論文は1866年に刊行されました。</p>"
+        ],
+        "summaryOmit": [
+          "メンデルは、エンドウの種に丸いものとしわのあるものがあることに注目した。",
+          "親と子、その次の世代で、どちらの形がどれだけ現れるかを数えた。",
+          "子の世代に見えなかった特徴が、次の世代で再び現れることもあった。",
+          "種の形を一つずつ数えた結果から、特徴が親から子へ伝わるしくみを考えた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "/book-mendel.html",
+        "title": "絵本：メンデルと、エンドウの色のひみつ",
+        "description": "無料見本3ページ・全編税込300円",
+        "kind": "book",
+        "external": false
+      }
+    ],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/cPXorRBXeU8",
+        "title": "なぜ人類の動画：グレゴール・メンデル",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://mendelmuseum.muni.cz/en/about-the-museum/gregor-johann-mendel",
+        "label": "マサリク大学メンデル博物館：メンデルの生涯"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "merer": {
+    "overview": "古代エジプトの作業班のまとめ役です。",
+    "topics": [
+      {
+        "id": 148,
+        "bodyHTML": [
+          "<p>古代エジプトで、クフ王の時代に働いた作業班のまとめ役です。班はトゥラの採石場（さいせきじょう。岩を切り出す場所）から、ピラミッドが造られていたギザへ、船で石灰岩を運びました。</p>",
+          "<p>メレルの班がどこで作業し、どこに泊まったかが、日ごとの記録に残っています。発掘されたパピルス（草の茎から作る紙のようなもの）から、石を運んだ人たちの仕事を知ることができます。</p>"
+        ],
+        "summaryOmit": [
+          "重い石を遠くの工事現場へどう運んだのだろう？",
+          "古代エジプトの作業班をまとめたメレルは、トゥラの採石場からクフ王のピラミッドの工事現場まで、船で石灰岩を運んだ日々を記録した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/5ex5v9DCxi0",
+        "title": "ギザのピラミッドを造った人たち",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.ifao.egnet.net/recherche/archeologie/ouadi-el-jarf/",
+        "label": "フランス東方考古学研究所の発掘報告"
+      },
+      {
+        "url": "https://www.ifao.egnet.net/uploads/publications/annexes/MIFAO145-annexes.pdf#page=1",
+        "label": "メレルの記録と石灰岩の輸送"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "michael-collins": {
+    "overview": "アポロ11号の宇宙飛行士です。",
+    "topics": [
+      {
+        "id": 123,
+        "bodyHTML": [
+          "<p>コリンズは月を回る司令船コロンビアの操縦を担当しました。<a href=\"person-neil-armstrong.html\">アームストロング</a>と<a href=\"person-buzz-aldrin.html\">オルドリン</a>が月面から戻ると、着陸船と司令船が月の上空で連結し、3人は再び同じ船に乗って地球へ帰りました。</p>"
+        ],
+        "summaryOmit": [
+          "アームストロングとオルドリンは月面に着陸し、コリンズは月を回る司令船で待った。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.instagram.com/reel/Df5FYERjDjY/",
+        "title": "なぜ人類：月面着陸の直前に、コンピューターが警報",
+        "description": "Instagramでリールを見る",
+        "kind": "instagram",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+        "label": "NASA：アポロ11号のミッション概要"
+      },
+      {
+        "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/astrobios.htm",
+        "label": "NASA：アポロ11号搭乗員の略歴"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "morse": {
+    "overview": "画家・電信の発明に関わった人物です。",
+    "topics": [
+      {
+        "id": 82,
+        "bodyHTML": [
+          "<p>声を送るのではなく、文字を短い合図と長い合図の組み合わせに変えます。電信の開発にはアルフレッド・ヴェイルらも関わりました。</p>"
+        ],
+        "summaryOmit": [
+          "手紙そのものを運ばなくても、文字を短い合図と長い合図の組み合わせにすれば、電線で送れる。",
+          "残された紙テープには、モールスが書いた彼女の名前も見える。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/w2uS4I0QCcE",
+        "title": "モールスが進めた電信の実用化",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/invention-of-the-telegraph/",
+        "label": "米国議会図書館：モールスの電信"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "murasaki-shikibu": {
+    "overview": "平安時代の作家です。",
+    "topics": [
+      {
+        "id": 163,
+        "bodyHTML": [
+          "<p>平安時代、藤原彰子（ふじわらのしょうし）に仕え、天皇のまわりの人びとが暮らす宮廷（きゅうてい）の様子を日記に書きました。『源氏物語（げんじものがたり）』では、光源氏（ひかるげんじ）たちの暮らしや気持ちを長い物語に描きました。</p>",
+          "<p>1008年の『紫式部日記』には、物語の「若紫（わかむらさき）」を思い出させる言葉で呼びかけられた場面があります。そのころ、物語がすでに周りの人に知られていたことがうかがえます。後の時代には、人びとが物語を書き写して伝えました。</p>"
+        ],
+        "summaryOmit": [
+          "紫式部は、平安時代の宮廷を舞台にした長い物語『源氏物語』を書いた。",
+          "1008年の日記からは、物語がすでに知られていたことがうかがえる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/ocNaK_0rdhA",
+        "title": "紫式部と源氏物語",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.nijl.ac.jp/event/exhibition/genji_caption.html",
+        "label": "国文学研究資料館「源氏物語の新世界」展示品解説"
+      },
+      {
+        "url": "https://shoryobu.kunaicho.go.jp/Gallery/e6df21342d814759af970ddf1194856a",
+        "label": "宮内庁書陵部所蔵の『紫式部日記』と『源氏物語』"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "napoleon": {
+    "overview": "フランス革命後に政府を率いた政治家・軍人です。",
+    "topics": [
+      {
+        "id": 187,
+        "bodyHTML": [
+          "<p>コルシカ島のアジャクシオに生まれ、フランス革命後に政府を率いました。民法典では、結婚や相続、財産などの決まりが全国で使える形にまとめられました。公布と同じ1804年に皇帝となり、晩年はセントヘレナ島で過ごしました。</p>",
+          "<p>法典は1804年3月に公布され、12月に皇帝として戴冠した。当時は夫と妻で同じ権利が認められてはいなかった。</p>"
+        ],
+        "summaryOmit": [
+          "フランス革命のあと、ナポレオンが政府を率いた時代に、結婚や相続、財産などについての決まりが民法典（みんぽうてん。",
+          "家族や財産などに関する法律をまとめた本）にまとめられた。",
+          "1804年3月にこの法典が公布され、同じ年の12月にはナポレオンが皇帝として戴冠した。",
+          "法典は人びとに共通のルールを示したが、当時は夫と妻に同じ権利を認めてはいなかった。"
+        ]
+      },
+      {
+        "id": 192,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 345,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/YPXVOQ7a0d0",
+        "title": "なぜ人類の動画：ナポレオン・ボナパルト",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://en.chateauversailles.fr/discover/history/great-characters/napoleon-i",
+        "label": "ヴェルサイユ宮殿：ナポレオン1世"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "narmer": {
+    "overview": "古代エジプトを治めた初期の王です。南と北の二つの地域があった時代の人物です。",
+    "topics": [
+      {
+        "id": 182,
+        "title": "二つの冠に刻まれた王の姿",
+        "bodyHTML": [
+          "<p>「ナルメルのパレット」と呼ばれる平たい石の板には、ナルメルの名と、同じ王が別々の冠をかぶる姿が刻まれています。白い冠は上エジプト（南）、赤い冠は下エジプト（北）を表します。</p>",
+          "<p>この板は、二つの地域が一人の王のもとにまとまったころを考える手がかりです。絵が実際に起きた一つの出来事を示すかどうかには、いくつかの考え方があります。</p>"
+        ],
+        "summaryOmit": [
+          "古代エジプトの王ナルメルの名が刻まれた、平たい石の板が残っている。",
+          "表と裏では、王が上エジプトの白い冠と、下エジプトの赤い冠をそれぞれかぶっている。",
+          "この板は、二つの地域を一人の王が治めるようになったころを考える手がかりだ。",
+          "絵に描かれた場面が、実際に起きた一つの出来事を示しているかはわからない。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "/book-narmer.html",
+        "title": "絵本：ナルメルと、2つの王冠のなぞ",
+        "description": "全編無料・イラストでナイル川と王冠のひみつを読む",
+        "kind": "book",
+        "external": false
+      }
+    ],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/JDERarqBcXo",
+        "title": "古代エジプトの王ナルメル",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://egyptianmuseumcairo.eg/artefacts/narmer-palette-collection/",
+        "label": "エジプト考古学博物館所蔵「ナルメルのパレット」"
+      },
+      {
+        "url": "https://smarthistory.org/palette-of-king-narmer/",
+        "label": "Smarthistory「ナルメルのパレット」の解説"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "neil-armstrong": {
+    "overview": "アポロ11号の宇宙飛行士です。",
+    "topics": [
+      {
+        "id": 123,
+        "bodyHTML": [
+          "<p>月面が近づくと、アームストロングは岩の多い場所を避けて着陸船を操縦しました。着陸後は最初に船のはしごを下り、続いて月面に降りた<a href=\"person-buzz-aldrin.html\">オルドリン</a>と観測や試料の採取を行いました。</p>"
+        ],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.instagram.com/reel/Df5FYERjDjY/",
+        "title": "なぜ人類：月面着陸の直前に、コンピューターが警報",
+        "description": "Instagramでリールを見る",
+        "kind": "instagram",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+        "label": "NASA：アポロ11号のミッション概要"
+      },
+      {
+        "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/astrobios.htm",
+        "label": "NASA：アポロ11号搭乗員の略歴"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "newton": {
+    "overview": "イングランドの数学者・物理学者です。",
+    "topics": [
+      {
+        "id": 73,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 351,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 5,
+        "bodyHTML": [
+          "<p>自転車がずっと同じ速さで走るとは限らない。ニュートンは、距離などが「その瞬間にどれくらい変わるか」を調べる方法を考えた。1666年の草稿が残っている。</p>",
+          "<p>ライプニッツも独立に微積分を発展させた。ニュートンだけが作ったわけではない。</p>",
+          "<p>微積分は、変化の速さや小さな量を足し合わせた全体を調べる数学だよ。</p>"
+        ],
+        "summaryOmit": [
+          "自転車が今この瞬間、どれくらい速いかを知りたい。",
+          "ニュートンは、時間とともに変わる量について、ある瞬間の変化の速さを調べる方法を考えた。",
+          "ライプニッツも独立に微積分（びせきぶん。",
+          "変化の速さや、小さな量を足し合わせた全体を調べる数学）を発展させた。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 32,
+        "title": "図形を式で描く",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [
+      {
+        "href": "person-leibniz.html",
+        "title": "ライプニッツ",
+        "description": "微分を独立に発展させたもう一人の数学者",
+        "kind": "person",
+        "external": false
+      }
+    ],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/Mna-xH6Cweo",
+        "title": "ニュートンの別の話：万有引力",
+        "description": "YouTubeで動画を見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.newtonproject.ox.ac.uk/catalogue/record/NATP00100",
+        "label": "オックスフォード大学 Newton Project：1666年の草稿"
+      },
+      {
+        "url": "https://www.newton.ac.uk/about/isaac-newton/isaac-newtons-life/",
+        "label": "ケンブリッジ大学：ニュートンの生涯"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>自転車の「今の速さ」に近いのは、1分間と1秒間のどちらの平均？</p><figure class=\"person-figure\"><svg aria-label=\"時間と移動距離のグラフで、広い区間から今の前後の短い区間に注目する\" role=\"img\" viewbox=\"0 0 380 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fbf2e4\" height=\"160\" rx=\"16\" width=\"380\"></rect><g fill=\"#463528\" font-family=\"system-ui, sans-serif\" text-anchor=\"middle\"><path d=\"M60 24v105h258\" fill=\"none\" stroke=\"#7a6554\" stroke-width=\"2\"></path><path d=\"M63 124Q150 122 208 84Q267 46 300 24\" fill=\"none\" stroke=\"#4b8e80\" stroke-width=\"4\"></path><path d=\"M119 113l153-68\" fill=\"none\" stroke=\"#b47251\" stroke-dasharray=\"5 3\" stroke-width=\"2\"></path><path d=\"M189 96l37-24M208 84v44\" fill=\"none\" stroke=\"#51476f\" stroke-width=\"3\"></path><circle cx=\"208\" cy=\"84\" fill=\"#51476f\" r=\"5\"></circle><text font-size=\"13\" x=\"209\" y=\"149\">今</text><text font-size=\"13\" x=\"320\" y=\"148\">時間</text><text font-size=\"12\" x=\"29\" y=\"53\">距離</text></g></svg><figcaption>曲がった線は、進んだ距離。今の前後の平均の速さを調べる区間を短くしていくと、その瞬間の速さに近づきます。今のグラフで描いた例です。</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>今の前後を測るなら、ふつうは短い1秒間。さらに区間を短くして、ある瞬間の速さを考える。</p></details></div></details>"
+    ],
+    "extras": [],
+    "beforeHTML": "<section aria-labelledby=\"newton-book-title\" class=\"newton-book\">\n<div><span class=\"nb-label\"><svg aria-hidden=\"true\" focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#book\"></use></svg>絵本</span>\n<h2 id=\"newton-book-title\">ニュートンと、月が落ちないわけ</h2>\n<p>月はどうして地球に落ちてこない？ 親子で読める科学の絵本。</p>\n<p>税込300円・買い切り</p></div>\n<a class=\"nb-link\" href=\"/book-newton.html\">無料で見本を読む <span aria-hidden=\"true\">→</span></a>\n</section>"
+  },
+  "nightingale": {
+    "overview": "イギリスの看護師・統計に取り組んだ人物です。",
+    "topics": [
+      {
+        "id": 35,
+        "bodyHTML": [
+          "<p>クリミア戦争でイギリス兵が運ばれた病院に、ナイチンゲールは看護師たちと向かった。戦いでのけがだけでなく、病気で亡くなった兵士も多かった。</p>",
+          "<p>イギリスへ戻ったあと、軍の衛生や病院についての報告書をまとめた。1858年、図入りの報告書をヴィクトリア女王にも届けた。病院の改革は、多くの人が関わって進められた。</p>",
+          "<p>ひとつの扇形がひと月。開き具合は毎月同じで、数は扇形の広さで表した。亡くなった原因は、予防できる病気、戦いでのけが、そのほかに色分けした。</p>",
+          "<p>病気で亡くなった人の多さが、表を一行ずつ読まなくても見えてくる。数字を集めるだけでなく、何を伝えるかを考えて図にした。</p>"
+        ],
+        "summaryOmit": [
+          "ナイチンゲールは兵士たちが亡くなった原因を、月ごとに花びらのような図にした。",
+          "色と面積で病気の被害の大きさを示し、衛生環境を改善する必要性を伝えた。",
+          "数字を集めるだけでなく、見せ方も工夫した。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 6,
+        "title": "統計と「平均人」",
+        "description": "19世紀に社会を数字でとらえた別の例"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.rct.uk/collection/1075240/notes-on-matters-affecting-the-health-efficiency-and-hospital-administration-of-the-british-army",
+        "label": "英王室コレクション：ナイチンゲールの1858年の報告書と図"
+      },
+      {
+        "url": "https://www.rct.uk/collection/1075237/notes-on-hospitals",
+        "label": "英王室コレクション：ナイチンゲール『病院についての覚え書き』"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>図を見て、考えてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>同じ角度で、半径が2倍の扇形。ぬった面積も2倍になるかな？</p><figure class=\"person-figure\"><svg aria-label=\"開きが同じ扇形を並べた図。右は左の2倍の半径で、広さも大きい。\" role=\"img\" viewbox=\"0 0 380 170\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fbf2e4\" height=\"170\" rx=\"16\" width=\"380\"></rect><g stroke=\"#326b68\" stroke-width=\"2\"><path d=\"M86 116V76A40 40 0 0 1 126 116Z\" fill=\"#b8dfd9\"></path><path d=\"M223 116V36A80 80 0 0 1 303 116Z\" fill=\"#75afa8\"></path><path d=\"M86 121v6m40-6v6m-40-3h40m97-3v6m80-6v6m-80-3h80\" fill=\"none\"></path></g><g fill=\"#493325\" font-family=\"system-ui,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><text x=\"106\" y=\"148\">半径 1</text><text x=\"263\" y=\"148\">半径 2</text></g></svg><figcaption>広さの比べ方を示す例。ナイチンゲールの報告書のデータではありません。</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>4倍。半径を2倍にすると、たて・横の両方が2倍になるので、同じ角度の扇形の面積は2×2で4倍。花びらの先までの長さだけを比べると、数字を読みまちがえるよ。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "pascal": {
+    "overview": "フランスの数学者・思想家です。",
+    "topics": [
+      {
+        "id": 68,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 4,
+        "bodyHTML": [
+          "<p>パスカルは1654年にフェルマーと手紙を交わし、途中で終わった勝負の賞金をどう分ければ公平かを考えた。</p>",
+          "<p>2人が考えたのは、終わった試合だけでなく、<strong>続けたらどちらが勝ちそうか</strong>。このやりとりは、近代の確率論が発展するきっかけの一つになった。</p>"
+        ],
+        "summaryOmit": [
+          "勝負が途中で中断されたら、賞金をどう分ける？",
+          "1654年、この問いをめぐってパスカルとフェルマーが手紙を交わした。",
+          "「運」を数で考える近代の確率論（かくりつろん。",
+          "物事が起こる見こみを数で調べる数学）が発展するきっかけの一つ。"
+        ]
+      },
+      {
+        "id": 75,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "person-fermat.html",
+        "title": "ピエール・ド・フェルマー",
+        "description": "賞金の分け方を手紙で考えた相手",
+        "kind": "person",
+        "external": false
+      }
+    ],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/ofDnX30ap9g",
+        "title": "パスカリーヌを動画で見る",
+        "description": "なぜ人類のYouTubeショート",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://wiki.socr.umich.edu/images/b/bc/Probability_Expectation_Formulation_Pascal_Fermat_1654.pdf#page=2",
+        "label": "1654年の往復書簡（英訳）"
+      },
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/",
+        "label": "セント・アンドルーズ大学：パスカルの生涯"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>2勝と1勝。賞金はどう分ける？</strong><small>勝負の続きを想像してみよう</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>先に3勝した方が勝ち。Aは2勝、Bは1勝。1試合ごとにどちらも同じくらい勝ちやすいなら、途中で中断したとき、AとBに賞金をどう分ける？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>AとBで3対1。Aはあと1勝でよく、Bが優勝するには残りの2試合を両方勝つ必要がある。下のマップで4通りを図にして見てみよう。</p></details></div></details>",
+      "<details class=\"guide-fold\" id=\"pascaline\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon math\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#math\"></use></svg></span><span class=\"guide-label\"><strong>歯車でくり上がる計算機</strong></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>税を計算する父を助けようと、パスカルは1642年から計算機を作り始めた。一の位が9から0へ戻ると、十の位が1つ進む。「くり上がり」を機械でやってくれる。</p><p><a href=\"https://www.youtube.com/shorts/ofDnX30ap9g\">なぜ人類の動画で見る</a> · <a href=\"https://www.arts-et-metiers.net/musee/machine-arithmetique-de-pascal-6-chiffres-sans-sous-ni-deniers\">博物館で実物を見る</a></p></div></details>"
+    ],
+    "extras": []
+  },
+  "pasteur": {
+    "overview": "フランスの化学者・微生物の研究者です。",
+    "topics": [
+      {
+        "id": 14,
+        "title": "パストゥールは、酒ができるときの酵母を調べた",
+        "bodyHTML": [
+          "<p>ワインやビールが傷むことに悩む造り手の相談から研究を進め、発酵は酵母という小さな生き物の働きであることを示しました。</p>",
+          "<p>名前に由来する「パストゥリゼーション」は、加熱して微生物の働きを抑える低温殺菌法です。酒造りを科学で考えるきっかけになりました。</p>"
+        ],
+        "summaryOmit": [
+          "パストゥールはワインとビールの腐敗に悩む造り手の相談から研究を進め、発酵（はっこう。",
+          "酵母などの小さな生き物の働きで、食べ物や飲み物の成分が変わること）が酵母（こうぼ。",
+          "糖を使ってアルコールなどを作る種類もいる、小さな生き物）の働きであることを示した。",
+          "低温殺菌法（パストゥリゼーション）の考案者でもある。",
+          "酒造りが「科学」になった転機。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [
+      {
+        "href": "/book-pasteur.html",
+        "title": "絵本：パスツールと、空気の中の小さな命",
+        "description": "無料見本3ページ・全編税込300円",
+        "kind": "book",
+        "external": false
+      }
+    ],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.pasteur.fr/en/whats-new/latest-news/features/louis-pasteur-universal-legacy",
+        "label": "パストゥール研究所：発酵と殺菌"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "perelman": {
+    "overview": "ロシアの数学者です。",
+    "topics": [
+      {
+        "id": 115,
+        "bodyHTML": [
+          "<p>ペレルマンは、リチャード・ハミルトンが考えた「リッチフロー」という方法を発展させました。空間の曲がり方を少しずつ変え、その変化を調べる方法です。2002年から2003年にかけて論文を公開し、1904年から続いていた問いに決着をつけました。</p>"
+        ],
+        "summaryOmit": [
+          "」 ボールの表面は2次元。",
+          "約100年後、ペレルマンが答えは「はい」だと証明した。",
+          "この空間の形についての問いが、ポアンカレ予想（よそう）だ。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.claymath.org/millennium/poincare-conjecture/",
+        "label": "クレイ数学研究所：ポアンカレ予想"
+      },
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Perelman/",
+        "label": "セント・アンドルーズ大学：ペレルマンの伝記"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "pythagoras": {
+    "overview": "古代ギリシャの数学や思想に関わる人物です。",
+    "topics": [
+      {
+        "id": 74,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 43,
+        "bodyHTML": [
+          "<p>ピタゴラスは南イタリアのクロトンへ渡り、仲間と学びながら独自の暮らし方や考え方を育てたと伝わる。仲間たちは後にピタゴラス派と呼ばれた。</p>",
+          "<p>直角三角形のルールはこの人の名前で有名。でも、本人が証明したと分かる記録は残っていない。ずっと昔のバビロニアの粘土板にも、直角三角形の辺になる数の組が残っている。</p>",
+          "<p>たとえば直角をはさむ2辺が3と4なら、いちばん長い辺は5。3²＋4²＝5²になる。この長さの関係をピタゴラスの定理という。</p>"
+        ],
+        "summaryOmit": [
+          "直角をはさむ2辺が3と4なら、いちばん長い辺は5。",
+          "3²＋4²＝5²だ。",
+          "ピタゴラスの名前で知られるが、本人が初めて証明したかは分からない。",
+          "こうした数の組は、それ以前のバビロニアにも残る。",
+          "この辺の長さの関係を、ピタゴラスの定理（ていり。",
+          "正しいと証明された決まり）と呼ぶ。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 29,
+        "title": "直角三角形の粘土板",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [
+      {
+        "href": "book-pythagoras.html",
+        "title": "ピタゴラスと、ななめのひみつ",
+        "description": "全8場面の無料絵本を読む",
+        "kind": "book",
+        "external": false
+      },
+      {
+        "href": "pythagorean-theorem.html",
+        "title": "ピタゴラスの定理を、3・4・5の三角形で図解",
+        "description": "3・4・5の三角形を図で見る",
+        "kind": "math",
+        "external": false
+      }
+    ],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/Yk1QpFnp0gA",
+        "title": "ピタゴラスの別の話：音と数の関係",
+        "description": "YouTubeで動画を見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://plato.stanford.edu/entries/pythagoras/",
+        "label": "スタンフォード哲学百科事典：ピタゴラス"
+      },
+      {
+        "url": "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/",
+        "label": "ニューヨーク大学古代世界研究所：粘土板プリンプトン322"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>たて3、よこ4の方眼で、角から角に線を引こう。斜めの線の長さはいくつ？</p><figure class=\"person-figure\">\n<svg aria-label=\"たて3、よこ4、斜めが何歩かを考える直角三角形\" role=\"img\" viewbox=\"0 0 325 155\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><pattern height=\"29\" id=\"square-grid\" patternunits=\"userSpaceOnUse\" width=\"29\"><path d=\"M29 0H0v29\" fill=\"none\" stroke=\"#d7b997\"></path></pattern></defs>\n<rect fill=\"url(#square-grid)\" height=\"88\" transform=\"translate(92 26)\" width=\"117\" x=\"-.5\" y=\"-.5\"></rect>\n<path d=\"M92 26v87h116Z\" fill=\"#efd29d\" fill-opacity=\".58\" stroke=\"#874c32\" stroke-linejoin=\"round\" stroke-width=\"3\"></path><path d=\"M92 101h12v12\" fill=\"none\" stroke=\"#874c32\" stroke-width=\"2\"></path>\n<g fill=\"#67412c\" font-family=\"system-ui,sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"73\" y=\"76\">3</text><text x=\"150\" y=\"137\">4</text><text x=\"167\" y=\"64\">？</text></g>\n</svg><figcaption>たてに3マス、よこに4マス。ななめの長さは？</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>5。3×3＋4×4＝25で、5×5と同じになる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "qin-shi-huang": {
+    "overview": "秦の王から中国の皇帝となった人物です。",
+    "topics": [
+      {
+        "id": 174,
+        "bodyHTML": [
+          "<p>秦（しん）の王だった嬴政（えいせい）は、紀元前221年に中国のいくつもの国を一つにまとめ、始皇帝と名乗りました。国の各地で同じように取引や税の計算ができるように、重さや量をはかる基準をそろえました。</p>",
+          "<p>当時の金属製のはかりの重りや、量をはかる器には、基準をそろえるよう命じた文が刻まれているものがあります。残された道具から、決まりがどのように伝えられたかが分かります。</p>"
+        ],
+        "summaryOmit": [
+          "中国を統一した秦の始皇帝は、地域ごとに違っていた長さ、量、重さの基準をそろえるよう命じた。",
+          "同じ大きさのますを使えば、離れた土地どうしでも穀物の量を同じ単位で伝えられる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/EZpo2Mzhwfc",
+        "title": "秦の始皇帝と中国の統一",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://en.chnmuseum.cn/collections_577/collection_highlights_608/artifacts_handed___down_from_ancient_times_612/202008/t20200811_246886.html",
+        "label": "中国国家博物館所蔵の量をはかる器"
+      },
+      {
+        "url": "https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04001146",
+        "label": "国立故宮博物院所蔵の計量器"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "quetelet": {
+    "overview": "ベルギーの統計学者です。",
+    "topics": [
+      {
+        "id": 6,
+        "bodyHTML": [
+          "<p>一人ひとりは違っていても、大勢の記録を集めると、人々の集まりを数でとらえられます。ただし平均から、その中の一人を知ることはできません。</p>"
+        ],
+        "summaryOmit": [
+          "集めた数から全体の様子を調べる方法）を使った。",
+          "ばらばらに見える人々の営みにも、数で捉えられる規則性がある——その発想が社会科学を変えた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Quetelet/",
+        "label": "セント・アンドルーズ大学：ケトレー"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "richard-taylor": {
+    "overview": "数学者です。",
+    "topics": [
+      {
+        "id": 50,
+        "bodyHTML": [
+          "<p>リチャード・テイラーはワイルズと一緒に、フェルマーの最終定理の証明に残っていたすき間を埋めました。二人はその方法を1995年に共著の論文で発表しました。</p>",
+          "<p>ワイルズは、楕円曲線（ある種類の式で表される曲線）とモジュラー形式（特別な変換をしても決まった性質を保つ関数）を結びつけた。余白の注記が公刊されてから325年後の証明だった。</p>"
+        ],
+        "summaryOmit": [
+          "ワイルズは、フェルマーの式を直接いじるのではなく、楕円曲線（だえんきょくせん。",
+          "ある種類の式で表される曲線）とモジュラー形式（モジュラーけいしき。",
+          "特別な変換をしても決まった性質を保つ関数）という別分野をつないだ。",
+          "最初の発表には穴が見つかったが、リチャード・テイラーと修正し、1995年に証明が刊行された。",
+          "余白の注記が公刊されてから325年後だ。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 67,
+        "title": "谷山・志村予想",
+        "description": "歴史マップの解説を読む"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/xmHdOAJ-_5s",
+        "title": "ワイルズがフェルマーの最終定理を証明するまで",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://annals.math.princeton.edu/1995/141-3/p02",
+        "label": "Annals of Mathematics：テイラーとワイルズの共著論文"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "riemann": {
+    "overview": "ドイツの数学者です。",
+    "topics": [
+      {
+        "id": 36,
+        "bodyHTML": [
+          "<p>リーマンは、ある数までに素数がいくつあるかを、ゼータ関数という道具で調べた。素数は2、3、5、7のように、1とその数自身でしか割り切れない、1より大きい整数。並ぶ間隔はそろっていない。</p>",
+          "<p>リーマン予想そのものは、ゼータ関数が0になる特別な点が、みんな同じ直線に並ぶという主張。素数が一直線に並ぶ、という意味ではないよ。</p>",
+          "<p>オイラーが見つけた式が出発点だった。特別な零点は実部1/2の直線に並ぶという予想で、正しければ素数の個数の見積もりのずれを厳しく抑えられる。</p>"
+        ],
+        "summaryOmit": [
+          "2、3、5、7、11……。",
+          "素数（そすう。",
+          "1とその数自身でしか割り切れない、1より大きな整数）はばらばらに現れるように見える。",
+          "リーマンは、オイラーが見つけた式を出発点に、ある数までに素数が何個あるかを「ゼータ関数（ゼータかんすう。",
+          "素数の現れ方を調べる手がかりになる式）」で調べた。",
+          "予想の中身は、その関数の特別な零点（れいてん。",
+          "式の値が0になる点）がすべて同じ直線（実部1/2）に並ぶ、というもの。",
+          "正しければ、素数の個数の見積もりがどれだけずれるかを厳しく抑えられる。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 58,
+        "title": "素数をかけて、数をつくる",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.claymath.org/library/historical/riemann/english/1.pdf",
+        "label": "リーマンの1859年論文（クレイ数学研究所・英訳）"
+      },
+      {
+        "url": "https://www.claymath.org/millennium/riemann-hypothesis/",
+        "label": "クレイ数学研究所：リーマン予想"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>10までに、素数は何個ある？</p><details class=\"guide-answer\"><summary>こたえを見る</summary><p>4個。2、3、5、7。1は素数に入らないよ。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "robert-boyle": {
+    "overview": "自然の仕組みを実験で調べた学者です。",
+    "topics": [
+      {
+        "id": 131,
+        "bodyHTML": [
+          "<p>アイルランドに生まれ、イングランドで自然のしくみを実験で調べました。ロバート・フックと、空気が押される強さや、空気が占める場所の大きさを測りました。</p>",
+          "<p>閉じこめた空気は、強く押すほど小さくなりました。ボイルは1662年に実験の数字を表にして発表しました。表を比べると、押す強さと空気の大きさの関係が読み取れます。</p>"
+        ],
+        "summaryOmit": [
+          "閉じこめた空気をぎゅっと押すと、どうなるだろう？",
+          "強く押すほど、同じ量の空気が占める場所は小さくなった。",
+          "この関係は1662年に実験の数字とともに発表された。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/v4AHvKYnd88",
+        "title": "ボイルの法則と空気の実験",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.sciencehistory.org/education/scientific-biographies/robert-boyle/",
+        "label": "科学史研究所「ロバート・ボイル」"
+      },
+      {
+        "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA8137&src=CalmView.Persons",
+        "label": "王立協会の人物記録"
+      },
+      {
+        "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/",
+        "label": "科学史研究所「ボイルとフックの実験」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "robert-hooke": {
+    "overview": "イギリスの実験科学者です。",
+    "topics": [
+      {
+        "id": 110,
+        "bodyHTML": [
+          "<p>フックはコルクをうすく切って顕微鏡で見ました。小さな部屋のような形が並んでいたので、その形を本に描き、「セル」と呼びました。その絵と説明は1665年の『ミクログラフィア』に残っています。</p>",
+          "<p>見ていたのは、コルクに残った細胞の壁の形だった。</p>"
+        ],
+        "summaryOmit": [
+          "コルクのかけらをそのまま見ても、細かな形は分からない。",
+          "うすく切って顕微鏡（けんびきょう。",
+          "目だけでは見えにくい小さなものを大きく見せる道具）でのぞくと、小さな部屋のような区切りが見えた。",
+          "1665年、フックはその形を絵に残し、「セル」と呼んだ。",
+          "見えていたのは、生きた細胞そのものではなく、コルクに残る細胞の壁の形だった。"
+        ]
+      },
+      {
+        "id": 131,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/watch?v=UeMDUGN58ks",
+        "title": "なぜ人類：フックとコルクの小さな部屋",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/item/11004270/",
+        "label": "フック『ミクログラフィア』（米国議会図書館所蔵）"
+      },
+      {
+        "url": "https://pictures.royalsociety.org/image-rs-6108",
+        "label": "王立協会所蔵：1665年版の表紙"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "robert-yeates": {
+    "overview": "イギリスで缶切りの特許を取得した人物です。",
+    "topics": [
+      {
+        "id": 18,
+        "bodyHTML": [
+          "<p>イェーツは、缶のふたを開ける専用の道具を考え、1855年にイギリスで特許を取りました。缶で食べ物を保存できるようになった後に、開ける道具も工夫されたのです。</p>"
+        ],
+        "summaryOmit": [
+          "イギリスでは1855年に缶切りの特許があるため、どの特許を比べるかで年数は変わる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://doi.org/10.1016/j.foodres.2011.04.034",
+        "label": "Food Research International：食品包装の技術史"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "roger-boisjoly": {
+    "overview": "打ち上げの安全に関わった技術者です。",
+    "topics": [
+      {
+        "id": 16,
+        "bodyHTML": [
+          "<p>打ち上げ前の懸念は、後の事故調査にも記録されました。温度が材料の性質にどう影響するかを考える手がかりです。</p>"
+        ],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.nasa.gov/history/rogersrep/v4part6.htm",
+        "label": "NASA：チャレンジャー事故調査資料"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "rowenhorst-mulder": {
+    "overview": "オランダから日本に来た技師です。",
+    "topics": [
+      {
+        "id": 330,
+        "bodyHTML": [
+          "<p>オランダから来た技師（ぎし。建物や設備などの設計をする人）です。1881年、熊本で港を造る場所を調べ、三角（みすみ）に港を造る計画と設計に関わりました。</p>",
+          "<p>港の計画には、船が着く場所に加えて、町の水を外に流す水路や道路も含まれていました。ムルドルの設計をもとに、現地では石を積む技術などを使って工事を進め、1887年に港が開きました。</p>"
+        ],
+        "summaryOmit": [
+          "1887年、熊本の三角西港（みすみにしこう）が開港した。",
+          "港の設計にはオランダ人技師ムルドルが関わった。",
+          "余った水を流し出すための道）や、水路をまたぐ石の橋も造られた。",
+          "海に面した埠頭とその奥の水路が一緒に残り、船を迎える場所と港町をどう整えたかが分かる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.pref.kumamoto.jp/soshiki/109/141905.html",
+        "label": "熊本県「三角港の概要と歴史」"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/102/00004589",
+        "label": "文化庁「三角旧港施設」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "sargon-of-akkad": {
+    "overview": "古代メソポタミアの王です。",
+    "topics": [
+      {
+        "id": 176,
+        "bodyHTML": [
+          "<p>メソポタミアで、シュメールの都市を含む広い地域を治めた王です。この地域では、先のとがった道具を粘土に押し当て、くさび形の跡を組み合わせて文字を書きました。</p>",
+          "<p>ルーヴル美術館には、サルゴンについて後の人が書き伝えた粘土板が残っています。この粘土板からは、サルゴンが後の時代にどんな王として伝えられたかが分かります。</p>"
+        ],
+        "summaryOmit": [
+          "アッカドの王サルゴンは、シュメールの都市を含む広い地域を治めた。",
+          "ルーヴルに残る粘土板には、後の時代の人が書き伝えたサルゴンの話が残っている。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/_RYasQ2bozc",
+        "title": "アッカドの王サルゴン",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://collections.louvre.fr/en/ark%3A/53355/cl010168472",
+        "label": "ルーヴル美術館所蔵・サルゴンの話を記した粘土板"
+      },
+      {
+        "url": "https://collections.louvre.fr/en/ark%3A/53355/cl010123451",
+        "label": "ルーヴル美術館所蔵・サルゴンの石碑"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "sawaguchi": {
+    "overview": "江戸時代の数学者です。",
+    "topics": [
+      {
+        "id": 65,
+        "bodyHTML": [
+          "<p>沢口一之は、数学の本『古今算法記』の巻末に、自分では答えを載せなかった15問を残しました。その問いに、後に関孝和が別の本で答えを示しました。</p>"
+        ],
+        "summaryOmit": [
+          "わからない数に目印をつけると、途中でも式に書いて計算できる。",
+          "江戸時代の関孝和は、いくつも未知の数がある難問を扱い、『発微算法』で沢口一之の本に残された15問の答えを示した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.ndl.go.jp/math/s1/2.html",
+        "label": "国立国会図書館：江戸の数学と残された問題"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "seki": {
+    "overview": "江戸時代の数学者です。",
+    "topics": [
+      {
+        "id": 65,
+        "bodyHTML": [
+          "<p>江戸時代の数学者。『発微算法』には、沢口一之の本に残された15問の答えを示した。まだ分からない数がいくつもあるとき、目印をつければ式に書いて計算できる。</p>",
+          "<p>関の研究には、いくつかある未知の数を順に消し、解く手がかりをつくる方法がある。図はその考え方を表す現代の簡単な例で、当時の問題や記号を再現したものではない。</p>",
+          "<p>たとえば □＋△＝10、△＝4 なら、□＝6と求められる。</p>"
+        ],
+        "summaryOmit": [
+          "□＋△＝10、△＝4。",
+          "□はいくつ？",
+          "わからない数に目印をつけると、途中でも式に書いて計算できる。",
+          "江戸時代の関孝和は、いくつも未知の数がある難問を扱い、『発微算法』で沢口一之の本に残された15問の答えを示した。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 66,
+        "title": "弟子の建部賢弘と、日本地図",
+        "description": "山と島を目印にした測量を読む"
+      },
+      {
+        "id": 33,
+        "title": "神社にかけた算数クイズ",
+        "description": "歴史マップで、関連する話もたどる"
+      },
+      {
+        "id": 32,
+        "title": "図形を式で描く",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://eco.mtk.nao.ac.jp/koyomi/exhibition/042/",
+        "label": "国立天文台：所蔵の『発微算法』"
+      },
+      {
+        "url": "https://www.ndl.go.jp/math/s1/2.html",
+        "label": "国立国会図書館：関孝和とその著作"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>□＋△＝10、△＝4。□にはどの数が入る？</p><figure class=\"person-figure\"><svg aria-label=\"四角たす三角は10。三角は4。四角たす4は10になる。\" role=\"img\" viewbox=\"0 0 380 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fbf2e4\" height=\"160\" rx=\"16\" width=\"380\"></rect><g fill=\"#463528\" font-family=\"system-ui, sans-serif\" text-anchor=\"middle\"><rect fill=\"#f4d4a6\" height=\"62\" rx=\"10\" width=\"132\" x=\"30\" y=\"39\"></rect><rect fill=\"#dbebdf\" height=\"62\" rx=\"10\" width=\"131\" x=\"221\" y=\"39\"></rect><text font-size=\"24\" x=\"96\" y=\"78\">□＋△＝10</text><text font-size=\"24\" x=\"287\" y=\"78\">□＋4＝10</text><path d=\"M173 69h36l-7-7m7 7-7 7\" fill=\"none\" stroke=\"#a37248\" stroke-width=\"2\"></path><text font-size=\"15\" x=\"99\" y=\"129\">△＝4を使う</text><text font-size=\"15\" x=\"289\" y=\"129\">□はいくつ？</text></g></svg><figcaption>知っている数を置き換えて、分からない数を減らします。関孝和の実際の問題ではなく、考え方を示す現代の例です。</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>6。△を4に置き換えると、□＋4＝10になる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "shannon": {
+    "overview": "情報を数学で研究した学者です。",
+    "topics": [
+      {
+        "id": 93,
+        "bodyHTML": [
+          "<p>情報を届ける仕組みを、送り手・通信路・受け手に分けて考えました。1955年の人工知能研究会の提案にも名を連ねています。</p>"
+        ],
+        "summaryOmit": []
+      },
+      {
+        "id": 95,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://reach.ieee.org/primary-sources/a-mathematical-theory-of-communication/",
+        "label": "シャノンの原論文（IEEE Reach）"
+      },
+      {
+        "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html",
+        "label": "1955年の研究計画（マッカーシーのアーカイブ）"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "shimura": {
+    "overview": "日本出身の数学者です。",
+    "topics": [
+      {
+        "id": 67,
+        "bodyHTML": [
+          "<p>静岡県浜松生まれ。谷山豊と交流し、数の性質を調べる研究を進めた。のちにプリンストン大学で教え、楕円曲線とモジュラー形式の関係を発展させた。</p>",
+          "<p>志村らが発展させた予想は、ワイルズがフェルマーの最終定理を証明するときの鍵になった。ワイルズは予想のすべてを一度に証明したのではなく、フェルマーの問題に必要な範囲を示した。</p>",
+          "<p>テイラーとの修正を経て1995年に論文が刊行された。この考えは谷山・志村予想と呼ばれる。</p>"
+        ],
+        "summaryOmit": [
+          "曲線を調べる数学と、特別な規則をもつ式を調べる数学。",
+          "別々に見える2つが、同じ数の情報でつながるのでは？",
+          "1955年、谷山豊が問いを出し、志村五郎らが考えを発展させた。",
+          "のちにワイルズはフェルマーの最終定理に必要な範囲の対応を証明した。",
+          "テイラーとの修正を経て1995年に論文が刊行された。",
+          "この問いから発展した考えは、谷山・志村予想（たにやま・しむらよそう）と呼ばれる。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 50,
+        "title": "ワイルズが証明した",
+        "description": "1995年、フェルマーの最終定理の証明へ"
+      }
+    ],
+    "extraCards": [
+      {
+        "href": "person-taniyama.html",
+        "title": "谷山豊",
+        "description": "同じ予想につながるもう一人の数学者",
+        "kind": "person",
+        "external": false
+      }
+    ],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/ZJill9W76go",
+        "title": "フェルマーの最終定理と谷山・志村予想",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.princeton.edu/news/2019/05/08/goro-shimura-giant-number-theory-dies-89",
+        "label": "プリンストン大学：志村五郎とその研究"
+      },
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/LMS/taniyama_lms_obit.pdf",
+        "label": "志村五郎による谷山豊の回想"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "steve-jobs": {
+    "overview": "アメリカの実業家です。",
+    "topics": [
+      {
+        "id": 105,
+        "bodyHTML": [
+          "<p>ジョブズは、Appleのチームが作った初代iPhoneを2007年に発表しました。電話をかける、音楽を聴く、Webを開く。別々の機械でしていたことが、大きな画面を指で触る一台にまとまりました。</p>"
+        ],
+        "summaryOmit": [
+          "ポケットの電話で通話する。",
+          "音楽を聴く。",
+          "Web（ウェブ。",
+          "インターネットでページをつなぎ、読めるようにする仕組み）で調べる。",
+          "2007年、ジョブズはAppleのチームが開発した初代iPhoneを発表した。",
+          "一つの画面を指でなぞり、やりたいことを切り替えられる。",
+          "携帯電話とWebの歴史が、手のひらで重なった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "label": "Apple：2007年の初代iPhone発表"
+      },
+      {
+        "url": "https://www.apple.com/stevejobs/",
+        "label": "Apple：スティーブ・ジョブズをしのぶ"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "taira-no-kiyomori": {
+    "overview": "平安時代の終わりごろの政治家・武将です。",
+    "topics": [
+      {
+        "id": 269,
+        "bodyHTML": [
+          "<p>平安時代の終わりごろ、平氏の一族を率い、政治の中心で力を持ちました。広島の厳島神社（いつくしまじんじゃ）を大切にし、今につながる建物の配置を整えるのを支えました。いまある建物には、後の時代に建て直されたものもあります。</p>",
+          "<p>1164年、清盛と平家の一族は、仏の教えなどを写した巻物を厳島神社に納めました。巻物は『平家納経（へいけのうきょう）』と呼ばれ、清盛の名が書かれた巻も残っています。</p>"
+        ],
+        "summaryOmit": [
+          "平安時代の終わりごろ、平清盛の援助を受けて、今につながる社殿の配置が整った。",
+          "今ある建物には、火災などの後に建て直されたものもある。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/409749.pdf#page=24",
+        "label": "広島県文化財保存活用大綱"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/109",
+        "label": "文化庁「平家納経」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "takebe": {
+    "overview": "江戸時代の数学者です。",
+    "topics": [
+      {
+        "id": 66,
+        "bodyHTML": [
+          "<p>関孝和に数学を学び、地図の仕事とは別の研究で、円周率を小数点以下40桁以上まで求めました。</p>"
+        ],
+        "summaryOmit": [
+          "関孝和の弟子だった建部は、別の研究で円周率（えんしゅうりつ。",
+          "円のまわりの長さを直径で割った数）を小数点以下40桁以上まで求めました。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.mathsoc.jp/overview/history/takebe/",
+        "label": "日本数学会：建部賢弘"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "tanaka-hisashige": {
+    "overview": "日本の技術者・発明家です。",
+    "topics": [
+      {
+        "id": 370,
+        "bodyHTML": [
+          "<p>久留米で生まれ、「からくり儀右衛門（ぎえもん）」と呼ばれました。1851年に作った万年時計（まんねんどけい）は、時刻だけでなく月の満ち欠けなども示す時計です。昼と夜の長さに合わせて、時刻の目盛りの間隔が変わります。</p>",
+          "<p>明治時代には東京の銀座に工場を開き、電信機（でんしんき。電気の信号で離れた場所に言葉を伝える機械）などを作ったり直したりしました。</p>"
+        ],
+        "summaryOmit": [
+          "1851年、技術者の田中久重（たなか ひさしげ）は、万年時計（まんねんどけい）を作った。",
+          "文字盤（もじばん。",
+          "別の面では西洋式の時刻も見ることができた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.ndl.go.jp/portrait/datas/6611/",
+        "label": "国立国会図書館「田中久重（初代）」"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/214139",
+        "label": "文化遺産オンライン「万年自鳴鐘」"
+      },
+      {
+        "url": "https://www.kahaku.go.jp/exhibitions/vm/past_parmanent/rikou/clock/mannendokei.html",
+        "label": "国立科学博物館「万年時計」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "tanaka-shozo": {
+    "overview": "日本の政治家です。",
+    "topics": [
+      {
+        "id": 331,
+        "bodyHTML": [
+          "<p>今の栃木県佐野市で生まれ、1890年に衆議院（しゅうぎいん。国の決まりや予算を話し合う議会の一つ）の議員に選ばれました。足尾銅山（あしおどうざん）から流れ出た水で、下流の渡良瀬川（わたらせがわ）沿いの田畑などが被害を受けました。</p>",
+          "<p>正造は、被害を国の議会に伝え、政府に対応を求めました。衆議院の資料には、この問題について正造が出した質問書と、政府の答えが残っています。</p>"
+        ],
+        "summaryOmit": [
+          "後に設けられた調査委員会の資料には、調査に使われた瓶入りの砂も残っている。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.ndl.go.jp/portrait/datas/290/",
+        "label": "国立国会図書館「田中正造」"
+      },
+      {
+        "url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kensei/No.016.pdf/%24File/No.016.pdf#page=2",
+        "label": "衆議院憲政記念館「足尾銅山鉱毒事件質問書・答弁書」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "taniyama": {
+    "overview": "日本の数学者です。",
+    "topics": [
+      {
+        "id": 67,
+        "bodyHTML": [
+          "<p>1955年、東京と日光で開かれた国際研究集会で、谷山は楕円曲線を別の数学の道具で調べられないかと問いかけた。のちの「谷山・志村予想」につながる問いだった。</p>",
+          "<p>曲線から作る数と、モジュラー形式と呼ばれる規則性のある式から作る数。見た目が違っても、対応する組があるなら、片方で分かったことをもう片方の研究に使える。谷山はその道を開く問いを残した。</p>",
+          "<p>志村五郎らが考えを発展させ、ワイルズはフェルマーの最終定理に必要な範囲の対応を証明した。テイラーとの修正を経て1995年に論文が刊行された。</p>"
+        ],
+        "summaryOmit": [
+          "曲線を調べる数学と、特別な規則をもつ式を調べる数学。",
+          "別々に見える2つが、同じ数の情報でつながるのでは？",
+          "1955年、谷山豊が問いを出し、志村五郎らが考えを発展させた。",
+          "のちにワイルズはフェルマーの最終定理に必要な範囲の対応を証明した。",
+          "テイラーとの修正を経て1995年に論文が刊行された。",
+          "この問いから発展した考えは、谷山・志村予想（たにやま・しむらよそう）と呼ばれる。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 50,
+        "title": "ワイルズが証明した",
+        "description": "1995年、フェルマーの最終定理の証明へ"
+      }
+    ],
+    "extraCards": [
+      {
+        "href": "person-shimura.html",
+        "title": "志村五郎",
+        "description": "同じ予想につながるもう一人の数学者",
+        "kind": "person",
+        "external": false
+      }
+    ],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/ZJill9W76go",
+        "title": "フェルマーの最終定理と谷山・志村予想",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/LMS/taniyama_lms_obit.pdf",
+        "label": "志村五郎による回想「Yutaka Taniyama and His Time」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "thales": {
+    "overview": "古代ギリシャの学者です。",
+    "topics": [
+      {
+        "id": 63,
+        "bodyHTML": [
+          "<p>今のトルコにあったギリシャの都市ミレトスの人。後の時代の著者プルタルコスは、タレスが棒とピラミッドの影を比べて高さを求めたと書いている。</p>",
+          "<p>この話は本人の記録ではなく、後世の伝承。測り方のポイントは、同じ時刻に測ると、高さと影の長さの比が同じになること。</p>",
+          "<p>たとえば高さ1mの棒の影が2mなら、同じ時刻に6mの影をつくる物の高さは3mだ。</p>"
+        ],
+        "summaryOmit": [
+          "ピラミッドに登らず、高さを測れる？",
+          "後の時代の本には、タレスが棒とピラミッドの影を比べて測ったという話がある。",
+          "たとえば高さ1 mの棒の影が2 mなら、同じ時刻に6 mの影をつくる物の高さは3 m。",
+          "タレスが実際に測ったかは分かっていない。"
+        ]
+      },
+      {
+        "id": 347,
+        "bodyHTML": [],
+        "summaryOmit": []
+      }
+    ],
+    "related": [
+      {
+        "id": 30,
+        "title": "ユークリッドの『原論』",
+        "description": "歴史マップで、関連する話もたどる"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/zWFSKUnaApk",
+        "title": "なぜ人類の動画：タレス",
+        "description": "自然をどう説明しようとした？",
+        "kind": "video",
+        "external": false
+      },
+      {
+        "href": "https://www.youtube.com/shorts/zWFSKUnaApk",
+        "title": "タレスはどう世界を説明しようとした？",
+        "description": "YouTubeで動画を見る",
+        "kind": "video",
+        "external": true
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Dinner_of_the_Seven%2A.html",
+        "label": "プルタルコス『七賢人の饗宴』147a（英訳）"
+      },
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/",
+        "label": "セント・アンドルーズ大学：タレス"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>高さ1 mの棒の影が2 mなら、同じ時刻に6 mの影をつくるものは何 m？</p><figure class=\"person-figure\"><svg aria-label=\"高さ1メートルの棒の影は2メートル。高さ不明の物の影は6メートル。\" role=\"img\" viewbox=\"0 0 380 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fbf2e4\" height=\"160\" rx=\"16\" width=\"380\"></rect><g fill=\"#463528\" font-family=\"system-ui, sans-serif\" text-anchor=\"middle\"><path d=\"M33 111h67m-67 0V77.5m0 0 67 33.5M161 111h201m-201 0V10.5m0 0 201 100.5\" fill=\"none\" stroke=\"#8b5e48\" stroke-width=\"3\"></path><text font-size=\"14\" x=\"62\" y=\"77\">1 m</text><text font-size=\"14\" x=\"71\" y=\"138\">影 2 m</text><text font-size=\"15\" x=\"182\" y=\"52\">？</text><text font-size=\"14\" x=\"257\" y=\"138\">影 6 m</text></g></svg><figcaption>同じ時刻にくらべる作例です。ピラミッドで考えるとき、影の全長は頂上の真下から影の先まで。</figcaption></figure><details class=\"guide-answer\"><summary>こたえを みる</summary><p>3 m。影の長さは棒の3倍なので、高さも3倍になる。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "thomas-newcomen": {
+    "overview": "イギリスの技術者です。",
+    "topics": [
+      {
+        "id": 111,
+        "bodyHTML": [
+          "<p>ニューコメンは、鉱山に入りこんだ水を外に出すため、蒸気を使ってポンプを動かす機械を開発しました。1712年に知られる機関では、蒸気が冷えて水に戻るときの力の差を使いました。</p>"
+        ],
+        "summaryOmit": [
+          "1712年、ニューコメンの蒸気機関（じょうききかん。",
+          "この機関は、のちに改良されていく。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/watch?v=TexRshSxUhk",
+        "title": "なぜ人類：ニューコメンの蒸気機関",
+        "description": "YouTubeで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.dartmouthmuseum.org/engines-that-changed-the-world/",
+        "label": "ダートマス博物館：ニューコメンの蒸気機関"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "thomas-watson": {
+    "overview": "電話の開発を支えた技術者です。",
+    "topics": [
+      {
+        "id": 84,
+        "bodyHTML": [
+          "<p>ワトソンは、ベルと一緒に電話の装置を作り、1876年の実験で別の部屋にいたベルの声を聞き取りました。電話の聞き手をつとめ、言葉が電気を使って届くことを確かめた人です。</p>"
+        ],
+        "summaryOmit": [
+          "電話の開発には、ベル以外にもいろいろな人が関わった。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/V4D1LDxvs2I",
+        "title": "ベルの電話で遠くまで声が届いた日",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.loc.gov/classroom-materials/inventions-and-innovations/",
+        "label": "米国議会図書館：ベルとワトソンの実験"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "tim-berners-lee": {
+    "overview": "イギリスの計算機科学者です。",
+    "topics": [
+      {
+        "id": 98,
+        "bodyHTML": [
+          "<p>バーナーズ＝リーは、研究者が別々のコンピューターに置いた文書を、リンクを押すだけで行き来できるようにしました。すでにあったインターネットを使って作った、この仕組みがWebです。</p>"
+        ],
+        "summaryOmit": [
+          "別々のコンピューターにある文書を、クリックで行き来できたら調べやすい。",
+          "ヨーロッパの共同研究機関）でWeb（ウェブ。",
+          "インターネットでページをつなぎ、読めるようにする仕組み）を提案し、1990年に最初のブラウザーやサーバーを作った。",
+          "Webはインターネットそのものではなく、その上でページを読む仕組みだ。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/",
+        "label": "CERN：Webの誕生"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "tokugawa-ieyasu": {
+    "overview": "戦国時代から江戸時代初期の武将です。",
+    "topics": [
+      {
+        "id": 170,
+        "bodyHTML": [
+          "<p>三河の岡崎城で生まれ、子どものころは竹千代（たけちよ）と呼ばれました。1603年、征夷大将軍（せいいたいしょうぐん）という役職につき、江戸に幕府を開きました。幕府（ばくふ）は、将軍が中心になって政治を行う組織です。1605年には子の秀忠が将軍になり、家康はその後も政治に関わりました。</p>",
+          "<p>生年の1542年は、当時の暦による年の表記です。</p>"
+        ],
+        "summaryOmit": [
+          "徳川家康は1603年に征夷大将軍となり、江戸に幕府を開いた。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/wDsyuUCy_yY",
+        "title": "徳川家康と江戸幕府のはじまり",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://www.archives.go.jp/exhibition/digital/ieyasu/contents1_01/",
+        "label": "国立公文書館「家康の誕生」"
+      },
+      {
+        "url": "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html",
+        "label": "国立公文書館「徳川家康 関係年表」"
+      },
+      {
+        "url": "https://www.archives.go.jp/exhibition/digital/ieyasu/contents1_04/",
+        "label": "国立公文書館「徳川」への改姓と「家康」への改名"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "turing": {
+    "overview": "イギリスの数学者・計算機の研究者です。",
+    "topics": [
+      {
+        "id": 94,
+        "bodyHTML": [
+          "<p>チューリングは、文字でやりとりした相手が人か機械かを見分けられるか、という問いを1950年の論文で取り上げました。機械が知的に見えるかを、会話の様子から考えようとしたのです。</p>"
+        ],
+        "summaryOmit": [
+          "文字で質問して、答えから相手を見分けられるだろうか。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+        "label": "チューリングの1950年の論文（Mind）"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "uesugi-norizane": {
+    "overview": "室町時代の武将です。",
+    "topics": [
+      {
+        "id": 323,
+        "bodyHTML": [
+          "<p>室町時代、関東の政治を支える関東管領（かんとうかんれい）を務めました。今の栃木県にある足利学校（あしかががっこう）に、中国の古い書物と、学校を支えるための土地を寄せました。</p>",
+          "<p>また、鎌倉から快元（かいげん）という僧を招き、学校を任せました。学校が始まった時期にはいくつかの考え方がありますが、憲実が学校を支えたころから、残された記録でその歩みをたどれます。</p>"
+        ],
+        "summaryOmit": [
+          "今の栃木県足利市にあった学びの場）に中国の古典を学ぶための書物と、学校を支える土地を寄進した。",
+          "鎌倉から僧の快元を招き、学校の運営も任せた。",
+          "寄進された書物からは、室町時代にどのような本が学びに使われたかが分かる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.city.ashikaga.tochigi.jp/education/000031/000180/p001416.html",
+        "label": "足利市「足利学校のあゆみ」"
+      },
+      {
+        "url": "https://www.city.ashikaga.tochigi.jp/education/000031/",
+        "label": "足利市「史跡足利学校」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "wiles": {
+    "overview": "イギリスの数学者です。",
+    "topics": [
+      {
+        "id": 61,
+        "bodyHTML": [],
+        "summaryOmit": []
+      },
+      {
+        "id": 50,
+        "bodyHTML": [
+          "<p>ワイルズは、方程式が作る曲線と、別の分野で調べられてきた数のパターンを結びつけて、フェルマーの最終定理を証明した。</p>",
+          "<p>一度は証明を発表したけれど、あとで足りないところが見つかった。リチャード・テイラーと直し、1995年に論文が出た。フェルマーの余白の注記が本になってから、325年後のこと。</p>",
+          "<p>曲線は楕円曲線、数のパターンの側はモジュラー形式（特別な変換をしても決まった性質を保つ関数）と呼ばれる。</p>"
+        ],
+        "summaryOmit": [
+          "ワイルズは、フェルマーの式を直接いじるのではなく、楕円曲線（だえんきょくせん。",
+          "ある種類の式で表される曲線）とモジュラー形式（モジュラーけいしき。",
+          "特別な変換をしても決まった性質を保つ関数）という別分野をつないだ。",
+          "最初の発表には穴が見つかったが、リチャード・テイラーと修正し、1995年に証明が刊行された。",
+          "余白の注記が公刊されてから325年後だ。"
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": 44,
+        "title": "フェルマーの最終定理",
+        "description": "歴史マップで、関連する話もたどる"
+      },
+      {
+        "id": 67,
+        "title": "谷山・志村予想",
+        "description": "ワイルズの証明の鍵になった、日本の数学者の問い"
+      }
+    ],
+    "extraCards": [],
+    "extraVideos": [
+      {
+        "href": "https://www.youtube.com/shorts/xmHdOAJ-_5s",
+        "title": "ワイルズがフェルマーの最終定理を証明するまで",
+        "description": "YouTube Shortsで見る",
+        "kind": "video",
+        "external": false
+      }
+    ],
+    "sourceExtras": [
+      {
+        "url": "https://annals.math.princeton.edu/1995/141-3/p01",
+        "label": "Annals of Mathematics：ワイルズの証明論文"
+      },
+      {
+        "url": "https://annals.math.princeton.edu/1995/141-3/p02",
+        "label": "Annals of Mathematics：テイラーとワイルズの補足論文"
+      }
+    ],
+    "lessons": [
+      "<details class=\"guide-fold\" id=\"try\"><summary class=\"guide-row\"><span aria-hidden=\"true\" class=\"guide-icon try\"><svg focusable=\"false\" viewbox=\"0 0 24 24\"><use href=\"assets/icons/guide-icons.svg#try\"></use></svg></span><span class=\"guide-label\"><strong>やってみよう</strong><small>クイズや図で、たしかめてみる</small></span><span aria-hidden=\"true\" class=\"guide-end\"><span class=\"guide-plus\"></span></span></summary><div class=\"guide-body\"><p>答えがうまく出ない問題、図を描いたり、別の問題に置きかえたりしたことはある？</p><details class=\"guide-answer\"><summary>こたえを みる</summary><p>同じ問題でも、見方を変えると新しい手がかりが見える。ワイルズも、別の分野をつないで道を開いた。</p></details></div></details>"
+    ],
+    "extras": []
+  },
+  "wolfgang-haken": {
+    "overview": "ドイツ生まれの数学者です。",
+    "topics": [
+      {
+        "id": 117,
+        "bodyHTML": [
+          "<p>ドイツに生まれ、アメリカのイリノイ大学で数学を研究しました。アッペルとともに、地図の色分けの問題に取り組みました。</p>",
+          "<p>1976年、二人は四色定理（よんしょくていり。となり合う場所を違う色で塗るとき、四つの色で足りるという決まり）の証明を発表しました。人が立てた考えをもとに、多くの形をコンピューターで調べました。</p>"
+        ],
+        "summaryOmit": [
+          "」と考えた。",
+          "1976年、ケネス・アッペルとヴォルフガング・ハーケンは、コンピューターで多くの形を調べる方法を使い、どんな地図でも四色で足りると証明した。",
+          "四つの色で足りるという決まりを、四色定理（よんしょくていり）という。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://math.illinois.edu/system/files/2023-08/SU2023_Math%20Times_Digital%20Edition_v2.pdf#page=16",
+        "label": "イリノイ大学数学科のハーケンの記録"
+      },
+      {
+        "url": "https://math.illinois.edu/four-color-fest",
+        "label": "イリノイ大学数学科「四色定理」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "yoshida-mitsuyoshi": {
+    "overview": "江戸時代の数学者です。",
+    "topics": [
+      {
+        "id": 355,
+        "bodyHTML": [
+          "<p>江戸時代のはじめに、そろばんの使い方や暮らしで使う計算を本にまとめました。1627年に出した本は『塵劫記（じんこうき）』といいます。</p>",
+          "<p>田畑の広さや買い物の代金などを題材にして、計算の仕方を紹介しました。光由は本を何度も作り直し、人びとは江戸時代を通して『塵劫記』で計算を学びました。</p>"
+        ],
+        "summaryOmit": [
+          "田んぼの広さはどれくらい？",
+          "米を買うとき、いくら払えばいい？",
+          "江戸時代、吉田光由（よしだ みつよし）は、暮らしに役立つ計算をまとめた本を出した。",
+          "1627年に出た本の名は『塵劫記（じんこうき）』。",
+          "そろばんの使い方を学べる本で、田畑の面積（めんせき。",
+          "題材がいろいろあるから、計算を暮らしと結びつけて考えられる。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://www.wul.waseda.ac.jp/kotenseki/html/i16/i16_00012/index.html",
+        "label": "早稲田大学図書館所蔵の1627年版『塵劫記』"
+      },
+      {
+        "url": "https://www.nier.go.jp/library/rarebooks/oraimono/KI419-4/",
+        "label": "国立教育政策研究所教育図書館「新編塵劫記」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  },
+  "yoshii-genta": {
+    "overview": "土佐の紙づくりの技術者です。",
+    "topics": [
+      {
+        "id": 377,
+        "bodyHTML": [
+          "<p>高知の伊野（いの）で、紙を作る家に生まれました。今の岐阜県で作られていた紙を手がかりに、高知で作り方を工夫しました。できた土佐典具帖紙（とさてんぐじょうし）は、うすくて向こうが透けて見えるほどの和紙です。</p>",
+          "<p>紙のもとになる木の繊維（せんい。細いすじ）を水の中に広げ、網ですくって紙を作ります。源太は紙づくりの道具も改良し、作り方をほかの産地にも伝えました。</p>"
+        ],
+        "summaryOmit": [
+          "明治のはじめ、高知では土佐典具帖紙（とさてんぐじょうし）という、うすくて向こうが透けて見える和紙を作る技術が育った。",
+          "吉井源太（よしい げんた）は、今の岐阜県の郡上（ぐじょう）で作られていた紙について知り、高知で作り方を工夫した。"
+        ]
+      }
+    ],
+    "related": [],
+    "extraCards": [],
+    "extraVideos": [],
+    "sourceExtras": [
+      {
+        "url": "https://kamihaku.withinc.info/yoshiigenta",
+        "label": "いの町紙の博物館「吉井源太」"
+      },
+      {
+        "url": "https://www.kochinet.ed.jp/bunkazai/details/200/200-2-02-1.htm",
+        "label": "高知県教育委員会「土佐和紙」"
+      }
+    ],
+    "lessons": [],
+    "extras": []
+  }
+}
