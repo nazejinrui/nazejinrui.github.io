@@ -2935,7 +2935,15 @@
       }
     ],
     "related": [],
-    "extraCards": [],
+    "extraCards": [
+      {
+        "href": "/book-mendel.html",
+        "title": "絵本：メンデルと、エンドウの色のひみつ",
+        "description": "無料見本3ページ・全編税込300円",
+        "kind": "book",
+        "external": false
+      }
+    ],
     "extraVideos": [
       {
         "href": "https://www.youtube.com/shorts/cPXorRBXeU8",
@@ -3428,7 +3436,15 @@
       }
     ],
     "related": [],
-    "extraCards": [],
+    "extraCards": [
+      {
+        "href": "/book-pasteur.html",
+        "title": "絵本：パスツールと、空気の中の小さな命",
+        "description": "無料見本3ページ・全編税込300円",
+        "kind": "book",
+        "external": false
+      }
+    ],
     "extraVideos": [],
     "sourceExtras": [
       {
