@@ -34,14 +34,15 @@ write(path,head(path,book.title+'｜無料絵本',book.description,'<link rel="s
 <div class="book-reader-ui" role="group" aria-label="ページをめくる" hidden><button type="button" id="reader-prev" aria-controls="book-rail">← まえ</button><div class="book-reader-status"><span id="reader-status" aria-live="polite"></span><small>左右にスワイプ・← → キー</small></div><button type="button" id="reader-next" aria-controls="book-rail">読む →</button></div>
 <div class="book-rail" id="book-rail" role="region" aria-label="絵本のページ" tabindex="0" data-count-cover="true" data-last-label="おしまい">
 ${pages}
-<section class="ns-end" id="afterword"><h2>おしまい</h2><a class="book-next-link" href="/books.html">ほかの絵本を探す</a>${sources}</section>
+<section class="ns-end" id="afterword"><h2>おしまい</h2><a class="book-next-link" href="/books.html">ほかの絵本を探す</a>${book.afterwordLink?`<a class="book-next-link" href="${esc(book.afterwordLink.href)}">${esc(book.afterwordLink.label)}</a>`: ''}${sources}</section>
 </div>
 <!-- related-books:start --><!-- related-books:end -->
 </main>`+end);
 }
 const card=b=>`<a class="books-card" href="/book-${b.id}.html"><span class="books-cover"><img src="/assets/images/${esc(b.image)}" alt="" loading="lazy"></span><span class="books-copy"><span class="books-badge${b.access==='paid'?' is-paid':''}">${b.access==='paid'?'無料見本・税込'+b.price+'円':'全編無料'}</span><strong>${esc(b.title)}</strong><p>${esc(b.description)}</p></span></a>`;
 const section=(category,id,title)=>`<section id="${id}" class="books-section"><h2>${title}</h2><div class="books-grid">${books.filter(b=>b.category===category).map(card).join('\n')}</div></section>`;
-write('/books.html',head('/books.html','絵本一覧','科学のなぜ？と、発見をした人たちの物語。無料絵本と購入できる絵本を探そう。','<link rel="stylesheet" href="/assets/css/book-catalogue.css?v=1">')+`<main class="books-catalogue"><header class="books-hero"><span class="books-kicker">なぜ人類の絵本</span><h1>絵本を読む</h1><p class="intro">ふしぎな現象や、発見をした人たちの物語を、イラストと一緒に楽しもう。</p><nav class="books-controls" aria-label="絵本の種類"><a href="#people-books">人物の絵本</a><a href="#science-books">科学の絵本</a><a class="books-library" href="${purchasedBooksURL}">購入した絵本</a></nav></header>
+write('/books.html',head('/books.html','絵本一覧','科学のなぜ？、発見をした人たちの物語、ギリシャ神話。無料絵本と購入できる絵本を探そう。','<link rel="stylesheet" href="/assets/css/book-catalogue.css?v=1">')+`<main class="books-catalogue"><header class="books-hero"><span class="books-kicker">なぜ人類の絵本</span><h1>絵本を読む</h1><p class="intro">ふしぎな現象や、発見をした人たちの物語、ギリシャ神話を、イラストと一緒に楽しもう。</p><nav class="books-controls" aria-label="絵本の種類"><a href="#people-books">人物の絵本</a><a href="#science-books">科学の絵本</a><a href="#mythology-books">ギリシャ神話</a><a class="books-library" href="${purchasedBooksURL}">購入した絵本</a></nav></header>
 ${section('person','people-books','人物の絵本')}
 ${section('science','science-books','科学の絵本')}
+${books.some(b=>b.category==='mythology')?section('mythology','mythology-books','ギリシャ神話の絵本'):'<section id="mythology-books" class="books-section" aria-labelledby="mythology-books-title"><h2 id="mythology-books-title">ギリシャ神話の絵本</h2><p class="intro">木星の4つの月（イオ、エウロパ、ガニメデ、カリスト）の名前にまつわる神話の絵本を準備しています。</p></section>'}
 </main>`+end);

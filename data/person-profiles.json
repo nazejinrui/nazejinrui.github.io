@@ -1644,7 +1644,15 @@
       }
     ],
     "related": [],
-    "extraCards": [],
+    "extraCards": [
+      {
+        "href": "/book-galileo.html",
+        "title": "絵本：ガリレオと、木星の4つの月",
+        "description": "全編無料・望遠鏡で木星の4つの月を見つけるまで",
+        "kind": "book",
+        "external": false
+      }
+    ],
     "extraVideos": [
       {
         "href": "https://www.youtube.com/watch?v=nYPUgzUzHX0",
