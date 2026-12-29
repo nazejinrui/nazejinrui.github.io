@@ -1170,5 +1170,68 @@
       "https://discovery.ucl.ac.uk/id/eprint/1468795/4/The_Petrie_Museum_of_Egyptian_Archaeology.pdf#page=22",
       "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/archaic.egypt.kings.html"
     ]
+  },
+  {
+    "id": "rachel-carson",
+    "title": "レイチェル・カーソンと、海が置いていった小さな窓",
+    "category": "person",
+    "access": "free",
+    "nPages": 8,
+    "image": "books/rachel-carson/page-1.webp",
+    "description": "波が引いた岩のくぼみに残る小さな海。カーソンの観察を手がかりに、潮だまりと生き物のすみかを見つけよう。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "岩の潮だまりにカーソンの姿が映る表紙"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "波が打ち寄せる岩場と白い目印"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "潮が引いた同じ岩場に残る潮だまり"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "水面の下の貝とカニの位置を示す断面図"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "同じ岩の水の中と外を比べる潮だまりの断面図"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "満潮と干潮の水面の高さを同じ岩の形で比べる図"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "海辺を観察したことを本にまとめるカーソン"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "白い岩の目印を手がかりに水位の違いを振り返る図"
+      }
+    ],
+    "sources": [
+      "https://www.fws.gov/refuge/rachel-carson/about-us"
+    ]
   }
 ]
