@@ -27,7 +27,7 @@ const write=(path,html)=>writeFileSync(new URL(path.slice(1),root),html);
 for(const book of books.filter(x=>x.reader==='pdf'&&x.access==='free')){
 const path='/book-'+book.id+'.html';
 const countCover=book.numberedCover!==false;
-const pages=book.pages.map((p,i)=>`<section class="ns-page" id="${countCover?'p'+(i+1):i===0?'top':'p'+i}" aria-label="${i===0?'表紙':(countCover?i+1:i)+'ページ'}"><img src="/assets/images/books/${book.id}/${p.file}" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" ${i===0?'fetchpriority="high"':'loading="lazy"'}></section>`).join('\n');
+const pages=book.pages.map((p,i)=>`<section class="ns-page" id="${countCover?'p'+(i+1):i===0?'top':'p'+i}" aria-label="${i===0?'表紙':(countCover?i+1:i)+'ページ'}">${p.anchor?`<span id="${esc(p.anchor)}" hidden></span>`:''}<img src="/assets/images/books/${book.id}/${p.file}" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" ${i===0?'fetchpriority="high"':'loading="lazy"'}></section>`).join('\n');
 const sources=book.sources?.length?`<details><summary>参考資料</summary><ul>${book.sources.map(s=>`<li><a href="${esc(s)}">${esc(new URL(s).hostname)}</a></li>`).join('')}</ul></details>`:'';
 write(path,head(path,book.title+'｜無料絵本',book.description,'<link rel="stylesheet" href="/assets/css/book-reader.css?v=2">\n<link rel="stylesheet" href="/assets/css/pdf-book.css?v=1">','<script src="/assets/js/book-reader.js?v=2" defer></script>')+`<main class="book pdf-book" id="main">
 <p class="ns-crumb"><a href="/books.html">絵本一覧</a>${book.personSlug?` · <a href="/person-${book.personSlug}.html">人物図鑑</a>`:''}</p>
