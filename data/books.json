@@ -2123,5 +2123,83 @@
     "sources": [
       "https://www.weather.gov/fgz/Rainbow"
     ]
+  },
+  {
+    "id": "faraday",
+    "title": "ファラデーと、ひとりでに動く針",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/faraday/cover.webp",
+    "description": "電池がないのに動く針。磁石を入れる・止める・出す実験から、電磁誘導と発電機のひみつをたどる。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "表紙：ファラデーと、ひとりでに動く針。電池がないのに、針がぴくり。"
+      },
+      {
+        "file": "page-2.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "本をとじる仕事をしていた若きマイケル・ファラデー。やがて電気と磁石の研究に取り組む。"
+      },
+      {
+        "file": "page-3.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "1831年、コイルと針のついた計器をつなぐ。磁石を動かしていないため針は中央0。"
+      },
+      {
+        "file": "page-4.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "磁石をコイルに近づける。磁石の移動により計器の針が右へ。"
+      },
+      {
+        "file": "page-5.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "磁石をコイルに入れると、針が右へ振れ、電線に電気が流れる。"
+      },
+      {
+        "file": "page-6.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "磁石をコイルの中で止めると針は中央へ戻り、電気は流れ続けない。"
+      },
+      {
+        "file": "page-7.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "磁石を同じ向きのまま引き出すと針が反対の左方向に振れる。"
+      },
+      {
+        "file": "page-8.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "コイルを通る磁石のはたらきが変化することで電気を作る。入れる、止める、出すを比較。"
+      },
+      {
+        "file": "page-9.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "おさらい：磁石を入れると右、止めると中央0、出すと左。磁石の向きと配線は同じ。"
+      },
+      {
+        "file": "page-10.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "資料：1831年にファラデーが発見した電磁誘導。磁石の動きが電気エネルギーに変わり発電機に応用された。"
+      }
+    ],
+    "sources": [
+      "https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator",
+      "https://www.rigb.org/explore-science/explore/person/michael-faraday-1791-1867"
+    ],
+    "personSlug": "faraday",
+    "afterwordText": "次は自分で、ファラデーの発見をたしかめてみよう。おうちの実験ガイドとスマホで電磁誘導を体験できる実験編も準備しています。"
   }
 ]
