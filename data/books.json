@@ -1672,5 +1672,90 @@
       "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
       "https://resources.metmuseum.org/resources/metpublications/pdf/Egyptian_Art_in_the_Age_of_the_Pyramids.pdf#page=40"
     ]
+  },
+  {
+    "id": "babbage",
+    "title": "バベッジと、歯車の計算機",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/babbage/cover.webp",
+    "description": "計算表の間違いを見つけたバベッジ。歯車の階差機関と、命令を変える解析機関から、現代のコンピューターの考え方を学ぼう。",
+    "reader": "pdf",
+    "personSlug": "babbage",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "表紙：チャールズ・バベッジと歯車の計算機。計算を機械にまかせられないかな？"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1821年、チャールズ・バベッジが天文計算表の間違いを見つける"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1、4、9、16のとなりの差は3、5、7。差の差は2。足し算7＋2＝9、16＋9＝25"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "09＋1＝10。9から0に回ると十のくらいが1つ進む"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "階差機関は決まった計算表を作る。1832年に一部が動く"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "階差機関と解析機関を比較。階差機関は計算表を作る。解析機関は命令を変えて様々な計算をする別の未完成の設計"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "解析機関では命令をならべる。3＋2の後×4は20、3×4の後＋2は14"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "エイダ・ラブレスが1833年に階差機関の一部を見学し、1843年に解析機関の紹介文の翻訳とベルヌーイ数の注釈を書く"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1991年、階差機関2号の計算部分が再現され動いた"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "現代のコンピューターにもつながる計算と命令の考え方"
+      }
+    ],
+    "afterwordLink": {
+      "href": "/person-lovelace.html",
+      "label": "関連人物：エイダ・ラブレス"
+    },
+    "sources": [
+      "https://collection.sciencemuseumgroup.org.uk/objects/co62243/difference-engine-no-1-difference-engine",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co62248/punched-cards-for-babbages-analytical-engine",
+      "https://www.computerhistory.org/babbage/howitworks",
+      "https://www.computerhistory.org/babbage/history/",
+      "https://computerhistory.org/exhibits/babbage/",
+      "https://blog.sciencemuseum.org.uk/ada-lovelace-visionary-of-the-computer-age/"
+    ]
   }
 ]

@@ -478,7 +478,20 @@
         "description": "この機械の手順を書いた人"
       }
     ],
-    "extraCards": [],
+    "extraCards": [
+      {
+        "kind": "book",
+        "href": "/book-babbage.html",
+        "title": "バベッジと、歯車の計算機",
+        "description": "全編無料の絵本・全10ページ"
+      },
+      {
+        "kind": "book",
+        "href": "/person-lovelace.html",
+        "title": "関連人物：エイダ・ラブレス",
+        "description": "解析機関の使い方を考え、計算手順を記した数学者"
+      }
+    ],
     "extraVideos": [
       {
         "href": "https://www.youtube.com/shorts/Ue3XSRcgn2M",
