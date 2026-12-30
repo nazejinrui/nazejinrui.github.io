@@ -1,14 +1,106 @@
 [
   {
     "id": "pythagoras",
-    "title": "ピタゴラスと、ななめのひみつ",
+    "title": "ピタゴラスと、世界のなかの数",
     "category": "person",
     "access": "free",
-    "nPages": 9,
-    "image": "books/pythagoras/cover.webp",
-    "description": "直角三角形の辺の長さを比べ、ピタゴラスの定理を見つけよう。",
-    "reader": "legacy",
-    "personSlug": "pythagoras"
+    "nPages": 12,
+    "image": "books/pythagoras/vertical-cover.webp",
+    "description": "サモス島からクロトンへ。ピタゴラスが仲間たちと、音と数のふしぎを探る物語。",
+    "reader": "pdf",
+    "personSlug": "pythagoras",
+    "numberedCover": false,
+    "pages": [
+      {
+        "file": "vertical-1.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "表紙：ピタゴラスと、世界のなかの数。海を渡ったピタゴラスが、仲間とともに育てた考え。音や形のなかにある、数のひみつをたどってみましょう。"
+      },
+      {
+        "file": "vertical-2.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "海を見わたす島。今からおよそ2600年前。地中海の東、サモス島でピタゴラスは生まれました。港には船が行き来し、人や品物が集まる、古代ギリシャの世界でした。（古代ギリシャ時代のサモス島の港の想像図）"
+      },
+      {
+        "file": "vertical-3.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "海の向こうへ。大人になったピタゴラスは、海を渡って南イタリアのクロトンという町に移り住みました。なぜ島を離れたのかは、くわしくはわかっていません。ここで、ピタゴラスの新しい暮らしが始まります。（船で海を渡る成人ピタゴラスの想像図）"
+      },
+      {
+        "file": "vertical-4.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "人が集まる。クロトンでは、ピタゴラスの教えを聞くために、人が集まりました。ピタゴラスはどう生きるか、心をどう整えるかを大切にした人でもありました。（クロトンの中庭で人々に教えるピタゴラスの想像図）"
+      },
+      {
+        "file": "vertical-5.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "いっしょに暮らす。ピタゴラスと仲間たちは、食事や毎日の決まりを大切にし、共に学びました。この教えを受けついだ人々は、やがて「ピタゴラス派」と呼ばれるようになりました。（古代ギリシャの人々が学びながら食事を共にする想像図）"
+      },
+      {
+        "file": "vertical-6.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "音のなかの数。後のピタゴラス派の人々は、きれいに響き合う音のなかに、数の関係があることに注目しました。たとえば、同じ太さで、同じ強さで張った弦は、長さが2分の1になると、1オクターブ高い音がします。（ピタゴラス派の人々が竪琴の音に耳を傾ける想像図）"
+      },
+      {
+        "file": "vertical-7.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "空の向こうにも。ピタゴラス派の人々は、音だけでなく、星の動きにも数の決まりがあると考えました。世界のしくみを数で探ろうとする考えが、仲間たちのなかで育っていきました。（古代ギリシャの学び手が夜空に見入る想像図）"
+      },
+      {
+        "file": "vertical-8.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "ななめのひみつ。直角三角形には、すてきな決まりがあります。直角をはさむ2つの辺に正方形をつくると、面積の合計は、ななめの辺の正方形と同じ。これが「ピタゴラスの定理」です。（直角三角形の三辺に正方形を置いた図）"
+      },
+      {
+        "file": "vertical-9.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "ひとりだけの発見？。ピタゴラスよりずっと前のバビロニアでも、直角三角形につながる数の組み合わせが知られていました。ピタゴラスが書いた本は残っていないため、本人がこの定理を証明したかはわかっていません。（古代バビロニアの粘土板を表した模式図）"
+      },
+      {
+        "file": "vertical-10.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "仲間たちは遠くへ。ピタゴラス派の人々が町で力を持つようになると、その考えに反対する人も現れました。歴史のなかで、仲間たちは町を離れ、さまざまな場所へと広がっていきました。（古代の町を旅立つ人々の想像図）"
+      },
+      {
+        "file": "vertical-11.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "数で見る世界。ピタゴラスは、ずっと昔の人です。けれど、仲間たちが大切にした「世界の決まりを数で考える」という発想は、今も数学や科学につながっています。きみのまわりにも、まだ知らない数のひみつがあるかもしれません。（弟子たちと静かに語り合うピタゴラスの想像図）"
+      }
+    ],
+    "afterwordPage": {
+      "file": "vertical-12.jpg",
+      "width": 1380,
+      "height": 1878,
+      "alt": "史実と出典。ピタゴラスは紀元前6世紀ごろに生まれ、クロトンで共同体をつくったとされます。本人の著作は現存せず、後世の伝承も多いため、本人が数学の定理を証明したかは不明です。音と整数比の関係は、後のピタゴラス派に明確な記録があります。歴史場面の絵は想像図です。参考資料：Stanford Encyclopedia of Philosophy、University of St Andrews MacTutor、Cambridge University Press Greek Musical Writings、NYU ISAW Plimpton 322。三平方の定理の詳しい計算・証明は、別の学習教材として扱います。"
+    },
+    "afterwordLinks": [
+      {
+        "href": "/pythagorean-theorem.html",
+        "label": "ピタゴラスの定理を図で見る"
+      },
+      {
+        "href": "/person-pythagoras.html",
+        "label": "ピタゴラスの人物ページ"
+      }
+    ],
+    "sources": [
+      "https://plato.stanford.edu/entries/pythagoras/",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/",
+      "https://www.cambridge.org/core/books/abs/greek-musical-writings/pythagoras-and-early-pythagoreanism/8384EF9AB1849E031F1AF99A8602FFD2",
+      "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"
+    ],
+    "readerFeedback": "https://docs.google.com/forms/d/e/1FAIpQLSfH2_gvYib-OyPDWgGVyv9VrrboFTfdUo-Jnr4sueDGtzPI3w/viewform"
   },
   {
     "id": "galois",
