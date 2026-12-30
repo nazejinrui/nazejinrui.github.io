@@ -1169,7 +1169,11 @@
       "https://egymonuments.gov.eg/en/historical-periods/early-dynastic-period",
       "https://discovery.ucl.ac.uk/id/eprint/1468795/4/The_Petrie_Museum_of_Egyptian_Archaeology.pdf#page=22",
       "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/archaic.egypt.kings.html"
-    ]
+    ],
+    "afterwordLink": {
+      "href": "/book-narmer-king.html",
+      "label": "続きの絵本「ナルメルと、神になった王のなぞ」の無料見本を読む"
+    }
   },
   {
     "id": "rachel-carson",
@@ -1672,5 +1676,17 @@
       "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
       "https://resources.metmuseum.org/resources/metpublications/pdf/Egyptian_Art_in_the_Age_of_the_Pyramids.pdf#page=40"
     ]
+  },
+  {
+    "id": "narmer-king",
+    "title": "ナルメルと、神になった王のなぞ",
+    "category": "person",
+    "access": "paid",
+    "price": 300,
+    "nPages": 13,
+    "image": "books/narmer-king-sample/page-1.webp",
+    "description": "古代エジプトの石の板に刻まれた絵から、王が権力を広げ、神と結びついた王権で国をまとめた過程をひもとく歴史絵本。",
+    "reader": "legacy",
+    "personSlug": "narmer"
   }
 ]

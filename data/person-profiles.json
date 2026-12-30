@@ -3192,6 +3192,13 @@
         "description": "全編無料・イラストでナイル川と王冠のひみつを読む",
         "kind": "book",
         "external": false
+      },
+      {
+        "href": "/book-narmer-king.html",
+        "title": "絵本：ナルメルと、神になった王のなぞ",
+        "description": "無料見本3ページ・本編税込300円",
+        "kind": "book",
+        "external": false
       }
     ],
     "extraVideos": [
