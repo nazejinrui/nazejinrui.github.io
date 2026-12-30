@@ -15,11 +15,122 @@
     "title": "ガロアと、未来にとどいた手紙",
     "category": "person",
     "access": "free",
-    "nPages": 9,
-    "image": "people/portrait-galois.jpg?v=2",
-    "description": "数学の決まりに夢中になった若きガロアの物語。",
-    "reader": "legacy",
-    "personSlug": "galois"
+    "nPages": 15,
+    "image": "books/galois/vertical-cover.webp",
+    "description": "数学に夢中になったガロア。方程式の答えの関係、未来にとどいた手紙、数学を変えた発見を絵と図解でたどる。",
+    "reader": "pdf",
+    "personSlug": "galois",
+    "numberedCover": false,
+    "pages": [
+      {
+        "file": "vertical-1.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "表紙：ガロアと、未来にとどいた手紙。数学に夢中だったガロア。20歳で友達に託した手紙には数学を変える発見が書かれていた。"
+      },
+      {
+        "file": "vertical-2.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "少年ガロアは数学の本に夢中。数や形の中の決まりを考えた。"
+      },
+      {
+        "file": "vertical-3.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "ガロアが方程式を研究。5次の式にはすべてに使える公式が見つからなかった。"
+      },
+      {
+        "file": "vertical-4.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "同じ数を2回かけて2になる答えは、√2と−√2の2つ。"
+      },
+      {
+        "file": "vertical-5.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "3つの色をつけた三角形の向きを変えても変わらないものを考える。"
+      },
+      {
+        "file": "vertical-6.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "三角形を左へ120度回すと赤は左下、青は上、黄は右下に移る。色の位置は変わっても三角形の形は同じ。"
+      },
+      {
+        "file": "vertical-7.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "√2と−√2の入れ替え。どちらの順でも和は0、積は−2。"
+      },
+      {
+        "file": "vertical-8.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "答え同士の関係と入れ替え方から、ルートなどを使って式で答えが書けるかどうかを考えた。"
+      },
+      {
+        "file": "vertical-9.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "1832年、決闘の前夜に友人シュヴァリエへ手紙を残した。"
+      },
+      {
+        "file": "vertical-10.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "決闘で大けがを負い、その翌日に20歳で亡くなった。"
+      },
+      {
+        "file": "vertical-11.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "友人シュヴァリエはガロアの手紙を読み、兄弟と共に研究を写して他の数学者たちへ伝えた。"
+      },
+      {
+        "file": "vertical-12.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "1846年に数学者リウヴィルが研究を数学の学術誌に発表した。"
+      },
+      {
+        "file": "vertical-13.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "三角形や数字を入れ替えてみよう。変えても変わらないものを探す。"
+      },
+      {
+        "file": "vertical-14.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "5次方程式のなぞ。2次〜4次にはどの係数でも使える根号公式がある。5次以上は全てに使える根号公式がない。ガロア群から根号で解けるかを調べる。"
+      }
+    ],
+    "afterwordPage": {
+      "file": "vertical-15.jpg",
+      "width": 1380,
+      "height": 1878,
+      "alt": "おわりに。ガロアによる根の関係を調べる考え方は群論・ガロア理論につながる。参考文献：セントアンドルーズ大学、トロント大学、フランス学士院。"
+    },
+    "afterwordLinks": [
+      {
+        "href": "/galois-root-symmetry.html",
+        "label": "図でくわしく見る"
+      },
+      {
+        "href": "/person-galois.html",
+        "label": "ガロアの人物ページ"
+      }
+    ],
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/",
+      "https://www.math.toronto.edu/selick/mat1350/galois.pdf",
+      "https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois",
+      "https://www.academie-sciences.fr/pdf/eloges/galois_tits.pdf",
+      "https://www.numdam.org/article/ASENS_1896_3_13__197_0.pdf"
+    ],
+    "readerFeedback": "https://docs.google.com/forms/d/e/1FAIpQLSfH2_gvYib-OyPDWgGVyv9VrrboFTfdUo-Jnr4sueDGtzPI3w/viewform"
   },
   {
     "id": "newton",
