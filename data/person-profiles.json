@@ -1470,7 +1470,14 @@
       }
     ],
     "related": [],
-    "extraCards": [],
+    "extraCards": [
+      {
+        "kind": "book",
+        "href": "/book-faraday.html",
+        "title": "ファラデーと、ひとりでに動く針",
+        "description": "全編無料の絵本・全10ページ"
+      }
+    ],
     "extraVideos": [
       {
         "href": "https://www.youtube.com/shorts/fJv832w6lpU",
