@@ -2054,5 +2054,74 @@
       "https://high-school.c.u-tokyo.ac.jp/lecture_time/2007s/070511.html",
       "https://www.mathsoc.jp/assets/file/sections/algebra/algsympo/algsymp08/kaneko.pdf"
     ]
+  },
+  {
+    "id": "rainbow",
+    "title": "にじの ふもとは どこ？",
+    "category": "science",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/rainbow/cover.webp",
+    "description": "ミオとレンが虹を追いかける。水のつぶの光と、見る場所で変わる虹の見え方を図解で学ぶ。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "表紙：にじのふもとはどこ？ ミオとレンが雨上がりの庭へ。"
+      },
+      {
+        "file": "page-2.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "雨がやんで虹を見つけた。ミオとレンはふもとまで歩いていけるか考える。"
+      },
+      {
+        "file": "page-3.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "レンがミオより少し先に歩いても虹が見える。ふたりは同じ光を見ているのか。"
+      },
+      {
+        "file": "page-4.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "庭でホースの細かい水のつぶを飛ばし、日ざしを背にして小さな虹を見る。"
+      },
+      {
+        "file": "page-5.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "ミオが一歩横に動くと色の見える場所が変わり、虹がついてくるように見える。"
+      },
+      {
+        "file": "page-6.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "白い光は水滴に入ると曲がり、中で一回反射して出るときも曲がる。色によって曲がり方が異なる。"
+      },
+      {
+        "file": "page-7.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "場所AとBの目には別々の水滴から光が届く。太陽は見る人の背中の方向。誰でも同じ場所に行ける虹のふもとはない。"
+      },
+      {
+        "file": "page-8.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "ミオは自分の目に届いた自分の虹だと気づき、レンと並んでもう一度空を見上げる。"
+      },
+      {
+        "file": "page-9.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "おとなともう一歩：主虹は太陽の反対側。外側が赤、内側が紫。太陽と自分の位置で見える虹の場所が決まる。"
+      }
+    ],
+    "sources": [
+      "https://www.weather.gov/fgz/Rainbow"
+    ]
   }
 ]
