@@ -1,25 +1,230 @@
 [
   {
     "id": "pythagoras",
-    "title": "ピタゴラスと、ななめのひみつ",
+    "title": "ピタゴラスと、世界のなかの数",
     "category": "person",
     "access": "free",
-    "nPages": 9,
-    "image": "books/pythagoras/cover.webp",
-    "description": "直角三角形の辺の長さを比べ、ピタゴラスの定理を見つけよう。",
-    "reader": "legacy",
-    "personSlug": "pythagoras"
+    "nPages": 12,
+    "image": "books/pythagoras/vertical-cover.webp",
+    "description": "サモス島からクロトンへ。ピタゴラスが仲間たちと、音と数のふしぎを探る物語。",
+    "reader": "pdf",
+    "personSlug": "pythagoras",
+    "numberedCover": false,
+    "pages": [
+      {
+        "file": "vertical-1.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "表紙：ピタゴラスと、世界のなかの数。海を渡ったピタゴラスが、仲間とともに育てた考え。音や形のなかにある、数のひみつをたどってみましょう。"
+      },
+      {
+        "file": "vertical-2.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "海を見わたす島。今からおよそ2600年前。地中海の東、サモス島でピタゴラスは生まれました。港には船が行き来し、人や品物が集まる、古代ギリシャの世界でした。（古代ギリシャ時代のサモス島の港の想像図）"
+      },
+      {
+        "file": "vertical-3.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "海の向こうへ。大人になったピタゴラスは、海を渡って南イタリアのクロトンという町に移り住みました。なぜ島を離れたのかは、くわしくはわかっていません。ここで、ピタゴラスの新しい暮らしが始まります。（船で海を渡る成人ピタゴラスの想像図）"
+      },
+      {
+        "file": "vertical-4.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "人が集まる。クロトンでは、ピタゴラスの教えを聞くために、人が集まりました。ピタゴラスはどう生きるか、心をどう整えるかを大切にした人でもありました。（クロトンの中庭で人々に教えるピタゴラスの想像図）"
+      },
+      {
+        "file": "vertical-5.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "いっしょに暮らす。ピタゴラスと仲間たちは、食事や毎日の決まりを大切にし、共に学びました。この教えを受けついだ人々は、やがて「ピタゴラス派」と呼ばれるようになりました。（古代ギリシャの人々が学びながら食事を共にする想像図）"
+      },
+      {
+        "file": "vertical-6.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "音のなかの数。後のピタゴラス派の人々は、きれいに響き合う音のなかに、数の関係があることに注目しました。たとえば、同じ太さで、同じ強さで張った弦は、長さが2分の1になると、1オクターブ高い音がします。（ピタゴラス派の人々が竪琴の音に耳を傾ける想像図）"
+      },
+      {
+        "file": "vertical-7.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "空の向こうにも。ピタゴラス派の人々は、音だけでなく、星の動きにも数の決まりがあると考えました。世界のしくみを数で探ろうとする考えが、仲間たちのなかで育っていきました。（古代ギリシャの学び手が夜空に見入る想像図）"
+      },
+      {
+        "file": "vertical-8.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "ななめのひみつ。直角三角形には、すてきな決まりがあります。直角をはさむ2つの辺に正方形をつくると、面積の合計は、ななめの辺の正方形と同じ。これが「ピタゴラスの定理」です。（直角三角形の三辺に正方形を置いた図）"
+      },
+      {
+        "file": "vertical-9.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "ひとりだけの発見？。ピタゴラスよりずっと前のバビロニアでも、直角三角形につながる数の組み合わせが知られていました。ピタゴラスが書いた本は残っていないため、本人がこの定理を証明したかはわかっていません。（古代バビロニアの粘土板を表した模式図）"
+      },
+      {
+        "file": "vertical-10.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "仲間たちは遠くへ。ピタゴラス派の人々が町で力を持つようになると、その考えに反対する人も現れました。歴史のなかで、仲間たちは町を離れ、さまざまな場所へと広がっていきました。（古代の町を旅立つ人々の想像図）"
+      },
+      {
+        "file": "vertical-11.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "数で見る世界。ピタゴラスは、ずっと昔の人です。けれど、仲間たちが大切にした「世界の決まりを数で考える」という発想は、今も数学や科学につながっています。きみのまわりにも、まだ知らない数のひみつがあるかもしれません。（弟子たちと静かに語り合うピタゴラスの想像図）"
+      }
+    ],
+    "afterwordPage": {
+      "file": "vertical-12.jpg",
+      "width": 1380,
+      "height": 1878,
+      "alt": "史実と出典。ピタゴラスは紀元前6世紀ごろに生まれ、クロトンで共同体をつくったとされます。本人の著作は現存せず、後世の伝承も多いため、本人が数学の定理を証明したかは不明です。音と整数比の関係は、後のピタゴラス派に明確な記録があります。歴史場面の絵は想像図です。参考資料：Stanford Encyclopedia of Philosophy、University of St Andrews MacTutor、Cambridge University Press Greek Musical Writings、NYU ISAW Plimpton 322。三平方の定理の詳しい計算・証明は、別の学習教材として扱います。"
+    },
+    "afterwordLinks": [
+      {
+        "href": "/pythagorean-theorem.html",
+        "label": "ピタゴラスの定理を図で見る"
+      },
+      {
+        "href": "/person-pythagoras.html",
+        "label": "ピタゴラスの人物ページ"
+      }
+    ],
+    "sources": [
+      "https://plato.stanford.edu/entries/pythagoras/",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/",
+      "https://www.cambridge.org/core/books/abs/greek-musical-writings/pythagoras-and-early-pythagoreanism/8384EF9AB1849E031F1AF99A8602FFD2",
+      "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"
+    ],
+    "readerFeedback": "https://docs.google.com/forms/d/e/1FAIpQLSfH2_gvYib-OyPDWgGVyv9VrrboFTfdUo-Jnr4sueDGtzPI3w/viewform"
   },
   {
     "id": "galois",
     "title": "ガロアと、未来にとどいた手紙",
     "category": "person",
     "access": "free",
-    "nPages": 9,
-    "image": "people/portrait-galois.jpg?v=2",
-    "description": "数学の決まりに夢中になった若きガロアの物語。",
-    "reader": "legacy",
-    "personSlug": "galois"
+    "nPages": 15,
+    "image": "books/galois/vertical-cover.webp",
+    "description": "数学に夢中になったガロア。方程式の答えの関係、未来にとどいた手紙、数学を変えた発見を絵と図解でたどる。",
+    "reader": "pdf",
+    "personSlug": "galois",
+    "numberedCover": false,
+    "pages": [
+      {
+        "file": "vertical-1.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "表紙：ガロアと、未来にとどいた手紙。数学に夢中だったガロア。20歳で友達に託した手紙には数学を変える発見が書かれていた。"
+      },
+      {
+        "file": "vertical-2.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "少年ガロアは数学の本に夢中。数や形の中の決まりを考えた。"
+      },
+      {
+        "file": "vertical-3.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "ガロアが方程式を研究。5次の式にはすべてに使える公式が見つからなかった。"
+      },
+      {
+        "file": "vertical-4.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "同じ数を2回かけて2になる答えは、√2と−√2の2つ。"
+      },
+      {
+        "file": "vertical-5.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "3つの色をつけた三角形の向きを変えても変わらないものを考える。"
+      },
+      {
+        "file": "vertical-6.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "三角形を左へ120度回すと赤は左下、青は上、黄は右下に移る。色の位置は変わっても三角形の形は同じ。"
+      },
+      {
+        "file": "vertical-7.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "√2と−√2の入れ替え。どちらの順でも和は0、積は−2。"
+      },
+      {
+        "file": "vertical-8.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "答え同士の関係と入れ替え方から、ルートなどを使って式で答えが書けるかどうかを考えた。",
+        "anchor": "discovery"
+      },
+      {
+        "file": "vertical-9.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "1832年、決闘の前夜に友人シュヴァリエへ手紙を残した。"
+      },
+      {
+        "file": "vertical-10.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "決闘で大けがを負い、その翌日に20歳で亡くなった。",
+        "anchor": "duel"
+      },
+      {
+        "file": "vertical-11.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "友人シュヴァリエはガロアの手紙を読み、兄弟と共に研究を写して他の数学者たちへ伝えた。"
+      },
+      {
+        "file": "vertical-12.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "1846年に数学者リウヴィルが研究を数学の学術誌に発表した。"
+      },
+      {
+        "file": "vertical-13.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "三角形や数字を入れ替えてみよう。変えても変わらないものを探す。"
+      },
+      {
+        "file": "vertical-14.jpg",
+        "width": 1380,
+        "height": 1878,
+        "alt": "5次方程式のなぞ。2次〜4次にはどの係数でも使える根号公式がある。5次以上は全てに使える根号公式がない。ガロア群から根号で解けるかを調べる。"
+      }
+    ],
+    "afterwordPage": {
+      "file": "vertical-15.jpg",
+      "width": 1380,
+      "height": 1878,
+      "alt": "おわりに。ガロアによる根の関係を調べる考え方は群論・ガロア理論につながる。参考文献：セントアンドルーズ大学、トロント大学、フランス学士院。"
+    },
+    "afterwordLinks": [
+      {
+        "href": "/galois-root-symmetry.html",
+        "label": "図でくわしく見る"
+      },
+      {
+        "href": "/person-galois.html",
+        "label": "ガロアの人物ページ"
+      }
+    ],
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/",
+      "https://www.math.toronto.edu/selick/mat1350/galois.pdf",
+      "https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois",
+      "https://www.academie-sciences.fr/pdf/eloges/galois_tits.pdf",
+      "https://www.numdam.org/article/ASENS_1896_3_13__197_0.pdf"
+    ],
+    "readerFeedback": "https://docs.google.com/forms/d/e/1FAIpQLSfH2_gvYib-OyPDWgGVyv9VrrboFTfdUo-Jnr4sueDGtzPI3w/viewform"
   },
   {
     "id": "newton",
@@ -1676,6 +1881,330 @@
       "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
       "https://resources.metmuseum.org/resources/metpublications/pdf/Egyptian_Art_in_the_Age_of_the_Pyramids.pdf#page=40"
     ]
+  },
+  {
+    "id": "babbage",
+    "title": "バベッジと、歯車の計算機",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/babbage/cover.webp",
+    "description": "計算表の間違いを見つけたバベッジ。歯車の階差機関と、命令を変える解析機関から、現代のコンピューターの考え方を学ぼう。",
+    "reader": "pdf",
+    "personSlug": "babbage",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "表紙：チャールズ・バベッジと歯車の計算機。計算を機械にまかせられないかな？"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1821年、チャールズ・バベッジが天文計算表の間違いを見つける"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1、4、9、16のとなりの差は3、5、7。差の差は2。足し算7＋2＝9、16＋9＝25"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "09＋1＝10。9から0に回ると十のくらいが1つ進む"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "階差機関は決まった計算表を作る。1832年に一部が動く"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "階差機関と解析機関を比較。階差機関は計算表を作る。解析機関は命令を変えて様々な計算をする別の未完成の設計"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "解析機関では命令をならべる。3＋2の後×4は20、3×4の後＋2は14"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "エイダ・ラブレスが1833年に階差機関の一部を見学し、1843年に解析機関の紹介文の翻訳とベルヌーイ数の注釈を書く"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1991年、階差機関2号の計算部分が再現され動いた"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "現代のコンピューターにもつながる計算と命令の考え方"
+      }
+    ],
+    "afterwordLink": {
+      "href": "/person-lovelace.html",
+      "label": "関連人物：エイダ・ラブレス"
+    },
+    "sources": [
+      "https://collection.sciencemuseumgroup.org.uk/objects/co62243/difference-engine-no-1-difference-engine",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co62248/punched-cards-for-babbages-analytical-engine",
+      "https://www.computerhistory.org/babbage/howitworks",
+      "https://www.computerhistory.org/babbage/history/",
+      "https://computerhistory.org/exhibits/babbage/",
+      "https://blog.sciencemuseum.org.uk/ada-lovelace-visionary-of-the-computer-age/"
+    ]
+  },
+  {
+    "id": "ada-lovelace",
+    "title": "エイダ・ラブレスと、未来へのプログラム",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/ada-lovelace/cover.webp",
+    "description": "バベッジの機械に出会ったエイダ。計算の順番と繰り返し、関・ベルヌーイ数の手順から、未来のプログラムを考える物語。",
+    "reader": "pdf",
+    "personSlug": "lovelace",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "表紙：エイダ・ラブレスと機械の設計図。未来へのプログラム"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1833年、17歳のエイダがバベッジの数表を作る階差機関の一部を見る"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "階差機関とは別の解析機関の設計。命令カード、計算と記憶"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "2に3を足して5、さらに4をかけて20。命令の順番"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "2を3回倍にする：4、8、16"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1843年、エイダがメナブレアの文章を翻訳し注釈を加える"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "注釈Gの関・ベルヌーイ数の計算表。関孝和とヤコブ・ベルヌーイが別々に研究した数。操作1、記憶先V4・V5・V6、反復13〜23"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "エイダが注釈Aで音楽に見た可能性。音を数字で表す現代の例"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "エイダに敬意を込めたプログラミング言語Ada。倍にするコード例"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "まだ完成していない機械を相手に手順を考えたエイダ。未来へのプログラム"
+      }
+    ],
+    "afterwordLinks": [
+      {
+        "href": "/person-babbage.html",
+        "label": "関連人物：チャールズ・バベッジ"
+      },
+      {
+        "href": "/person-seki.html",
+        "label": "関連人物：関孝和"
+      }
+    ],
+    "sources": [
+      "https://www.gutenberg.org/files/75107/75107-src/75107-src.htm",
+      "https://blog.sciencemuseum.org.uk/ada-lovelace-visionary-of-the-computer-age/",
+      "https://www.computerhistory.org/babbage/adalovelace/",
+      "https://www.adaic.org/advantages/ada-overview/",
+      "https://www.ndl.go.jp/math/s2/2.html",
+      "https://high-school.c.u-tokyo.ac.jp/lecture_time/2007s/070511.html",
+      "https://www.mathsoc.jp/assets/file/sections/algebra/algsympo/algsymp08/kaneko.pdf"
+    ]
+  },
+  {
+    "id": "rainbow",
+    "title": "にじの ふもとは どこ？",
+    "category": "science",
+    "access": "free",
+    "nPages": 9,
+    "image": "books/rainbow/cover.webp",
+    "description": "ミオとレンが虹を追いかける。水のつぶの光と、見る場所で変わる虹の見え方を図解で学ぶ。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "表紙：にじのふもとはどこ？ ミオとレンが雨上がりの庭へ。"
+      },
+      {
+        "file": "page-2.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "雨がやんで虹を見つけた。ミオとレンはふもとまで歩いていけるか考える。"
+      },
+      {
+        "file": "page-3.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "レンがミオより少し先に歩いても虹が見える。ふたりは同じ光を見ているのか。"
+      },
+      {
+        "file": "page-4.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "庭でホースの細かい水のつぶを飛ばし、日ざしを背にして小さな虹を見る。"
+      },
+      {
+        "file": "page-5.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "ミオが一歩横に動くと色の見える場所が変わり、虹がついてくるように見える。"
+      },
+      {
+        "file": "page-6.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "白い光は水滴に入ると曲がり、中で一回反射して出るときも曲がる。色によって曲がり方が異なる。"
+      },
+      {
+        "file": "page-7.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "場所AとBの目には別々の水滴から光が届く。太陽は見る人の背中の方向。誰でも同じ場所に行ける虹のふもとはない。"
+      },
+      {
+        "file": "page-8.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "ミオは自分の目に届いた自分の虹だと気づき、レンと並んでもう一度空を見上げる。"
+      },
+      {
+        "file": "page-9.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "おとなともう一歩：主虹は太陽の反対側。外側が赤、内側が紫。太陽と自分の位置で見える虹の場所が決まる。"
+      }
+    ],
+    "sources": [
+      "https://www.weather.gov/fgz/Rainbow"
+    ]
+  },
+  {
+    "id": "faraday",
+    "title": "ファラデーと、ひとりでに動く針",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/faraday/cover.webp",
+    "description": "電池がないのに動く針。磁石を入れる・止める・出す実験から、電磁誘導と発電機のひみつをたどる。",
+    "reader": "pdf",
+    "pages": [
+      {
+        "file": "page-1.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "表紙：ファラデーと、ひとりでに動く針。電池がないのに、針がぴくり。"
+      },
+      {
+        "file": "page-2.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "本をとじる仕事をしていた若きマイケル・ファラデー。やがて電気と磁石の研究に取り組む。"
+      },
+      {
+        "file": "page-3.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "1831年、コイルと針のついた計器をつなぐ。磁石を動かしていないため針は中央0。"
+      },
+      {
+        "file": "page-4.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "磁石をコイルに近づける。磁石の移動により計器の針が右へ。"
+      },
+      {
+        "file": "page-5.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "磁石をコイルに入れると、針が右へ振れ、電線に電気が流れる。"
+      },
+      {
+        "file": "page-6.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "磁石をコイルの中で止めると針は中央へ戻り、電気は流れ続けない。"
+      },
+      {
+        "file": "page-7.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "磁石を同じ向きのまま引き出すと針が反対の左方向に振れる。"
+      },
+      {
+        "file": "page-8.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "コイルを通る磁石のはたらきが変化することで電気を作る。入れる、止める、出すを比較。"
+      },
+      {
+        "file": "page-9.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "おさらい：磁石を入れると右、止めると中央0、出すと左。磁石の向きと配線は同じ。"
+      },
+      {
+        "file": "page-10.jpg",
+        "width": 1150,
+        "height": 1565,
+        "alt": "資料：1831年にファラデーが発見した電磁誘導。磁石の動きが電気エネルギーに変わり発電機に応用された。"
+      }
+    ],
+    "sources": [
+      "https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator",
+      "https://www.rigb.org/explore-science/explore/person/michael-faraday-1791-1867"
+    ],
+    "personSlug": "faraday",
+    "afterwordText": "次は自分で、ファラデーの発見をたしかめてみよう。おうちの実験ガイドとスマホで電磁誘導を体験できる実験編も準備しています。"
   },
   {
     "id": "narmer-king",
