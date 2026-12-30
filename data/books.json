@@ -1340,8 +1340,8 @@
     ],
     "personSlug": "galileo",
     "afterwordLink": {
-      "href": "/books.html#mythology-books",
-      "label": "ギリシャ神話の絵本（準備中）"
+      "href": "/book-galilean-myths.html",
+      "label": "木星の月の名前には、どんな物語がある？ 4冊の無料見本を見る"
     }
   },
   {
@@ -1688,5 +1688,16 @@
     "description": "古代エジプトの石の板に刻まれた絵から、王が権力を広げ、神と結びついた王権で国をまとめた過程をひもとく歴史絵本。",
     "reader": "legacy",
     "personSlug": "narmer"
+  },
+  {
+    "id": "galilean-myths",
+    "category": "mythology",
+    "access": "paid",
+    "image": "books/galilean-myths-sample/io/page-1.webp",
+    "reader": "legacy",
+    "title": "木星の4つの月の神話（4冊セット）",
+    "price": 300,
+    "nPages": 36,
+    "description": "イオ、エウロパ、ガニメデ、カリスト。木星の4つの月にまつわる4つの物語と科学図解。各9ページ、合計36ページ。"
   }
 ]
