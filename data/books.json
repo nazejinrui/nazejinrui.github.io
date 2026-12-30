@@ -1757,5 +1757,97 @@
       "https://computerhistory.org/exhibits/babbage/",
       "https://blog.sciencemuseum.org.uk/ada-lovelace-visionary-of-the-computer-age/"
     ]
+  },
+  {
+    "id": "ada-lovelace",
+    "title": "エイダ・ラブレスと、未来へのプログラム",
+    "category": "person",
+    "access": "free",
+    "nPages": 10,
+    "image": "books/ada-lovelace/cover.webp",
+    "description": "バベッジの機械に出会ったエイダ。計算の順番と繰り返し、関・ベルヌーイ数の手順から、未来のプログラムを考える物語。",
+    "reader": "pdf",
+    "personSlug": "lovelace",
+    "pages": [
+      {
+        "file": "page-1.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "表紙：エイダ・ラブレスと機械の設計図。未来へのプログラム"
+      },
+      {
+        "file": "page-2.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1833年、17歳のエイダがバベッジの数表を作る階差機関の一部を見る"
+      },
+      {
+        "file": "page-3.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "階差機関とは別の解析機関の設計。命令カード、計算と記憶"
+      },
+      {
+        "file": "page-4.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "2に3を足して5、さらに4をかけて20。命令の順番"
+      },
+      {
+        "file": "page-5.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "2を3回倍にする：4、8、16"
+      },
+      {
+        "file": "page-6.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "1843年、エイダがメナブレアの文章を翻訳し注釈を加える"
+      },
+      {
+        "file": "page-7.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "注釈Gの関・ベルヌーイ数の計算表。関孝和とヤコブ・ベルヌーイが別々に研究した数。操作1、記憶先V4・V5・V6、反復13〜23"
+      },
+      {
+        "file": "page-8.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "エイダが注釈Aで音楽に見た可能性。音を数字で表す現代の例"
+      },
+      {
+        "file": "page-9.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "エイダに敬意を込めたプログラミング言語Ada。倍にするコード例"
+      },
+      {
+        "file": "page-10.webp",
+        "width": 920,
+        "height": 1252,
+        "alt": "まだ完成していない機械を相手に手順を考えたエイダ。未来へのプログラム"
+      }
+    ],
+    "afterwordLinks": [
+      {
+        "href": "/person-babbage.html",
+        "label": "関連人物：チャールズ・バベッジ"
+      },
+      {
+        "href": "/person-seki.html",
+        "label": "関連人物：関孝和"
+      }
+    ],
+    "sources": [
+      "https://www.gutenberg.org/files/75107/75107-src/75107-src.htm",
+      "https://blog.sciencemuseum.org.uk/ada-lovelace-visionary-of-the-computer-age/",
+      "https://www.computerhistory.org/babbage/adalovelace/",
+      "https://www.adaic.org/advantages/ada-overview/",
+      "https://www.ndl.go.jp/math/s2/2.html",
+      "https://high-school.c.u-tokyo.ac.jp/lecture_time/2007s/070511.html",
+      "https://www.mathsoc.jp/assets/file/sections/algebra/algsympo/algsymp08/kaneko.pdf"
+    ]
   }
 ]

@@ -2709,7 +2709,14 @@
         "description": "手順を書く相手はどんな機械？"
       }
     ],
-    "extraCards": [],
+    "extraCards": [
+      {
+        "kind": "book",
+        "href": "/book-ada-lovelace.html",
+        "title": "エイダ・ラブレスと、未来へのプログラム",
+        "description": "全編無料の絵本・全10ページ"
+      }
+    ],
     "extraVideos": [
       {
         "href": "https://www.youtube.com/shorts/v6HnIwOwRuU",

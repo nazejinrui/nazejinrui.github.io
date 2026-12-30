@@ -34,7 +34,7 @@ write(path,head(path,book.title+'｜無料絵本',book.description,'<link rel="s
 <div class="book-reader-ui" role="group" aria-label="ページをめくる" hidden><button type="button" id="reader-prev" aria-controls="book-rail">← まえ</button><div class="book-reader-status"><span id="reader-status" aria-live="polite"></span><small>左右にスワイプ・← → キー</small></div><button type="button" id="reader-next" aria-controls="book-rail">読む →</button></div>
 <div class="book-rail" id="book-rail" role="region" aria-label="絵本のページ" tabindex="0" data-count-cover="true" data-last-label="おしまい">
 ${pages}
-<section class="ns-end" id="afterword"><h2>おしまい</h2><a class="book-next-link" href="/books.html">ほかの絵本を探す</a>${book.afterwordLink?`<a class="book-next-link" href="${esc(book.afterwordLink.href)}">${esc(book.afterwordLink.label)}</a>`: ''}${sources}</section>
+<section class="ns-end" id="afterword"><h2>おしまい</h2><a class="book-next-link" href="/books.html">ほかの絵本を探す</a>${(book.afterwordLinks??(book.afterwordLink?[book.afterwordLink]:[])).map(link=>`<a class="book-next-link" href="${esc(link.href)}">${esc(link.label)}</a>`).join('')}${sources}</section>
 </div>
 <!-- related-books:start --><!-- related-books:end -->
 </main>`+end);
