@@ -3379,7 +3379,14 @@
         "description": "19世紀に社会を数字でとらえた別の例"
       }
     ],
-    "extraCards": [],
+    "extraCards": [
+      {
+        "kind": "book",
+        "href": "/book-nightingale.html",
+        "title": "フローレンス・ナイチンゲールと、数字が見える絵",
+        "description": "無料絵本・全10ページ"
+      }
+    ],
     "extraVideos": [],
     "sourceExtras": [
       {
