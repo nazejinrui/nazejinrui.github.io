@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=9">';
+export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=10">';
 
 export const purchasedBooksURL = "https://nazejinrui-newton-live.itzukan-official.workers.dev/book";
 
@@ -71,10 +71,22 @@ function syncHeader(html, path) {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const root = fileURLToPath(new URL("../", import.meta.url));
   const checking = process.argv.includes("--check");
+  const css = readFileSync(join(root, "assets/css/site-header.css"), "utf8");
+  const skipHidden = css.match(/body\s*>\s*a\.skip\s*\{([^}]+)\}/)?.[1] || "";
+  const skipFocus = css.match(/body\s*>\s*a\.skip:focus\s*\{([^}]+)\}/)?.[1] || "";
+  if (!/position:\s*fixed/.test(skipHidden) || !/width:\s*1px/.test(skipHidden) ||
+      !/height:\s*1px/.test(skipHidden) || !/clip-path:\s*inset\(50%\)/.test(skipHidden) ||
+      !/clip-path:\s*none/.test(skipFocus) || !/width:\s*auto/.test(skipFocus)) {
+    throw new Error("Skip links must be visually hidden until keyboard focus.");
+  }
   let count = 0;
   for (const file of pagesIn(root)) {
     const path = "/" + relative(root, file).replaceAll("\\", "/").replace(/(^|\/)index\.html$/, "$1");
     const original = readFileSync(file, "utf8");
+    if (/<a class="skip"/.test(original) &&
+        (!/<a class="skip" href="#main">/.test(original) || !/\bid="main"/.test(original))) {
+      throw new Error("Invalid skip-link target in " + path);
+    }
     const next = syncHeader(original, path);
     if (next !== original) {
       if (checking) throw new Error(`Shared header is missing, duplicated, or out of date in ${path}`);
