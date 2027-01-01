@@ -29,7 +29,7 @@ const sciencePeople=new Set([
  "nightingale","aoki-konyo","edward-morse"
 ]);
 const seen=new Set();let hasBooks=0;
-const html=raw.replaceAll("\r\n","\n").replace(/<li\b([^>]*)><a class="person-card guide-row" href="person-([^"]+)\.html">[\s\S]*?<\/a><\/li>/g,(row,attrs,slug)=>{
+let html=raw.replaceAll("\r\n","\n").replace(/<li\b([^>]*)><a class="person-card guide-row" href="person-([^"]+)\.html">[\s\S]*?<\/a><\/li>/g,(row,attrs,slug)=>{
  if(!portraits.has(slug)||seen.has(slug))throw Error("Unknown or duplicate person "+slug);
  seen.add(slug);
  let out=row.replace(/<li\b[^>]*>/,'<li'+attrs.replace(/\sdata-has-book\b/g,'')+(books.some(b=>b.personSlug===slug)?' data-has-book':'')+'>');
@@ -51,9 +51,40 @@ const html=raw.replaceAll("\r\n","\n").replace(/<li\b([^>]*)><a class="person-ca
  }
  return out;
 });
+// A small Science shelf for existing full-free books that do not have profiles.
+// Once a profile is linked (or a book is no longer free), omit it automatically.
+const scienceBooks=[
+ ["rachel-carson","レイチェルカーソン カーソン Rachel Carson 潮だまり"],
+ ["makino","まきのとみたろう 牧野富太郎 牧野 Tomitaro Makino 植物"],
+ ["fabre","ファーブル アンリファーブル Jean Henri Fabre 昆虫"]
+];
+const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const bookRows=scienceBooks.flatMap(([id,aliases])=>{
+ const book=books.find(b=>b.id===id);
+ if(!book||book.category!=="person"||book.access!=="free"||book.personSlug||seen.has(id))return [];
+ const href="/book-"+id+".html", image="/assets/images/"+book.image;
+ if(!existsSync(new URL(href.slice(1),root))||!existsSync(new URL(image.slice(1),root)))throw Error("Missing science book "+id);
+ const page=readFileSync(new URL(href.slice(1),root),"utf8");
+ if(!page.includes("全編無料・全"+book.nPages+"ページ"))throw Error("Science book is not fully free "+id);
+ return ['    <li data-book-search="'+esc(aliases)+'"><a href="'+href+'"><img src="'+esc(image)+'" alt="" width="40" height="54" loading="lazy"><span class="people-science-book-copy"><strong>'+esc(book.title)+'</strong><small>全編無料・'+book.nPages+'ページ</small></span><span class="people-science-book-arrow" aria-hidden="true">→</span></a></li>'];
+});
+const start="<!-- science-free-books:start -->", end="<!-- science-free-books:end -->";
+const shelfPattern=/<!-- science-free-books:start -->[\s\S]*?<!-- science-free-books:end -->/g;
+if((html.match(shelfPattern)||[]).length!==1)throw Error("Missing or duplicate Science book shelf");
+html=html.replace(shelfPattern,()=>[
+ start,
+ '<section class="people-science-books" id="science-free-books" aria-labelledby="science-free-books-title" hidden>',
+ '  <h2 id="science-free-books-title">科学・自然の無料絵本</h2>',
+ '  <p>発見の物語を絵本で読んでみよう。</p>',
+ '  <ul>',
+ ...bookRows,
+ '  </ul>',
+ '</section>',
+ end
+].join("\n"));
 if(seen.size!==slugs.length)throw Error("Directory count differs: "+seen.size+" / "+slugs.length);
 if([...sciencePeople].some(slug=>!seen.has(slug)))throw Error("Missing science category person");
 const out=newline==="\n"?html:html.replaceAll("\n","\r\n");
 if(process.argv.includes("--check")&&out!==raw)throw Error("Stale directory portraits, categories or book badges");
 if(!process.argv.includes("--check")&&out!==raw)writeFileSync(file,out);
-console.log("Verified "+seen.size+" portrait cards and "+hasBooks+" book filters.");
+console.log("Verified "+seen.size+" portrait cards, "+hasBooks+" book filters and "+bookRows.length+" supplementary science books.");

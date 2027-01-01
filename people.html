@@ -30,6 +30,23 @@
 .people-book-icon{display:inline-flex;vertical-align:middle;color:#65462f;margin-inline-start:.4em}
 .people-book-icon svg{width:1.2em;height:1.2em}
 .people-book-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+/* The supplementary book shelf is separate from the portrait directory. */
+.people-science-books{margin-block:.9rem 1rem;padding:.8rem;background:#f5f8fc;border:1px solid #d6e0ee;border-radius:14px}
+.people-science-books[hidden],.people-science-books li[hidden]{display:none}
+.people-science-books h2{font-size:1.02rem;line-height:1.45;margin:0;color:#172238}
+.people-science-books p{font-size:.84rem;margin:.2rem 0 .65rem;color:#42536b}
+.people-science-books ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;gap:.5rem;padding:0;margin:0}
+.people-science-books li{min-width:0}
+.people-science-books a{box-sizing:border-box;display:flex;align-items:center;gap:.55rem;height:100%;min-height:66px;padding:.5rem;background:#fff;border:1px solid #d6e0ee;border-radius:9px;text-decoration:none;color:#174f9b}
+.people-science-books a:focus-visible{outline:2px solid #175fc6;outline-offset:2px}
+.people-science-books a:hover{background:#edf5ff;border-color:#99b9e6}
+.people-science-books img{display:block;flex:none;width:40px;height:auto;aspect-ratio:920 / 1252;object-fit:contain;border-radius:4px;background:#fff}
+.people-science-book-copy{min-width:0;flex:1;display:grid;gap:.15rem}
+.people-science-book-copy strong{font-size:.82rem;line-height:1.45;overflow-wrap:anywhere}
+.people-science-book-copy small{font-size:.71rem;color:#42536b}
+.people-science-books .people-science-book-arrow{flex:none;font-size:1rem}
+@media(max-width:540px){.people-science-books ul{grid-template-columns:1fr}.people-science-books a{min-height:58px;padding:.35rem .5rem}.people-science-books img{width:34px}.people-science-book-copy strong{font-size:.81rem}}
+
 </style>
 <script src="assets/js/nz-ga4.js?v=20261219-consent" data-measurement-id="G-MH6P6HSPR2" defer></script>
 <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261219-consent"><link rel="stylesheet" href="/assets/css/analytics-choice.css?v=1">
@@ -72,6 +89,17 @@
   <button class="people-book-filter" type="button" id="people-book-only" aria-label="絵本あり" title="絵本あり" aria-pressed="false" aria-controls="people-directory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C9.5 4.8 6 4.5 2.5 5.4v13.1c3.5-.9 7-.6 9.5 1.1 2.5-1.7 6-2 9.5-1.1V5.4C18 4.5 14.5 4.8 12 6.5Zm0 0v13.1"/></svg></button>
   </div>
 </div>
+<!-- science-free-books:start -->
+<section class="people-science-books" id="science-free-books" aria-labelledby="science-free-books-title" hidden>
+  <h2 id="science-free-books-title">科学・自然の無料絵本</h2>
+  <p>発見の物語を絵本で読んでみよう。</p>
+  <ul>
+    <li data-book-search="レイチェルカーソン カーソン Rachel Carson 潮だまり"><a href="/book-rachel-carson.html"><img src="/assets/images/books/rachel-carson/page-1.webp" alt="" width="40" height="54" loading="lazy"><span class="people-science-book-copy"><strong>レイチェル・カーソンと、海が置いていった小さな窓</strong><small>全編無料・8ページ</small></span><span class="people-science-book-arrow" aria-hidden="true">→</span></a></li>
+    <li data-book-search="まきのとみたろう 牧野富太郎 牧野 Tomitaro Makino 植物"><a href="/book-makino.html"><img src="/assets/images/books/makino/page-1.webp" alt="" width="40" height="54" loading="lazy"><span class="people-science-book-copy"><strong>牧野富太郎と、黄色い花のひみつ</strong><small>全編無料・9ページ</small></span><span class="people-science-book-arrow" aria-hidden="true">→</span></a></li>
+    <li data-book-search="ファーブル アンリファーブル Jean Henri Fabre 昆虫"><a href="/book-fabre.html"><img src="/assets/images/books/fabre/page-1.webp" alt="" width="40" height="54" loading="lazy"><span class="people-science-book-copy"><strong>ファーブルと、土の中の宝物</strong><small>全編無料・8ページ</small></span><span class="people-science-book-arrow" aria-hidden="true">→</span></a></li>
+  </ul>
+</section>
+<!-- science-free-books:end -->
 <p style="font-size:.9rem">年代は生まれた時期が目安です。生年がわからない人物は、記録のある活動年や時代を目安に並べています。</p>
 <p id="people-count" role="status" aria-live="polite"></p>
 <ul class="person-cards person-directory" id="people-directory">
@@ -223,6 +251,8 @@
   const search = document.getElementById('people-search');
   const clear = document.getElementById('people-clear');
   const directory = document.getElementById('people-directory');
+  const scienceBooks = document.getElementById('science-free-books');
+  const scienceBookRows = Array.from(scienceBooks.querySelectorAll('li'));
   const oldest = Array.from(directory.children).sort((a, b) => Number(a.dataset.year) - Number(b.dataset.year));
   const newest = oldest.slice().reverse();
   const collator = new Intl.Collator('ja');
@@ -252,6 +282,14 @@
     else url.searchParams.delete('books');
     if (url.href !== location.href) history.replaceState(history.state, '', url);
     directory.replaceChildren(...found);
+    // Supplementary free books never contribute to the profile counts or book-only filter.
+    // When searching in Science, show only relevant books without turning them into profiles.
+    for (const row of scienceBookRows) {
+      row.hidden = !!query && !normalize(row.dataset.bookSearch + ' ' +
+        row.querySelector('strong').textContent).includes(query);
+    }
+    scienceBooks.hidden = filter !== 'science' ||
+      !scienceBookRows.some(row => !row.hidden);
     clear.hidden = !search.value;
     count.textContent = found.length ? found.length + '人' :
       query ? '該当する人物が見つかりません。' :
