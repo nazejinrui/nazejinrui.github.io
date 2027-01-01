@@ -19,3 +19,4 @@ jobs:
       - run: node scripts/check-person-books.mjs
       - run: node scripts/render-person-directory.mjs --check
       - run: node scripts/render-mythology.mjs --check
+      - run: python3 scripts/render-nande-catalog.py --check
