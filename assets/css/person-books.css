@@ -1,0 +1,15 @@
+/* Catalogue-driven book entrance on profile pages. */
+.person-books{margin:1rem 0 1.3rem}
+.person-books h2{font-family:inherit;font-size:1.1rem;color:#493229;margin:0 0 .55rem}
+.person-books-grid{display:grid;gap:.75rem}
+.person-book-card{display:grid;grid-template-columns:clamp(76px,23vw,104px) minmax(0,1fr);gap:clamp(.65rem,3vw,1rem);align-items:center;padding:.8rem;border:1px solid #ddc8a8;background:#fffaf1;border-radius:16px;color:#493229;text-decoration:none;box-shadow:0 3px 9px #5231230b;min-width:0}
+.person-book-card:hover{border-color:#ad8150;background:#fff4df}
+.person-book-card:focus-visible{outline:3px solid #174f9b;outline-offset:3px}
+.person-book-cover{display:block;width:100%;height:auto;aspect-ratio:104/142;object-fit:contain;border-radius:6px;background:#eee7da;box-shadow:0 2px 5px #42291628}
+.person-book-info{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;min-width:0}
+.person-book-info strong{font-size:clamp(.93rem,3.8vw,1.15rem);line-height:1.45;overflow-wrap:anywhere}
+.person-book-badge{font-size:.73rem;line-height:1.5;font-weight:700;border-radius:20px;padding:.2rem .6rem;color:#20583e;background:#def0de}
+.person-book-badge.is-paid{color:#73531e;background:#f5e4bd}
+.person-book-meta{font-size:.78rem;color:#725b4b}
+.person-book-action{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.25rem .8rem;border-radius:9px;background:#6c4933;color:white;font-weight:700;font-size:.86rem;box-sizing:border-box;text-align:center}
+@media(min-width:740px){.person-books-grid:has(.person-book-card:nth-child(2)){grid-template-columns:repeat(2,minmax(0,1fr))}}

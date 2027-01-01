@@ -3,6 +3,7 @@ import { guideLink, guideFold } from "./render-guide.mjs";
 const root = new URL("../", import.meta.url);
 const data = JSON.parse(readFileSync(new URL("data/data.json", root), "utf8"));
 const profiles = JSON.parse(readFileSync(new URL("data/person-profiles.json", root), "utf8"));
+const books = JSON.parse(readFileSync(new URL("data/books.json", root), "utf8"));
 const byId = new Map(data.nodes.map(n => [n.id,n]));
 const checking = process.argv.includes("--check");
 const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -19,6 +20,28 @@ const sourceKey=h=>h.replace(/\/$/,"");
 const card=(o)=>guideLink({...o,assetRoot:"/"});
 const css='<link rel="stylesheet" href="/assets/css/person-unified.css?v=1">';
 const begin="<!-- person-unified:begin -->", end="<!-- person-unified:end -->";
+const bookCss='<link rel="stylesheet" href="/assets/css/person-books.css?v=1">';
+const booksByPerson=new Map();
+for(const book of books){
+ if(!book.personSlug)continue;
+ if(!profiles[book.personSlug])throw Error("Unknown book person "+book.id);
+ if(!existsSync(new URL("book-"+book.id+".html",root))||!existsSync(new URL("assets/images/"+book.image,root)))throw Error("Missing book page or cover "+book.id);
+ if(!["paid","free"].includes(book.access)||(book.access==="paid"&&!(book.price>0)))throw Error("Invalid access "+book.id);
+ const list=booksByPerson.get(book.personSlug)??[];
+ list.push(book);booksByPerson.set(book.personSlug,list);
+}
+const personBookPath=b=>"/book-"+b.id+".html";
+const localHref=h=>"/"+String(h).replace(/^\.?\//,"");
+function personBooks(slug){
+ const list=booksByPerson.get(slug)??[];
+ if(!list.length)return "";
+ const cards=list.map(b=>{
+  const paid=b.access==="paid";
+  const badge=paid?"無料見本・税込"+b.price+"円":"全編無料";
+  return '<a class="person-book-card" href="'+esc(personBookPath(b))+'"><img class="person-book-cover" src="/assets/images/'+esc(b.image)+'" alt="" width="104" height="142"><span class="person-book-info"><span class="person-book-badge'+(paid?' is-paid':'')+'">'+esc(badge)+'</span><strong>'+esc(b.title)+'</strong><span class="person-book-meta">全'+esc(b.nPages)+'ページ</span><span class="person-book-action">'+(paid?'無料見本を読む':'無料で読む')+' <span aria-hidden="true">→</span></span></span></a>';
+ });
+ return '<section class="person-books" aria-labelledby="person-books-title"><h2 id="person-books-title">関連する絵本</h2><div class="person-books-grid">'+cards.join("\n")+'</div></section>';
+}
 function fig(n,existing){
  const d=n.diagram;
  if(!d||existing.includes(d.src))return "";
@@ -36,7 +59,9 @@ function render(profile,slug){
  for(const id of ids)if(!byId.has(id))throw Error("Unknown story "+slug+" "+id);
  const legacy = new Map(profile.extraVideos.map(v=>[linkKey(v.href),v]));
  const usedLinks=new Set();
- const preserved=[...profile.lessons,...profile.extras,profile.beforeHTML??"",profile.afterHTML??"",...profile.topics.flatMap(t=>t.bodyHTML)].join("\n");
+ const ownBookPaths=new Set((booksByPerson.get(slug)??[]).map(personBookPath));
+ const beforeHTML=slug==="newton"?(profile.beforeHTML??"").replace(/<section aria-labelledby="newton-book-title" class="newton-book">[\s\S]*?<\/section>/,""):profile.beforeHTML??"";
+ const preserved=[...profile.lessons,...profile.extras,beforeHTML,profile.afterHTML??"",...profile.topics.flatMap(t=>t.bodyHTML)].join("\n");
  // Existing in-text links or special lesson resources win over a repeated card.
  for(const h of hrefs(preserved))usedLinks.add(linkKey(h));
  const uniqueCard = o => {
@@ -75,7 +100,7 @@ function render(profile,slug){
    const c=uniqueCard({kind:"book",href:pathFor(other),title:other.title,description:[other.era,e.label].filter(Boolean).join(" ・ ")});if(c)related.push(c);
   }
  }
- const otherCards=profile.extraCards.map(uniqueCard).filter(Boolean);
+ const otherCards=profile.extraCards.filter(c=>!ownBookPaths.has(localHref(c.href))).map(uniqueCard).filter(Boolean);
  const otherVideos=profile.extraVideos.map(uniqueCard).filter(Boolean);
  const sources=[], sourceSeen=new Set();
  for(const s of [...profile.sourceExtras,...ids.flatMap(id=>byId.get(id).sources??[])]){
@@ -85,7 +110,7 @@ function render(profile,slug){
  const sourceFold=sources.length?guideFold({kind:"source",title:"出典を見る",id:"sources",assetRoot:"/",bodyHTML:'<ul>'+sources.map(s=>'<li><a href="'+esc(s.url)+'">'+esc(s.label)+'</a></li>').join("")+'</ul>'}):"";
  const grouped=(title,items)=>items.length?'<section class="person-section"><h2>'+title+'</h2><div class="guide-grid">'+items.join("\n")+'</div></section>':"";
  const noTopic=profile.noTopicBody?'<section class="person-section" aria-label="人物の仕事"><h2>何をした？</h2><p>'+profile.noTopicBody+'</p></section>':"";
- return [begin,profile.beforeHTML??"",'<div class="person-sections person-unified"><section class="person-section" aria-labelledby="person-life"><h2 id="person-life">どんな人だった？</h2><p>'+esc(profile.overview)+'</p></section>',
+ return [begin,beforeHTML,personBooks(slug),'<div class="person-sections person-unified"><section class="person-section" aria-labelledby="person-life"><h2 id="person-life">どんな人だった？</h2><p>'+esc(profile.overview)+'</p></section>',
  blocks.length?'<h2 class="person-topic-heading">何をした？</h2>'+blocks.join("\n"):noTopic,
  profile.extras.length?'<section class="person-section"><h2>詳しい解説</h2>'+profile.extras.join("\n")+'</section>':"",
  profile.lessons.join("\n"),grouped("もっと知りたい",otherCards),grouped("関連動画",otherVideos),
@@ -99,6 +124,8 @@ for(const file of files){
  const url=new URL(file,root), raw=readFileSync(url,"utf8"), newline=raw.includes("\r\n")?"\r\n":"\n";
  let html=raw.replaceAll("\r\n","\n");
  if(!html.includes(css))html=html.replace(/(<link rel="stylesheet" href="\/assets\/css\/site-header\.css[^>]*>)/,css+"\n$1");
+ if(booksByPerson.has(slug)&&!html.includes(bookCss))html=html.replace(css,css+"\n"+bookCss);
+ if(!booksByPerson.has(slug))html=html.replace(bookCss+"\n","");
  const next=render(profile,slug);
  if(html.includes(begin)&&html.includes(end)){
   html=html.slice(0,html.indexOf(begin))+next+html.slice(html.indexOf(end)+end.length);
