@@ -1,0 +1,666 @@
+{
+  "sources": {
+    "family": {
+      "label": "古代の神々の家系：アポロドーロス『ギリシャ神話』1.1",
+      "url": "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0548.tlg001.perseus-eng2%3A1.1.1-1.1.5/"
+    },
+    "demeter": {
+      "label": "『ホメロス風讃歌』デメテルへの讃歌",
+      "url": "https://www-current.chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/"
+    },
+    "hermes": {
+      "label": "『ホメロス風讃歌』ヘスティアへの讃歌（ゼウスとマイアの子）",
+      "url": "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0013.tlg029.perseus-eng2%3A1-11/"
+    },
+    "met": {
+      "label": "メトロポリタン美術館：ギリシャの神々と信仰",
+      "url": "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
+    },
+    "io": {
+      "label": "アポロドーロス『ギリシャ神話』2.1.3：イオ",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html"
+    },
+    "ovid1": {
+      "label": "オウィディウス『変身物語』第1巻：イオとイナコス",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses1.html"
+    },
+    "europa": {
+      "label": "アポロドーロス『ギリシャ神話』3.1.1：エウロパ",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html"
+    },
+    "callisto": {
+      "label": "オウィディウス『変身物語』第2巻：カリストとアルカス",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses2.html"
+    },
+    "ganymede": {
+      "label": "オウィディウス『変身物語』第10巻：ガニメデ",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses10.html"
+    },
+    "moons": {
+      "label": "NASA：木星の衛星",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/"
+    }
+  },
+  "books": {
+    "io": {
+      "title": "白い牛になったイオ",
+      "href": "/book-myth-io.html",
+      "image": "/assets/images/books/galilean-myths-sample/io/page-1.webp",
+      "status": "無料見本"
+    },
+    "europa": {
+      "title": "エウロパと、白い牛",
+      "href": "/book-myth-europa.html",
+      "image": "/assets/images/books/galilean-myths-sample/europa/page-1.webp",
+      "status": "無料見本"
+    },
+    "ganymede": {
+      "title": "ガニメデと、大きなワシ",
+      "href": "/book-myth-ganymede.html",
+      "image": "/assets/images/books/galilean-myths-sample/ganymede/page-1.webp",
+      "status": "無料見本"
+    },
+    "callisto": {
+      "title": "カリストと、星になった親子",
+      "href": "/book-myth-callisto.html",
+      "image": "/assets/images/books/galilean-myths-sample/callisto/page-1.webp",
+      "status": "無料見本"
+    },
+    "persephone": {
+      "title": "ペルセポネと、春を待つ大地",
+      "href": "/book-myth-persephone.html",
+      "image": "/assets/images/books/myth-persephone/page-1.webp",
+      "status": "全編無料"
+    },
+    "persephone-seasons": {
+      "title": "四季はなぜ生まれる？",
+      "href": "/book-persephone-seasons.html",
+      "image": "/assets/images/books/persephone-seasons-sample/page-1.webp",
+      "status": "科学補足編・税込100円／無料見本"
+    }
+  },
+  "people": [
+    {
+      "id": "zeus",
+      "name": "ゼウス",
+      "latin": "Zeus / Jupiter",
+      "group": "god",
+      "role": "天空と雷・神々の王",
+      "tag": "オリンポス",
+      "symbol": "雷・ワシ",
+      "intro": "オリンポスの神々をまとめる王。空や雷をつかさどり、数多くの物語のきっかけとなる存在。",
+      "more": "父クロノスに飲み込まれそうになったが、母レアに救われた。成長して兄弟姉妹を解放し、神々の王になったと語られる。ローマ神話のユピテル（ジュピター）と結びつき、木星の名前にもなった。",
+      "story": "ペルセポネの父で、ハデスとの結婚を許す。作物が育たなくなると、ヘルメスを遣わして娘を地上に戻すよう命じ、一年の過ごし方を決める。イオ、エウロパ、ガニメデ、カリストの物語でも中心となる。",
+      "books": [
+        "persephone",
+        "io",
+        "europa",
+        "ganymede",
+        "callisto"
+      ],
+      "sources": [
+        "family",
+        "demeter",
+        "met",
+        "moons",
+        "io",
+        "europa",
+        "ganymede",
+        "callisto"
+      ]
+    },
+    {
+      "id": "hera",
+      "name": "ヘラ",
+      "latin": "Hera / Juno",
+      "group": "god",
+      "role": "結婚・家庭の女神",
+      "tag": "オリンポス",
+      "symbol": "王冠・クジャク",
+      "intro": "神々の女王。ゼウスの妻であり、クロノスとレアを両親に持つ姉妹でもある。",
+      "more": "夫婦や結婚を守る女神。ローマ神話ではユノ（ジュノー）と結びつく。ゼウスの行動に怒る神話が数多く残る。",
+      "story": "イオが白い牛になったとき、その正体を疑いアルゴスに見張らせる。オウィディウスのカリストの物語では、彼女をクマに変える。",
+      "books": [
+        "io",
+        "callisto"
+      ],
+      "sources": [
+        "family",
+        "met",
+        "io",
+        "callisto"
+      ]
+    },
+    {
+      "id": "hades",
+      "name": "ハデス",
+      "latin": "Hades / Pluto",
+      "group": "god",
+      "role": "冥界の王",
+      "tag": "冥界",
+      "symbol": "冥界・王笏",
+      "intro": "死者が暮らすとされる地下の世界を治める神。ゼウスとポセイドンの兄弟。",
+      "more": "神々が世界を分けたとき、地下の世界を治めることになった。冥界そのものもハデスと呼ばれる。",
+      "story": "ペルセポネを冥界へさらう。ゼウスの命令を伝えたヘルメスに帰還を許すが、また戻らせるためザクロの種を食べさせた。",
+      "books": [
+        "persephone"
+      ],
+      "sources": [
+        "family",
+        "demeter",
+        "met"
+      ]
+    },
+    {
+      "id": "demeter",
+      "name": "デメテル",
+      "latin": "Demeter / Ceres",
+      "group": "god",
+      "role": "農業と実りの女神",
+      "tag": "大地",
+      "symbol": "麦の穂",
+      "intro": "穀物や農業をつかさどる女神。ペルセポネの母で、作物を育てる力を持つとされた。",
+      "more": "ローマ神話のケレス（セレス）に結びつく。古代ギリシャでは穀物の実りや生活を支える神として大切にされた。",
+      "story": "娘をさらわれて各地を探し、ゼウスの許可があったことを知る。作物を育てることをやめ、世界に食べものがなくなる危機を起こす。再会し、一年の取り決めを受け入れると大地に実りが戻る。",
+      "books": [
+        "persephone"
+      ],
+      "sources": [
+        "family",
+        "demeter"
+      ]
+    },
+    {
+      "id": "persephone",
+      "name": "ペルセポネ",
+      "latin": "Persephone / Proserpina",
+      "group": "god",
+      "role": "デメテルの娘・冥界の王妃",
+      "tag": "大地・冥界",
+      "symbol": "花・ザクロ",
+      "intro": "ゼウスとデメテルの娘。花を摘んでいるときハデスにさらわれ、地上と冥界を行き来することになる。",
+      "more": "『デメテルへの讃歌』では、一年の三分の一を冥界、三分の二を母や神々のいる地上で過ごす。この物語は、母娘の別れと再会を通じて実りや季節を語る。別の伝承では滞在期間が異なる。",
+      "story": "ハデスが帰還を許すが、ザクロの種を食べさせる。ヘルメスが馬車で連れ帰り、母と再会する。",
+      "books": [
+        "persephone",
+        "persephone-seasons"
+      ],
+      "sources": [
+        "demeter"
+      ]
+    },
+    {
+      "id": "hermes",
+      "name": "ヘルメス",
+      "latin": "Hermes / Mercury",
+      "group": "god",
+      "role": "神々の使い・旅の守護神",
+      "tag": "オリンポス",
+      "symbol": "翼のある帽子・杖",
+      "intro": "ゼウスとマイアの子。神々の知らせを運び、旅人や商いを守る神とされた。",
+      "more": "ローマ神話のメルクリウス（マーキュリー）に結びつく。翼のついた帽子や靴、杖で描かれることが多い。",
+      "story": "ペルセポネの物語では冥界のハデスへゼウスの命令を伝え、馬車で地上のデメテルへ連れ帰る。イオの物語ではアルゴスの見張りからイオを助ける役を担う。",
+      "books": [
+        "persephone",
+        "io"
+      ],
+      "sources": [
+        "hermes",
+        "demeter",
+        "io",
+        "met"
+      ]
+    },
+    {
+      "id": "rhea",
+      "name": "レア",
+      "latin": "Rhea",
+      "group": "titan",
+      "role": "ティタンの女神・神々の母",
+      "tag": "神々の親世代",
+      "symbol": "母・山",
+      "intro": "クロノスとともに、ゼウス・ヘラ・ハデス・デメテル・ポセイドン・ヘスティアの親となる女神。",
+      "more": "クロノスから末の子ゼウスを守り、ひそかに育てさせたと伝えられる。神々の世代が変わる物語で重要な役割を持つ。",
+      "story": "ペルセポネの再会後、ゼウスが決めた一年の過ごし方をデメテルのもとへ伝える。",
+      "books": [
+        "persephone"
+      ],
+      "sources": [
+        "family",
+        "demeter"
+      ]
+    },
+    {
+      "id": "kronos",
+      "name": "クロノス",
+      "latin": "Kronos / Cronus",
+      "group": "titan",
+      "role": "ティタンの神・ゼウスたちの父",
+      "tag": "神々の親世代",
+      "symbol": "鎌",
+      "intro": "ゼウスたちより前の神々の王。レアと六人の子をもうけ、自分が王の座を奪われるという予言を恐れた。",
+      "more": "子供たちを飲み込み、レアが隠したゼウスによって王の座を失うと伝わる。ローマではサトゥルヌス（サターン）に結びつく。",
+      "story": "ゼウス、ヘラ、ハデス、ポセイドン、デメテル、ヘスティアの家系を知る入口。",
+      "books": [],
+      "sources": [
+        "family"
+      ]
+    },
+    {
+      "id": "poseidon",
+      "name": "ポセイドン",
+      "latin": "Poseidon / Neptune",
+      "group": "god",
+      "role": "海・地震の神",
+      "tag": "海",
+      "symbol": "三つ又の槍",
+      "intro": "海や地震をつかさどる神。ゼウス、ハデスと兄弟で、世界を分けたとき海を治めたと伝わる。",
+      "more": "海の波を起こす力を持つ神として、三つ又の槍（トライデント）を持つ姿でよく描かれる。ローマ神話のネプトゥヌス（ネプチューン）に結びつく。",
+      "story": "ゼウス・ポセイドン・ハデスの三兄弟は、空・海・冥界というそれぞれの世界を治める。",
+      "books": [],
+      "sources": [
+        "family",
+        "met"
+      ]
+    },
+    {
+      "id": "hestia",
+      "name": "ヘスティア",
+      "latin": "Hestia / Vesta",
+      "group": "god",
+      "role": "かまど・家庭の火の女神",
+      "tag": "家庭・暮らし",
+      "symbol": "かまどの火",
+      "intro": "家庭の中心にある炉や、かまどの火を守る女神。クロノスとレアの娘で、ゼウスたちの姉妹。",
+      "more": "古代の家庭や都市で火は暮らしの中心だった。ヘスティアはその穏やかな火と、家での日々の生活に結びついた。",
+      "story": "神々の家系を通じて、空や海の神だけでなく、身近な家庭を守る神もいたことがわかる。",
+      "books": [],
+      "sources": [
+        "family",
+        "hermes"
+      ]
+    },
+    {
+      "id": "maia",
+      "name": "マイア",
+      "latin": "Maia",
+      "group": "god",
+      "role": "ヘルメスの母",
+      "tag": "山のニンフ",
+      "symbol": "山・洞窟",
+      "intro": "ゼウスとの間にヘルメスをもうけた女神。山の洞窟で暮らしたニンフの一人とされる。",
+      "more": "プレイアデスの一人として伝わり、ヘルメスの誕生の物語に登場する。",
+      "story": "マイアの息子ヘルメスと、ゼウスとデメテルの娘ペルセポネは、父が同じ兄弟姉妹にあたる。",
+      "books": [],
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "helios",
+      "name": "ヘリオス",
+      "latin": "Helios",
+      "group": "god",
+      "role": "太陽の神",
+      "tag": "天空",
+      "symbol": "太陽・馬車",
+      "intro": "太陽をつかさどる神。空から大地を見わたす存在として語られた。",
+      "more": "太陽の神として、輝く馬車で空を渡る姿が知られる。アポロンと結びつけられることもあるが、古い伝承では異なる神として登場する。",
+      "story": "娘を探すデメテルに、ハデスがペルセポネをさらったこととゼウスが関わっていたことを知らせる。",
+      "books": [
+        "persephone"
+      ],
+      "sources": [
+        "demeter"
+      ]
+    },
+    {
+      "id": "io",
+      "name": "イオ",
+      "latin": "Io",
+      "group": "human",
+      "role": "白い牛に変えられた女性",
+      "tag": "木星の衛星の神話",
+      "symbol": "白い牛",
+      "intro": "ゼウスが近づいた女性。ヘラに知られるのを避けようとしたゼウスによって白い牛に変えられたと語られる。",
+      "more": "ヘラは牛の正体を疑い、アルゴスに見張らせる。イオは地中海周辺を旅し、エジプトで元の姿に戻る物語がある。木星の衛星イオに名が残る。父については伝承によって異なるが、絵本ではイナコス。",
+      "story": "ヘルメスの活躍でアルゴスの見張りから離れる。エウロパの物語と違い、牛になったのはイオ自身。",
+      "books": [
+        "io"
+      ],
+      "sources": [
+        "io",
+        "ovid1",
+        "moons"
+      ]
+    },
+    {
+      "id": "europa",
+      "name": "エウロパ",
+      "latin": "Europa",
+      "group": "human",
+      "role": "白い牛に連れ去られた姫",
+      "tag": "木星の衛星の神話",
+      "symbol": "白い雄牛・海",
+      "intro": "海辺で花を摘んでいた姫。白い雄牛に姿を変えたゼウスに、海を越えてクレタ島へ連れ去られた。",
+      "more": "クレタ島の神話と結びつく人物。木星の衛星エウロパにも名前が使われている。",
+      "story": "イオの神話と同じ白い牛が登場するが、こちらで変身したのはゼウス。違いを絵本で読み比べよう。",
+      "books": [
+        "europa"
+      ],
+      "sources": [
+        "europa",
+        "moons"
+      ]
+    },
+    {
+      "id": "ganymede",
+      "name": "ガニメデ",
+      "latin": "Ganymede",
+      "group": "human",
+      "role": "神々の杯を満たす少年",
+      "tag": "木星の衛星の神話",
+      "symbol": "ワシ・杯",
+      "intro": "トロイアにいた少年。ワシの姿となったゼウスに連れ去られ、神々の世界で飲み物を注ぐ役目を持つことになったと語られる。",
+      "more": "ワシが神々の世界へ少年を運ぶ物語。木星の衛星ガニメデの名はこの少年にちなむ。",
+      "story": "ゼウスとの関わりから木星の衛星名に残った四人のうちの一人。",
+      "books": [
+        "ganymede"
+      ],
+      "sources": [
+        "ganymede",
+        "moons"
+      ]
+    },
+    {
+      "id": "callisto",
+      "name": "カリスト",
+      "latin": "Callisto",
+      "group": "human",
+      "role": "クマに変えられた母",
+      "tag": "木星の衛星の神話",
+      "symbol": "クマ・星座",
+      "intro": "森で暮らす女性。ゼウスとの間にアルカスが生まれ、クマに姿を変えられたと語られる。",
+      "more": "クマに変えた神については伝承ごとに異なる。絵本が採用するオウィディウスの話ではヘラ（ユノ）が変える。",
+      "story": "成長したアルカスはクマの母と気づかない。ゼウスが親子を空に移したという星座の物語につながる。",
+      "books": [
+        "callisto"
+      ],
+      "sources": [
+        "callisto",
+        "moons"
+      ]
+    },
+    {
+      "id": "inachus",
+      "name": "イナコス",
+      "latin": "Inachus",
+      "group": "god",
+      "role": "川の神・イオの父（伝承）",
+      "tag": "イオの物語",
+      "symbol": "川",
+      "intro": "アルゴスの川と結びつく神。オウィディウスの物語ではイオの父として登場する。",
+      "more": "イオが牛の姿になって父に会うと、ひづめで名前を書き、父が娘だと気づく場面がある。父親については異なる伝承もある。",
+      "story": "絵本『白い牛になったイオ』で、娘を案じる父として描かれている。",
+      "books": [
+        "io"
+      ],
+      "sources": [
+        "ovid1",
+        "io"
+      ]
+    },
+    {
+      "id": "argos",
+      "name": "アルゴス",
+      "latin": "Argus Panoptes",
+      "group": "human",
+      "role": "イオを見張る人物",
+      "tag": "イオの物語",
+      "symbol": "見張り・多くの目",
+      "intro": "ヘラに頼まれて牛になったイオを見張った人物。多くの目を持つ見張りとして伝わる。",
+      "more": "ヘルメスはゼウスに遣わされ、アルゴスの見張りからイオを助ける。絵本では笛で眠らせる場面を描いている。",
+      "story": "ヘラ、イオ、ヘルメスの関係をたどると、なぜイオが自由を失い、どう助け出されたかがわかる。",
+      "books": [
+        "io"
+      ],
+      "sources": [
+        "io",
+        "ovid1"
+      ]
+    },
+    {
+      "id": "arcas",
+      "name": "アルカス",
+      "latin": "Arcas",
+      "group": "human",
+      "role": "カリストの息子",
+      "tag": "カリストの物語",
+      "symbol": "弓・星",
+      "intro": "ゼウスとカリストの子。母がクマになったことを知らずに成長したと語られる。",
+      "more": "母とわからないままクマに出会う。オウィディウスの物語ではゼウスが二人を空へ移し、星々として残した。",
+      "story": "カリストの物語の最後、母と息子の別れと再会をつなぐ人物。",
+      "books": [
+        "callisto"
+      ],
+      "sources": [
+        "callisto"
+      ]
+    }
+  ],
+  "families": [
+    {
+      "parents": [
+        "kronos",
+        "rhea"
+      ],
+      "children": [
+        "zeus",
+        "hera",
+        "hades",
+        "poseidon",
+        "demeter",
+        "hestia"
+      ]
+    },
+    {
+      "parents": [
+        "zeus",
+        "demeter"
+      ],
+      "children": [
+        "persephone"
+      ]
+    },
+    {
+      "parents": [
+        "zeus",
+        "maia"
+      ],
+      "children": [
+        "hermes"
+      ]
+    },
+    {
+      "parents": [
+        "zeus",
+        "callisto"
+      ],
+      "children": [
+        "arcas"
+      ]
+    },
+    {
+      "parents": [
+        "inachus"
+      ],
+      "children": [
+        "io"
+      ],
+      "note": "オウィディウスの伝承"
+    }
+  ],
+  "relations": [
+    {
+      "a": "zeus",
+      "b": "hera",
+      "ab": "妻・姉妹",
+      "ba": "夫・兄弟",
+      "kind": "family"
+    },
+    {
+      "a": "kronos",
+      "b": "rhea",
+      "ab": "妻・姉妹",
+      "ba": "夫・兄弟",
+      "kind": "family"
+    },
+    {
+      "a": "hades",
+      "b": "persephone",
+      "ab": "連れ去り、冥界の王妃に",
+      "ba": "自分を冥界に連れ去った神",
+      "kind": "story"
+    },
+    {
+      "a": "hermes",
+      "b": "persephone",
+      "ab": "地上へ連れ帰った",
+      "ba": "地上へ案内してくれた使い",
+      "kind": "story"
+    },
+    {
+      "a": "zeus",
+      "b": "hermes",
+      "ab": "冥界への命令を託した",
+      "ba": "冥界へ遣わした神",
+      "kind": "story"
+    },
+    {
+      "a": "hermes",
+      "b": "hades",
+      "ab": "ゼウスの命令を伝えた",
+      "ba": "帰還の命令を伝えた使い",
+      "kind": "story"
+    },
+    {
+      "a": "helios",
+      "b": "demeter",
+      "ab": "娘の行き先を知らせた",
+      "ba": "行き先を教えた神",
+      "kind": "story"
+    },
+    {
+      "a": "rhea",
+      "b": "demeter",
+      "ab": "ゼウスの決定を伝えた",
+      "ba": "決まりを伝えた母",
+      "kind": "story"
+    },
+    {
+      "a": "zeus",
+      "b": "io",
+      "ab": "白い牛に変えた",
+      "ba": "白い牛に変えた神",
+      "kind": "story"
+    },
+    {
+      "a": "hera",
+      "b": "io",
+      "ab": "正体を疑い見張らせた",
+      "ba": "見張りを命じた女神",
+      "kind": "story"
+    },
+    {
+      "a": "hera",
+      "b": "argos",
+      "ab": "イオの見張りを任せた",
+      "ba": "見張りを命じた女神",
+      "kind": "story"
+    },
+    {
+      "a": "argos",
+      "b": "io",
+      "ab": "牛になったイオを見張った",
+      "ba": "見張り人",
+      "kind": "story"
+    },
+    {
+      "a": "hermes",
+      "b": "argos",
+      "ab": "見張りからイオを助けた",
+      "ba": "イオを助けに来た使い",
+      "kind": "story"
+    },
+    {
+      "a": "hermes",
+      "b": "io",
+      "ab": "見張りから助けた",
+      "ba": "助けてくれた神",
+      "kind": "story"
+    },
+    {
+      "a": "zeus",
+      "b": "europa",
+      "ab": "白い牛に変身し連れ去った",
+      "ba": "白い牛に変身した神",
+      "kind": "story"
+    },
+    {
+      "a": "zeus",
+      "b": "ganymede",
+      "ab": "ワシとなり連れ去った",
+      "ba": "神々の世界に連れ去った神",
+      "kind": "story"
+    },
+    {
+      "a": "hera",
+      "b": "callisto",
+      "ab": "クマに変えた（オウィディウス）",
+      "ba": "クマに変えた女神（同伝承）",
+      "kind": "story"
+    },
+    {
+      "a": "zeus",
+      "b": "callisto",
+      "ab": "親子を空に移した",
+      "ba": "アルカスの父・親子を空に移した神",
+      "kind": "story"
+    },
+    {
+      "a": "arcas",
+      "b": "callisto",
+      "ab": "母と気づかず出会った",
+      "ba": "再会した息子",
+      "kind": "story"
+    },
+    {
+      "a": "hades",
+      "b": "persephone",
+      "ab": "妻・めい（神話の家系）",
+      "ba": "夫・おじ（神話の家系）",
+      "kind": "family"
+    },
+    {
+      "a": "zeus",
+      "b": "demeter",
+      "ab": "ペルセポネの母",
+      "ba": "ペルセポネの父",
+      "kind": "family"
+    },
+    {
+      "a": "zeus",
+      "b": "maia",
+      "ab": "ヘルメスの母",
+      "ba": "ヘルメスの父",
+      "kind": "family"
+    },
+    {
+      "a": "zeus",
+      "b": "callisto",
+      "ab": "アルカスの母",
+      "ba": "アルカスの父",
+      "kind": "family"
+    }
+  ]
+}
