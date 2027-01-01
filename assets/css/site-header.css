@@ -228,3 +228,36 @@ body > a.skip:focus {
   border-radius: 8px; outline: 2px solid #fff;
 }
 @media print { body > a.skip { display: none!important; } }
+
+/* Explicit account entrance. Login state is shown only by the existing account
+   service; the static site does not guess whether a cross-site cookie exists. */
+.site-nav > .site-nav-account{
+  order:10;margin-inline-start:auto;color:var(--nz-blue);font-weight:700;
+  min-height:44px;padding:0 .7rem;border:1px solid var(--nz-outline);
+  border-radius:10px;justify-content:center;background:var(--nz-selected);
+  font-size:.8rem;flex:none;white-space:nowrap;box-sizing:border-box
+}
+.site-nav > .site-nav-account:hover{background:#dfeaff;text-decoration:none}
+@media(min-width:741px) and (max-width:1050px){
+  .site-nav>.site-nav-account{padding:0 .42rem;gap:.25rem;font-size:.75rem}
+  .site-nav-account-desktop{display:none}
+}
+@media(max-width:740px){
+  .site-nav>.site-nav-home{grid-column:span 5}
+  .site-nav-books{grid-column:span 2;justify-self:center}
+  .site-nav-books summary{width:44px}
+  .site-nav-menu{grid-column:span 2;justify-self:end}
+  .site-nav-menu summary{width:44px}
+  .site-nav>.site-nav-account{
+    order:0;grid-column:span 3;justify-self:center;align-self:center;
+    display:grid!important;align-content:center;justify-items:center;
+    min-width:61px;width:100%;max-width:79px;gap:0;margin:0;padding:2px 4px;
+    border:1px solid var(--nz-outline)!important;border-radius:10px;
+    min-height:44px;line-height:1.16;font-size:.68rem!important;
+    color:var(--nz-blue);font-weight:700;overflow:visible!important
+  }
+  .site-nav-account-desktop{display:none}
+  .site-nav-account-label{white-space:nowrap}
+  .site-nav-books-panel{right:auto;left:0}
+}
+@media print{.site-nav>.site-nav-account{display:none!important}}
