@@ -14,13 +14,21 @@ let auth = null, sdk = null, busy = false;
 function hint(value){try{if(value===undefined)return localStorage.getItem(HINT)==='1'; if(value)localStorage.setItem(HINT,'1');else localStorage.removeItem(HINT);}catch{}return false;}
 function message(value){if(status)status.textContent=value;}
 function verified(user){return Boolean(user?.uid && user.emailVerified && user.providerData?.some(p=>p.providerId==='google.com'));}
+function initials(name,email){
+  const source=String(name||'').trim()||String(email||'').split('@')[0];
+  const words=(source.normalize('NFKC').match(/[\p{L}\p{N}]+/gu)||[]);
+  const letters=words.length>1?[...words[0]][0]+[...words[words.length-1]][0]:[...(words[0]||'')].slice(0,2).join('');
+  return [...letters.toUpperCase()].slice(0,2).join('')||'\u2713';
+}
 function setHeader(user){
   const signed=verified(user), a=document.querySelector('.site-nav-account');
   if(!a)return;
   a.href=signed?'/account.html':'/login.html';
   a.setAttribute('aria-label',signed?'マイページ（ログイン中）':'ログイン');
   const label=a.querySelector('.site-nav-account-label');
-  if(label)label.textContent=signed?'マイページ':'ログイン';
+  if(label)label.textContent=signed?'ログイン中':'ログイン';
+  a.querySelector('.site-nav-initials')?.remove();
+  if(signed){const badge=document.createElement('span');badge.className='site-nav-initials';badge.setAttribute('aria-hidden','true');badge.textContent=initials(user.displayName,user.email);a.prepend(badge);}
   a.classList.toggle('is-logged-in',signed);
 }
 function destination(){
@@ -43,6 +51,8 @@ async function handoff(user,dest){
 }
 function setAccount(user){
   const yes=verified(user);
+  const icon=document.querySelector('.account-person-icon');
+  if(icon){let badge=icon.querySelector('.account-initials');if(!badge){badge=document.createElement('span');badge.className='account-initials';icon.append(badge);}badge.hidden=!yes;badge.textContent=yes?initials(user.displayName,user.email):'';icon.classList.toggle('is-logged-in',yes);}
   document.getElementById('account-signed-in')?.toggleAttribute('hidden',!yes);
   document.getElementById('account-signed-out')?.toggleAttribute('hidden',yes);
   if(here==='/account.html')message(yes?'ログインしています':'ログインすると、マイページを使えます。');

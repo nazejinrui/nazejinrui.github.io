@@ -2,9 +2,9 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=12">';
+export const headerStylesheet = '<link rel="stylesheet" href="/assets/css/site-header.css?v=13">';
 
-export const accountScript = '<script type="module" src="/assets/js/nz-account.js?v=1"></script>';
+export const accountScript = '<script type="module" src="/assets/js/nz-account.js?v=2"></script>';
 export const purchasedBooksURL = "https://nazejinrui-newton-live.itzukan-official.workers.dev/book";
 
 const links = [
