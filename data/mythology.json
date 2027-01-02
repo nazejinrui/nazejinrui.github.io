@@ -77,6 +77,18 @@
       "href": "/book-persephone-seasons.html",
       "image": "/assets/images/books/persephone-seasons-sample/page-1.webp",
       "status": "科学補足編・税込100円／無料見本"
+    },
+    "icarus": {
+      "title": "イカロスと、空へ続く翼",
+      "href": "/book-myth-icarus.html",
+      "image": "/assets/images/books/myth-icarus/page-1.webp",
+      "status": "全編無料"
+    },
+    "orpheus": {
+      "title": "オルフェウスと、ふりかえった約束",
+      "href": "/book-myth-orpheus.html",
+      "image": "/assets/images/books/myth-orpheus/page-1.webp",
+      "status": "全編無料"
     }
   },
   "people": [
@@ -143,7 +155,8 @@
       "more": "神々が世界を分けたとき、地下の世界を治めることになった。冥界そのものもハデスと呼ばれる。",
       "story": "ペルセポネを冥界へさらう。ゼウスの命令を伝えたヘルメスに帰還を許すが、また戻らせるためザクロの種を食べさせた。",
       "books": [
-        "persephone"
+        "persephone",
+        "orpheus"
       ],
       "sources": [
         "family",
@@ -183,7 +196,8 @@
       "story": "ハデスが帰還を許すが、ザクロの種を食べさせる。ヘルメスが馬車で連れ帰り、母と再会する。",
       "books": [
         "persephone",
-        "persephone-seasons"
+        "persephone-seasons",
+        "orpheus"
       ],
       "sources": [
         "demeter"
