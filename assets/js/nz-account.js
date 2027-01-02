@@ -4,7 +4,7 @@ const SITE = 'https://nazejinrui.github.io';
 const WORKER = 'https://nazejinrui-newton-live.itzukan-official.workers.dev';
 const SDK = 'https://www.gstatic.com/firebasejs/11.10.0/';
 const HINT = 'nz.account.used.v1';
-const PRODUCTS = new Set(['newton-01','eratosthenes-01','pasteur-01','mendel-01','narmer-king-01','galilean-myths-01','persephone-seasons-01']);
+const PRODUCTS = new Set(['newton-01','eratosthenes-01','pasteur-01','mendel-01','narmer-king-01','galilean-myths-01','persephone-seasons-01','faraday-experiment']);
 const here = location.pathname;
 const authPage = here === '/login.html' || here === '/account.html';
 const status = document.getElementById('site-account-status');
