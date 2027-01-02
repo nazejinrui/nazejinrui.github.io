@@ -13,6 +13,7 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/render-header.mjs --check
+      - run: node scripts/check-account-buy.mjs
       - run: node scripts/render-footer.mjs --check
       - run: node scripts/render-related-books.mjs --check
       - run: node scripts/render-person-topics.mjs --check
