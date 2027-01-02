@@ -2204,7 +2204,11 @@
       "https://www.rigb.org/explore-science/explore/person/michael-faraday-1791-1867"
     ],
     "personSlug": "faraday",
-    "afterwordText": "次は自分で、ファラデーの発見をたしかめてみよう。おうちの実験ガイドとスマホで電磁誘導を体験できる実験編も準備しています。"
+    "afterwordText": "次は自分で、磁石を動かして針の振れ方を比べてみよう。道具なしでできるスマホ実験と、買う器具が分かるおうち実験ガイドのセット。",
+    "afterwordLink": {
+      "href": "/book-faraday-experiment.html",
+      "label": "スマホ実験＋おうち実験ガイド（300円）"
+    }
   },
   {
     "id": "narmer-king",
