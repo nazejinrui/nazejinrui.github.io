@@ -35,7 +35,7 @@ const index=`<main class="myth-main" id="main">
 <div class="myth-compare"><article><img src="${pic('io')}" alt="" loading="lazy" width="74" height="74"><div><strong>${link('io','イオの白い牛')}</strong><p>変身したのはイオ本人。${link('hera')}、${link('argos')}、${link('hermes')} が関わる。</p></div></article><article><img src="${pic('europa')}" alt="" loading="lazy" width="74" height="74"><div><strong>${link('europa','エウロパの白い牛')}</strong><p>変身したのはゼウス。エウロパは牛に乗って海を渡った。</p></div></article></div>
 <div class="myth-story-clue"><strong>家族をたどる：</strong> ${link('inachus')} はイオの父とされ、${link('arcas')} はカリストの息子。${link('hera')} はイオとカリスト両方の物語に登場します。</div><a class="myth-index-link" href="/book-galilean-myths.html">木星の4つの月の神話（絵本セット・無料見本）</a></article>
 ${sources(['family','demeter','hermes','io','europa','callisto','ganymede','moons'])}</section>
-<section class="myth-section" id="books"><h2>絵本で物語を読む</h2><p class="myth-lede">人物の関係を知ると、絵本がもっと面白くなる。</p>${bookList(['persephone','persephone-seasons','io','europa','ganymede','callisto'])}<p><a href="/books.html#mythology-books">ギリシャ神話の絵本一覧</a></p></section>
+<section class="myth-section" id="books"><h2>絵本で物語を読む</h2><p class="myth-lede">人物の関係を知ると、絵本がもっと面白くなる。</p>${bookList(['persephone','icarus','orpheus','persephone-seasons','io','europa','ganymede','callisto'])}<p><a href="/books.html#mythology-books">ギリシャ神話の絵本一覧</a></p></section>
 <p class="myth-note">歴史上の実在人物の図鑑と分けて、神話の伝承として紹介しています。</p>
 </main>`;
 file('mythology.html',head('/mythology.html','ギリシャ神話 人物図鑑・神々の関係図','ゼウス、ヘラ、ハデス、ペルセポネ、イオ、エウロパ、ガニメデ、カリストなどの神々と人物を、絵本と関係図で覚えよう。','/assets/images/mythology/myth-hero.webp','<script src="/assets/js/mythology.js?v=1" defer></script>\n')+index+end);
