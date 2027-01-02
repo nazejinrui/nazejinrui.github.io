@@ -2632,6 +2632,7 @@
   },
   {
     "id": "relativity-gps",
+    "personSlug": "einstein",
     "title": "もし相対性理論がなかったら？",
     "category": "science",
     "access": "free",
