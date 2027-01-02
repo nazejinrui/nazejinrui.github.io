@@ -1,0 +1,16 @@
+/* site account, not tied to paid books */
+body.account-page{margin:0;background:#f5f8fc;color:#172238;font:1rem/1.65 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans CJK JP",Meiryo,sans-serif}
+.account-shell{box-sizing:border-box;min-height:calc(100vh - 100px);padding:clamp(22px,6vw,76px) 16px;display:grid;place-items:start center}
+.account-card{box-sizing:border-box;width:min(100%,480px);padding:clamp(24px,6vw,46px);border:1px solid #d6e0ee;border-radius:20px;background:white;text-align:center;box-shadow:0 12px 35px #1722380c}
+.account-brand{border-radius:20px;object-fit:cover}.account-eyebrow{font-size:.85rem;font-weight:750;color:#58718f;margin:12px 0 0}
+.account-card h1{font-size:clamp(1.75rem,6vw,2.1rem);line-height:1.3;margin:7px 0 14px}
+.account-intro{color:#42536b;margin:0 0 24px}.google-signin,.account-primary{display:flex;width:100%;min-height:52px;gap:12px;align-items:center;justify-content:center;color:#172238;background:#fff;border:1px solid #9db2cf;border-radius:10px;text-decoration:none;font:inherit;font-weight:700;box-sizing:border-box;cursor:pointer;padding:10px}
+.google-signin:hover,.account-primary:hover{background:#edf5ff}.google-signin:disabled{opacity:.6;cursor:wait}.google-g{font:700 22px/1 Arial,sans-serif;color:#4285F4}
+.account-card [role=status]{min-height:1.6em;font-size:.88rem;color:#42536b;margin:14px 0}.account-footnote{font-size:.8rem;margin:20px 0;color:#65758c}.account-back{display:inline-block;font-size:.9rem;font-weight:650;color:#174f9b;min-height:44px;line-height:44px}
+.account-person-icon{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:#edf5ff;color:#174f9b;margin:auto}
+.account-row{display:flex;text-align:left;gap:12px;align-items:center;border:1px solid #d6e0ee;background:#fff;padding:14px;border-radius:12px;color:#172238;text-decoration:none}.account-row>span:nth-child(2){flex:1}.account-row small{display:block;color:#65758c}.account-row:hover{background:#edf5ff}.account-signout{margin:20px 0 0;min-height:44px;padding:8px 16px;background:white;border:1px solid #9db2cf;border-radius:8px;color:#174f9b;font:inherit;font-weight:650;cursor:pointer}
+.account-card [hidden]{display:none!important}
+
+.account-card [role=status]:empty{margin:0;min-height:0}
+
+.account-person-icon.is-logged-in{background:#174f9b;color:white;font-size:25px;font-weight:800}.account-person-icon.is-logged-in svg{display:none}

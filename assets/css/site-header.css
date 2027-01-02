@@ -261,3 +261,13 @@ body > a.skip:focus {
   .site-nav-books-panel{right:auto;left:0}
 }
 @media print{.site-nav>.site-nav-account{display:none!important}}
+
+.site-nav > .site-nav-account.is-logged-in{color:#174f9b;background:#edf5ff;border-color:#9db2cf}
+.site-nav > .site-nav-account.is-logged-in svg{background:#174f9b;color:white;padding:3px;box-sizing:content-box;border-radius:50%}
+@media(max-width:740px){.site-nav > .site-nav-account.is-logged-in svg{width:16px;height:16px;padding:2px}}
+
+/* A verified account is unmistakable: initials + explicit signed-in state. */
+.site-nav .site-nav-initials{background:#174f9b;color:#fff;border-radius:50%;display:inline-grid;place-items:center;width:30px;height:30px;flex:none;line-height:1;font-size:12px;font-weight:800;letter-spacing:0}
+.site-nav>.site-nav-account.is-logged-in svg{display:none}
+.site-nav>.site-nav-account.is-logged-in{border-color:#174f9b;background:#e6f0ff}
+@media(max-width:740px){.site-nav .site-nav-initials{width:22px;height:22px;font-size:10px}.site-nav>.site-nav-account.is-logged-in{gap:2px}}
